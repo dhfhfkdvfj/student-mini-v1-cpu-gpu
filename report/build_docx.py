@@ -12,12 +12,12 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
 
-BASE = Path(r"C:\1\student-mini-v1-cpu-gpu")
-MD_PATH = BASE / "student-mini课程包-前端优化最终报告-含技术交底书-20261217.md"
+BASE = Path(__file__).resolve().parent
+MD_PATH = BASE / "report-v1.1.md"
 DOCX_PATH = Path(
     os.environ.get(
         "REPORT_DOCX_PATH",
-        str(BASE / "student-mini课程包-前端优化最终报告-含技术交底书-20261217.docx"),
+        str(BASE / "student-mini-frontend-optimization-report-v1.1.docx"),
     )
 )
 
