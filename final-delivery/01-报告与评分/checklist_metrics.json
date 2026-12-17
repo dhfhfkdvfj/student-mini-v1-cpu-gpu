@@ -1,0 +1,619 @@
+{
+ "A2_inputs": {
+  "cpu_pre": "run/logs/cpuonly-os.log",
+  "cpu_post": "run/logs/cpuonly-o2b.log",
+  "gpu_pre": "run/gpu-fault-base-results.json",
+  "gpu_post": "run/gpu-fault-opt-results.json",
+  "golden": "run/wp3-p3/vectors.jsonl (1000 cases x 10 seeds)",
+  "places_tested": [
+   "CPU RTL before",
+   "CPU RTL after",
+   "GPU RTL before",
+   "GPU RTL after"
+  ],
+  "places_missing": [
+   "CPU routed netlist 1000 cases (before/after)",
+   "GPU routed netlist 1000 cases (before/after)"
+  ],
+  "coefficient": 0.7
+ },
+ "A2_six_groups": {
+  "A2.1": {
+   "cpu:p1": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "cpu:p2": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "cpu:p3": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "gpu:p1": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "gpu:p2": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "gpu:p3": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   }
+  },
+  "A2.2": {
+   "cpu:p1": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "cpu:p2": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "cpu:p3": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "gpu:p1": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "gpu:p2": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "gpu:p3": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   }
+  },
+  "A2.3": {
+   "cpu:p1": {
+    "cases": 6,
+    "pass": 6,
+    "rate": 1.0
+   },
+   "cpu:p2": {
+    "cases": 6,
+    "pass": 6,
+    "rate": 1.0
+   },
+   "cpu:p3": {
+    "cases": 6,
+    "pass": 6,
+    "rate": 1.0
+   },
+   "gpu:p1": {
+    "cases": 6,
+    "pass": 6,
+    "rate": 1.0
+   },
+   "gpu:p2": {
+    "cases": 6,
+    "pass": 6,
+    "rate": 1.0
+   },
+   "gpu:p3": {
+    "cases": 6,
+    "pass": 6,
+    "rate": 1.0
+   }
+  },
+  "A2.4": {
+   "cpu:p1": {
+    "cases": 3,
+    "pass": 3,
+    "rate": 1.0
+   },
+   "cpu:p2": {
+    "cases": 4,
+    "pass": 4,
+    "rate": 1.0
+   },
+   "cpu:p3": {
+    "cases": 3,
+    "pass": 3,
+    "rate": 1.0
+   },
+   "gpu:p1": {
+    "cases": 3,
+    "pass": 3,
+    "rate": 1.0
+   },
+   "gpu:p2": {
+    "cases": 4,
+    "pass": 4,
+    "rate": 1.0
+   },
+   "gpu:p3": {
+    "cases": 3,
+    "pass": 3,
+    "rate": 1.0
+   }
+  }
+ },
+ "A2_calc": {
+  "A2.1": {
+   "avg_rate": 1.0,
+   "groups": {
+    "cpu:p1": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "cpu:p2": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "cpu:p3": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "gpu:p1": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "gpu:p2": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "gpu:p3": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    }
+   }
+  },
+  "A2.2": {
+   "avg_rate": 1.0,
+   "groups": {
+    "cpu:p1": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "cpu:p2": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "cpu:p3": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "gpu:p1": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "gpu:p2": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "gpu:p3": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    }
+   }
+  },
+  "A2.3": {
+   "avg_rate": 1.0,
+   "groups": {
+    "cpu:p1": {
+     "cases": 6,
+     "pass": 6,
+     "rate": 1.0
+    },
+    "cpu:p2": {
+     "cases": 6,
+     "pass": 6,
+     "rate": 1.0
+    },
+    "cpu:p3": {
+     "cases": 6,
+     "pass": 6,
+     "rate": 1.0
+    },
+    "gpu:p1": {
+     "cases": 6,
+     "pass": 6,
+     "rate": 1.0
+    },
+    "gpu:p2": {
+     "cases": 6,
+     "pass": 6,
+     "rate": 1.0
+    },
+    "gpu:p3": {
+     "cases": 6,
+     "pass": 6,
+     "rate": 1.0
+    }
+   }
+  },
+  "A2.4": {
+   "avg_rate": 1.0,
+   "groups": {
+    "cpu:p1": {
+     "cases": 3,
+     "pass": 3,
+     "rate": 1.0
+    },
+    "cpu:p2": {
+     "cases": 4,
+     "pass": 4,
+     "rate": 1.0
+    },
+    "cpu:p3": {
+     "cases": 3,
+     "pass": 3,
+     "rate": 1.0
+    },
+    "gpu:p1": {
+     "cases": 3,
+     "pass": 3,
+     "rate": 1.0
+    },
+    "gpu:p2": {
+     "cases": 4,
+     "pass": 4,
+     "rate": 1.0
+    },
+    "gpu:p3": {
+     "cases": 3,
+     "pass": 3,
+     "rate": 1.0
+    }
+   }
+  }
+ },
+ "A2_raw_sum": 16.0,
+ "A2_coefficient": 0.7,
+ "A2_score": 11.2,
+ "A2": {
+  "cpu_pre_RTL": {
+   "A2.1": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.2": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.3": {
+    "cases": 18,
+    "pass": 18,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.4": {
+    "cases": 10,
+    "pass": 10,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   }
+  },
+  "cpu_post_RTL": {
+   "A2.1": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.2": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.3": {
+    "cases": 18,
+    "pass": 18,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.4": {
+    "cases": 10,
+    "pass": 10,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   }
+  },
+  "gpu_pre_RTL": {
+   "A2.1": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.2": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.3": {
+    "cases": 18,
+    "pass": 18,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.4": {
+    "cases": 10,
+    "pass": 10,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   }
+  },
+  "gpu_post_RTL": {
+   "A2.1": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.2": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.3": {
+    "cases": 18,
+    "pass": 18,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.4": {
+    "cases": 10,
+    "pass": 10,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   }
+  }
+ },
+ "D_cpu": {
+  "source": "run/logs/cpuonly-os.log vs cpuonly-o2b.log (1000 ordinals each)",
+  "operator_geomean": 1.391551,
+  "by_operator": {
+   "p1": 1.255335,
+   "p2": 1.628857,
+   "p3": 1.311544
+  },
+  "slower_count": 0,
+  "worst_slowdown_pct": -7.466,
+  "total_before": 42654314,
+  "total_after": 32691143,
+  "arms_geomean_vs_os": {
+   "o2": {
+    "n": 1000,
+    "geomean": 1.201352648218411,
+    "speedup_pct": 20.13526482184109,
+    "slower_count": 84,
+    "worst_slowdown_pct": 11.311983471074383,
+    "worst_ordinal": 78,
+    "min_ratio": 0.8868801652892562,
+    "max_ratio": 2.0836892782161733
+   },
+   "o2b": {
+    "n": 1000,
+    "geomean": 1.3915510713842147,
+    "speedup_pct": 39.15510713842147,
+    "slower_count": 0,
+    "worst_slowdown_pct": 0.0,
+    "worst_ordinal": -1,
+    "min_ratio": 1.0746602288984264,
+    "max_ratio": 2.3535857388175647
+   }
+  }
+ },
+ "D_gpu": {
+  "source": "run/gpu-fault-base-results.json vs run/gpu-fault-opt-results.json (both 1000 PASS)",
+  "operator_geomean": 1.237307,
+  "by_operator": {
+   "p1": 1.081597,
+   "p2": 1.1997,
+   "p3": 1.461168
+  },
+  "slower_count": 0,
+  "worst_slowdown_pct": -2.203,
+  "total_before": 187088542,
+  "total_after": 134027053,
+  "bit_exact": 1000,
+  "n": 1000
+ },
+ "D_4_cpu": {
+  "os": {
+   "first_token": 2929815.61,
+   "per_token": 707400.11,
+   "session": 6715042.47,
+   "first_sum": 36252420,
+   "sess_sum": 86710929
+  },
+  "o2b": {
+   "first_token": 2150972.0,
+   "per_token": 507397.61,
+   "session": 4868229.11,
+   "first_sum": 26590003,
+   "sess_sum": 62829569
+  },
+  "geomean_speedup": {
+   "first_token": 1.36209,
+   "per_token": 1.39417,
+   "session": 1.37936
+  },
+  "tokens_match": 12
+ },
+ "D_4_gpu": {
+  "bit_exact": 12,
+  "n": 12,
+  "tokens_match_expected_os": 12,
+  "tokens_match_expected_o2b": 12,
+  "engine": "RTL (rtlsim) — 清单 D 认可的仿真引擎",
+  "total_base": 149378352,
+  "total_arm": 140015487,
+  "session_speedup": 1.06687,
+  "geo": 1.065743,
+  "first_token_cycles_os": 66568934,
+  "first_token_cycles_o2b": 63972783,
+  "first_token_speedup": 1.040582,
+  "first_token_geo": 1.038927,
+  "first_token_match": 12,
+  "per_token_geo": 1.088516,
+  "per_token_speedup": 1.088986
+ },
+ "A3_2_gpu_openq": {
+  "question": "根号5=？",
+  "tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "match_cpu": true,
+  "engine": "run-rtlsim",
+  "instrs": 1738834,
+  "cycles": 17872214,
+  "seconds": 158.0,
+  "complete": true
+ },
+ "A3_5_gpu_gate": {
+  "tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "match_rtl": true,
+  "complete": true,
+  "cycles": 19547456,
+  "instrs": 1738834,
+  "log": "run/logs/nanogpu_openq_gate.log"
+ },
+ "D_2": {
+  "cpu": "缺布线后网表 1000 题（门级 22-96h/格）→ 0 档（未测全）",
+  "gpu": "缺布线后网表 1000 题 → 0 档（未测全）",
+  "signoff_cpu_block": "p3 block（route A 加速器）不在清单 CPU/GPU 口径内"
+ },
+ "D_5": "见 run/report/report.html §power/§traffic 与 run/A1-*.md；面积/功耗/访存/变慢题见 checklist_self 文档"
+}

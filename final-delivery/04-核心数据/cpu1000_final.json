@@ -1,0 +1,73 @@
+{
+  "reference_cycles": {
+    "p1": 5972483,
+    "p2": 7569397,
+    "p3": 24370681
+  },
+  "reference_records": 1000,
+  "arms": {
+    "os": {
+      "flags": "-Os (upstream, no override)",
+      "records": 1000,
+      "total_cycles": 42654314,
+      "per_op_cycles": {
+        "p1": 6651920,
+        "p2": 11282879,
+        "p3": 24719515
+      },
+      "per_op_exact": {
+        "p1": 330,
+        "p2": 340,
+        "p3": 330
+      },
+      "per_op_ref_ratio": {
+        "p1": 1.1137612279515907,
+        "p2": 1.490591522680076,
+        "p3": 1.014313674697888
+      },
+      "gain_vs_os_pct": 0.0
+    },
+    "o2": {
+      "flags": "-O2 -finline-functions",
+      "records": 1000,
+      "total_cycles": 36642951,
+      "per_op_cycles": {
+        "p1": 6255850,
+        "p2": 7507711,
+        "p3": 22879390
+      },
+      "per_op_exact": {
+        "p1": 330,
+        "p2": 340,
+        "p3": 330
+      },
+      "per_op_ref_ratio": {
+        "p1": 1.047445425964377,
+        "p2": 0.9918506058012283,
+        "p3": 0.9388079881723452
+      },
+      "gain_vs_os_pct": 14.093212236398877
+    },
+    "o2b": {
+      "flags": "-O2 -finline-functions -funroll-loops -fpeel-loops -flto",
+      "records": 1000,
+      "total_cycles": 32691143,
+      "per_op_cycles": {
+        "p1": 5614459,
+        "p2": 6759312,
+        "p3": 20317372
+      },
+      "per_op_exact": {
+        "p1": 330,
+        "p2": 340,
+        "p3": 330
+      },
+      "per_op_ref_ratio": {
+        "p1": 0.9400544128798692,
+        "p2": 0.8929789255339626,
+        "p3": 0.8336809299666267
+      },
+      "gain_vs_os_pct": 23.35794452115676
+    }
+  }
+}

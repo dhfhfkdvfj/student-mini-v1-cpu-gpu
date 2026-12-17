@@ -1,0 +1,21 @@
+{
+  "snapshot_utc": "2026-12-17T09:20:16Z",
+  "snapshot_local": "2026-12-17 Asia/Shanghai",
+  "source": {
+    "report_workspace": "C:\\1\\student-mini-v1-cpu-gpu",
+    "final_delivery": "C:\\1\\course-plan\\最终交付"
+  },
+  "key_sha256": {
+    "report/student-mini-frontend-optimization-report-v1.1.docx": "a004aa70a9eba384e94d9f6f0155b7efa814fbd8795688afe3a43a0d1a08fbb0",
+    "report/student-mini-frontend-optimization-report-v1.1.pdf": "a8180d1404bafb8c71ce2f8083c02bc6107d07ee60a037e45a150c4522ebcda1",
+    "report/report-v1.1.md": "41d8bf9dc22c09c9f9e8e1cd741b55a03509db7aea0ba623f8d0b1e988dc26b2",
+    "report/group-post-text-v1.1.md": "2a73f7a8128b91f616a45295f97e7504d55cc8f85fa3c2aeb7b85acd1177f22a",
+    "final-delivery/03-最终提交包/submission-final.zip": "e3ba43529bbff03eade3632a0468fb7b1de590f1e4bf39028614366102d4134f",
+    "final-delivery/04-核心数据/openram_lib_repro.json": "aa4077c7f16c6b292ae2297f56b8d0d9c37c0af5e78d45c62068b81f1a2a83f0",
+    "final-delivery/04-核心数据/gds_lvs.json": "f66531ea7eb347d1f458246682d45c52ebb2dc943d084b328636a00e0b5fb552"
+  },
+  "final_delivery": {
+    "files": 43,
+    "bytes": 76840872
+  }
+}
