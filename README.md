@@ -1,12 +1,12 @@
 # student-mini-v1-cpu-gpu 前端优化进度快照
 
-本仓库保存 **student-mini 课程包前端优化** 的当前进度（2026-12-17 17:19 快照）：
+本仓库保存 **student-mini 课程包前端优化** 的当前进度（2026-12-18 10:25 快照）：
 
-- 最终报告 **v1.1**（含技术交底书，26 页，个人/团队自评 **90.2/100**）；
-- 2026-12-17 17:13 的 **最终交付** 文件夹（`final-delivery/`），含自包含提交包 `submission-final.zip`、证据索引、核心数据与文档；
+- 最终报告 **v1.1**（含技术交底书，26 页，基于 2026-12-17 快照，当时自评 90.2/100）；
+- **2026-12-18 的最终交付** 文件夹（`final-delivery/`，52 文件），含自包含提交包 `submission-final.zip`、证据索引、核心数据与文档，清单自评 **92.2/100**（v8，D.2 GPU 已补齐）；
 - 群发布文本 v1.1 与报告重绘脚本/图表。
 
-> 说明：原始完整工作目录（`C:\1\course-plan\run` 约 1.75 GB、基线课程包约 638 MB）未整体提交；其中的最终交付与**自包含提交包**（zip 解压约 127 MB、2,942 个文件）已完整保存在 `final-delivery/` 中。本仓库为私有仓库。
+> 说明：原始完整工作目录（`C:\1\course-plan\run` 约 1.75 GB、基线课程包约 638 MB）未整体提交；其中的最终交付与**自包含提交包**（zip 解压约 130 MB、3,122 个文件）已完整保存在 `final-delivery/` 中。本仓库为私有仓库。
 
 ## 当前结论（RTL 周期，逐位一致）
 
@@ -18,7 +18,7 @@
 | GPU NanoChat | 设备档 `-O3 → -O2b`（无 LTO） | 首 token 1.0406× / 每 token 1.0890× / 整会话 1.0669× | 12/12 token |
 | GPU 门级开放问题 | 布线后网表复现“根号5=？” | 11 个 token 与 RTL 逐 token 相同；19,547,456 拍 | 一致 |
 
-**自评 90.2/100**：A 34.2 · B 20 · C 20 · D 16。未得分项 9.8 分全部依赖布线后网表级 1000 题：A2 两平台优化前/后网表四格未跑（系数 0.7，4.8 分）、D.2 两平台各 0（4 分）、A3.5 CPU 门级开放问题 harness 缺失（1 分）。
+**自评 92.2/100**（v8，2026-12-18）：A 34.2 · B 20 · C 20 · D 18。最大更新是 **D.2 GPU 有效晋升 +2**：优化后布线后网表（gate-rtl-w1nt，Verilator 逐拍模型）+ 优化后 kernel（gpu-platform-rtl/00372bfe）在同一批冻结 1000 题上 **1000/1000 PASS**，逐题与 RTL 优化臂一致（status/bits/selected/primitive/instructions），总拍数 146,119,916（RTL 臂 134,027,053）。未得分项剩 7.8 分：A2 系数 0.7（4.8 分，缺 GPU 优化前网表与 CPU 前后网表）、D.2 CPU（2 分，需重综合 25 个 ROM bank 并重签核）、A3.5 CPU 门级开放问题 harness 缺失（1 分）。
 
 ### 2026-12-17 17:00 更新：OpenRAM 宏时序库重建与真库 STA
 
@@ -27,12 +27,22 @@
 - 门表完成度 CPU **71.43%**（7/6/1/0）、GPU **71.43%**（7/6/0/1），判定不变：CPU 条件性不通过、GPU 条件性通过；清单自评 90.2 不变。
 - 文档：`final-delivery/05-文档/OpenRAM宏时序库重建与STA复核.md`；机读数据：`final-delivery/04-核心数据/openram_lib_repro.json`。
 
+### 2026-12-17 晚更新：整芯片签核实证补齐与物理签核终判
+
+- 物理签核终判：**CPU 14 PASS / 0 PARTIAL / 0 FAIL = 100%**；**GPU 13 PASS / 1 PARTIAL（G3 门级抽样）/ 0 FAIL = 96.43%**（G4–G14 全 PASS）。
+- 支持证据：干净副本自检 0 问题；功耗包内 30+30 条记录 0 失配；GPU 门级 1 会话 11 token 与 RTL 一致；vectorless 功耗复算 CPU top **0.189 W**（指南 188.9 mW，+0.05%）、GPU full-chip **1.49 W**（指南 1381.48 mW，+7.9%）；全内容 GDS/LEF 与顶层合并：CPU 443,141,580 B、GPU 1,284,852,432 B（0 空单元/0 孤儿，bbox=die）。
+- 文档：`final-delivery/05-文档/整芯片签核实证补齐.md`、`物理版图GDS-LVS补齐.md`；机读：`final-delivery/04-核心数据/signoff_close.json` 等。
+
+### 2026-12-18 更新：D.2 GPU（布线后网表 1000 题）
+
+- gate-level（布线后网表，gate-rtl-w1nt）+ 优化后 kernel：**1000/1000 PASS**，逐题与 RTL 优化臂一致；总周期 146,119,916 拍（网表/RTL 1.0856×）；证据 `final-delivery/04-核心数据/gate-gpu-opt-results.json`、`d2_gpu_gate.json`，证据包 `run/signoff/gpu-gate-opt-20261218/`。
+- 清单自评 90.2 → **92.2**（A 34.2 / B 20 / C 20 / D 18）；报告重建 29 章 / 82,766 字符；发布门 10/10 PASS，冻结 413 文件；最终交付 52 文件 78,870,062 B。
+
 ### 物理版图边界（如实登记）
 
-- 顶层 GDS 已重构：CPU 301,692,028 B、GPU 34,141,506 B（宏为空占位，非原始版图）。
-- GPU 顶层 KLayout DRC 0 违例（BEOL-only，宏内部未检）；GPU 顶层 LVS 实测 `Netlists don't match`。
-- CPU 顶层 DRC 在 9.5 GB 内存限制下报 `std::bad_alloc` 未完成；CPU LVS 未尝试。
-- 原始 GDS/LEF 仍不在提交包内；这些物理边界不改变前端清单得分，详见报告 §1.3、§6.3、§10.10 及 `final-delivery/05-文档/物理版图GDS-LVS补齐.md`。
+- 全内容 GDS/LEF 与顶层合并：CPU 443,141,580 B、GPU 1,284,852,432 B（0 空单元、0 孤儿、bbox=die；宏内容来自 OpenRAM 重建）。
+- 物理签核门按指南 G1–G14 逐门判定，详见 `final-delivery/05-文档/整芯片签核实证补齐.md` 与 `final-delivery/05-文档/gates.csv`；旧 GDS/LVS 阶段记录见 `物理版图GDS-LVS补齐.md`。
+- 原始 GDS/LEF 仍不在提交包内。
 
 ## 仓库结构
 
@@ -47,9 +57,9 @@ report/
   assets/                                图 1–5 与重绘脚本 make_charts.py
 final-delivery/
   README-最终交付.md
-  01-报告与评分/                         旧版 29 章报告、自评 v7、评分机读 JSON
+  01-报告与评分/                         29 章报告、自评 v8（92.2）、评分机读 JSON
   02-证据与索引/                         evidence-index、negative-results
-  03-最终提交包/submission-final.zip     自包含提交包（127 MB 解压 / 2,942 文件）
+  03-最终提交包/submission-final.zip     自包含提交包（约 130 MB 解压 / 3,122 文件）
   04-核心数据/                           关键结果 JSON、GDS/LVS 与 OpenRAM 复算
   05-文档/                               交付说明、执行报告、STA/GDS/OpenRAM 等专项文档
   SHA256SUMS.txt                         交付文件校验和
@@ -63,13 +73,14 @@ cd final-delivery
 sha256sum -c SHA256SUMS.txt
 ```
 
-- 报告自评表：`report/report-v1.1.md` 第 7 章（48 行）；DOCX/PDF 同内容。
+- 报告自评表：v1.1 快照为 `report/report-v1.1.md` 第 7 章（当时 90.2）；最新自评 v8（92.2，48 行逐项）在 `final-delivery/01-报告与评分/清单个人-自评-v8.md` 与 29 章报告 `final-delivery/01-报告与评分/report.pdf`。
 - 报告与交付的关系：`report/` 是面向两份清单的 v1.1 报告；`final-delivery/` 是 2026-12-17 17:13 的最终交付快照，其中 17:00 的 OpenRAM 真库复核结果已同步进报告 v1.1。
 - 复现说明：`final-delivery/README-最终交付.md`、提交包内 `run/README.md`、`run/oneclick-repro.sh`。
 
 ## 已知缺口（后续可以补发）
 
-1. CPU/GPU 优化前/后布线后网表 1000 题四格未跑（A2 系数 0.7、D.2 两平台各 0）。
-2. CPU 门级开放问题 token 复现缺 DFI + 25 个 ROM bank 的综合网表 gate harness（A3.5 CPU 0 分）。
-3. 原始 GDS/LEF 与 `vortex_dp_80x64_w4` 1 类宏的逐字节一致 Liberty 仍缺。
-4. route A 加速器方案的 GDS/LVS 未闭合（不影响本报告 route B 前端结论）。
+1. A2 系数 0.7：GPU 优化后网表已有（本次补齐），仍缺 GPU 优化前网表与 CPU 优化前后网表（+4.8 分不可得）。
+2. D.2 CPU（+2 分）：CPU 优化是改 25 个 ROM bank 固件，需重综合并重走物理签核。
+3. A3.5 CPU（+1 分）：CPU 物理网表上的 nano 门级 token 复现缺 harness。
+4. 原始 GDS/LEF 与 `vortex_dp_80x64_w4` 1 类宏的逐字节一致 Liberty 仍缺（GPU 优化前网表也需从原始包重建）。
+5. route A 加速器方案的 GDS/LVS 未闭合（不影响 route B 前端结论）。

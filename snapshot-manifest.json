@@ -1,6 +1,6 @@
 {
-  "snapshot_utc": "2026-12-17T09:20:16Z",
-  "snapshot_local": "2026-12-17 Asia/Shanghai",
+  "snapshot_utc": "2026-12-18T02:17:48Z",
+  "snapshot_local": "2026-12-18 Asia/Shanghai",
   "source": {
     "report_workspace": "C:\\1\\student-mini-v1-cpu-gpu",
     "final_delivery": "C:\\1\\course-plan\\最终交付"
@@ -10,12 +10,18 @@
     "report/student-mini-frontend-optimization-report-v1.1.pdf": "a8180d1404bafb8c71ce2f8083c02bc6107d07ee60a037e45a150c4522ebcda1",
     "report/report-v1.1.md": "41d8bf9dc22c09c9f9e8e1cd741b55a03509db7aea0ba623f8d0b1e988dc26b2",
     "report/group-post-text-v1.1.md": "2a73f7a8128b91f616a45295f97e7504d55cc8f85fa3c2aeb7b85acd1177f22a",
-    "final-delivery/03-最终提交包/submission-final.zip": "e3ba43529bbff03eade3632a0468fb7b1de590f1e4bf39028614366102d4134f",
+    "final-delivery/03-最终提交包/submission-final.zip": "a8b4542d6a03cca6bbd8447e71b067dd31cb7f16e111ed03e36d74695bf4de70",
+    "final-delivery/01-报告与评分/清单个人-自评-v8.md": "4fa5994ae38b8c79cc204f00cf2f9231c898249f968ca84a80eae93ad36f52f7",
+    "final-delivery/01-报告与评分/report.pdf": "cf68d3a97ad39fd858b1a0e52605c4cb599036d36ff941143f4e78f8cb8476f4",
+    "final-delivery/04-核心数据/gate-gpu-opt-results.json": "7c0642b45930666fcb6c7cf3f3833f88947e76765ad02b5a880881d3627254ce",
+    "final-delivery/04-核心数据/d2_gpu_gate.json": "f72c176554b22cbd3fc75c5c50ede17d24e9a089f76fb511a178afdddef0b61c",
     "final-delivery/04-核心数据/openram_lib_repro.json": "aa4077c7f16c6b292ae2297f56b8d0d9c37c0af5e78d45c62068b81f1a2a83f0",
     "final-delivery/04-核心数据/gds_lvs.json": "f66531ea7eb347d1f458246682d45c52ebb2dc943d084b328636a00e0b5fb552"
   },
   "final_delivery": {
-    "files": 43,
-    "bytes": 76840872
-  }
+    "files": 52,
+    "bytes": 78870062
+  },
+  "self_score": 92.2,
+  "self_score_note": "v8（2026-12-18）：D.2 GPU 补齐（布线后网表 1000/1000）；A2 系数 0.7"
 }

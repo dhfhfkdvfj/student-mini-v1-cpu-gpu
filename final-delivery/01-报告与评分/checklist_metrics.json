@@ -611,9 +611,23 @@
   "log": "run/logs/nanogpu_openq_gate.log"
  },
  "D_2": {
-  "cpu": "缺布线后网表 1000 题（门级 22-96h/格）→ 0 档（未测全）",
-  "gpu": "缺布线后网表 1000 题 → 0 档（未测全）",
+  "cpu": "缺优化后布线后网表 1000 题（CPU 固件编译档，改 ROM bank 要重综合+重签核）→ 0 档（未测全）",
+  "gpu": "布线后网表 1000/1000 PASS：gate-rtl-w1nt（top+4 象限网表+4 宏行为模型）优化后 kernel （00372bfe）逐题与 RTL 优化臂一致（status/bits/selected/primitive/instructions）→ 2 分",
   "signoff_cpu_block": "p3 block（route A 加速器）不在清单 CPU/GPU 口径内"
  },
+ "D_2_gpu_gate": {
+  "tests": 1000,
+  "pass": 1000,
+  "fail": 0,
+  "sum_cycles": 146119916,
+  "sum_rtl_cycles": 134027053,
+  "backend": "gate-rtl-w1nt-verilator-routed-netlist",
+  "evidence": [
+   "run/gate-gpu-opt-results.json",
+   "run/dist/d2_gpu_gate.json",
+   "run/signoff/gpu-gate-opt-20261218/"
+  ]
+ },
+ "v8_note": "2026-12-18 清单 D.2 GPU 补齐：D 16→18，合计 90.2→92.2",
  "D_5": "见 run/report/report.html §power/§traffic 与 run/A1-*.md；面积/功耗/访存/变慢题见 checklist_self 文档"
 }

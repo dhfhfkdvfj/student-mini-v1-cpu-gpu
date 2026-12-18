@@ -33,3 +33,5 @@
 - 完成度（GDS/DEF 补齐阶段）：CPU 5 PASS / 8 PARTIAL / 1 FAIL / 0 NV = 64.29%；GPU 7 PASS / 6 PARTIAL / 0 FAIL / 1 NV = 71.43%（签核判定不变）。**2026-12-17 17:00 更新**：OpenRAM 真库复算使 CPU G6/G7 改 PASS，CPU 完成度 **71.43%**（7/6/1/0），见 `run/OpenRAM宏时序库重建与STA复核.md`。
 
 > 统计口径：14 门加权（PASS=1、PARTIAL=0.5、FAIL/NV=0）。
+
+> **2026-12-17 19:30 更新**：已由包内 DEF + sky130 标准单元 GDS + 25 个 ROM bank GDS + 本地重建的 37 个 OpenRAM 宏 GDS 合成全内容顶层 GDS（CPU 443,141,580 B / GPU 1,284,852,432 B，0 空/0 孤儿、bbox=die）。空宏版本上记录的 GPU DRC 0 / LVS 不匹配 / CPU DRC bad_alloc 为历史负结果；全内容 GDS 的 DRC/LVS 未重跑。门表更新见 `run/整芯片签核实证补齐.md`。
