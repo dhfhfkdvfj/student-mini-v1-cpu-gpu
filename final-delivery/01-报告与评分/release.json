@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:52:20Z",
+  "generated_at": "2026-12-19T23:10:35Z",
   "root": "/mnt/c/1/course-plan",
   "gates": [
     {
@@ -15,13 +15,13 @@
       "id": "G02",
       "title": "冻结清单 verify",
       "status": "PASS",
-      "evidence": "OK: 413 files match"
+      "evidence": "OK: 472 files match"
     },
     {
       "id": "G03",
       "title": "报告章闭合与锚点",
       "status": "PASS",
-      "evidence": "29 章 / 29 闭合 / 82766 字符 / 关键锚点 5/5"
+      "evidence": "29 章 / 29 闭合 / 82838 字符 / 关键锚点 5/5"
     },
     {
       "id": "G04",
@@ -49,7 +49,7 @@
       "id": "G06",
       "title": "证据包 SHA256SUMS 自检",
       "status": "PASS",
-      "evidence": "9/9 个证据包通过（143 个文件）",
+      "evidence": "11/11 个证据包通过（200 个文件）",
       "detail": {
         "bad": []
       }
@@ -58,7 +58,7 @@
       "id": "G07",
       "title": "提交包 sha256 与文件清单",
       "status": "PASS",
-      "evidence": "sha256 匹配=True；清单 3122 项全部在包内=True；包内多出 8 项（校验和文件）=True"
+      "evidence": "sha256 匹配=True；清单 3384 项全部在包内=True；包内多出 8 项（校验和文件）=True"
     },
     {
       "id": "G08",

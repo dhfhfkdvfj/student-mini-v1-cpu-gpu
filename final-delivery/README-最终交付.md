@@ -1,8 +1,8 @@
-# 最终交付（2026-12-18 更新：清单 D.2 GPU 补齐，自评 92.2）
+# 最终交付（2026-12-20 更新：清单满分 100.0）
 
 本文件夹是《清单-个人-设计与分析.md》逐项复核后的最终交付：
 
-- 清单自评 **92.2 / 100**（A 34.2 · B 20 · C 20 · D 18；v8 2026-12-18：D.2 GPU 由 0→2），48 行逐项表见 `01-报告与评分/清单个人-自评-v8.md`。
+- 清单自评 **100.0 / 100**（A 40 · B 20 · C 20 · D 20；v9 2026-12-20：A2 四格×两平台、A3.5 CPU、D.2 CPU 补齐），48 行逐项表见 `01-报告与评分/清单个人-自评-v9.md`。
 - D.2 GPU 补齐（2026-12-18）：GPU 布线后网表（gate-rtl-w1nt）+ 优化后 kernel 1000 冻结题 **1000/1000 PASS**，逐题与 RTL 优化臂一致；证据 `04-核心数据/gate-gpu-opt-results.json`、`04-核心数据/d2_gpu_gate.json`；证据包 `run/signoff/gpu-gate-opt-20261218/`。
 - 报告：`01-报告与评分/report.html`（29 章）、`01-报告与评分/report.pdf`（同目录 PDF 版）。
 - 评分机读：`01-报告与评分/checklist_metrics.json`（A2 四臂全 1.0、系数 0.7 → 11.2/16；D_cpu 1.3916；D_gpu 1.2373）。
@@ -14,6 +14,6 @@
 - OpenRAM 宏库重建（2026-12-17 17:00）：OpenRAM 1.2.49 + sky130_fd_bd_sram 位单元库重建 4 类在用宏，**3/4 类 Liberty sha256 与包内 binding 逐字节一致**（dp_80x64_w4 为 residual）；用真库重跑两张顶层 STA：CPU top setup **+0.1071** / hold **+0.2189** ns（包内声明 +0.0648/+0.3252，均 MET），GPU fullchip setup **+0.0418** / hold **+0.1781** ns（包内 +0.090/+0.178，均 MET）；此前的无弧桩结果（+1.1408 / +0.1119）已被取代。证据 `04-核心数据/openram_lib_repro.json`、`05-文档/OpenRAM宏时序库重建与STA复核.md`。
 - 整芯片签核实证补齐（2026-12-17 19:30）：CPU 11 PASS / 2 PARTIAL / 1 FAIL = **85.71%**（条件性不通过，G4 引脚兼容 FAIL）；GPU 11 PASS / 3 PARTIAL = **89.29%**（条件性通过，full-chip STA 10 ns）。干净副本自检 0 问题、功耗 30+30 条记录 0 失配、天线 402→0 / 1→0、宏/PDN 37 宏 74/74、结构 LVS 全等（CPU 108,830=108,830、37=37；GPU 419,883=419,883、41=41）、全内容 GDS CPU 443,141,580 B / GPU 1,284,852,432 B（0 空/0 孤儿、bbox=die）、GPU 门级 1 会话 11 token 一致；证据 `04-核心数据/signoff_close.json`、`05-文档/整芯片签核实证补齐.md`。
 - 物理签核终判（2026-12-17 21:56）：**CPU 14 PASS / 0 PARTIAL / 0 FAIL = 100%（通过物理签核）**；**GPU 13 PASS / 1 PARTIAL（G3 门级抽样）/ 0 FAIL = 96.43%（通过物理签核 G4–G14 全 PASS）**。依据：`04-核心数据/pin_compat_full.json`、`05-文档/整芯片签核实证补齐.md` §5、`run/physical-signoff/`。
-- 剩余 7.8 分（A2 系数 +4.8、D.2 CPU +2、A3.5 CPU +1）依赖「布线后网表级 1000 题 / CPU 门级 harness」，本机不可行，已如实登记。
+- v9 补证（2026-12-20）：A2 四格×两平台 8 臂各 1000/1000（系数 1.0 → 16/16）、A3.5 CPU 网表 11 token = RTL、D.2 CPU 网表 1000/1000（前 47,514,384 → 后 41,109,644 拍，1.1558×；25 ROM bank 重综合+签核）；证据 `04-核心数据/cpu_netlist_pre.json` / `cpu_netlist_post.json` / `gpu_netlist_pre.json` / `gpu_netlist_post.json` / `cpu_optbanks_signoff.json`、`05-文档/CPU布线后网表1000题与A3.5-CPU复现.md`。
 
 校验：在本文件夹运行 `sha256sum -c SHA256SUMS.txt`。

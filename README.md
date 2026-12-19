@@ -1,12 +1,12 @@
 # student-mini-v1-cpu-gpu 前端优化进度快照
 
-本仓库保存 **student-mini 课程包前端优化** 的当前进度（2026-12-18 10:25 快照）：
+本仓库保存 **student-mini 课程包前端优化** 的当前进度（2026-12-20 07:10 快照）：
 
 - 最终报告 **v1.1**（含技术交底书，26 页，基于 2026-12-17 快照，当时自评 90.2/100）；
-- **2026-12-18 的最终交付** 文件夹（`final-delivery/`，52 文件），含自包含提交包 `submission-final.zip`、证据索引、核心数据与文档，清单自评 **92.2/100**（v8，D.2 GPU 已补齐）；
+- **2026-12-20 的最终交付** 文件夹（`final-delivery/`，60 文件），含自包含提交包 `submission-final.zip`、证据索引、核心数据与文档，清单自评 **100.0/100**（v9，A2 四格 + A3.5 CPU + D.2 CPU 补齐）；
 - 群发布文本 v1.1 与报告重绘脚本/图表。
 
-> 说明：原始完整工作目录（`C:\1\course-plan\run` 约 1.75 GB、基线课程包约 638 MB）未整体提交；其中的最终交付与**自包含提交包**（zip 解压约 130 MB、3,122 个文件）已完整保存在 `final-delivery/` 中。本仓库为私有仓库。
+> 说明：原始完整工作目录（`C:\1\course-plan\run` 约 1.75 GB、基线课程包约 638 MB）未整体提交；其中的最终交付与**自包含提交包**（zip 解压约 192 MB、3,392 个文件）已完整保存在 `final-delivery/` 中。本仓库为私有仓库。
 
 ## 当前结论（RTL 周期，逐位一致）
 
@@ -18,7 +18,7 @@
 | GPU NanoChat | 设备档 `-O3 → -O2b`（无 LTO） | 首 token 1.0406× / 每 token 1.0890× / 整会话 1.0669× | 12/12 token |
 | GPU 门级开放问题 | 布线后网表复现“根号5=？” | 11 个 token 与 RTL 逐 token 相同；19,547,456 拍 | 一致 |
 
-**自评 92.2/100**（v8，2026-12-18）：A 34.2 · B 20 · C 20 · D 18。最大更新是 **D.2 GPU 有效晋升 +2**：优化后布线后网表（gate-rtl-w1nt，Verilator 逐拍模型）+ 优化后 kernel（gpu-platform-rtl/00372bfe）在同一批冻结 1000 题上 **1000/1000 PASS**，逐题与 RTL 优化臂一致（status/bits/selected/primitive/instructions），总拍数 146,119,916（RTL 臂 134,027,053）。未得分项剩 7.8 分：A2 系数 0.7（4.8 分，缺 GPU 优化前网表与 CPU 前后网表）、D.2 CPU（2 分，需重综合 25 个 ROM bank 并重签核）、A3.5 CPU 门级开放问题 harness 缺失（1 分）。
+**自评 100.0/100**（v9，2026-12-20）：A 40 · B 20 · C 20 · D 20。v9 补齐三项：A2 四格×两平台（CPU/GPU × 优化前/后 × RTL/布线后网表）8 臂各 1000/1000 PASS，系数 1.0 → 16/16；A3.5 CPU：CPU 布线后网表（包内 `physical/cpu/top/6_final.v`，Verilator 联仿）输出 nano 11 token `[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4]` 与 RTL trace 逐 token 相同；D.2 CPU：优化后固件（`student_mini_scalar.c` rne_shift，`-Os` 12,502 字）重综合 25 个 ROM bank 并重签核（DRC 0/天线 0、顶层 STA +0.1071/+0.2189 ns），布线后网表 1000/1000 PASS，优化前 47,514,384 → 优化后 41,109,644 拍（1.1558×，逐题几何 1.2052×）。
 
 ### 2026-12-17 17:00 更新：OpenRAM 宏时序库重建与真库 STA
 
@@ -37,6 +37,14 @@
 
 - gate-level（布线后网表，gate-rtl-w1nt）+ 优化后 kernel：**1000/1000 PASS**，逐题与 RTL 优化臂一致；总周期 146,119,916 拍（网表/RTL 1.0856×）；证据 `final-delivery/04-核心数据/gate-gpu-opt-results.json`、`d2_gpu_gate.json`，证据包 `run/signoff/gpu-gate-opt-20261218/`。
 - 清单自评 90.2 → **92.2**（A 34.2 / B 20 / C 20 / D 18）；报告重建 29 章 / 82,766 字符；发布门 10/10 PASS，冻结 413 文件；最终交付 52 文件 78,870,062 B。
+
+
+### 2026-12-20 更新：清单满分 100 分（v9）
+
+- **A2 四格×两平台**：CPU 优化前/后 RTL（`run/logs/cpuonly-os.log`、`cpuonly-opt-src.log`）、CPU 优化前/后布线后网表（包内 CPU 物理顶层网表 + 25 个 ROM bank；`run/dist/cpu_netlist_pre.json`、`post.json`）、GPU 优化前/后 RTL（`gpu-fault-base/opt-results.json`）、GPU 优化前/后布线后网表（gate-rtl-w1nt，`run/dist/gpu_netlist_pre.json`、`post.json`），8 臂各 **1000/1000 PASS**，系数 1.0 → A2 16/16。
+- **A3.5 CPU**：CPU 布线后网表 Verilator 联仿（含 169 位 DFI 输出 cut 寄存器，与 RTL 对齐）输出 11 token `[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4]`，与 RTL trace 相同。
+- **D.2 CPU**：优化前网表 47,514,384 拍 → 优化后网表 41,109,644 拍（1.1558×，逐题几何 1.2052×，0 题变慢）；25 个重建 ROM bank ORFS 签核 setup ≥1.794 / hold ≥3.155 ns、DRC 0、天线 0，顶层 OpenSTA（真 OpenRAM 宏库 + 重建 bank lib）setup +0.1071 / hold +0.2189 ns。
+- 自评 92.2 → **100.0**（A 40 / B 20 / C 20 / D 20）；报告重建 29 章；发布门 10/10 PASS，冻结 472 文件；最终交付 60 文件 109,465,637 B；证据 `final-delivery/01-报告与评分/清单个人-自评-v9.md`、`final-delivery/05-文档/CPU布线后网表1000题与A3.5-CPU复现.md`。
 
 ### 物理版图边界（如实登记）
 

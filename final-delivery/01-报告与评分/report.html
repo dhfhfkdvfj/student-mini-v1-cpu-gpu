@@ -41,7 +41,7 @@ code { background:#f1f5f9; padding:1px 5px; border-radius:4px; font-size:12.5px;
 footer { color:var(--muted); font-size:12px; text-align:center; padding:20px; }
 </style></head><body>
 <header><div class="t">student-mini route A · CPU + 专用加速器 · 交付报告</div>
-<div class="s">生成 2026-12-17 20:48 UTC · 单文件 · 所有数字可回溯到 run/ 下证据</div></header>
+<div class="s">生成 2026-12-19 23:06 UTC · 单文件 · 所有数字可回溯到 run/ 下证据</div></header>
 <nav>
 <a href="#overview">概览</a><a href="#route">赛道</a><a href="#timeline">时间线</a><a href="#matrix">1000 题矩阵</a>
 <a href="#kpi">KPI</a><a href="#quant">量化模型</a><a href="#b1">B1 手算</a><a href="#b2">B2 取舍</a><a href="#b3">B3 时序方程</a><a href="#c">C 理解</a><a href="#gate">GPU 门级</a><a href="#spec">SPEC</a><a href="#correct">正确性四格</a><a href="#nano">Nano</a>
@@ -417,7 +417,7 @@ CPI 反而略升（1.843 → 1.883，+2.2%，加速器握手/描述符开销）�
 + <b>1 格部分</b>（加速器优化后门级，330/1000 records 折算 0.33）⇒ 4.33/8 = 0.5413；
 评分表覆盖系数「缺后端任一格 ×0.85」⇒ 0.5413×16×0.85 ≈ <b>7.4/16</b>。
 （不给部分分则 4/8 → 6.8；把 330 记为整格则 5/8 → 8.5。三者都列出，本表取按记录折算。）
-门级回放方法见下。（这是 route A「加速器平台」的 8 格折算；《清单-个人-设计与分析》route B（CPU+GPU）口径的四类通过率 × 系数见 <code>run/清单个人-自评-v8.md</code> §3：四类通过率 1.0、系数 0.7 → <b>11.2/16</b>，与本节的 route A 数不互相替代。）</div>
+门级回放方法见下。（这是 route A「加速器平台」的 8 格折算；《清单-个人-设计与分析》route B（CPU+GPU）口径的四类通过率 × 系数见 <code>run/清单个人-自评-v9.md</code> §2：四格×两平台通过率 1.0、系数 1.0 → <b>16/16</b>，与本节的 route A 数不互相替代。）</div>
 <div class="note"><b>门级回放怎么做（本轮新增）</b>：把<b>布线与 DRC 归零后的</b>网表 <code>p3_actcache_cur_unb/6_final.v</code>
 （3,279,907 B，sha256 <code>fbf71b3b…</code>，25,969 实例）用 gatesim 编译成周期级引擎（4 s，36,607 net / 2,692 flop），
 再对 330 条 P3 用例逐条做「RTL Verilator 跑出端口 VCD → 转成端口 trace → gatesim 重放 → 逐拍比对 12 个输出端口」：
@@ -456,7 +456,7 @@ input-only 镜像，在真实 <b>VexRiscv_Full_4k RTL</b>（LiteX SoC）上跑�
 （<code>host-golden.json</code>）逐 token 一致 —— 说明 SoC 上的推理链路与宿主参考在 token 级等价。
 证据：<code>run/wp5-cpu-nano12.json</code>（含每题镜像 SHA-256、console.log 路径、status、elapsed_cycles）、
 <code>run/logs/nano12.out</code>、<code>run/logs/nano12_resume.out</code>。<br>
-未完成部分：门级网表上的 token 复现（L6，需先解决综合后 ROM <code>$readmemh</code> 丢失）；（route A 口径；route B 的 CPU/GPU 小模型与 GPU 门级成果见 <code>run/清单个人-自评-v8.md</code> 与 <code>run/GPU门级仿真-开放问题.md</code>。）</div>
+未完成部分：gatesim 门级网表上的 token 复现（L6，需先解决综合后 ROM <code>$readmemh</code> 丢失；v9 已用 Verilator 对重建 ROM bank 的 CPU 布线后网表复现 11 token，见 <code>run/清单个人-自评-v9.md</code> §14）；（route A 口径；route B 的 CPU/GPU 小模型与 GPU 门级成果见 <code>run/清单个人-自评-v9.md</code> 与 <code>run/GPU门级仿真-开放问题.md</code>。）</div>
 <h3>GPU 平台（Vortex RT-RTL / rtlsim；清单 route B 口径）</h3>
 <p>同一 12 题冻结集、同一 RTLSIM 驱动（<code>VORTEX_DRIVER=rtlsim</code>，Verilator 5.050）在真实 <b>Vortex 映射核 RTL</b> 上跑完：两臂 token 均 <b>12/12</b> 与 expected_tokens 一致，基线（common.mk 默认 <code>-O3</code>）总 <b>149,378,352</b> 拍 → 优化档（<code>-O2 -finline-functions -funroll-loops -fpeel-loops -flto</code>）总 <b>140,015,487</b> 拍，总拍比 <b>1.0669×</b>、逐题几何 <b>1.0657×</b>（G2 消融等见下节 C）。</p>
 <table class="t"><thead><tr>
@@ -1020,9 +1020,9 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
 ② OpenSTA 2.3.1 无 SAIF 读入 → SoC 级 vectorless + 块级 SAIF；<br>
 ③ Yosys 0.52 对 sky130 单元无 SAT 模型 → 形式等价不可行（284 unproven $equiv）；<br>
 ④ 综合后 ROM 的 <code>$readmemh</code> 初始化丢失 → 门级回放需注入 init。</div>
-<div class="note"><b>《清单-个人-设计与分析》48 行自评（v8，见 <code>run/清单个人-自评-v8.md</code>）</b>：<b>92.2 / 100</b>（A 34.2 · B 20 · C 20 · D 18）；D.2 有效晋升（GPU）由 0→2：GPU 布线后网表（gate-rtl-w1nt，物理顶层+4 象限+4 宏行为模型）用优化后 kernel 跑 1000 冻结题 1000/1000 PASS，逐题与 RTL 优化臂一致，条件相同、硬件未改；A3.5 GPU 已由布线后网表门级仿真补齐（11 token 与 RTL 相同）；GPU 平台两臂 1000/1000 PASS，D.1 GPU 逐题几何 1.2373；A2 四臂通过率 1.0、系数 0.7 ⇒ 11.2/16（`run/dist/checklist_metrics.json`）；剩余 7.8 分（A2 系数 +4.8、D.2 CPU +2、A3.5 CPU +1）依赖网表级 1000 题 / CPU harness，不可行已如实登记。</div>
+<div class="note"><b>《清单-个人-设计与分析》48 行自评（v9，见 <code>run/清单个人-自评-v9.md</code>）</b>：<b>100.0 / 100</b>（A 40 · B 20 · C 20 · D 20）；v9 2026-12-20 补齐：A2 四格×两平台（CPU/GPU 优化前/后 × RTL/布线后网表，8 臂各 1000/1000）系数 1.0 → 16/16；A3.5 CPU 布线后网表 11 token 与 RTL 相同；D.2 CPU 布线后网表 1000/1000（前 47,514,384 → 后 41,109,644 拍，1.1558×），25 个 ROM bank 重综合+重签核（DRC/天线 0、顶层 STA +0.1071/+0.2189）；详见 <code>run/dist/checklist_metrics.json</code>、<code>run/CPU布线后网表1000题与A3.5-CPU复现.md</code>。</div>
 </section>
 
-<footer>student-mini route A · 单文件报告 · 生成于 2026-12-17 20:48 UTC ·
+<footer>student-mini route A · 单文件报告 · 生成于 2026-12-19 23:06 UTC ·
 所有数字与 <code>run/</code> 下证据一一对应；引用与贡献见 <code>run/贡献与引用.md</code></footer>
 </main></body></html>
