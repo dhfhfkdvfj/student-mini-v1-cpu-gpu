@@ -1,0 +1,66 @@
+{
+ "q_name": {
+  "dir": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/1d475d5fc31bbd45d08763d4a5de5d9e67a6c96333102165a18f90e156f4caed",
+  "files": [
+   "build.log",
+   "completion.json",
+   "console.log",
+   "heartbeat.json",
+   "inputs.json",
+   "loader.bin",
+   "soc"
+  ],
+  "consoles": [
+   "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/1d475d5fc31bbd45d08763d4a5de5d9e67a6c96333102165a18f90e156f4caed/console.log"
+  ],
+  "tokens": [
+   67,
+   73,
+   58,
+   30,
+   68,
+   8,
+   4
+  ],
+  "status_lines": [
+   "STUDENT_NATIVE_CPU_BEGIN prompt_tokens=10 max_tokens=12",
+   "STUDENT_NATIVE_CPU status=0 count=7 cycles=0:6015403 instructions=0:4145299 ibus_bytes=0:735552 dbus_bytes=0:1047042 dma_bytes=0:0",
+   "STUDENT_NATIVE_CPU_COMPLETE count=7 p1=1 p2=6 p3=32"
+  ],
+  "complete": true
+ },
+ "q_weather": {
+  "dir": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/38b958b995ab5c80125a76c6cf07f3366fb08decdd7bd6066255179d04c39fbe",
+  "files": [
+   "build.log",
+   "completion.json",
+   "console.log",
+   "heartbeat.json",
+   "inputs.json",
+   "loader.bin",
+   "soc"
+  ],
+  "consoles": [
+   "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/38b958b995ab5c80125a76c6cf07f3366fb08decdd7bd6066255179d04c39fbe/console.log"
+  ],
+  "tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "status_lines": [
+   "STUDENT_NATIVE_CPU_BEGIN prompt_tokens=11 max_tokens=12",
+   "STUDENT_NATIVE_CPU status=0 count=11 cycles=0:8839217 instructions=0:6113807 ibus_bytes=0:1028064 dbus_bytes=0:1531632 dma_bytes=0:0",
+   "STUDENT_NATIVE_CPU_COMPLETE count=11 p1=1 p2=10 p3=42"
+  ],
+  "complete": true
+ }
+}

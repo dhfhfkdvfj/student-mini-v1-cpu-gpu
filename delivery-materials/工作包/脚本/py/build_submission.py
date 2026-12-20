@@ -27,6 +27,7 @@ ROOT = Path('/mnt/c/1/course-plan')
 RUN = ROOT / 'run'
 DIST = RUN / 'dist'
 STAGE = DIST / 'submission-stage'
+COURSE = Path('/home/h18/course/student-mini-v1-cpu-gpu')
 
 SKIP_DIR_PARTS = {'__pycache__', 'obj_dir', 'obj_cache', 'obj_pow2', 'obj_gate', 'bench',
                   'vortex-build', '.venv'}
@@ -74,10 +75,14 @@ def main():
         (RUN / 'GPU平台RTL复跑.md', '01-文档/GPU平台RTL复跑.md'),
         (RUN / 'GPU平台基线复算.md', '01-文档/GPU平台基线复算.md'),
         (RUN / 'GPU工具链重建-计划.md', '01-文档/GPU工具链重建-计划.md'),
+        (RUN / 'oneclick-repro.sh', '00-一键复现/oneclick-repro.sh'),
+        (RUN / '复现说明-第三方.md', '01-文档/复现说明-第三方.md'),
+        (RUN / '版本绑定表.md', '01-文档/版本绑定表.md'),
     ]
     for src, arc in docs:
         add(STAGE, src, arc, plan, skipped)
-    for name in ['GPU-RTL小模型与消融.md', 'GPU-D3消融结果.md', 'GPU-D3消融预测.md',
+    for name in ['LLM-on-VexRiscv-开放问题.md', 'LLM-on-VexRiscv-根号5.md',
+                 'GPU-RTL小模型与消融.md', 'GPU-D3消融结果.md', 'GPU-D3消融预测.md',
                  '清单个人-自评-v4.md', '清单个人-自评-v5.md', '清单个人-自评-v6.md', '清单个人-自评-v7.md', '清单个人-自评-v8.md', '清单个人-自评-v9.md', 'CPU布线后网表1000题与A3.5-CPU复现.md', 'GPU门级仿真-开放问题.md', '门级验证可行性评估.md', '清单边界合规-A1.2.md', '清单个人-设计与分析-阶梯任务.md',
                  'B1-手算对照.md', '签核阶梯复核.md', '引脚兼容与die宏审计.md',
                  '块级第二引擎STA复核.md', '顶层冷启动与双模式复核.md',
@@ -142,6 +147,7 @@ def main():
         add(STAGE, DIST / name, f'04-结果数据/清单与审计/{name}', plan, skipped)
     for name in ['nanogpu_rtl12_os.json', 'nanogpu_rtl12_o2b.json', 'nanogpu_first12_os.json', 'nanogpu_first12_o2b.json',
                  'nanogpu_rtltry.json', 'nanogpu_openq_simx.json', 'nanogpu_openq_gate.json',
+                 'nanogpu_openq_rtl.json', 'openq_cpu_console.json',
                  'gpu_abl_g1.json', 'gpu_abl_g2.json', 'gpu_abl_g3.json', 'gpu_abl_g4.json', 'gpu_abl_g5.json',
                  'gpu_abl_state.json']:
         add(STAGE, RUN / 'logs' / name, f'04-结果数据/GPU-RTL与消融/{name}', plan, skipped)
@@ -176,6 +182,10 @@ def main():
     for pat in ('cpu_netlist*', 'gpu_gate_base*'):
         for f in sorted((RUN / 'logs').glob(pat)):
             add(STAGE, f, f'05-日志/{f.name}', plan, skipped)
+    add(STAGE, RUN / 'logs' / 'cpuonly-opt-src.log', '05-日志/cpuonly-opt-src.log', plan, skipped)
+    for pat in ('openq-*',):
+        for f in sorted((RUN / 'logs').glob(pat)):
+            add(STAGE, f, f'05-日志/{f.name}', plan, skipped)
     for f in sorted((RUN / 'logs' / 'signoff').glob('sta_*.json')):
         add(STAGE, f, f'05-日志/signoff/{f.name}', plan, skipped)
     add(STAGE, RUN / 'logs' / 'signoff' / 'gpu_fullchip_repro.json', '05-日志/signoff/gpu_fullchip_repro.json', plan, skipped)
@@ -202,6 +212,15 @@ def main():
         for f in sorted((RUN / d).glob('*')):
             if f.is_file() and f.suffix in {'.py', '.sh', '.ps1'}:
                 add(STAGE, f, f'{arc}/{f.name}', plan, skipped)
+
+    # 07: course-package dependencies needed for third-party reproduction
+    # (SPEC, golden vectors, frozen nano sessions, resources, records and manifests).
+    for name in ['SPEC.json', 'MANIFEST.sha256', 'release.json', 'README.md', 'verify_release.py']:
+        add(STAGE, COURSE / name, f'07-课程包依赖/{name}', plan, skipped)
+    for f in sorted((COURSE / 'data').rglob('*')):
+        if f.is_file():
+            rel = f.relative_to(COURSE).as_posix()
+            add(STAGE, f, f'07-课程包依赖/{rel}', plan, skipped)
 
     # per-file checksums over the staged tree
     rows = []
@@ -232,6 +251,8 @@ def main():
 | `04-结果数据/` | CPU/GPU/算子/门级/物理的 1000 条与派生结果 JSON |
 | `05-日志/` | 结论对应的原始日志（CPU 三档、GPU 优化八分片、nano-on-GPU 两档） |
 | `06-源码与脚本/` | 位精确补丁源码、P3 算子 RTL、GPU 优化内核、全部驱动脚本 |
+| `07-课程包依赖/` | 课程包原件：`SPEC.json`、`MANIFEST.sha256`、`release.json`、`verify_release.py`、`data/golden/`（golden 向量）、`data/nano/`（冻结会话 sessions.json + model-card）、`data/resources/`、`data/records/`、`data/arrays/`、`data/summary/` |
+| `00-一键复现/` | `oneclick-repro.sh`（一键复现入口；详细步骤见 `01-文档/复现说明-第三方.md` 与 `版本绑定表.md`） |
 
 ## 校验
 

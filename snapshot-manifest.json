@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2026-12-19T23:12:03Z",
+  "snapshot_utc": "2026-12-20T15:28:20Z",
   "snapshot_local": "2026-12-20 Asia/Shanghai",
   "source": {
     "report_workspace": "C:\\1\\student-mini-v1-cpu-gpu",
@@ -10,14 +10,14 @@
     "report/student-mini-frontend-optimization-report-v1.1.pdf": "a8180d1404bafb8c71ce2f8083c02bc6107d07ee60a037e45a150c4522ebcda1",
     "report/report-v1.1.md": "41d8bf9dc22c09c9f9e8e1cd741b55a03509db7aea0ba623f8d0b1e988dc26b2",
     "report/group-post-text-v1.1.md": "2a73f7a8128b91f616a45295f97e7504d55cc8f85fa3c2aeb7b85acd1177f22a",
-    "final-delivery/03-最终提交包/submission-final.zip": "92c88ba5c076af46d0e98b0d66c9d8e861c68c75eb89f8066d7414e0c953710a",
+    "final-delivery/03-最终提交包/submission-final.zip": "49a925959c36c7da65ae3b4c0e87d4f50de8ff63752f293509f5a42f21e39211",
     "final-delivery/01-报告与评分/清单个人-自评-v8.md": "4fa5994ae38b8c79cc204f00cf2f9231c898249f968ca84a80eae93ad36f52f7",
-    "final-delivery/01-报告与评分/report.pdf": "7f31211e9f616752c36a435bc51ce887f2bb94ed5ab88e23102fa7ceeff6ab72",
+    "final-delivery/01-报告与评分/report.pdf": "dec54de1e5793b980693f968455206a6c1fa9f001c450a1a4158844b411dcea8",
     "final-delivery/04-核心数据/gate-gpu-opt-results.json": "7c0642b45930666fcb6c7cf3f3833f88947e76765ad02b5a880881d3627254ce",
     "final-delivery/04-核心数据/d2_gpu_gate.json": "f72c176554b22cbd3fc75c5c50ede17d24e9a089f76fb511a178afdddef0b61c",
     "final-delivery/04-核心数据/openram_lib_repro.json": "aa4077c7f16c6b292ae2297f56b8d0d9c37c0af5e78d45c62068b81f1a2a83f0",
     "final-delivery/04-核心数据/gds_lvs.json": "f66531ea7eb347d1f458246682d45c52ebb2dc943d084b328636a00e0b5fb552",
-    "final-delivery/01-报告与评分/清单个人-自评-v9.md": "6a3a1c9686cae13591ce5b8055dc6befe799df66140d93bafb43d6b4b3748cdf",
+    "final-delivery/01-报告与评分/清单个人-自评-v9.md": "3e3943146f1a9679e9994b23888be2675783a042807cf7aca2ef60131bcbafdc",
     "final-delivery/05-文档/CPU布线后网表1000题与A3.5-CPU复现.md": "f6ae762eaf8ad2afba5794d1fe3c4c9b77d2328739016b043e3f4104e04ab332",
     "final-delivery/04-核心数据/cpu_netlist_pre.json": "30341b7e6c76ad59c0bae184a401c8a1d66ed2bb48c8b9f0d4c7b84279919001",
     "final-delivery/04-核心数据/cpu_netlist_post.json": "abd24dd1c2945b5a4a9b974326168cb4a788ef1b203aa43cbd9db2316068bb54",
@@ -25,11 +25,18 @@
     "final-delivery/04-核心数据/gpu_netlist_post.json": "1b77bf754deab4b9af527677094fbe3b16ad915dd1bbf12e60eb90b7535b1457",
     "final-delivery/04-核心数据/cpu_optbanks_signoff.json": "71ebf5f885657eca8caaf50775a14e973a36f20d7cadc4b428251833f223dd72",
     "final-delivery/04-核心数据/gate-gpu-base-results.json": "8a14e7e1f387786edff3addb2bc9621d84e7495cb13dc5b47504c4ffe06a7f7a",
-    "final-delivery/01-报告与评分/checklist_metrics.json": "73aa3d64c627f884fce0d7ec262ca4415750e663493a98110a6f8eefc83e8483"
+    "final-delivery/01-报告与评分/checklist_metrics.json": "b487b988e7a61227f16eb7cdb354cfd747a9a3d69826cb05a9a593012e6b2cf5",
+    "final-delivery/01-报告与评分/report.html": "3c35a9344aff81cd0f8adcd52f51e58829263bf4a23f2ed7aec9c1a0f0b084db",
+    "final-delivery/01-报告与评分/release.json": "f2a6f8d0d015d67eb9842459740be4e77a033419bd9766b59ccfe38e5bf86db5",
+    "final-delivery/05-文档/复现说明-第三方.md": "3ce0dbd756507e3214593021cba233a734aa614c7c8bd7966567663719a8bea9",
+    "final-delivery/05-文档/版本绑定表.md": "6aeb6bc3a416ad95a53a15cbf70f30eca9aa84eefe88b34ab5d742f32c9669dc",
+    "final-delivery/00-一键复现/oneclick-repro.sh": "bfa361ef3d1e7ce46157b1c6c241ad88c109473d801d427d7223deee300eb4c6",
+    "final-delivery/06-课程包依赖/SPEC.json": "d7b8ee7fb1d1f985ab144c9b0207a226d3e4d5b3cef52f9d7924707dfe579e20",
+    "delivery-materials/报告.pdf": "dec54de1e5793b980693f968455206a6c1fa9f001c450a1a4158844b411dcea8"
   },
   "final_delivery": {
-    "files": 60,
-    "bytes": 109465637
+    "files": 158,
+    "bytes": 121877913
   },
   "self_score": 100.0,
   "self_score_note": "v9（2026-12-20）：A2 四格×两平台 1000/1000 系数 1.0、A3.5 CPU 网表 11 token=RTL、D.2 CPU 网表 1000/1000",
@@ -43,5 +50,9 @@
     "files": 14280,
     "large_files_note": "原始 >80MB 的文件存为 .gz（7 个），原始 sha256 见 LARGE-FILES.sha256；运行 bash restore-large-files.sh 还原并校验",
     "gitattributes_note": "course-plan/**、course-package/**、extras/** 设为 -text，逐字节保存（不归一化换行）"
+  },
+  "delivery_materials": {
+    "files": 3473,
+    "bytes": 216733557
   }
 }

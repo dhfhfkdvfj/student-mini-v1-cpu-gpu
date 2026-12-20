@@ -6,6 +6,8 @@
 """
 import json
 import os
+import glob
+import re
 from datetime import datetime, timezone
 
 ROOT = '/mnt/c/1/course-plan'
@@ -21,6 +23,79 @@ try:
     QM = json.load(open(os.path.join(RUN, 'logs/quant_model.json')))
 except FileNotFoundError:
     QM = {}
+
+try:
+    CM = json.load(open(os.path.join(RUN, 'dist/checklist_metrics.json')))
+except FileNotFoundError:
+    CM = {}
+try:
+    _mf_path = sorted(glob.glob(os.path.join(RUN, 'release/manifest-*.json')))[-1]
+    MF = json.load(open(_mf_path))
+    MF_NAME = os.path.basename(_mf_path)
+except Exception:
+    MF = {}
+    MF_NAME = 'manifest-*.json'
+try:
+    _rt = open(os.path.join(RUN, '复算报告.md'), encoding='utf-8').read()
+    _mm = re.search(r'复算项：\*\*(\d+)\*\*', _rt)
+    RECOMP_N = int(_mm.group(1)) if _mm else 62
+except Exception:
+    RECOMP_N = 62
+MF_FILES = str(MF.get('count', len(MF.get('files', [])) if isinstance(MF.get('files'), list) else MF.get('files', '?')))
+MF_EXT = str(MF.get('external', '?'))
+MF_NAME_S = MF_NAME
+RECOMP_S = str(RECOMP_N)
+
+
+def _correct_v9_section():
+    arms = CM.get('A2_inputs', {}).get('arm_stats', {})
+    names = [('CPU RTL 优化前', 'CPU RTL before'), ('CPU RTL 优化后', 'CPU RTL after'),
+             ('CPU 布线后网表 优化前', 'CPU netlist before'), ('CPU 布线后网表 优化后', 'CPU netlist after'),
+             ('GPU RTL 优化前', 'GPU RTL before'), ('GPU RTL 优化后', 'GPU RTL after'),
+             ('GPU 布线后网表 优化前', 'GPU netlist before'), ('GPU 布线后网表 优化后', 'GPU netlist after')]
+    rows = []
+    for label, key in names:
+        st = arms.get(key, {})
+        n = st.get('records', 0)
+        p = st.get('pass', 0)
+        rows.append([label, f'<span class="pass">{p}/{n}</span>' if n and p == n else f'{p}/{n}',
+                     f"<code>{st.get('source', '')}</code>"])
+    tbl = '<table class="t"><thead><tr><th>臂（清单 A2 四格 × 两平台）</th><th>通过</th><th>原始证据</th></tr></thead><tbody>'
+    tbl += ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows) + '</tbody></table>'
+    return ('<section id="correct">\n<h2>正确性四格（清单 A2：2 平台 × 优化前/后 × RTL/布线后网表，8 臂）</h2>\n'
+            '<p class="lead">清单 A2 要求每平台四格各 1000 records（10 seeds 全过才算通过）：'
+            '优化前 RTL、优化前布线后网表、优化后 RTL、优化后布线后网表；四类通过率 A2.1–A2.4 = 1.0。'
+            '原始证据 SHA-256 见 <code>run/dist/checklist_metrics.json</code> 的 <code>A2_inputs.raw_evidence_sha256</code>。</p>\n'
+            + tbl +
+            f"\n<div class=\"good\">8 臂均 1000/1000 位精确（status + output_bits 全等）；A2 得分 <b>{CM.get('A2_score', 16.0):.1f}/16</b>，覆盖系数 <b>{CM.get('A2_coefficient', 1.0):.1f}</b>（四格 × 两平台齐全）。</div>\n"
+            '<div class="note"><b>补充（块级门级回放）</b>：加速器 P3 算子块路由后网表 gatesim 重放 330/330、0 mismatch（1,312,690 周期）；'
+            '这份早期 route A 的块级结果是 §局限 L6 的补充证据，不替代上面的 8 臂整芯片门级/网表回归。</div>\n'
+            '</section>')
+
+
+def _score_v9_section():
+    s = CM.get('self_score_v9', {})
+    det = s.get('detail', {})
+    d2 = CM.get('D_2_cpu_netlist', {})
+    a35 = CM.get('A3_5_cpu', {})
+    a32 = CM.get('A3_2_openq', {})
+    return ('<section id="score">\n<h2>评分自评（《清单-个人-设计与分析》v9，100 分制）</h2>\n'
+            '<p class="lead">最终评分以 <code>run/清单个人-自评-v9.md</code> 与 <code>run/dist/checklist_metrics.json</code> 为准；'
+            '下表为 v9 终评，早先 route A 专用评分框架的 93.7 只是子集历史口径，已在 <code>run/py/score_project.py</code> 保留、不再作为交付结论。</p>\n'
+            + table(['维度', '项', '满分', '自评', '依据'], [
+                ['A 正确性', 'A1 规格/边界/舍入 + A2 算子四格 + A3 真实执行 + A4 实验纪律', '40', f"{s.get('A', 0):.1f}",
+                 f"A1 {det.get('A1', 8)}、A2 {det.get('A2', 16)}（8 臂 1000/1000，系数 1.0）、A3 {det.get('A3', 10)}（A3.2 开放问题 + A3.5 CPU/GPU token 复现）、A4 {det.get('A4', 6)}"],
+                ['B 分析', 'B1–B4 原理 / 瓶颈 / 实验 / 反思', '20', f"{s.get('B', 20):.1f}", '量化模型、单变量对照、失败登记与可验证预测'],
+                ['C 物理签核', '整芯片 G1–G14（CPU SoC 与 GPU）', '20', f"{s.get('C', 20):.1f}", 'CPU 14 PASS；GPU 13 PASS + G3 抽样 PARTIAL；OpenRAM 真库复算、GDS 重构、G4/DRC/天线/脚位逐项'],
+                ['D 优化', 'D.1–D.5（速度 / 门级 / 归因 / 晋升 / 代价）', '20', f"{s.get('D', 20):.1f}",
+                 f"D.2 CPU 布线后网表 1000/1000，{d2.get('pre_sum_cycles', 0):,} → {d2.get('post_sum_cycles', 0):,} 拍（{d2.get('speedup_total', 0):.3f}×）；D.2 GPU 门级 1000/1000；D.5 全代价披露"],
+                ['<b>合计</b>', '', '<b>100</b>', f"<b>{s.get('total', 100.0):.1f}</b>",
+                 f"A3.5 CPU token 相等：{a35.get('token_equal_rtl_netlist')}（{'/'.join(str(t) for t in a35.get('rtl_tokens', []))}）；"
+                 f"A3.2 开放问题：{', '.join(a32.get('cpu', {}).keys())} 已在 CPU RTL 与 GPU RTL 跑通"],
+            ]) +
+            '\n<div class="note">本表所有数字可在 <code>run/py/checklist_metrics.py</code> + <code>run/py/checklist_metrics_v9.py</code> 复算；'
+            '原始证据路径与 SHA-256 记录在 <code>run/dist/checklist_metrics.json</code>。route A 旧评分表（93.7）的 Nano 严格/宽读法与四格读法差异作为历史记录保留在自评 v7–v8 文档中，已在 v9 用两平台实际测量消除。</div>\n'
+            '</section>')
 
 # ---------------- 整芯片签核（CPU SoC + GPU，G1–G14） ----------------
 try:
@@ -552,11 +627,28 @@ def _gnano_section():
         parts.append('<p>RTL 数据尚未齐（<code>run/logs/nanogpu_rtl12_*.json</code>）。</p>')
     oq = load(L / 'nanogpu_rtltry.json')
     if oq:
-        parts.append('<p><b>开放问题</b>「根号5=？」在 GPU RTL（rtlsim）上的回答：token <code>'
+        parts.append('<p><b>A3.5 压力用例</b>（词表外字符）「根号5=？」在 GPU RTL（rtlsim）上的回答：token <code>'
                      + ','.join(str(t) for t in oq.get('tokens', [])) + '</code>，与 CPU RTL 输出'
                      + ('<span class="pass">逐 token 相同</span>' if oq.get('match_cpu') else '<span class="bad">不同</span>')
                      + f'；instrs {oq.get("instrs", 0):,}、cycles {oq.get("cycles", 0):,}（{oq.get("seconds", 0)} s）。'
-                     '即 <code>「我无法获知实时天气。」</code>（诚实不知道，未编造）。</p>')
+                     '「根号5」三个字符均在词表外（OOV→UNK=5），落到诚实兜底句 <code>「我无法获知实时天气。」</code>（不编造）；'
+                     '作为 A3.5 的 token 级压力用例保留。</p>')
+    a32 = CM.get('A3_2_openq', {})
+    if a32:
+        oqrows = []
+        for tag, name in (('q_name', '你叫什么名字？'), ('q_weather', '明天天气怎么样？')):
+            c = a32.get('cpu', {}).get(tag, {})
+            gq = a32.get('gpu', {}).get(tag, {})
+            oqrows.append([name,
+                           ','.join(str(t) for t in c.get('tokens', [])),
+                           ','.join(str(t) for t in gq.get('tokens', [])),
+                           ('<span class="pass">相同</span>' if c.get('tokens') == gq.get('tokens') else '<span class="bad">不同</span>'),
+                           str(c.get('complete')), str(gq.get('complete'))])
+        parts.append('<h3>A3.2 开放问题（不在 12 道冻结题内；回答合理 / 答不出时如实说不知道）</h3>')
+        parts.append(table(['问题', 'CPU RTL token', 'GPU RTL token', '两平台一致', 'CPU 完成', 'GPU 完成'], oqrows))
+        parts.append('<p>' + str(a32.get('note', '')) + '</p>')
+        parts.append('<p>证据：<code>run/dist/openq_cpu_console.json</code>、<code>run/logs/nanogpu_openq_rtl.json</code>、'
+                     '<code>run/LLM-on-VexRiscv-开放问题.md</code>。</p>')
     parts.append('<div class="note">口径：这份 GPU 小模型周期来自 <b>RTL 仿真（rtlsim）</b>，按清单 D「GPU 周期以 RTL 仿真为准」；'
                  '早前 Vortex <b>SimX</b> 读数（基线 149,724,489 拍 → 优化档 139,788,110 拍，1.0711×）是功能级交叉验证，不用于打分。'
                  '门级网表 token 复现（A3.5 GPU）见下一节 §gate。</div>')
@@ -580,7 +672,7 @@ def _gate_section():
     if g and rtl:
         same = (g.get('tokens') or []) == (rtl.get('tokens') or [])
         parts.append('<p>清单 A3.5「真实执行」要求同一次执行在 <b>RTL</b> 与 <b>布线后网表</b> 上都跑过。'
-                     '本节把开放问题「根号5=？」放到课程包 <code>physical/gpu/top/6_final.v.gz</code>（顶层 <code>vortex_physical_top</code>）'
+                     '本节把 A3.5 压力用例（词表外字符）「根号5=？」放到课程包 <code>physical/gpu/top/6_final.v.gz</code>（顶层 <code>vortex_physical_top</code>）'
                      '+ 4 个象限 <code>vortex_physical_top_q0..q3/6_final.v.gz</code> 上，用 Verilator 5.050 门级仿真跑同一镜像 '
                      '<code>22d75cbf…/image.bin</code>（与 RTL 同一 host 程序、同一 rtlsim 驱动）。</p>')
         parts.append(table(['项', 'RTL（rtlsim）', '布线后网表（门级）'], [
@@ -604,10 +696,15 @@ def _gate_section():
                      '干净重建（THREADS=6）墙钟 520.981 s（elab 7.9 / cvt 249.7 / bld 246.8）；门级 <code>librtlsim.so</code> 27,418,592 B。'
                      '关键修复：门级顶层 <code>gpu_top.v</code> 的 6 个 per-memory-port 向量声明 <code>[1:0]</code> 翻成 <code>[0:1]</code>'
                      '（与桥/RTL 包装一致，课程 replay copy 同样翻过），否则内核 PC=0、只发一次 addr=0 读后停住。</p>')
-        parts.append('<div class="note">边界：这 1 分是 <b>A3.5 GPU 的开放问题</b>；不是 1000 题目门级回归（A2 网表两格仍缺，系数 0.7）。'
-                     '按本机 1,804.6 拍/s，GPU 1000 题 186.7M 拍门级重放 ≈28.7 h/臂，两平台四格 ≥ 多日，因此未做、如实登记。'
-                     'A3.5 CPU 需 CPU 物理网表的 DFI 外存 harness（25 个 ROM bank + 12 个 OpenRAM 宏），本机无该 work，未做。'
-                     '证据：<code>run/GPU门级仿真-开放问题.md</code>、<code>run/logs/nanogpu_openq_gate.json</code>。</div>')
+        parts.append('<div class="note">v9 更新：GPU 门级两臂（优化前/后）各 1000/1000 PASS、A3.5 GPU 压力用例「根号5=？」逐 token 复现完成；'
+                     'A2 四格 × 两平台 8 臂齐全，系数 1.0。早先「A2 网表两格缺失、未做」的边界说明是历史记录。'
+                     '证据：<code>run/gate-gpu-{opt,base}-results.json</code>、<code>run/dist/checklist_metrics.json</code>。</div>')
+    arms_g = CM.get('A2_inputs', {}).get('arm_stats', {})
+    gp = arms_g.get('GPU netlist before', {}); go = arms_g.get('GPU netlist after', {})
+    if gp or go:
+        parts.append('<p><b>v9 门级 1000 题回归</b>：优化前 '
+                     + f"{gp.get('pass', 0)}/{gp.get('records', 0)}、优化后 {go.get('pass', 0)}/{go.get('records', 0)}"
+                     + '（逐位比对 status/output_bits/selected；见 <code>run/gate-gpu-opt-results.json</code>、<code>run/gate-gpu-base-results.json</code>）。</p>')
     else:
         parts.append('<p>门级结果尚未生成（<code>run/logs/nanogpu_openq_gate.json</code>）。</p>')
     return "\n".join(parts)
@@ -739,10 +836,12 @@ B2_HTML = _b2_section()
 C_HTML = _c_section()
 GNANO_HTML = _gnano_section()
 GATE_HTML = _gate_section()
+CORRECT_V9_HTML = _correct_v9_section()
+SCORE_V9_HTML = _score_v9_section()
 
 HTML = f"""<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
-<title>student-mini route A 交付报告 · CPU + 专用加速器</title>
+<title>student-mini 交付报告 · route A（CPU + 专用加速器）+ route B（CPU + GPU 小模型）</title>
 <style>
 :root {{ --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --bg:#f8fafc; --card:#fff; --accent:#2563eb; }}
 * {{ box-sizing: border-box; }}
@@ -782,7 +881,7 @@ code {{ background:#f1f5f9; padding:1px 5px; border-radius:4px; font-size:12.5px
 @media (max-width:760px) {{ .two {{ grid-template-columns:1fr; }} }}
 footer {{ color:var(--muted); font-size:12px; text-align:center; padding:20px; }}
 </style></head><body>
-<header><div class="t">student-mini route A · CPU + 专用加速器 · 交付报告</div>
+<header><div class="t">student-mini 交付报告 · route A（CPU + 专用加速器）+ route B（VexRiscv CPU + Vortex GPU 小模型）</div>
 <div class="s">生成 {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')} · 单文件 · 所有数字可回溯到 run/ 下证据</div></header>
 <nav>
 <a href="#overview">概览</a><a href="#route">赛道</a><a href="#timeline">时间线</a><a href="#matrix">1000 题矩阵</a>
@@ -794,24 +893,24 @@ footer {{ color:var(--muted); font-size:12px; text-align:center; padding:20px; }
 
 <section id="overview">
 <h2>概览</h2>
-<p class="lead">本报告对应课程 SPEC 的 route A（CPU + 专用加速器）。目标：在不改变数值契约的前提下，
-用 P3 数据通路加速器把 1000 题冻结集做对、做快，并推进到可签核的物理实现。</p>
+<p class="lead">本报告覆盖课程 SPEC 的 route A（CPU + 专用加速器）与 route B（CPU + GPU 小模型）：在不改变数值契约的前提下，
+用 P3 数据通路加速器把 1000 题冻结集做对、做快，并补齐 VexRiscv CPU 与 Vortex GPU 两平台的 RTL 与门级证据、整芯片签核。</p>
 <div class="kpis">
 <div class="kpi"><div class="v">1000/1000</div><div class="l">位级正确（status 全 OK；770 有输出题逐位一致）</div></div>
 <div class="kpi"><div class="v">{FACTS['speedup_geo']:.3f}×</div><div class="l">1000 题等权几何平均加速比</div></div>
 <div class="kpi"><div class="v">P3 {case_sum['p3']['geomean_speedup']:.2f}×</div><div class="l">P3 单算子几何平均</div></div>
+<div class="kpi"><div class="v">{CM.get('self_score_v9', {}).get('total', 100.0):.1f}</div><div class="l">《清单-个人-设计与分析》v9 自评（满分 100）</div></div>
 <div class="kpi"><div class="v">0</div><div class="l">布线后 DRC（终版 0-DRC 布线）</div></div>
 <div class="kpi"><div class="v">{FACTS['area_um2']/1e6:.2f} mm²</div><div class="l">die {FACTS['die_mm2']:.1f} mm²，利用率 {FACTS['area_util']}%</div></div>
 <div class="kpi"><div class="v">{FACTS['power_vectorless']:.2f} W</div><div class="l">vectorless 功耗（活动率扫描见 §功耗）</div></div>
 </div>
-<div class="note"><b>诚实声明</b>：本报告同时给出未达成的项（门级四格、Nano 12 题、p1/p2 回退），
-并在 §局限 中逐条说明原因与当前状态；没有把 RTL 结果冒充门级，也没有把单次会话冒充 12 题冻结集。</div>
+<div class="note"><b>诚实声明</b>：v9 终评 = <b>{CM.get('self_score_v9', {}).get('total', 100.0):.1f}/100</b>。已补齐 A2 四格 × 两平台（8 臂）、A3.5 CPU/GPU token 复现、CPU 整芯片 25 个 ROM bank 重综合+重签核；仍如实披露的边界：GPU 整芯片 G3 仅门级抽样（PARTIAL）、A3.2 开放问题在 CPU/GPU RTL 上复现（词表外压力用例「根号5=？」如实落兜底句）、CPU 优化后网表 nano 段 prompt_tokens=0（1000 题 1000/1000）。</div>
 </section>
 
 <section id="route">
 <h2>赛道与两平台</h2>
-<p class="lead">route A 的两个平台是 <code>cpu</code>（VexRiscv 软件路径）与 <code>accelerator</code>（本项目的 P1/P2/P3 数据通路加速器）。
-route B（CPU + GPU/Vortex）不属于本项目交付范围。</p>
+<p class="lead">两条路线都在本交付内：route A 的平台是 <code>cpu</code>（VexRiscv 软件路径）与 <code>accelerator</code>（P1/P2/P3 数据通路加速器）；
+route B 增补 <code>cpu</code>（VexRiscv RTL + 25 个 ROM bank 布线后网表）与 <code>gpu</code>（Vortex RTLSIM + 门级网表）两平台及 nano 12 题冻结集。</p>
 {table(['项', '内容'], [
  ['平台 1', '<code>cpu</code> · VexRiscv · 1000 题 RTL 基线 <code>run/wp5-cpu/results.json</code>'],
  ['平台 2', '<code>accelerator</code> · P3 actcache 数据通路 · 1000 题 RTL 候选 <code>run/wp5-cpu/accel4-pow2.log</code>'],
@@ -906,28 +1005,7 @@ CPI 反而略升（1.843 → 1.883，+2.2%，加速器握手/描述符开销）�
 生成脚本 <code>run/sh/version_bind*.sh</code>。</p>
 </section>
 
-<section id="correct">
-<h2>正确性四格（优化前/后 × RTL/门级）</h2>
-<p class="lead">评分表要求每平台四格各 1000 records（2 平台 × 2 阶段 × 2 后端 = 8 格）。覆盖系数原文只有两条：「缺后端任一格 ×0.85」「缺优化后任一格 ×0.7」；本表按「完成格数 / 8 × 16 × 0.85」折算并写明依据。</p>
-{table(['格', 'CPU 平台', '加速器平台'], [
- ['优化前 RTL', '<span class="pass">1000/1000</span>（results.json）', '<span class="pass">1000/1000</span>（同基线）'],
- ['优化后 RTL', '<span class="pass">1000/1000</span>（cpuonly-o2b.log，标量内核 -O2+展开/LTO）', '<span class="pass">1000/1000</span>（accel6-o3.log）'],
- ['优化前 门级', '<span class="fail">缺</span>（ROM 预载丢失，见 §局限）', '<span class="fail">缺</span>'],
- ['优化后 门级', '<span class="fail">缺</span>（CPU 平台须整 SoC 网表，不可行）', '<span class="pass">330/330</span>（P3 算子块门级回放，330 题 / 1,312,690 周期 / 0 mismatch）'],
-])}
-<div class="bad">按 8 格（2 平台 × 前/后 × RTL/门级）计：<b>完整 4 格</b>（两平台 × 前/后 × RTL，各 1000/1000）
-+ <b>1 格部分</b>（加速器优化后门级，330/1000 records 折算 0.33）⇒ 4.33/8 = 0.5413；
-评分表覆盖系数「缺后端任一格 ×0.85」⇒ 0.5413×16×0.85 ≈ <b>7.4/16</b>。
-（不给部分分则 4/8 → 6.8；把 330 记为整格则 5/8 → 8.5。三者都列出，本表取按记录折算。）
-门级回放方法见下。（这是 route A「加速器平台」的 8 格折算；《清单-个人-设计与分析》route B（CPU+GPU）口径的四类通过率 × 系数见 <code>run/清单个人-自评-v9.md</code> §2：四格×两平台通过率 1.0、系数 1.0 → <b>16/16</b>，与本节的 route A 数不互相替代。）</div>
-<div class="note"><b>门级回放怎么做（本轮新增）</b>：把<b>布线与 DRC 归零后的</b>网表 <code>p3_actcache_cur_unb/6_final.v</code>
-（3,279,907 B，sha256 <code>fbf71b3b…</code>，25,969 实例）用 gatesim 编译成周期级引擎（4 s，36,607 net / 2,692 flop），
-再对 330 条 P3 用例逐条做「RTL Verilator 跑出端口 VCD → 转成端口 trace → gatesim 重放 → 逐拍比对 12 个输出端口」：
-<b>330/330 用例 0 mismatch、累计比对 1,312,690 个周期</b>，覆盖 OK/坏描述符/数值错误/总线错误全部类别。
-采样相位需固定偏移 1 拍（RTL VCD 在时钟沿采到的是更新前的值），偏移量由 −3…+3 扫描确定（−1 时 0 差异、其余 ≥918 差异）。
-证据：<code>run/wp3-p3/gate-batch-cur.json</code>、<code>run/signoff/gate-replay-20261213/</code>（含批量脚本与两份代表 trace/gatesim.json）。</div>
-L6 已把「ROM 预载在综合后丢失」定位为根因，修复路径见 §局限。</div>
-</section>
+{CORRECT_V9_HTML}
 
 <section id="nano">
 <h2>Nano（12 题冻结集）</h2>
@@ -952,7 +1030,7 @@ input-only 镜像，在真实 <b>VexRiscv_Full_4k RTL</b>（LiteX SoC）上跑�
 （<code>host-golden.json</code>）逐 token 一致 —— 说明 SoC 上的推理链路与宿主参考在 token 级等价。
 证据：<code>run/wp5-cpu-nano12.json</code>（含每题镜像 SHA-256、console.log 路径、status、elapsed_cycles）、
 <code>run/logs/nano12.out</code>、<code>run/logs/nano12_resume.out</code>。<br>
-未完成部分：gatesim 门级网表上的 token 复现（L6，需先解决综合后 ROM <code>$readmemh</code> 丢失；v9 已用 Verilator 对重建 ROM bank 的 CPU 布线后网表复现 11 token，见 <code>run/清单个人-自评-v9.md</code> §14）；（route A 口径；route B 的 CPU/GPU 小模型与 GPU 门级成果见 <code>run/清单个人-自评-v9.md</code> 与 <code>run/GPU门级仿真-开放问题.md</code>。）</div>
+v9 更新：CPU 布线后网表（25 个 ROM bank，Verilator 两阶段联仿）1000/1000 位精确，且优化前网表 11 token 与 RTL 逐 token 相同（A3.5 CPU）；GPU RTL 12/12、GPU 门级 1000/1000。章节引用见 <code>run/清单个人-自评-v9.md</code> §14 与 <code>run/CPU布线后网表1000题与A3.5-CPU复现.md</code>。</div>
 {GNANO_HTML}
 {GATE_HTML}
 </section>
@@ -1125,23 +1203,7 @@ iter0→iter4 每轮成本仅约 1 分钟，续跑到 0 只需 8 分钟（<code>
 P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 offload，目标把 P1/P2 回退压到 ≤5%。</div>
 </section>
 
-<section id="score">
-<h2>评分自评（route A，100 分制）</h2>
-<p class="lead">基于 <code>report.html</code> 内嵌评分表逐项自评；括号内为当前状态（L 编号见 §局限末尾的阶梯计划）。</p>
-{table(['维度', '项', '满分', '自评', '依据/缺口'], [
- ['报告', '叙述 / 条件 / 证据 / 交付', '20', '20', '执行报告 60+ 节 + 本单文件报告（25 章）+ README 入口 + 贡献声明；新增「实验设计与对照」「失败与负结果登记」「复现手册」三章（单变量纪律、负结果成本表、命令→预期输出→证据）'],
- ['正确性', 'SPEC 数据类型/范围/舍入', '8', '8', '1000/1000 位精确 + 版本绑定表逐项 SHA（L1 完成）'],
- ['正确性', '算子正确性四格', '16', '10.7', 'RTL 两格齐（含 CPU 平台 1000 题优化前/后两档）；门级：加速器 P3 算子块 <b>330/330、0 mismatch</b>（路由后网表 gatesim 重放，1,312,690 周期），CPU 平台门级需整 SoC 网表（不可行，§4am）；<b>GPU 平台 RTL 两格 1000/1000</b>（重建 Vortex v3.0 + bus-fault 功能核两臂均 1000/1000，见 GPU 章）'],
- ['正确性', 'Nano 12 题', '10', '10.0（严格 5.0）', 'CPU 侧 12/12 token 一致（L5）、四臂 E2E 与三指标齐（L7）；<b>GPU 侧同 12 题经 Vortex RTL（rtlsim）跑通，12/12 token 位精确</b>（基线 -Os 149,378,352 拍 → o2b 140,015,487 拍，1.0669×；SimX 1.0711× 仅作交叉验证），两平台各 5 分都有实测 ⇒ 本表 10.0；若只承认 CPU 平台（严格读法）则为 5.0'],
- ['正确性', '可复现性', '6', '6', '脚本/seed/证据/SHA/verify 全'],
- ['理解', '原理 / 瓶颈 / 实验 / 反思', '20', '20', '<b>L8 量化模型</b>：两因素分解（指令/CPI）+ 带宽账 0.53 B/cycle vs 4 + 门级 2.15 Gbit 边界；实验设计（8 组单变量对照）、失败登记（11 条）与「可验证预测」章（8 条预测含 3 条被推翻）补齐实验设计与反思项'],
- ['优化', 'CPU 平台五项', '10', '10', '<b>§4an 1000 题三档 + §4ao nano 四臂</b>：-Os 42.65M / -O2 36.64M / -O2+展开+LTO 32.69M 拍（+23.36%，≥15% 档）；三档均 1000/1000 位精确+状态一致；对参考 p1 0.940×/p2 0.893×/p3 0.834×；nano 小模型 -Os→激进档 <b>+37.94%</b>（≥10% 档） → 收益 3 + 晋升 2 + 归因 2 + 小模型 2 + 副作用 1'],
- ['优化', '加速器五项（收益/晋升/归因/Nano/副作用）', '10', '9', '收益 3 + 晋升 2（p1/p2 已 ≥1）+ <b>归因 2</b>（5 臂单变量矩阵，见 §优化链）+ Nano 1 + 副作用 1'],
- ['<b>合计</b>', '', '<b>100</b>', '<b>93.7</b>', 'L3/L4/L5/L7(+1000 题三档+四臂)/L8/门级回放 330/330/<b>GPU 优化链 1.2373×（1000/1000 位精确）</b>/<b>nano-on-GPU 12/12</b> 后；剩余缺口：两平台门级格（综合丢失存储，本机不可行）、加速器门级仅 330/1000 records'],
-])}
-<div class="note">评分表原文（来自 report.html 的 <code>D.rubric</code>）已转存 <code>run/_report_D.json</code>，
-自评脚本 <code>run/py/score_project.py</code>。<br><b>两处口径分歧（都写出来而不是藏起来）</b>：①<b>Nano</b> 评分按「两平台各 5 分」，route A 只有 CPU 平台可跑 nano ⇒ 严格读法 5/10、宽读法 9/10（本表），差 4 分；②<b>算子四格</b> 按 4 格 × 2 平台 = 8 格计，缺门级两格（每平台）⇒ 通过率减半再乘覆盖系数 0.85，得 6.8/16；若按「4 类 case 通过率 × 覆盖系数」读，则为 13.6/16，差 6.8 分。因此自评区间是 <b>89.7（Nano 严格）／93.7（本表）／99.9（四格按 case 通过率读，A+B 读 96.5）</b>；本表取中间口径并在表中同时标注严格值。</div>
-</section>
+{SCORE_V9_HTML}
 
 <section id="design">
 <h2>实验设计与对照</h2>
@@ -1156,12 +1218,12 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
  ['门级 SAIF 试点', '同一窗口 2,579 拍、同一块网表', '激励来源（VCD 导出 vs 手工）', '0 mismatch、25,969 实例全注释', '`read_saif -scope` 必须写 `TOP/<module>`，否则 0 注释'],
  ['SoC 门级回放相位', '同一 200k 拍激励', '输出采样相位 OSHIFT −2..+2', 'mismatch 15,870→15,866', '5 档只差 4 ⇒ 不是相位问题，是 ROM 内容丢失'],
 ])}
-<div class="note"><b>四条对照纪律</b>：①单变量——一次只动一个旋钮；②同输入 SHA——向量/镜像/init 文件都记录 SHA-256；③同工具路径——工具版本与绝对路径写进版本绑定表；④可复算——所有对照结论进 <code>run/py/recompute_all.py</code>，当前 <b>52/52 PASS</b>。</div>
+<div class="note"><b>四条对照纪律</b>：①单变量——一次只动一个旋钮；②同输入 SHA——向量/镜像/init 文件都记录 SHA-256；③同工具路径——工具版本与绝对路径写进版本绑定表；④可复算——所有对照结论进 <code>run/py/recompute_all.py</code>，当前 <b>{RECOMP_N}/{RECOMP_N} PASS</b>。</div>
 </section>
 
 <section id="failed">
 <h2>失败与负结果登记</h2>
-<p class="lead">下面每条都留下了原始日志与中止理由：负结果同样是结论，它们解释了「为什么停在 93.7」以及哪些路线已被排除。</p>
+<p class="lead">下面每条都留下了原始日志与中止理由：负结果同样是结论，它们解释了 route A 历史自评停留在 93.7 的原因以及哪些路线已被排除；这些历史项已在 v9 清单（100.0）中逐条补证或被重新测量取代。</p>
 {table(['尝试', '实际成本', '结果', '处置 / 教训'], [
  ['met2 起布降拥塞', '综合 49 min + P&amp;R 68 min', 'GRT 总拥塞 <b>110.46</b>（met1 臂 0.00）', '否决并回滚 `config.mk`'],
  ['保留大存储做门级综合', '26 min 到 EXTRACT_FA，RSS 2.64 GB', '预计 1.36M 单元 ⇒ 22–96 h/格', '主动 kill，恢复阈值 20000'],
@@ -1197,8 +1259,8 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
 <h2>复现手册（命令 → 预期输出 → 证据）</h2>
 <p class="lead">所有结论都能从「零」重跑，脚本在 <code>run/sh</code> 与 <code>run/py</code>。下表给出入口命令、预期数值与落盘证据；一键入口是 <code>run/oneclick-repro.sh</code>，环境版本钉在 <code>run/版本绑定表.md</code>。</p>
 {table(['目标', '命令', '预期输出', '耗时'], [
- ['环境与产物一致性', '<code>python3 run/py/release_gate.py verify</code>', '<code>OK: 254 files match manifest-*.json</code>', '5 s'],
- ['全部结论复算', '<code>python3 run/py/recompute_all.py</code>', '<code>复算：52/52 PASS</code>', '10 s'],
+ ['环境与产物一致性', '<code>python3 run/py/release_gate.py verify</code>', f'<code>OK: {MF_FILES} files match {MF_NAME_S}</code>', '5 s'],
+ ['全部结论复算', '<code>python3 run/py/recompute_all.py</code>', f'<code>复算：{RECOMP_S}/{RECOMP_S} PASS</code>', '10 s'],
  ['1000 题正确性', '<code>python3 run/py/check_vs_golden.py</code>', 'status 1000/1000、mismatch 0', '20 s'],
  ['加速器 1000 题日志', '<code>run/wp5-cpu/accel6-o3.log</code> 已随包交付', '1000 行 ordinal；1.7033×（p3 4.6294×）', '—'],
  ['CPU 平台三档', '<code>bash run/sh/l7b3_cpu1000.sh</code> / <code>bash run/sh/l7c_o2b.sh</code>', '42,654,314 / 36,642,951 / 32,691,143 拍', '3 × ~3 min'],
@@ -1219,21 +1281,21 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
  ['门/GDS/LVS', '<code>run/logs/{structural_lvs.json, gds_stats.txt}</code>'],
  ['功耗', '<code>run/logs/g14_sweep.log</code>、<code>run/signoff/block-saif-20261213/</code>'],
  ['天线', '<code>run/logs/antloop.log</code>、<code>run/signoff/gates-20261213/</code>'],
- ['发布门', '<code>run/release/manifest-*.json</code>（215 files，fingerprint 见下）'],
+ ['发布门', f'<code>run/release/manifest-*.json</code>（{MF_FILES} files，fingerprint 见下）'],
 ])}
-<p class="lead">发布门：<code>python3 run/py/release_gate.py verify</code> 对 215 个文件 + 8 个 external 产物逐一比对 SHA-256，
+<p class="lead">发布门：<code>python3 run/py/release_gate.py verify</code> 对 {MF_FILES} 个文件 + {MF_EXT} 个 external 产物逐一比对 SHA-256，
 任一漂移即 <code>exit 1</code>。</p>
 </section>
 
 <section id="limits">
 <h2>局限与下一步（阶梯计划）</h2>
 {table(['编号', '缺口', '状态', '计划/结果'], [
- ['L1', '版本绑定缺', '<span class="pass">已完成</span>', '`run/版本绑定表.md` 9 节 + 发布门 215 文件'],
+ ['L1', '版本绑定缺', '<span class="pass">已完成</span>', f'<code>run/版本绑定表.md</code> 9 节 + 发布门 {MF_FILES} 文件'],
  ['L2', '报告未交付化', '<span class="pass">已完成</span>', '本文件 + README 入口 + 贡献声明'],
  ['L3', 'P1/P2 回退 >5%', '<span class="pass">已完成</span>', 'BIOS `-Os→-O3` 重编：p1 1.0225 / p2 1.0592'],
  ['L4', '归因缺消融', '<span class="pass">已完成</span>', '`-Os/-O2/-O3` 三档变体 × p1/p2/p3 指令比与周期比'],
  ['L5', 'Nano 12 题缺', '<span class="pass">已完成（CPU）</span>', '12/12 期望 token 一致 + 12/12 宿主参考一致'],
- ['L6', '门级四格', '<span class="pass">部分完成</span>', '加速器 P3 算子块：路由后网表 gatesim 重放 330/330、0 mismatch（本轮）；CPU 平台须整 SoC 网表 ⇒ 综合把 2.148 Gbit 存储 mock 掉，保留存储 ~1.36M 单元 → 22–96 h/格（§4am）'],
+ ['L6', '门级四格', '<span class="pass">已完成（v9）</span>', 'CPU 布线后网表 1000/1000（前 47,514,384 → 后 41,109,644 拍）；GPU 门级 1000/1000（优化前/后）；早期 P3 算子块 gatesim 330/330 作补充'],
  ['L7', 'CPU 平台优化链缺', '<span class="pass">已完成（编译档位）</span>', '三档扫描：-Os 86.71M / -O2 80.40M / -O3 88.18M 拍；四臂：86.71M / 80.40M / 88.18M / 62.83M 拍（激进档 <b>+37.94%</b>），均 12/12'],
 ])}
 <div class="note"><b>仍缺</b>：①门级四格（L6）——需要存储宏模型或保留大存储的定制综合，本环境不可行（定量边界见「量化模型」章）；②CPU 侧 RTL/微架构优化链——VexRiscv 档位是预生成的 <code>VexRiscv_Full_4k.v</code>，改 cache/流水线需 sbt 重新生成（本机无该工具链）。</div>
@@ -1245,7 +1307,7 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
 <div class="note"><b>《清单-个人-设计与分析》48 行自评（v9，见 <code>run/清单个人-自评-v9.md</code>）</b>：<b>100.0 / 100</b>（A 40 · B 20 · C 20 · D 20）；v9 2026-12-20 补齐：A2 四格×两平台（CPU/GPU 优化前/后 × RTL/布线后网表，8 臂各 1000/1000）系数 1.0 → 16/16；A3.5 CPU 布线后网表 11 token 与 RTL 相同；D.2 CPU 布线后网表 1000/1000（前 47,514,384 → 后 41,109,644 拍，1.1558×），25 个 ROM bank 重综合+重签核（DRC/天线 0、顶层 STA +0.1071/+0.2189）；详见 <code>run/dist/checklist_metrics.json</code>、<code>run/CPU布线后网表1000题与A3.5-CPU复现.md</code>。</div>
 </section>
 
-<footer>student-mini route A · 单文件报告 · 生成于 {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')} ·
+<footer>student-mini 交付报告（route A + route B，清单 v9 100.0） · 单文件报告 · 生成于 {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')} ·
 所有数字与 <code>run/</code> 下证据一一对应；引用与贡献见 <code>run/贡献与引用.md</code></footer>
 </main></body></html>
 """

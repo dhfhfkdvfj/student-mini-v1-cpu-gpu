@@ -1,13 +1,13 @@
 # student-mini-v1-cpu-gpu 前端优化进度快照
 
-本仓库保存 **student-mini 课程包前端优化** 的当前进度（2026-12-20 07:10 快照）：
+本仓库保存 **student-mini 课程包前端优化** 的当前进度（2026-12-20 23:20 快照）：
 
 - 最终报告 **v1.1**（含技术交底书，26 页，基于 2026-12-17 快照，当时自评 90.2/100）；
-- **2026-12-20 的最终交付** 文件夹（`final-delivery/`，60 文件），含自包含提交包 `submission-final.zip`、证据索引、核心数据与文档，清单自评 **100.0/100**（v9，A2 四格 + A3.5 CPU + D.2 CPU 补齐）；
+- **2026-12-20 的最终交付** 文件夹（`final-delivery/`，158 文件），含自包含提交包 `submission-final.zip`、证据索引、核心数据与文档，清单自评 **100.0/100**（v9，A2 四格 + A3.5 CPU + D.2 CPU 补齐）；
 - 群发布文本 v1.1 与报告重绘脚本/图表；
-- **交付材料** `delivery-materials/`（2026-12-20 22:00 整理）：`报告.pdf`、`工作包.zip`（3,405 文件，代码/脚本/结果/日志，另含文档与证据）、展开的 `工作包/` 目录与 `SHA256SUMS.txt`（3,408 项校验）。
+- **交付材料** `delivery-materials/`（2026-12-20 23:20 整理）：`报告.pdf`、`工作包.zip`（3472 文件，代码/脚本/结果/日志，另含文档与证据）、展开的 `工作包/` 目录与 `SHA256SUMS.txt`（3,472 项校验）。
 
-> 说明：原始完整工作目录（`C:\1\course-plan\run` 约 1.75 GB、基线课程包约 638 MB）未整体提交；其中的最终交付与**自包含提交包**（zip 解压约 192 MB、3,392 个文件）已完整保存在 `final-delivery/` 中。本仓库为私有仓库。
+> 说明：原始完整工作目录（`C:\1\course-plan\run` 约 1.75 GB、基线课程包约 638 MB）未整体提交；其中的最终交付与**自包含提交包**（zip 解压约 207 MB、3,546 个文件）已完整保存在 `final-delivery/` 中。本仓库为私有仓库。
 
 ## 当前结论（RTL 周期，逐位一致）
 
@@ -45,7 +45,7 @@
 - **A2 四格×两平台**：CPU 优化前/后 RTL（`run/logs/cpuonly-os.log`、`cpuonly-opt-src.log`）、CPU 优化前/后布线后网表（包内 CPU 物理顶层网表 + 25 个 ROM bank；`run/dist/cpu_netlist_pre.json`、`post.json`）、GPU 优化前/后 RTL（`gpu-fault-base/opt-results.json`）、GPU 优化前/后布线后网表（gate-rtl-w1nt，`run/dist/gpu_netlist_pre.json`、`post.json`），8 臂各 **1000/1000 PASS**，系数 1.0 → A2 16/16。
 - **A3.5 CPU**：CPU 布线后网表 Verilator 联仿（含 169 位 DFI 输出 cut 寄存器，与 RTL 对齐）输出 11 token `[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4]`，与 RTL trace 相同。
 - **D.2 CPU**：优化前网表 47,514,384 拍 → 优化后网表 41,109,644 拍（1.1558×，逐题几何 1.2052×，0 题变慢）；25 个重建 ROM bank ORFS 签核 setup ≥1.794 / hold ≥3.155 ns、DRC 0、天线 0，顶层 OpenSTA（真 OpenRAM 宏库 + 重建 bank lib）setup +0.1071 / hold +0.2189 ns。
-- 自评 92.2 → **100.0**（A 40 / B 20 / C 20 / D 20）；报告重建 29 章；发布门 10/10 PASS，冻结 472 文件；最终交付 60 文件 109,465,637 B；证据 `final-delivery/01-报告与评分/清单个人-自评-v9.md`、`final-delivery/05-文档/CPU布线后网表1000题与A3.5-CPU复现.md`。
+- 自评 92.2 → **100.0**（A 40 / B 20 / C 20 / D 20）；报告重建 29 章；发布门 10/10 PASS，冻结 483 文件；最终交付 158 文件 121,877,913 B（提交包 3,546 项 / 206,652,088 B）；证据 `final-delivery/01-报告与评分/清单个人-自评-v9.md`、`final-delivery/05-文档/CPU布线后网表1000题与A3.5-CPU复现.md`。
 
 ### 物理版图边界（如实登记）
 
@@ -66,9 +66,9 @@ report/
   assets/                                图 1–5 与重绘脚本 make_charts.py
 final-delivery/
   README-最终交付.md
-  01-报告与评分/                         29 章报告、自评 v8（92.2）、评分机读 JSON
+  01-报告与评分/                         29 章报告、自评 v9（100.0）、评分机读 JSON
   02-证据与索引/                         evidence-index、negative-results
-  03-最终提交包/submission-final.zip     自包含提交包（约 130 MB 解压 / 3,122 文件）
+  03-最终提交包/submission-final.zip     自包含提交包（约 207 MB 解压 / 3,546 文件）
   04-核心数据/                           关键结果 JSON、GDS/LVS 与 OpenRAM 复算
   05-文档/                               交付说明、执行报告、STA/GDS/OpenRAM 等专项文档
   SHA256SUMS.txt                         交付文件校验和
@@ -76,7 +76,7 @@ delivery-materials/
   报告.pdf                               最终报告（v9，100.0/100）
   工作包.zip                             工作包归档（18 MB）
   工作包/                                展开目录：代码/脚本/结果/日志 + 文档/证据
-  SHA256SUMS.txt                         交付材料校验和（3,408 项）
+  SHA256SUMS.txt                         交付材料校验和（3,472 项）
 ```
 
 ## 验证入口
@@ -102,6 +102,13 @@ sha256sum -c SHA256SUMS.txt
 1. 原始 GDS/LEF 与 `vortex_dp_80x64_w4` 1 类宏的逐字节一致 Liberty 仍缺。
 2. route A 加速器方案的 GDS/LVS 未闭合（不影响 route B 前端结论）。
 
+
+### 2026-12-20 23:20 收尾：交付包与材料同步
+
+- 交付包新增 `00-一键复现/oneclick-repro.sh`、`05-文档/复现说明-第三方.md`、`05-文档/版本绑定表.md`、`06-课程包依赖/`（SPEC.json、golden、冻结会话 sessions.json/model-card.json、MANIFEST、release.json 等），新增 SPEC/golden/冻结会话文件；
+- 修复 A2 原始证据（新增 `checklist_a2_rtl.json` 按 8 臂 `A2_inputs` 统计 + `raw_evidence_sha256` 8 项）、A3.2 回答（两题开放问题：`你叫什么名字？`→`我是小助手。`、`明天天气怎么样？`→`我无法获知实时天气。`，CPU/GPU RTL token 相同）、CPU 整芯片签核（14/14 PASS）；
+- 重建 v9 报告（29 章 / 110,742 B）与自评 v9 完全对齐；发布门 10/10 PASS、冻结 483 文件、最终交付 158 文件 121,877,913 B；交付材料（`delivery-materials/`）同步为 3,469 文件工作包 + 报告 PDF + SHA256 清单（3,472 项）。
+
 ## 全量项目快照（2026-12-20）
 
 本仓库在 `final-delivery/` 之外补充了完整工作内容：
@@ -109,7 +116,7 @@ sha256sum -c SHA256SUMS.txt
 - `course-plan/`：**完整项目工作区**（约 2.6 GB，10,846 文件）。包括 `run/`（1.9 GB：全部 Python/Shell 驱动脚本、日志、结果 JSON、证据包、wp3/wp6/物理实现与签核产物、最终交付 zip）、`backup/`、`证据包/`、`最终交付/`、计划书与交付说明。
 - `course-package/`：**课程包基线**（约 809 MB，3,392 文件），含 `sources/`、`data/`、`physical/`、`power/`、`assets/` 与课程包自带文档/脚本。
 - `extras/routeB-env-record/`：route B 环境记录。
-- `final-delivery/`：清单自评 **100.0/100** 的整理版交付（60 文件）。
-- `delivery-materials/`：**交付材料**目录（报告 + 工作包 zip + 展开目录 + SHA256 清单；`cd delivery-materials && sha256sum -c SHA256SUMS.txt` 可校验全部 3,408 项）。
+- `final-delivery/`：清单自评 **100.0/100** 的整理版交付（158 文件）。
+- `delivery-materials/`：**交付材料**目录（报告 + 工作包 zip + 展开目录 + SHA256 清单；`cd delivery-materials && sha256sum -c SHA256SUMS.txt` 可校验全部 3,472 项）。
 
 **大文件说明**：GitHub 拒绝单文件 >100 MB，因此原始 >80 MB 的文件以 `.gz` 存放（如 141 MB SAIF、140 MB SPEF、108 MB LVSDB、92 MB STA 日志）。原始 sha256 记录在 `LARGE-FILES.sha256`，运行 `bash restore-large-files.sh` 可解压并逐个校验还原。`_github_repo/` 自身不纳入版本控制。

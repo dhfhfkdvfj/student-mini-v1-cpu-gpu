@@ -1,4 +1,4 @@
-# 最终提交包（20261219T230901Z）
+# 最终提交包（20261220T150939Z）
 
 本包是 `C:\1\course-plan` 下全部交付物的自包含快照：报告、计划书、证据包、结果数据、日志与脚本。
 第三方 route B 参考网表（`run/signoff/external-route-b-ref/`，161 MB，非本项工作产物）**未打入**本包。
@@ -13,17 +13,19 @@
 | `04-结果数据/` | CPU/GPU/算子/门级/物理的 1000 条与派生结果 JSON |
 | `05-日志/` | 结论对应的原始日志（CPU 三档、GPU 优化八分片、nano-on-GPU 两档） |
 | `06-源码与脚本/` | 位精确补丁源码、P3 算子 RTL、GPU 优化内核、全部驱动脚本 |
+| `07-课程包依赖/` | 课程包原件：`SPEC.json`、`MANIFEST.sha256`、`release.json`、`verify_release.py`、`data/golden/`（golden 向量）、`data/nano/`（冻结会话 sessions.json + model-card）、`data/resources/`、`data/records/`、`data/arrays/`、`data/summary/` |
+| `00-一键复现/` | `oneclick-repro.sh`（一键复现入口；详细步骤见 `01-文档/复现说明-第三方.md` 与 `版本绑定表.md`） |
 
 ## 校验
 
 ```bash
 unzip submission-final.zip -d final
-cd final && sha256sum -c SHA256SUMS.txt   # 包内逐文件校验（3390 个文件，解压后总 191.9 MB）
+cd final && sha256sum -c SHA256SUMS.txt   # 包内逐文件校验（3544 个文件，解压后总 206.2 MB）
 ```
 
-- 逐文件清单：包内 `SHA256SUMS.txt`（sha256 + 相对路径，共 3390 条）；zip 同级另有 `submission-final-filelist.csv`。
+- 逐文件清单：包内 `SHA256SUMS.txt`（sha256 + 相对路径，共 3544 条）；zip 同级另有 `submission-final-filelist.csv`。
 - 整包指纹：zip 同级 `submission-final.zip.sha256`（`sha256sum -c submission-final.zip.sha256`）。
-- 文件数：3390；解压后 191.9 MB；其中证据包 300 个文件。
+- 文件数：3544；解压后 206.2 MB；其中证据包 310 个文件。
 
 ## 复核入口（10 分钟）
 

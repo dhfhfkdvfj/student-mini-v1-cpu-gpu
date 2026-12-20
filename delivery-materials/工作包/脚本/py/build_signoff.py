@@ -521,7 +521,8 @@ def main():
         ),
         "measure_md": [
             f"OpenSTA 2.3.1 顶层复算（真实 SRAM 宏 Liberty）：setup WNS {f4(cpu_top_real.get('wns_setup'))} ns、hold WNS {f4(cpu_top_real.get('wns_hold'))} ns、"
-            f"寄存器 {cpu_top_real.get('registers')}、实例 {cpu_top_real.get('instances')}、功耗(0.1 活动率) {cpu_top_real.get('power_total_w')}。",
+            f"寄存器 {int(cpu_top_real.get('registers') or 0):,}、实例 {int(cpu_top_real.get('instances') or 0):,}、"
+            f"功耗(0.1 活动率，清 internal_power 真宏库 vectorless) {st['cpu'].get('power_w')} W。",
             "25 个 ROM bank 单独 STA（块内纯标准单元）：setup +1.46…+3.56 ns、hold +3.14…+3.70 ns，全部干净。",
             f"结构审计：DEF {au['cpu'].get('components_parsed')} 个实例中 stdcell {au['cpu'].get('def_stdcell')} + 宏 {au['cpu'].get('macro_instances')} + "
             f"天线二极管 4,327 + fill 1,806,948 + tap 208,606；网表内 sky130 单元 {au['cpu'].get('netlist_cells')}（与 DEF stdcell 相等）。",

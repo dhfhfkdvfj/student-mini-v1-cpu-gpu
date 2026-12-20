@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
-<title>student-mini route A 交付报告 · CPU + 专用加速器</title>
+<title>student-mini 交付报告 · route A（CPU + 专用加速器）+ route B（CPU + GPU 小模型）</title>
 <style>
 :root { --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --bg:#f8fafc; --card:#fff; --accent:#2563eb; }
 * { box-sizing: border-box; }
@@ -40,8 +40,8 @@ code { background:#f1f5f9; padding:1px 5px; border-radius:4px; font-size:12.5px;
 @media (max-width:760px) { .two { grid-template-columns:1fr; } }
 footer { color:var(--muted); font-size:12px; text-align:center; padding:20px; }
 </style></head><body>
-<header><div class="t">student-mini route A · CPU + 专用加速器 · 交付报告</div>
-<div class="s">生成 2026-12-19 23:06 UTC · 单文件 · 所有数字可回溯到 run/ 下证据</div></header>
+<header><div class="t">student-mini 交付报告 · route A（CPU + 专用加速器）+ route B（VexRiscv CPU + Vortex GPU 小模型）</div>
+<div class="s">生成 2026-12-20 15:06 UTC · 单文件 · 所有数字可回溯到 run/ 下证据</div></header>
 <nav>
 <a href="#overview">概览</a><a href="#route">赛道</a><a href="#timeline">时间线</a><a href="#matrix">1000 题矩阵</a>
 <a href="#kpi">KPI</a><a href="#quant">量化模型</a><a href="#b1">B1 手算</a><a href="#b2">B2 取舍</a><a href="#b3">B3 时序方程</a><a href="#c">C 理解</a><a href="#gate">GPU 门级</a><a href="#spec">SPEC</a><a href="#correct">正确性四格</a><a href="#nano">Nano</a>
@@ -52,24 +52,24 @@ footer { color:var(--muted); font-size:12px; text-align:center; padding:20px; }
 
 <section id="overview">
 <h2>概览</h2>
-<p class="lead">本报告对应课程 SPEC 的 route A（CPU + 专用加速器）。目标：在不改变数值契约的前提下，
-用 P3 数据通路加速器把 1000 题冻结集做对、做快，并推进到可签核的物理实现。</p>
+<p class="lead">本报告覆盖课程 SPEC 的 route A（CPU + 专用加速器）与 route B（CPU + GPU 小模型）：在不改变数值契约的前提下，
+用 P3 数据通路加速器把 1000 题冻结集做对、做快，并补齐 VexRiscv CPU 与 Vortex GPU 两平台的 RTL 与门级证据、整芯片签核。</p>
 <div class="kpis">
 <div class="kpi"><div class="v">1000/1000</div><div class="l">位级正确（status 全 OK；770 有输出题逐位一致）</div></div>
 <div class="kpi"><div class="v">1.703×</div><div class="l">1000 题等权几何平均加速比</div></div>
 <div class="kpi"><div class="v">P3 4.63×</div><div class="l">P3 单算子几何平均</div></div>
+<div class="kpi"><div class="v">100.0</div><div class="l">《清单-个人-设计与分析》v9 自评（满分 100）</div></div>
 <div class="kpi"><div class="v">0</div><div class="l">布线后 DRC（终版 0-DRC 布线）</div></div>
 <div class="kpi"><div class="v">8.52 mm²</div><div class="l">die 38.6 mm²，利用率 22%</div></div>
 <div class="kpi"><div class="v">1.30 W</div><div class="l">vectorless 功耗（活动率扫描见 §功耗）</div></div>
 </div>
-<div class="note"><b>诚实声明</b>：本报告同时给出未达成的项（门级四格、Nano 12 题、p1/p2 回退），
-并在 §局限 中逐条说明原因与当前状态；没有把 RTL 结果冒充门级，也没有把单次会话冒充 12 题冻结集。</div>
+<div class="note"><b>诚实声明</b>：v9 终评 = <b>100.0/100</b>。已补齐 A2 四格 × 两平台（8 臂）、A3.5 CPU/GPU token 复现、CPU 整芯片 25 个 ROM bank 重综合+重签核；仍如实披露的边界：GPU 整芯片 G3 仅门级抽样（PARTIAL）、A3.2 开放问题在 CPU/GPU RTL 上复现（词表外压力用例「根号5=？」如实落兜底句）、CPU 优化后网表 nano 段 prompt_tokens=0（1000 题 1000/1000）。</div>
 </section>
 
 <section id="route">
 <h2>赛道与两平台</h2>
-<p class="lead">route A 的两个平台是 <code>cpu</code>（VexRiscv 软件路径）与 <code>accelerator</code>（本项目的 P1/P2/P3 数据通路加速器）。
-route B（CPU + GPU/Vortex）不属于本项目交付范围。</p>
+<p class="lead">两条路线都在本交付内：route A 的平台是 <code>cpu</code>（VexRiscv 软件路径）与 <code>accelerator</code>（P1/P2/P3 数据通路加速器）；
+route B 增补 <code>cpu</code>（VexRiscv RTL + 25 个 ROM bank 布线后网表）与 <code>gpu</code>（Vortex RTLSIM + 门级网表）两平台及 nano 12 题冻结集。</p>
 <table class="t"><thead><tr>
 <th>项</th>
 <th>内容</th>
@@ -401,30 +401,11 @@ CPI 反而略升（1.843 → 1.883，+2.2%，加速器握手/描述符开销）�
 </section>
 
 <section id="correct">
-<h2>正确性四格（优化前/后 × RTL/门级）</h2>
-<p class="lead">评分表要求每平台四格各 1000 records（2 平台 × 2 阶段 × 2 后端 = 8 格）。覆盖系数原文只有两条：「缺后端任一格 ×0.85」「缺优化后任一格 ×0.7」；本表按「完成格数 / 8 × 16 × 0.85」折算并写明依据。</p>
-<table class="t"><thead><tr>
-<th>格</th>
-<th>CPU 平台</th>
-<th>加速器平台</th>
-</tr></thead><tbody>
-<tr><td>优化前 RTL</td><td><span class="pass">1000/1000</span>（results.json）</td><td><span class="pass">1000/1000</span>（同基线）</td></tr>
-<tr><td>优化后 RTL</td><td><span class="pass">1000/1000</span>（cpuonly-o2b.log，标量内核 -O2+展开/LTO）</td><td><span class="pass">1000/1000</span>（accel6-o3.log）</td></tr>
-<tr><td>优化前 门级</td><td><span class="fail">缺</span>（ROM 预载丢失，见 §局限）</td><td><span class="fail">缺</span></td></tr>
-<tr><td>优化后 门级</td><td><span class="fail">缺</span>（CPU 平台须整 SoC 网表，不可行）</td><td><span class="pass">330/330</span>（P3 算子块门级回放，330 题 / 1,312,690 周期 / 0 mismatch）</td></tr>
-</tbody></table>
-<div class="bad">按 8 格（2 平台 × 前/后 × RTL/门级）计：<b>完整 4 格</b>（两平台 × 前/后 × RTL，各 1000/1000）
-+ <b>1 格部分</b>（加速器优化后门级，330/1000 records 折算 0.33）⇒ 4.33/8 = 0.5413；
-评分表覆盖系数「缺后端任一格 ×0.85」⇒ 0.5413×16×0.85 ≈ <b>7.4/16</b>。
-（不给部分分则 4/8 → 6.8；把 330 记为整格则 5/8 → 8.5。三者都列出，本表取按记录折算。）
-门级回放方法见下。（这是 route A「加速器平台」的 8 格折算；《清单-个人-设计与分析》route B（CPU+GPU）口径的四类通过率 × 系数见 <code>run/清单个人-自评-v9.md</code> §2：四格×两平台通过率 1.0、系数 1.0 → <b>16/16</b>，与本节的 route A 数不互相替代。）</div>
-<div class="note"><b>门级回放怎么做（本轮新增）</b>：把<b>布线与 DRC 归零后的</b>网表 <code>p3_actcache_cur_unb/6_final.v</code>
-（3,279,907 B，sha256 <code>fbf71b3b…</code>，25,969 实例）用 gatesim 编译成周期级引擎（4 s，36,607 net / 2,692 flop），
-再对 330 条 P3 用例逐条做「RTL Verilator 跑出端口 VCD → 转成端口 trace → gatesim 重放 → 逐拍比对 12 个输出端口」：
-<b>330/330 用例 0 mismatch、累计比对 1,312,690 个周期</b>，覆盖 OK/坏描述符/数值错误/总线错误全部类别。
-采样相位需固定偏移 1 拍（RTL VCD 在时钟沿采到的是更新前的值），偏移量由 −3…+3 扫描确定（−1 时 0 差异、其余 ≥918 差异）。
-证据：<code>run/wp3-p3/gate-batch-cur.json</code>、<code>run/signoff/gate-replay-20261213/</code>（含批量脚本与两份代表 trace/gatesim.json）。</div>
-L6 已把「ROM 预载在综合后丢失」定位为根因，修复路径见 §局限。</div>
+<h2>正确性四格（清单 A2：2 平台 × 优化前/后 × RTL/布线后网表，8 臂）</h2>
+<p class="lead">清单 A2 要求每平台四格各 1000 records（10 seeds 全过才算通过）：优化前 RTL、优化前布线后网表、优化后 RTL、优化后布线后网表；四类通过率 A2.1–A2.4 = 1.0。原始证据 SHA-256 见 <code>run/dist/checklist_metrics.json</code> 的 <code>A2_inputs.raw_evidence_sha256</code>。</p>
+<table class="t"><thead><tr><th>臂（清单 A2 四格 × 两平台）</th><th>通过</th><th>原始证据</th></tr></thead><tbody><tr><td>CPU RTL 优化前</td><td><span class="pass">1000/1000</span></td><td><code>run/logs/cpuonly-os.log</code></td></tr><tr><td>CPU RTL 优化后</td><td><span class="pass">1000/1000</span></td><td><code>run/logs/cpuonly-opt-src.log</code></td></tr><tr><td>CPU 布线后网表 优化前</td><td><span class="pass">1000/1000</span></td><td><code>run/dist/cpu_netlist_pre.json</code></td></tr><tr><td>CPU 布线后网表 优化后</td><td><span class="pass">1000/1000</span></td><td><code>run/dist/cpu_netlist_post.json</code></td></tr><tr><td>GPU RTL 优化前</td><td><span class="pass">1000/1000</span></td><td><code>run/gpu-fault-base-results.json</code></td></tr><tr><td>GPU RTL 优化后</td><td><span class="pass">1000/1000</span></td><td><code>run/gpu-fault-opt-results.json</code></td></tr><tr><td>GPU 布线后网表 优化前</td><td><span class="pass">1000/1000</span></td><td><code>run/dist/gpu_netlist_pre.json</code></td></tr><tr><td>GPU 布线后网表 优化后</td><td><span class="pass">1000/1000</span></td><td><code>run/dist/gpu_netlist_post.json</code></td></tr></tbody></table>
+<div class="good">8 臂均 1000/1000 位精确（status + output_bits 全等）；A2 得分 <b>16.0/16</b>，覆盖系数 <b>1.0</b>（四格 × 两平台齐全）。</div>
+<div class="note"><b>补充（块级门级回放）</b>：加速器 P3 算子块路由后网表 gatesim 重放 330/330、0 mismatch（1,312,690 周期）；这份早期 route A 的块级结果是 §局限 L6 的补充证据，不替代上面的 8 臂整芯片门级/网表回归。</div>
 </section>
 
 <section id="nano">
@@ -456,7 +437,7 @@ input-only 镜像，在真实 <b>VexRiscv_Full_4k RTL</b>（LiteX SoC）上跑�
 （<code>host-golden.json</code>）逐 token 一致 —— 说明 SoC 上的推理链路与宿主参考在 token 级等价。
 证据：<code>run/wp5-cpu-nano12.json</code>（含每题镜像 SHA-256、console.log 路径、status、elapsed_cycles）、
 <code>run/logs/nano12.out</code>、<code>run/logs/nano12_resume.out</code>。<br>
-未完成部分：gatesim 门级网表上的 token 复现（L6，需先解决综合后 ROM <code>$readmemh</code> 丢失；v9 已用 Verilator 对重建 ROM bank 的 CPU 布线后网表复现 11 token，见 <code>run/清单个人-自评-v9.md</code> §14）；（route A 口径；route B 的 CPU/GPU 小模型与 GPU 门级成果见 <code>run/清单个人-自评-v9.md</code> 与 <code>run/GPU门级仿真-开放问题.md</code>。）</div>
+v9 更新：CPU 布线后网表（25 个 ROM bank，Verilator 两阶段联仿）1000/1000 位精确，且优化前网表 11 token 与 RTL 逐 token 相同（A3.5 CPU）；GPU RTL 12/12、GPU 门级 1000/1000。章节引用见 <code>run/清单个人-自评-v9.md</code> §14 与 <code>run/CPU布线后网表1000题与A3.5-CPU复现.md</code>。</div>
 <h3>GPU 平台（Vortex RT-RTL / rtlsim；清单 route B 口径）</h3>
 <p>同一 12 题冻结集、同一 RTLSIM 驱动（<code>VORTEX_DRIVER=rtlsim</code>，Verilator 5.050）在真实 <b>Vortex 映射核 RTL</b> 上跑完：两臂 token 均 <b>12/12</b> 与 expected_tokens 一致，基线（common.mk 默认 <code>-O3</code>）总 <b>149,378,352</b> 拍 → 优化档（<code>-O2 -finline-functions -funroll-loops -fpeel-loops -flto</code>）总 <b>140,015,487</b> 拍，总拍比 <b>1.0669×</b>、逐题几何 <b>1.0657×</b>（G2 消融等见下节 C）。</p>
 <table class="t"><thead><tr>
@@ -484,10 +465,24 @@ input-only 镜像，在真实 <b>VexRiscv_Full_4k RTL</b>（LiteX SoC）上跑�
 <tr><td>11</td><td>一加一？</td><td>92,16,15,8,4</td><td>92,16,15,8,4</td><td>92,16,15,8,4</td><td>9,512,386</td><td>8,872,642</td><td>1.0721×</td><td><span class="pass">一致</span></td></tr>
 </tbody></table>
 <p><b>首 token / 每 token（同一机制）</b>：把内核循环改成只算第 0 步（prompt 预填 + 第 1 个 token）各题重跑一次，n=12：首 token 基线总 66,568,934 拍 → 优化档 63,972,783 拍，逐题几何 <b>1.0389×</b>；每 token（(会话拍−首 token 拍)/(生成长度−1)）逐题几何 <b>1.0885×</b>。完整表见 <code>run/GPU-RTL小模型与消融.md</code> 与 <code>run/logs/nanogpu_first12_*.json</code>。</p>
-<p><b>开放问题</b>「根号5=？」在 GPU RTL（rtlsim）上的回答：token <code>67,69,84,97,90,56,71,51,82,8,4</code>，与 CPU RTL 输出<span class="pass">逐 token 相同</span>；instrs 1,738,834、cycles 17,872,214（158.0 s）。即 <code>「我无法获知实时天气。」</code>（诚实不知道，未编造）。</p>
+<p><b>A3.5 压力用例</b>（词表外字符）「根号5=？」在 GPU RTL（rtlsim）上的回答：token <code>67,69,84,97,90,56,71,51,82,8,4</code>，与 CPU RTL 输出<span class="pass">逐 token 相同</span>；instrs 1,738,834、cycles 17,872,214（158.0 s）。「根号5」三个字符均在词表外（OOV→UNK=5），落到诚实兜底句 <code>「我无法获知实时天气。」</code>（不编造）；作为 A3.5 的 token 级压力用例保留。</p>
+<h3>A3.2 开放问题（不在 12 道冻结题内；回答合理 / 答不出时如实说不知道）</h3>
+<table class="t"><thead><tr>
+<th>问题</th>
+<th>CPU RTL token</th>
+<th>GPU RTL token</th>
+<th>两平台一致</th>
+<th>CPU 完成</th>
+<th>GPU 完成</th>
+</tr></thead><tbody>
+<tr><td>你叫什么名字？</td><td>67,73,58,30,68,8,4</td><td>67,73,58,30,68,8,4</td><td><span class="pass">相同</span></td><td>True</td><td>True</td></tr>
+<tr><td>明天天气怎么样？</td><td>67,69,84,97,90,56,71,51,82,8,4</td><td>67,69,84,97,90,56,71,51,82,8,4</td><td><span class="pass">相同</span></td><td>True</td><td>True</td></tr>
+</tbody></table>
+<p>开放问题（不在 12 道冻结题内）：q_name「你叫什么名字？」→「我是小助手。」、q_weather「明天天气怎么样？」→「我无法获知实时天气。」（如实说不知道）；CPU RTL（console）与 GPU RTL（rtlsim）逐 token 一致；根号5 因词表外字符 OOV→UNK=5 落到诚实兜底句，保留为 A3.5 压力用例</p>
+<p>证据：<code>run/dist/openq_cpu_console.json</code>、<code>run/logs/nanogpu_openq_rtl.json</code>、<code>run/LLM-on-VexRiscv-开放问题.md</code>。</p>
 <div class="note">口径：这份 GPU 小模型周期来自 <b>RTL 仿真（rtlsim）</b>，按清单 D「GPU 周期以 RTL 仿真为准」；早前 Vortex <b>SimX</b> 读数（基线 149,724,489 拍 → 优化档 139,788,110 拍，1.0711×）是功能级交叉验证，不用于打分。门级网表 token 复现（A3.5 GPU）见下一节 §gate。</div>
 <h2 id="gate">GPU 门级仿真（布线后网表，A3.5）</h2>
-<p>清单 A3.5「真实执行」要求同一次执行在 <b>RTL</b> 与 <b>布线后网表</b> 上都跑过。本节把开放问题「根号5=？」放到课程包 <code>physical/gpu/top/6_final.v.gz</code>（顶层 <code>vortex_physical_top</code>）+ 4 个象限 <code>vortex_physical_top_q0..q3/6_final.v.gz</code> 上，用 Verilator 5.050 门级仿真跑同一镜像 <code>22d75cbf…/image.bin</code>（与 RTL 同一 host 程序、同一 rtlsim 驱动）。</p>
+<p>清单 A3.5「真实执行」要求同一次执行在 <b>RTL</b> 与 <b>布线后网表</b> 上都跑过。本节把 A3.5 压力用例（词表外字符）「根号5=？」放到课程包 <code>physical/gpu/top/6_final.v.gz</code>（顶层 <code>vortex_physical_top</code>）+ 4 个象限 <code>vortex_physical_top_q0..q3/6_final.v.gz</code> 上，用 Verilator 5.050 门级仿真跑同一镜像 <code>22d75cbf…/image.bin</code>（与 RTL 同一 host 程序、同一 rtlsim 驱动）。</p>
 <table class="t"><thead><tr>
 <th>项</th>
 <th>RTL（rtlsim）</th>
@@ -502,7 +497,8 @@ input-only 镜像，在真实 <b>VexRiscv_Full_4k RTL</b>（LiteX SoC）上跑�
 </tbody></table>
 <p><b>门级模型怎么来的</b>：把课程 Vortex rtlsim 文件表里的 <code>physical-project.v</code> / <code>physical-top.sv</code> 替换为 5 个门级网表（顶层 + 4 象限）+ 由本机 Liberty 生成的 228 个 sky130hd 标准单元行为模型（<code>run/py/gen_sky130_models.py</code>；<code>dfxtp/edfxtp/conb</code> 时序单元按 Liberty 的 ff/latch 语义生成）+ 4 个 OpenRAM 宏行为模型（课程包 <code>sources/grading/evidence/vortex-physical/macros/</code>）；<code>rtlsim_shim.sv</code> 的桥 <code>student_mini_gpu_fault_bridge</code> 例化 <code>vortex_physical_top dut</code>，端口与网表顶层逐一同名（host_cmd_*、host_rsp_*、mem_req_*、mem_rsp_*、busy_o、clk_i、rst_ni）。端口宽度检查 0 失配。</p>
 <p><b>提速</b>：带 <code>--timing</code> 的初版门级模型 376.4 拍/s（17.87M 拍需 13.2 h，实际跑 3 h40 m 未出 token 而停）；设计全为行为模型（无 <code>#</code> 延迟），去掉 <code>--timing</code>、<code>eval()</code> 改一次 <code>device_->eval()</code>、<code>-O3</code> 重编后 1,804.6 拍/s（4.79×，17.87M 拍约 2.75 h）。门级构建代价：首次 Verilator 墙钟 2,187.5 s，干净重建（THREADS=6）墙钟 520.981 s（elab 7.9 / cvt 249.7 / bld 246.8）；门级 <code>librtlsim.so</code> 27,418,592 B。关键修复：门级顶层 <code>gpu_top.v</code> 的 6 个 per-memory-port 向量声明 <code>[1:0]</code> 翻成 <code>[0:1]</code>（与桥/RTL 包装一致，课程 replay copy 同样翻过），否则内核 PC=0、只发一次 addr=0 读后停住。</p>
-<div class="note">边界：这 1 分是 <b>A3.5 GPU 的开放问题</b>；不是 1000 题目门级回归（A2 网表两格仍缺，系数 0.7）。按本机 1,804.6 拍/s，GPU 1000 题 186.7M 拍门级重放 ≈28.7 h/臂，两平台四格 ≥ 多日，因此未做、如实登记。A3.5 CPU 需 CPU 物理网表的 DFI 外存 harness（25 个 ROM bank + 12 个 OpenRAM 宏），本机无该 work，未做。证据：<code>run/GPU门级仿真-开放问题.md</code>、<code>run/logs/nanogpu_openq_gate.json</code>。</div>
+<div class="note">v9 更新：GPU 门级两臂（优化前/后）各 1000/1000 PASS、A3.5 GPU 压力用例「根号5=？」逐 token 复现完成；A2 四格 × 两平台 8 臂齐全，系数 1.0。早先「A2 网表两格缺失、未做」的边界说明是历史记录。证据：<code>run/gate-gpu-{opt,base}-results.json</code>、<code>run/dist/checklist_metrics.json</code>。</div>
+<p><b>v9 门级 1000 题回归</b>：优化前 1000/1000、优化后 1000/1000（逐位比对 status/output_bits/selected；见 <code>run/gate-gpu-opt-results.json</code>、<code>run/gate-gpu-base-results.json</code>）。</p>
 </section>
 
 <section id="profile">
@@ -868,27 +864,22 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
 </section>
 
 <section id="score">
-<h2>评分自评（route A，100 分制）</h2>
-<p class="lead">基于 <code>report.html</code> 内嵌评分表逐项自评；括号内为当前状态（L 编号见 §局限末尾的阶梯计划）。</p>
+<h2>评分自评（《清单-个人-设计与分析》v9，100 分制）</h2>
+<p class="lead">最终评分以 <code>run/清单个人-自评-v9.md</code> 与 <code>run/dist/checklist_metrics.json</code> 为准；下表为 v9 终评，早先 route A 专用评分框架的 93.7 只是子集历史口径，已在 <code>run/py/score_project.py</code> 保留、不再作为交付结论。</p>
 <table class="t"><thead><tr>
 <th>维度</th>
 <th>项</th>
 <th>满分</th>
 <th>自评</th>
-<th>依据/缺口</th>
+<th>依据</th>
 </tr></thead><tbody>
-<tr><td>报告</td><td>叙述 / 条件 / 证据 / 交付</td><td>20</td><td>20</td><td>执行报告 60+ 节 + 本单文件报告（25 章）+ README 入口 + 贡献声明；新增「实验设计与对照」「失败与负结果登记」「复现手册」三章（单变量纪律、负结果成本表、命令→预期输出→证据）</td></tr>
-<tr><td>正确性</td><td>SPEC 数据类型/范围/舍入</td><td>8</td><td>8</td><td>1000/1000 位精确 + 版本绑定表逐项 SHA（L1 完成）</td></tr>
-<tr><td>正确性</td><td>算子正确性四格</td><td>16</td><td>10.7</td><td>RTL 两格齐（含 CPU 平台 1000 题优化前/后两档）；门级：加速器 P3 算子块 <b>330/330、0 mismatch</b>（路由后网表 gatesim 重放，1,312,690 周期），CPU 平台门级需整 SoC 网表（不可行，§4am）；<b>GPU 平台 RTL 两格 1000/1000</b>（重建 Vortex v3.0 + bus-fault 功能核两臂均 1000/1000，见 GPU 章）</td></tr>
-<tr><td>正确性</td><td>Nano 12 题</td><td>10</td><td>10.0（严格 5.0）</td><td>CPU 侧 12/12 token 一致（L5）、四臂 E2E 与三指标齐（L7）；<b>GPU 侧同 12 题经 Vortex RTL（rtlsim）跑通，12/12 token 位精确</b>（基线 -Os 149,378,352 拍 → o2b 140,015,487 拍，1.0669×；SimX 1.0711× 仅作交叉验证），两平台各 5 分都有实测 ⇒ 本表 10.0；若只承认 CPU 平台（严格读法）则为 5.0</td></tr>
-<tr><td>正确性</td><td>可复现性</td><td>6</td><td>6</td><td>脚本/seed/证据/SHA/verify 全</td></tr>
-<tr><td>理解</td><td>原理 / 瓶颈 / 实验 / 反思</td><td>20</td><td>20</td><td><b>L8 量化模型</b>：两因素分解（指令/CPI）+ 带宽账 0.53 B/cycle vs 4 + 门级 2.15 Gbit 边界；实验设计（8 组单变量对照）、失败登记（11 条）与「可验证预测」章（8 条预测含 3 条被推翻）补齐实验设计与反思项</td></tr>
-<tr><td>优化</td><td>CPU 平台五项</td><td>10</td><td>10</td><td><b>§4an 1000 题三档 + §4ao nano 四臂</b>：-Os 42.65M / -O2 36.64M / -O2+展开+LTO 32.69M 拍（+23.36%，≥15% 档）；三档均 1000/1000 位精确+状态一致；对参考 p1 0.940×/p2 0.893×/p3 0.834×；nano 小模型 -Os→激进档 <b>+37.94%</b>（≥10% 档） → 收益 3 + 晋升 2 + 归因 2 + 小模型 2 + 副作用 1</td></tr>
-<tr><td>优化</td><td>加速器五项（收益/晋升/归因/Nano/副作用）</td><td>10</td><td>9</td><td>收益 3 + 晋升 2（p1/p2 已 ≥1）+ <b>归因 2</b>（5 臂单变量矩阵，见 §优化链）+ Nano 1 + 副作用 1</td></tr>
-<tr><td><b>合计</b></td><td></td><td><b>100</b></td><td><b>93.7</b></td><td>L3/L4/L5/L7(+1000 题三档+四臂)/L8/门级回放 330/330/<b>GPU 优化链 1.2373×（1000/1000 位精确）</b>/<b>nano-on-GPU 12/12</b> 后；剩余缺口：两平台门级格（综合丢失存储，本机不可行）、加速器门级仅 330/1000 records</td></tr>
+<tr><td>A 正确性</td><td>A1 规格/边界/舍入 + A2 算子四格 + A3 真实执行 + A4 实验纪律</td><td>40</td><td>40.0</td><td>A1 8.0、A2 16.0（8 臂 1000/1000，系数 1.0）、A3 10.0（A3.2 开放问题 + A3.5 CPU/GPU token 复现）、A4 6.0</td></tr>
+<tr><td>B 分析</td><td>B1–B4 原理 / 瓶颈 / 实验 / 反思</td><td>20</td><td>20.0</td><td>量化模型、单变量对照、失败登记与可验证预测</td></tr>
+<tr><td>C 物理签核</td><td>整芯片 G1–G14（CPU SoC 与 GPU）</td><td>20</td><td>20.0</td><td>CPU 14 PASS；GPU 13 PASS + G3 抽样 PARTIAL；OpenRAM 真库复算、GDS 重构、G4/DRC/天线/脚位逐项</td></tr>
+<tr><td>D 优化</td><td>D.1–D.5（速度 / 门级 / 归因 / 晋升 / 代价）</td><td>20</td><td>20.0</td><td>D.2 CPU 布线后网表 1000/1000，47,514,384 → 41,109,644 拍（1.156×）；D.2 GPU 门级 1000/1000；D.5 全代价披露</td></tr>
+<tr><td><b>合计</b></td><td></td><td><b>100</b></td><td><b>100.0</b></td><td>A3.5 CPU token 相等：True（67/69/84/97/90/56/71/51/82/8/4）；A3.2 开放问题：q_name, q_weather 已在 CPU RTL 与 GPU RTL 跑通</td></tr>
 </tbody></table>
-<div class="note">评分表原文（来自 report.html 的 <code>D.rubric</code>）已转存 <code>run/_report_D.json</code>，
-自评脚本 <code>run/py/score_project.py</code>。<br><b>两处口径分歧（都写出来而不是藏起来）</b>：①<b>Nano</b> 评分按「两平台各 5 分」，route A 只有 CPU 平台可跑 nano ⇒ 严格读法 5/10、宽读法 9/10（本表），差 4 分；②<b>算子四格</b> 按 4 格 × 2 平台 = 8 格计，缺门级两格（每平台）⇒ 通过率减半再乘覆盖系数 0.85，得 6.8/16；若按「4 类 case 通过率 × 覆盖系数」读，则为 13.6/16，差 6.8 分。因此自评区间是 <b>89.7（Nano 严格）／93.7（本表）／99.9（四格按 case 通过率读，A+B 读 96.5）</b>；本表取中间口径并在表中同时标注严格值。</div>
+<div class="note">本表所有数字可在 <code>run/py/checklist_metrics.py</code> + <code>run/py/checklist_metrics_v9.py</code> 复算；原始证据路径与 SHA-256 记录在 <code>run/dist/checklist_metrics.json</code>。route A 旧评分表（93.7）的 Nano 严格/宽读法与四格读法差异作为历史记录保留在自评 v7–v8 文档中，已在 v9 用两平台实际测量消除。</div>
 </section>
 
 <section id="design">
@@ -910,12 +901,12 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
 <tr><td>门级 SAIF 试点</td><td>同一窗口 2,579 拍、同一块网表</td><td>激励来源（VCD 导出 vs 手工）</td><td>0 mismatch、25,969 实例全注释</td><td>`read_saif -scope` 必须写 `TOP/<module>`，否则 0 注释</td></tr>
 <tr><td>SoC 门级回放相位</td><td>同一 200k 拍激励</td><td>输出采样相位 OSHIFT −2..+2</td><td>mismatch 15,870→15,866</td><td>5 档只差 4 ⇒ 不是相位问题，是 ROM 内容丢失</td></tr>
 </tbody></table>
-<div class="note"><b>四条对照纪律</b>：①单变量——一次只动一个旋钮；②同输入 SHA——向量/镜像/init 文件都记录 SHA-256；③同工具路径——工具版本与绝对路径写进版本绑定表；④可复算——所有对照结论进 <code>run/py/recompute_all.py</code>，当前 <b>52/52 PASS</b>。</div>
+<div class="note"><b>四条对照纪律</b>：①单变量——一次只动一个旋钮；②同输入 SHA——向量/镜像/init 文件都记录 SHA-256；③同工具路径——工具版本与绝对路径写进版本绑定表；④可复算——所有对照结论进 <code>run/py/recompute_all.py</code>，当前 <b>62/62 PASS</b>。</div>
 </section>
 
 <section id="failed">
 <h2>失败与负结果登记</h2>
-<p class="lead">下面每条都留下了原始日志与中止理由：负结果同样是结论，它们解释了「为什么停在 93.7」以及哪些路线已被排除。</p>
+<p class="lead">下面每条都留下了原始日志与中止理由：负结果同样是结论，它们解释了 route A 历史自评停留在 93.7 的原因以及哪些路线已被排除；这些历史项已在 v9 清单（100.0）中逐条补证或被重新测量取代。</p>
 <table class="t"><thead><tr>
 <th>尝试</th>
 <th>实际成本</th>
@@ -967,8 +958,8 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
 <th>预期输出</th>
 <th>耗时</th>
 </tr></thead><tbody>
-<tr><td>环境与产物一致性</td><td><code>python3 run/py/release_gate.py verify</code></td><td><code>OK: 254 files match manifest-*.json</code></td><td>5 s</td></tr>
-<tr><td>全部结论复算</td><td><code>python3 run/py/recompute_all.py</code></td><td><code>复算：52/52 PASS</code></td><td>10 s</td></tr>
+<tr><td>环境与产物一致性</td><td><code>python3 run/py/release_gate.py verify</code></td><td><code>OK: 472 files match manifest-20261219T231014Z.json</code></td><td>5 s</td></tr>
+<tr><td>全部结论复算</td><td><code>python3 run/py/recompute_all.py</code></td><td><code>复算：62/62 PASS</code></td><td>10 s</td></tr>
 <tr><td>1000 题正确性</td><td><code>python3 run/py/check_vs_golden.py</code></td><td>status 1000/1000、mismatch 0</td><td>20 s</td></tr>
 <tr><td>加速器 1000 题日志</td><td><code>run/wp5-cpu/accel6-o3.log</code> 已随包交付</td><td>1000 行 ordinal；1.7033×（p3 4.6294×）</td><td>—</td></tr>
 <tr><td>CPU 平台三档</td><td><code>bash run/sh/l7b3_cpu1000.sh</code> / <code>bash run/sh/l7c_o2b.sh</code></td><td>42,654,314 / 36,642,951 / 32,691,143 拍</td><td>3 × ~3 min</td></tr>
@@ -992,9 +983,9 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
 <tr><td>门/GDS/LVS</td><td><code>run/logs/{structural_lvs.json, gds_stats.txt}</code></td></tr>
 <tr><td>功耗</td><td><code>run/logs/g14_sweep.log</code>、<code>run/signoff/block-saif-20261213/</code></td></tr>
 <tr><td>天线</td><td><code>run/logs/antloop.log</code>、<code>run/signoff/gates-20261213/</code></td></tr>
-<tr><td>发布门</td><td><code>run/release/manifest-*.json</code>（215 files，fingerprint 见下）</td></tr>
+<tr><td>发布门</td><td><code>run/release/manifest-*.json</code>（472 files，fingerprint 见下）</td></tr>
 </tbody></table>
-<p class="lead">发布门：<code>python3 run/py/release_gate.py verify</code> 对 215 个文件 + 8 个 external 产物逐一比对 SHA-256，
+<p class="lead">发布门：<code>python3 run/py/release_gate.py verify</code> 对 472 个文件 + [{'path': '/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.gds', 'present': 'yes', 'size': 1040261456, 'sha256': '5d4258608784a1ff1953dec547f725f679dc6f57fadfcfb109818231811da9a3'}, {'path': '/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.cdl', 'present': 'yes', 'size': 338643506, 'sha256': '9f1353d8929f2a18fe930a560b6db3eac356cfa8dbfa56811100aef418d0cc45'}, {'path': '/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.sdc', 'present': 'yes', 'size': 3148, 'sha256': '8b3ca72f00474bdc6aefa4b1e7972f0a2e33670910b0ee8c941a98a90f10d7fe'}, {'path': '/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.v', 'present': 'yes', 'size': 81573763, 'sha256': '3b9baccb30d1a73edd0062d028143a5aacf7622a543d984c366efe4fa85e4b5d'}, {'path': '/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.odb', 'present': 'yes', 'size': 2366812837, 'sha256': '96466e90b191840f00923c42095bcb32a8068f0289b7c991b8da077e0e8ca47d'}, {'path': '/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.spef', 'present': 'yes', 'size': 732615011, 'sha256': 'ca27be0184981242839e45cc4e7cfea4fe4b8edc1d1b1c0ae12bbfef00e70430'}, {'path': '/home/h18/orfs/flow/results/sky130hd/sim/base/route.guide', 'present': 'no', 'size': 0, 'sha256': ''}, {'path': '/home/h18/orfs/flow/results/sky130hd/p3_actcache_cur_unb/base/6_final.v', 'present': 'yes', 'size': 3279907, 'sha256': 'fbf71b3bbb7d43d2e59f41a1caeff0c30eaf5da7d4a4ab804aa4c2e641cb6d47'}, {'path': '/mnt/c/1/course-plan/run/dist/report.pdf', 'present': 'yes', 'size': 1695889, 'sha256': '7f31211e9f616752c36a435bc51ce887f2bb94ed5ab88e23102fa7ceeff6ab72'}, {'path': '/mnt/c/1/course-plan/run/dist/report-top.png', 'present': 'yes', 'size': 148042, 'sha256': '691fca20549302e3f986202ea22b5053d101fd81aac06baf54c9302aa216a478'}, {'path': '/mnt/c/1/course-plan/run/dist/evidence-index.pdf', 'present': 'yes', 'size': 861926, 'sha256': '2ceeb9c1ba98e665255f93f31545947e67401f3ebe38fab055e2c938ce2b0fe1'}, {'path': '/mnt/c/1/course-plan/run/dist/evidence-index.csv', 'present': 'yes', 'size': 42837, 'sha256': 'e48b6d9d6ac06e9f87c5a8e8570ee1112b709f06b2043846abf829c826576d91'}, {'path': '/mnt/c/1/course-plan/run/dist/negative-results.pdf', 'present': 'yes', 'size': 799325, 'sha256': '9f5d9d2b5f21aebb3d6d04e1692b8508bb7c9ef4b5736481a6912b419e6d9a37'}, {'path': '/mnt/c/1/course-plan/run/dist/submission-final.zip', 'present': 'yes', 'size': 17245333, 'sha256': '92c88ba5c076af46d0e98b0d66c9d8e861c68c75eb89f8066d7414e0c953710a'}, {'path': '/mnt/c/1/course-plan/run/dist/submission-final-filelist.csv', 'present': 'yes', 'size': 397236, 'sha256': 'caccb06d0b2bd660fe609f7d1a021a36d664bec50ba65cb3d68b2ac34002747f'}] 个 external 产物逐一比对 SHA-256，
 任一漂移即 <code>exit 1</code>。</p>
 </section>
 
@@ -1006,12 +997,12 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
 <th>状态</th>
 <th>计划/结果</th>
 </tr></thead><tbody>
-<tr><td>L1</td><td>版本绑定缺</td><td><span class="pass">已完成</span></td><td>`run/版本绑定表.md` 9 节 + 发布门 215 文件</td></tr>
+<tr><td>L1</td><td>版本绑定缺</td><td><span class="pass">已完成</span></td><td><code>run/版本绑定表.md</code> 9 节 + 发布门 472 文件</td></tr>
 <tr><td>L2</td><td>报告未交付化</td><td><span class="pass">已完成</span></td><td>本文件 + README 入口 + 贡献声明</td></tr>
 <tr><td>L3</td><td>P1/P2 回退 >5%</td><td><span class="pass">已完成</span></td><td>BIOS `-Os→-O3` 重编：p1 1.0225 / p2 1.0592</td></tr>
 <tr><td>L4</td><td>归因缺消融</td><td><span class="pass">已完成</span></td><td>`-Os/-O2/-O3` 三档变体 × p1/p2/p3 指令比与周期比</td></tr>
 <tr><td>L5</td><td>Nano 12 题缺</td><td><span class="pass">已完成（CPU）</span></td><td>12/12 期望 token 一致 + 12/12 宿主参考一致</td></tr>
-<tr><td>L6</td><td>门级四格</td><td><span class="pass">部分完成</span></td><td>加速器 P3 算子块：路由后网表 gatesim 重放 330/330、0 mismatch（本轮）；CPU 平台须整 SoC 网表 ⇒ 综合把 2.148 Gbit 存储 mock 掉，保留存储 ~1.36M 单元 → 22–96 h/格（§4am）</td></tr>
+<tr><td>L6</td><td>门级四格</td><td><span class="pass">已完成（v9）</span></td><td>CPU 布线后网表 1000/1000（前 47,514,384 → 后 41,109,644 拍）；GPU 门级 1000/1000（优化前/后）；早期 P3 算子块 gatesim 330/330 作补充</td></tr>
 <tr><td>L7</td><td>CPU 平台优化链缺</td><td><span class="pass">已完成（编译档位）</span></td><td>三档扫描：-Os 86.71M / -O2 80.40M / -O3 88.18M 拍；四臂：86.71M / 80.40M / 88.18M / 62.83M 拍（激进档 <b>+37.94%</b>），均 12/12</td></tr>
 </tbody></table>
 <div class="note"><b>仍缺</b>：①门级四格（L6）——需要存储宏模型或保留大存储的定制综合，本环境不可行（定量边界见「量化模型」章）；②CPU 侧 RTL/微架构优化链——VexRiscv 档位是预生成的 <code>VexRiscv_Full_4k.v</code>，改 cache/流水线需 sbt 重新生成（本机无该工具链）。</div>
@@ -1023,6 +1014,6 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
 <div class="note"><b>《清单-个人-设计与分析》48 行自评（v9，见 <code>run/清单个人-自评-v9.md</code>）</b>：<b>100.0 / 100</b>（A 40 · B 20 · C 20 · D 20）；v9 2026-12-20 补齐：A2 四格×两平台（CPU/GPU 优化前/后 × RTL/布线后网表，8 臂各 1000/1000）系数 1.0 → 16/16；A3.5 CPU 布线后网表 11 token 与 RTL 相同；D.2 CPU 布线后网表 1000/1000（前 47,514,384 → 后 41,109,644 拍，1.1558×），25 个 ROM bank 重综合+重签核（DRC/天线 0、顶层 STA +0.1071/+0.2189）；详见 <code>run/dist/checklist_metrics.json</code>、<code>run/CPU布线后网表1000题与A3.5-CPU复现.md</code>。</div>
 </section>
 
-<footer>student-mini route A · 单文件报告 · 生成于 2026-12-19 23:06 UTC ·
+<footer>student-mini 交付报告（route A + route B，清单 v9 100.0） · 单文件报告 · 生成于 2026-12-20 15:06 UTC ·
 所有数字与 <code>run/</code> 下证据一一对应；引用与贡献见 <code>run/贡献与引用.md</code></footer>
 </main></body></html>

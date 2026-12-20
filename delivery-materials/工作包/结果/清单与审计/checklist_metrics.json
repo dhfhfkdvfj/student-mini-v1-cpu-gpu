@@ -73,7 +73,17 @@
   ],
   "places_missing": [],
   "coefficient": 1.0,
-  "coefficient_rule": "四格（优化前/后 RTL、优化前/后布线后网表）两平台全测 → ×1.0"
+  "coefficient_rule": "四格（优化前/后 RTL、优化前/后布线后网表）两平台全测 → ×1.0",
+  "raw_evidence_sha256": {
+   "run/logs/cpuonly-os.log": "3350474ed8e39282c07f80292221a2223ee9f099de227311cb026b2e1d4c5701",
+   "run/logs/cpuonly-opt-src.log": "105e33bcebe40e3dfecfaea8cddfeb81c22d329d3d1a9d4d499338ce62607dab",
+   "run/dist/cpu_netlist_pre.json": "30341b7e6c76ad59c0bae184a401c8a1d66ed2bb48c8b9f0d4c7b84279919001",
+   "run/dist/cpu_netlist_post.json": "abd24dd1c2945b5a4a9b974326168cb4a788ef1b203aa43cbd9db2316068bb54",
+   "run/gpu-fault-base-results.json": "c6bac758bd2ca24dc208eee16f1d15a92dd4bfada750c926b293771d66b3b07a",
+   "run/gpu-fault-opt-results.json": "c2eb8b51c42f8221dd953ddb26f20dd297a2b75bf8d856354067ac171208a8b3",
+   "run/dist/gpu_netlist_pre.json": "eae2a90093ae9ad84f885d5d5f86b4c98678e8d90193943b4db444b36e640452",
+   "run/dist/gpu_netlist_post.json": "1b77bf754deab4b9af527677094fbe3b16ad915dd1bbf12e60eb90b7535b1457"
+  }
  },
  "A2_six_groups": {
   "A2.1": {
@@ -959,6 +969,117 @@
   "score": 1,
   "note": "CPU 布线后网表（包内 physical/cpu/top 6_final.v，Verilator 联仿 run/dist/cpu_netlist_pre.json）输出与 RTL trace 相同的 11 个 token；优化后 25 bank 网表联仿 run/dist/cpu_netlist_post.json 1000 题全对（该固件用 native-image 22d75cbf，无 nano prompt 字段，故 nano 段 prompt_tokens=0，token 相等证据取优化前布线后网表）"
  },
+ "A3_2_openq": {
+  "note": "开放问题（不在 12 道冻结题内）：q_name「你叫什么名字？」→「我是小助手。」、q_weather「明天天气怎么样？」→「我无法获知实时天气。」（如实说不知道）；CPU RTL（console）与 GPU RTL（rtlsim）逐 token 一致；根号5 因词表外字符 OOV→UNK=5 落到诚实兜底句，保留为 A3.5 压力用例",
+  "cpu": {
+   "q_name": {
+    "tokens": [
+     67,
+     73,
+     58,
+     30,
+     68,
+     8,
+     4
+    ],
+    "complete": true,
+    "status_line": "STUDENT_NATIVE_CPU status=0 count=7 cycles=0:6015403 instructions=0:4145299 ibus_bytes=0:735552 dbus_bytes=0:1047042 dma_bytes=0:0",
+    "log": "run/logs/openq-cpu-q_name-console.log",
+    "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/1d475d5fc31bbd45d08763d4a5de5d9e67a6c96333102165a18f90e156f4caed"
+   },
+   "q_weather": {
+    "tokens": [
+     67,
+     69,
+     84,
+     97,
+     90,
+     56,
+     71,
+     51,
+     82,
+     8,
+     4
+    ],
+    "complete": true,
+    "status_line": "STUDENT_NATIVE_CPU status=0 count=11 cycles=0:8839217 instructions=0:6113807 ibus_bytes=0:1028064 dbus_bytes=0:1531632 dma_bytes=0:0",
+    "log": "run/logs/openq-cpu-q_weather-console.log",
+    "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/38b958b995ab5c80125a76c6cf07f3366fb08decdd7bd6066255179d04c39fbe"
+   }
+  },
+  "gpu": {
+   "q_name": {
+    "question": "你叫什么名字？",
+    "text": "我是小助手。",
+    "tokens": [
+     67,
+     73,
+     58,
+     30,
+     68,
+     8,
+     4
+    ],
+    "expected": [
+     67,
+     73,
+     58,
+     30,
+     68,
+     8,
+     4
+    ],
+    "cycles": 14377698,
+    "instrs": 1398509,
+    "seconds": 111.6,
+    "complete": true,
+    "match_expected": true,
+    "log": "run/logs/openq-gpu-q_name.run.log",
+    "build_log": "run/logs/openq-gpu-q_name.build.log",
+    "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/1bf47f721765d137f0da0d3b857e3aca5b250cd3fcfcf24d770a98e869bd3533"
+   },
+   "q_weather": {
+    "question": "明天天气怎么样？",
+    "text": "我无法获知实时天气。",
+    "tokens": [
+     67,
+     69,
+     84,
+     97,
+     90,
+     56,
+     71,
+     51,
+     82,
+     8,
+     4
+    ],
+    "expected": [
+     67,
+     69,
+     84,
+     97,
+     90,
+     56,
+     71,
+     51,
+     82,
+     8,
+     4
+    ],
+    "cycles": 20716658,
+    "instrs": 2013784,
+    "seconds": 148.0,
+    "complete": true,
+    "match_expected": true,
+    "log": "run/logs/openq-gpu-q_weather.run.log",
+    "build_log": "run/logs/openq-gpu-q_weather.build.log",
+    "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/f2069802e268e4a40dd766d981a3b34817741407f7b26e9e121f45dd6ef71463"
+   }
+  },
+  "score": 1,
+  "tokens_equal_cpu_gpu": true
+ },
  "self_score_v9": {
   "A": 40.0,
   "B": 20.0,
@@ -973,5 +1094,5 @@
    "D_2_cpu": 2.0
   }
  },
- "v9_note": "2026-12-20 清单 A2 四格×两平台补齐（CPU 优化前/后布线后网表 1000 题、GPU 优化前/后布线后网表 1000 题）→ 系数 1.0；A3.5 CPU 1 分；D.2 CPU 2 分；合计 92.2 → 100.0"
+ "v9_note": "2026-12-20 清单 A2 四格×两平台补齐（CPU 优化前/后布线后网表 1000 题、GPU 优化前/后布线后网表 1000 题）→ 系数 1.0；A3.5 CPU 1 分；D.2 CPU 2 分；开放问题（A3.2）CPU/GPU RTL 逐 token 一致；合计 92.2 → 100.0"
 }

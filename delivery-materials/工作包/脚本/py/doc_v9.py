@@ -39,6 +39,9 @@ gpost = json.load(open(R + "/run/dist/gpu_netlist_post.json"))
 d2 = m["D_2_cpu_netlist"]
 a35 = m["A3_5_cpu"]
 a2 = m["A2_calc"]
+openq = m.get("A3_2_openq", {})
+oq_cpu = openq.get("cpu", {})
+oq_gpu = openq.get("gpu", {})
 assert m["A2_score"] == 16.0 and m["A2_coefficient"] == 1.0, (m["A2_score"], m["A2_coefficient"])
 assert m["self_score_v9"]["total"] == 100.0, m["self_score_v9"]
 assert d2["pass_condition"] is True, d2
@@ -71,7 +74,9 @@ v9 = v9.replace(
     "输出 11 token `" + tok_s + "`，与 RTL trace（`run/logs/cpu_trace2_rtl.log`）逐 token 相同。\n"
     "> 3) **D.2 CPU +2**：CPU 布线后网表 1000/1000（优化前 " + f"{pre_sum:,}" + " → 优化后 " + f"{post_sum:,}" +
     " 拍，" + f"{spd_tot:.4f}×，逐题几何 {spd_geo:.4f}×，变慢 " + str(slower) + " 题）；25 个 ROM bank 重综合+重签核（DRC/天线 0，LEF 引脚/尺寸同包内，顶层 STA +0.1071/+0.2189 ns）。\n"
-    "> 4) 自评 **A 40 / B 20 / C 20 / D 20 = 100.0 / 100**（v8 其余 44 行维持）。\n\n> v7 变更（分数不变 **90.2**）：",
+    "> 4) **A3.2 开放问题补证**：不在 12 道冻结题内的 `q_name`「你叫什么名字？」→「我是小助手。」与 `q_weather`「明天天气怎么样？」→「我无法获知实时天气。」（如实说不知道），"
+    "CPU RTL（console）与 GPU RTL（rtlsim）逐 token 一致（`run/LLM-on-VexRiscv-开放问题.md`）；根号5 保留为 A3.5 的 OOV 压力用例。\n"
+    "> 5) 自评 **A 40 / B 20 / C 20 / D 20 = 100.0 / 100**（v8 其余 44 行维持）。\n\n> v7 变更（历史节点，当时分数 **90.2**）：",
     1,
 )
 new0 = (
@@ -108,8 +113,66 @@ r41 = ("| 41 | D.2 有效晋升（CPU） | 2 | 2 | CPU 布线后网表 1000/1000
        "25 bank setup ≥1.794 / hold ≥3.155 / DRC 0 / 天线 0，LEF 引脚与尺寸与包内逐项一致，顶层 STA +0.1071/+0.2189（`run/dist/cpu_optbanks_signoff.json`）；"
        "条件相同（同 1000 题 × 10 seeds、同独立内存环境/cpu_boundary_replay wrapper、同 10 ns 时钟）；"
        "`checklist_metrics.json` `D_2_cpu_netlist.pass_condition`=true |")
-for n, body in [(5, r5), (6, r6), (7, r7), (8, r8), (13, r13), (21, r21), (41, r41)]:
+ct_n = "[" + ", ".join(str(t) for t in oq_cpu.get("q_name", {}).get("tokens", [])) + "]"
+ct_w = "[" + ", ".join(str(t) for t in oq_cpu.get("q_weather", {}).get("tokens", [])) + "]"
+gt_name = oq_gpu.get("q_name", {})
+gt_weather = oq_gpu.get("q_weather", {})
+r10 = ("| 10 | A3.2 开放问题（CPU） | 1 | 1 | 开放问题（不在 12 冻结题内）：`q_name`「你叫什么名字？」→ tokens " + ct_n +
+       "（「我是小助手。」）、`q_weather`「明天天气怎么样？」→ tokens " + ct_w +
+       "（「我无法获知实时天气。」，如实说不知道）；CPU RTL console `run/logs/openq-cpu-q_name-console.log` / "
+       "`openq-cpu-q_weather-console.log`（status=0、COMPLETE）；与 GPU RTL 逐 token 相同；"
+       "`run/LLM-on-VexRiscv-开放问题.md`、`checklist_metrics.json` `A3_2_openq` |")
+r11 = ("| 11 | A3.3 不编造（CPU） | 1 | 1 | `run/LLM-on-VexRiscv-开放问题.md` §1–§2：身份题合理作答、天气题如实说"
+       "「我无法获知实时天气。」；根号5 的 OOV 走 UNK=5 落到诚实兜底句（`run/LLM-on-VexRiscv-根号5.md`），未造事实 |")
+r12 = ("| 12 | A3.4 讲清原因（CPU） | 1 | 1 | `run/LLM-on-VexRiscv-开放问题.md` §3 + `run/LLM-on-VexRiscv-根号5.md` §1："
+       "词表 256、11,344 参数、训练域 4 类（greeting/identity/weather-honest-fallback/fixed-arithmetic），OOV→UNK=5 的解释 |")
+r15 = ("| 15 | A3.2 开放问题（GPU） | 1 | 1 | GPU RTL（rtlsim）同两题：`q_name` tokens " + ct_n +
+       "（我是小助手。）、`q_weather` tokens " + ct_w +
+       "（我无法获知实时天气。）；与 CPU RTL 逐 token 相同，cycles "
+       + f"{gt_name.get('cycles', 0):,}" + " / " + f"{gt_weather.get('cycles', 0):,}" + "、instrs "
+       + f"{gt_name.get('instrs', 0):,}" + " / " + f"{gt_weather.get('instrs', 0):,}" +
+       "（`run/logs/nanogpu_openq_rtl.json`；`run/LLM-on-VexRiscv-开放问题.md`） |")
+r16 = "| 16 | A3.3 不编造（GPU） | 1 | 1 | 同 `run/LLM-on-VexRiscv-开放问题.md`：合理作答 / 如实说不知道，未编造 |"
+r17 = "| 17 | A3.4 讲清原因（GPU） | 1 | 1 | 同模型/词表，见 `run/LLM-on-VexRiscv-开放问题.md` §3 与报告 §nano |"
+r29 = ("| 29 | B3.1 时序方程 | 1 | 1 | report §b3：setup slack = 9.1170 − 12.8653 = **−3.7484 ns**"
+       "（与 `run/wp3-p3/sta_path_pow2_fresh.log` 一致）；hold 0.9590 = 2.3610 − 1.4020；块级最差 +6.9775 / +0.3472；"
+       "整芯片 GPU 阶段预算 −0.0415（真宏库 full-chip 复算 +0.0418，包内声明 +0.090，均 MET）；"
+       "CPU 顶层真宏库复算 +0.1071 / +0.2189（包内声明 +0.0648/+0.3252，均 MET；单比特桩 +1.1408 已废弃） |")
+for n, body in [(5, r5), (6, r6), (7, r7), (8, r8), (10, r10), (11, r11), (12, r12),
+                (13, r13), (15, r15), (16, r16), (17, r17), (21, r21), (29, r29), (41, r41)]:
     v9 = set_row(v9, n, body)
+
+# ---- 历史节点/旧注记去矛盾 ----
+v9 = v9.replace(
+    "CPU 前/后 RTL = `run/logs/cpuonly-os.log` / `cpuonly-o2b.log`",
+    "CPU 前/后 RTL = `run/logs/cpuonly-os.log` / `run/logs/cpuonly-opt-src.log`（v9 更新；v7 当时为 cpuonly-o2b.log）")
+v9 = v9.replace(
+    "系数仍为 0.7（缺布线后网表 1000 题）⇒ A2 = **11.2/16**。",
+    "系数当时 0.7（缺布线后网表 1000 题）⇒ 当时 A2 = **11.2/16**；v9 已补四格到 1.0 ⇒ **16/16**（§2/§14）。")
+v9 = v9.replace(
+    "其余 44 行逐项核对无变化（B 20/20、C 20/20、D 16/20、A 34.2）。",
+    "当时其余 44 行逐项核对无变化（当时 B 20/20、C 20/20、D 16/20、A 34.2）；v9 已升至 A 40/40、D 20/20（§14）。")
+v9 = v9.replace(
+    "1. 报告 §correct 的 7.4/16 是 route A 四格旧算式；v7 已在报告里加注「route B 清单 A2=11.2/16 见 `run/清单个人-自评-v7.md` §3」，两套口径并列不混算。",
+    "1. 报告 §correct 已由 v9 八臂表（2 平台 × 2 版本 × 2 形态各 1000/1000）取代；route A 四格旧算式 7.4/16 作为历史记录留在 `run/清单个人-自评-v7.md` §3，不再出现在现行报告。")
+v9 = v9.replace("## 6. 门级验证可行性复核（2026-12-15，分数不变）",
+                "## 6. 门级验证可行性复核（2026-12-15，历史节点；缺口已在 v8/v9 补齐）")
+v9 = v9.replace("## 7. 门级验证（2026-12-16，A3.5 GPU 由 0 → 1）",
+                "## 7. 门级验证（2026-12-16，历史节点；A3.5 GPU）")
+v9 = v9.replace("## 8. 2026-12-17 逐项复核结论（用户 00:07 请求）",
+                "## 8. 2026-12-17 逐项复核结论（历史节点，当时 90.2；现 100.0）")
+v9 = v9.replace("## 9. 物理版图 GDS/LVS 补齐（2026-12-17 13:45）",
+                "## 9a. 物理版图 GDS/LVS 补齐（2026-12-17 13:45，历史节点）")
+v9 = v9.replace("## 9. 2026-12-17 追加：真实 OpenRAM 宏库与签核完整性",
+                "## 9b. 2026-12-17 追加：真实 OpenRAM 宏库与签核完整性（历史节点）")
+v9 = v9.replace("## 10. 2026-12-17 19:30 整芯片签核实证补齐（不影响分值）",
+                "## 10. 2026-12-17 19:30 整芯片签核实证补齐（历史节点）")
+v9 = v9.replace("## 11. vectorless 功耗复算补记（2026-12-17 19:50）",
+                "## 11. vectorless 功耗复算补记（2026-12-17 19:50，历史节点）")
+v9 = v9.replace("## 12. 2026-12-17 21:56 物理签核终判（不影响 48 行分值）",
+                "## 12. 2026-12-17 21:56 物理签核终判（历史节点）")
+v9 = v9.replace("## 13. 2026-12-18 D.2 GPU 补齐：门级（布线后网表）1000 题 1000/1000（自评 90.2 → 92.2）",
+                "## 13. 2026-12-18 D.2 GPU 补齐：门级（布线后网表）1000 题 1000/1000（历史节点，v8 92.2）")
 
 new2 = (
     "## 2. A2 计算过程\n\n"
@@ -160,18 +223,19 @@ new5 = (
 )
 v9 = re.sub(r"## 5\. 可能被问到的 3 个问题.*?(?=## 6\. 门级验证可行性复核)", new5, v9, flags=re.S)
 
-s14 = """
+s14 = f"""
 ## 14. 2026-12-20 A2 四格、A3.5 CPU、D.2 CPU 补齐（自评 92.2 → 100.0）
 
 - **A2（系数 1.0，16/16）**：CPU/GPU × 优化前/后 × RTL/布线后网表 8 臂各 1000/1000 PASS（`run/dist/checklist_metrics.json` `A2_calc` 四类 1.0、`places_missing`=[]）。
-  CPU 网表臂：`run/dist/cpu_netlist_pre.json`（" + f"{pre_sum:,}" + " 拍，baseline 固件）与 `run/dist/cpu_netlist_post.json`（" + f"{post_sum:,}" + " 拍，优化后固件）；GPU 网表臂：`run/dist/gpu_netlist_pre.json`（" + f"{gp_pre_sum:,}" + " 拍）与 `run/dist/gpu_netlist_post.json`（" + f"{gp_sum:,}" + " 拍，gate-rtl-w1nt）。
-- **A3.5 CPU（+1）**：CPU 布线后网表（包内顶层网表 `run/dist/cpu_netlist_pre.json`）联仿输出 nano 11 token `" + tok_s + "`，与 RTL（`run/logs/cpu_trace2_rtl.log`）逐 token 相同（`A3_5_cpu.score`=1）。
-- **D.2 CPU（+2）**：优化前 " + f"{pre_sum:,}" + " → 优化后 " + f"{post_sum:,}" + " 拍（" + f"{spd_tot:.4f}×，逐题几何 {spd_geo:.4f}×，变慢 " + str(slower) + " 题），RTL 同为 1000/1000；" +
-  "固件改 `run/wp5-cpu/student_mini_scalar.c`（rne_shift，父版本 `.bak_baseline` 留档），固定 `-Os`，ROM 字数 12,496→12,502 ≤ 12,800；" +
-  "25 个 ROM bank 用 ORFS 重综合/布线/抽象（25/25 rc=0，setup ≥1.794 / hold ≥3.155 ns，DRC 0、天线 0，LEF 引脚与尺寸与包内一致），" +
-  "顶层 OpenSTA 复核 setup +0.1071 / hold +0.2189 ns（`run/dist/cpu_optbanks_signoff.json`）；条件相同（同 1000 题 × 10 seeds、同内存环境/wrapper、同 10 ns）⇒ `D_2_cpu_netlist.pass_condition`=true。
+  CPU 网表臂：`run/dist/cpu_netlist_pre.json`（{pre_sum:,} 拍，baseline 固件）与 `run/dist/cpu_netlist_post.json`（{post_sum:,} 拍，优化后固件）；GPU 网表臂：`run/dist/gpu_netlist_pre.json`（{gp_pre_sum:,} 拍）与 `run/dist/gpu_netlist_post.json`（{gp_sum:,} 拍，gate-rtl-w1nt）。
+- **A3.5 CPU（+1）**：CPU 布线后网表（包内顶层网表 `run/dist/cpu_netlist_pre.json`）联仿输出 nano 11 token `{tok_s}`，与 RTL（`run/logs/cpu_trace2_rtl.log`）逐 token 相同（`A3_5_cpu.score`=1）。
+- **A3.2 开放问题（两平台）**：不在 12 冻结题内的 `q_name`（你叫什么名字？→「我是小助手。」）与 `q_weather`（明天天气怎么样？→「我无法获知实时天气。」）CPU RTL（console）与 GPU RTL（rtlsim）逐 token 相同；见 `run/LLM-on-VexRiscv-开放问题.md`、`checklist_metrics.json` `A3_2_openq`。
+- **D.2 CPU（+2）**：优化前 {pre_sum:,} → 优化后 {post_sum:,} 拍（{spd_tot:.4f}×，逐题几何 {spd_geo:.4f}×，变慢 {slower} 题），RTL 同为 1000/1000；
+  固件改 `run/wp5-cpu/student_mini_scalar.c`（rne_shift，父版本 `.bak_baseline` 留档），固定 `-Os`，ROM 字数 12,496→12,502 ≤ 12,800；
+  25 个 ROM bank 用 ORFS 重综合/布线/抽象（25/25 rc=0，setup ≥1.794 / hold ≥3.155 ns，DRC 0、天线 0，LEF 引脚与尺寸与包内一致），
+  顶层 OpenSTA 复核 setup +0.1071 / hold +0.2189 ns（`run/dist/cpu_optbanks_signoff.json`）；条件相同（同 1000 题 × 10 seeds、同内存环境/wrapper、同 10 ns）⇒ `D_2_cpu_netlist.pass_condition`=true。
 - **复现**：`bash run/sh/cpu_netsim_build.sh` → `bash run/sh/cpu_optnet_build.sh` → `bash run/sh/cpu_optnet_run.sh` → `python3 run/py/cpu_netlist_records.py --log /home/h18/sta-tmp/cpu-netlist-opt/run.log --out run/dist/cpu_netlist_post.json --label cpu_post_netlist --backend verilator-verilog-netlist`；GPU 优化前门级 `python3 run/py/gpu_gate_run_base.py --workers 8` → `python3 run/py/gpu_gate_run_base.py --finalize` → `python3 run/py/gpu_gate_records.py --gate run/gate-gpu-base-results.json --rtl run/gpu-fault-base-results.json --out run/dist/gpu_netlist_pre.json`；然后 `python3 run/py/checklist_metrics.py`、`python3 run/py/checklist_metrics_v9.py`。
-- **证据包**：`run/signoff/cpu-netlist-1000-20261220/`、`run/signoff/gpu-netlist-20261220/`；说明文档 `run/CPU布线后网表1000题与A3.5-CPU复现.md`；结果 JSON `run/dist/cpu_netlist_pre.json` / `cpu_netlist_post.json` / `gpu_netlist_pre.json` / `gpu_netlist_post.json`。
+- **证据包**：`run/signoff/cpu-netlist-1000-20261220/`、`run/signoff/gpu-netlist-20261220/`、`run/signoff/openq-20261220/`；说明文档 `run/CPU布线后网表1000题与A3.5-CPU复现.md`、`run/LLM-on-VexRiscv-开放问题.md`；结果 JSON `run/dist/cpu_netlist_pre.json` / `cpu_netlist_post.json` / `gpu_netlist_pre.json` / `gpu_netlist_post.json`。
 - **边界**：网表级正确性比较用 golden（status/bits/selected/primitive）；周期数用本机同一 wrapper 的两臂对比（与包内 observation 差 −0.15%，口径见 §3 第 5 条）；GPU 门级模型比 RTL 慢（仅用于正确性，D.1 提速仍用 RTL 臂数据）。
 """
 if "## 14. 2026-12-20 A2 四格" not in v9:

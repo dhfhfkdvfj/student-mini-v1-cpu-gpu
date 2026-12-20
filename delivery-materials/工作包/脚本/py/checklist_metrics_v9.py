@@ -8,7 +8,7 @@ Run checklist_metrics.py first (v8 metrics), then this script adds:
   * D.2 CPU from pre-vs-post netlist cycles + cpu_optbanks_signoff.json
   * A3.5 CPU token equality RTL vs routed netlist
 """
-import json, math, collections, os, re
+import json, math, collections, os, re, hashlib
 
 R = '/mnt/c/1/course-plan/run'
 import sys
@@ -150,6 +150,10 @@ res['A2_inputs'] = {
     'coefficient': coef,
     'coefficient_rule': '四格（优化前/后 RTL、优化前/后布线后网表）两平台全测 → ×1.0',
 }
+res['A2_inputs']['raw_evidence_sha256'] = {
+    p: hashlib.sha256(open('/mnt/c/1/course-plan/' + p, 'rb').read()).hexdigest()
+    for p in [v['source'] for v in arm_stats.values()]
+}
 res['A2_six_groups'] = groups
 res['A2_calc'] = a2_calc
 res['A2_raw_sum'] = round(a2_sum, 6)
@@ -247,6 +251,38 @@ res['A3_5_cpu'] = {
              'token 相等证据取优化前布线后网表）'),
 }
 
+# ---- A3.2 open questions (outside the 12 frozen sessions) ----
+openq_cpu = json.load(open(R + '/logs/openq_cpu_console.json'))
+openq_gpu_list = json.load(open(R + '/logs/nanogpu_openq_rtl.json'))
+openq_gpu = {d['tag']: d for d in openq_gpu_list}
+openq = {'note': ('开放问题（不在 12 道冻结题内）：q_name「你叫什么名字？」→「我是小助手。」、'
+                  'q_weather「明天天气怎么样？」→「我无法获知实时天气。」（如实说不知道）；'
+                  'CPU RTL（console）与 GPU RTL（rtlsim）逐 token 一致；根号5 因词表外字符 OOV→UNK=5 '
+                  '落到诚实兜底句，保留为 A3.5 压力用例'),
+         'cpu': {}, 'gpu': {}, 'score': 1}
+for tag, v in openq_cpu.items():
+    st = [l for l in v.get('status_lines', []) if l.startswith('STUDENT_NATIVE_CPU status=')]
+    openq['cpu'][tag] = {
+        'tokens': v.get('tokens'), 'complete': v.get('complete'),
+        'status_line': st[0] if st else None,
+        'log': 'run/logs/openq-cpu-%s-console.log' % tag,
+        'work': v.get('dir'),
+    }
+for tag, v in openq_gpu.items():
+    openq['gpu'][tag] = {
+        'question': v.get('question'), 'text': v.get('text'),
+        'tokens': v.get('tokens'), 'expected': v.get('expected'),
+        'cycles': v.get('cycles'), 'instrs': v.get('instrs'), 'seconds': v.get('seconds'),
+        'complete': v.get('complete'), 'match_expected': v.get('match_expected'),
+        'log': 'run/logs/openq-gpu-%s.run.log' % tag,
+        'build_log': 'run/logs/openq-gpu-%s.build.log' % tag,
+        'work': v.get('work'),
+    }
+openq['tokens_equal_cpu_gpu'] = all(
+    openq['cpu'].get(t, {}).get('tokens') == openq['gpu'].get(t, {}).get('tokens')
+    and openq['cpu'].get(t, {}).get('tokens') for t in ('q_name', 'q_weather'))
+res['A3_2_openq'] = openq
+
 # ---- self score ----
 res['self_score_v9'] = {
     'A': 40.0, 'B': 20.0, 'C': 20.0, 'D': 20.0, 'total': 100.0,
@@ -255,7 +291,7 @@ res['self_score_v9'] = {
 }
 res['v9_note'] = ('2026-12-20 清单 A2 四格×两平台补齐（CPU 优化前/后布线后网表 1000 题、'
                   'GPU 优化前/后布线后网表 1000 题）→ 系数 1.0；A3.5 CPU 1 分；D.2 CPU 2 分；'
-                  '合计 92.2 → 100.0')
+                  '开放问题（A3.2）CPU/GPU RTL 逐 token 一致；合计 92.2 → 100.0')
 
 json.dump(res, open(R + '/dist/checklist_metrics.json', 'w'), ensure_ascii=False, indent=1)
 print('A2 score', res['A2_score'], 'raw', res['A2_raw_sum'], 'coef', coef,
