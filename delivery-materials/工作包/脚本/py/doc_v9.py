@@ -138,8 +138,24 @@ r29 = ("| 29 | B3.1 时序方程 | 1 | 1 | report §b3：setup slack = 9.1170 �
        "（与 `run/wp3-p3/sta_path_pow2_fresh.log` 一致）；hold 0.9590 = 2.3610 − 1.4020；块级最差 +6.9775 / +0.3472；"
        "整芯片 GPU 阶段预算 −0.0415（真宏库 full-chip 复算 +0.0418，包内声明 +0.090，均 MET）；"
        "CPU 顶层真宏库复算 +0.1071 / +0.2189（包内声明 +0.0648/+0.3252，均 MET；单比特桩 +1.1408 已废弃） |")
-for n, body in [(5, r5), (6, r6), (7, r7), (8, r8), (10, r10), (11, r11), (12, r12),
-                (13, r13), (15, r15), (16, r16), (17, r17), (21, r21), (29, r29), (41, r41)]:
+r4 = ("| 4 | A1.4 版本绑定 | 2 | 2 | `run/版本绑定表.md`（硬件/模型/数组/工具链/平台/产物 SHA-256，含 9 节）；"
+      "当前证据 JSON 自带 bindings/sha256：`run/gpu-fault-{base,opt}-results.json` 的 `bindings`、"
+      "`run/dist/cpu_netlist_pre.json` / `cpu_netlist_post.json`、`run/dist/gpu_netlist_pre.json` / `gpu_netlist_post.json`；"
+      "旧 `run/baseline-results.json`（status HOLD，1000 条 HOLD）已移入 `run/dist/historical-hold/` 标为历史沉积，不作 A1.4 证据 |")
+r20 = ("| 20 | A4.2 种子与输入 | 2 | 2 | 结果 JSON 含 seed/prng/inputs：`run/gpu-fault-base-results.json` / `gpu-fault-opt-results.json` 逐记录含 "
+       "`seed`、`prng`、`inputs`（含 input_sha256）；`run/dist/gpu_netlist_pre.json` / `gpu_netlist_post.json` 逐记录含 seed/prng/inputs；"
+       "`run/dist/cpu_netlist_pre.json` / `cpu_netlist_post.json` 逐记录含 seed，输入由 `run/版本绑定表.md` 的 vectors.jsonl / 镜像 SHA 固定；"
+       "旧 `run/baseline-results.json`（HOLD 历史）不作 A4.2 证据 |")
+r47 = ("| 47 | D.5 代价报全（CPU） | 1 | 1 | report §power/§traffic/§opt：面积 8.52 mm²、vectorless 1.30 W（SAIF 块 11.4/16.2 mW）、"
+       "总线 0.53 B/拍；变慢题实测：RTL -O2 84 题（最差 +12.76%，ordinal 78）、opt-src 168 题（最差 +11.78%，ordinal 958）、"
+       "布线后网表 354 题变慢（最差 +11.57%，ordinal 759；p3 逐题几何 0.969×，p1 1.204×、p2 1.490×）；"
+       "见 `run/dist/checklist_metrics.json` `D_cpu` / `D_2_cpu_netlist`、`run/logs/cpuonly-*.log` |")
+r48 = ("| 48 | D.5 代价报全（GPU） | 1 | 1 | report §gpu/§power/§traffic：象限面积/功耗数据、访存字节；变慢题 0："
+       "GPU RTL fault 两臂 1000 题逐题 min ratio 1.0220（无变慢），门级 base/opt 1000/1000 逐题一致、无变慢；"
+       "显式记录每项 0 题（`run/dist/checklist_metrics.json`、`run/gpu-fault-{base,opt}-results.json`） |")
+for n, body in [(4, r4), (5, r5), (6, r6), (7, r7), (8, r8), (10, r10), (11, r11), (12, r12),
+                (13, r13), (15, r15), (16, r16), (17, r17), (20, r20), (21, r21), (29, r29), (41, r41),
+                (47, r47), (48, r48)]:
     v9 = set_row(v9, n, body)
 
 # ---- 历史节点/旧注记去矛盾 ----
@@ -173,6 +189,12 @@ v9 = v9.replace("## 12. 2026-12-17 21:56 物理签核终判（不影响 48 行�
                 "## 12. 2026-12-17 21:56 物理签核终判（历史节点）")
 v9 = v9.replace("## 13. 2026-12-18 D.2 GPU 补齐：门级（布线后网表）1000 题 1000/1000（自评 90.2 → 92.2）",
                 "## 13. 2026-12-18 D.2 GPU 补齐：门级（布线后网表）1000 题 1000/1000（历史节点，v8 92.2）")
+v9 = v9.replace(
+    "CPU 1000 题总量：`baseline-results.json` 42,654,447",
+    "CPU 1000 题总量（旧 HOLD 历史沉积，已移入 `run/dist/historical-hold/`）：`baseline-results.json` 42,654,447")
+v9 = v9.replace(
+    "`candidate-results.json` 37,912,561",
+    "`candidate-results.json`（同为历史沉积）37,912,561")
 
 new2 = (
     "## 2. A2 计算过程\n\n"

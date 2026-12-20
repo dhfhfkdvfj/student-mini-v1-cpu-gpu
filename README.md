@@ -1,13 +1,13 @@
 # student-mini-v1-cpu-gpu 前端优化进度快照
 
-本仓库保存 **student-mini 课程包前端优化** 的当前进度（2026-12-20 23:20 快照）：
+本仓库保存 **student-mini 课程包前端优化** 的当前进度（2026-12-21 04:20 快照）：
 
 - 最终报告 **v1.1**（含技术交底书，26 页，基于 2026-12-17 快照，当时自评 90.2/100）；
-- **2026-12-20 的最终交付** 文件夹（`final-delivery/`，158 文件），含自包含提交包 `submission-final.zip`、证据索引、核心数据与文档，清单自评 **100.0/100**（v9，A2 四格 + A3.5 CPU + D.2 CPU 补齐）；
+- **2026-12-20 的最终交付** 文件夹（`final-delivery/`，163 文件），含自包含提交包 `submission-final.zip`、证据索引、核心数据与文档，清单自评 **100.0/100**（v9，A2 四格 + A3.5 CPU + D.2 CPU 补齐）；
 - 群发布文本 v1.1 与报告重绘脚本/图表；
-- **交付材料** `delivery-materials/`（2026-12-20 23:20 整理）：`报告.pdf`、`工作包.zip`（3,559 文件，代码/脚本/结果/日志，另含文档与证据）、展开的 `工作包/` 目录与 `SHA256SUMS.txt`（3,562 项校验）。
+- **交付材料** `delivery-materials/`（2026-12-21 04:20 整理）：`报告.pdf`、`工作包.zip`（3,813 文件，代码/脚本/结果/日志，另含文档与证据）、展开的 `工作包/` 目录与 `SHA256SUMS.txt`（3,816 项校验）。
 
-> 说明：原始完整工作目录（`C:\1\course-plan\run` 约 1.75 GB、基线课程包约 638 MB）未整体提交；其中的最终交付与**自包含提交包**（zip 解压约 207 MB、3,546 个文件）已完整保存在 `final-delivery/` 中。本仓库为私有仓库。
+> 说明：原始完整工作目录（`C:\1\course-plan\run` 约 1.75 GB、基线课程包约 638 MB）未整体提交；其中的最终交付与**自包含提交包**（zip 解压约 169 MB、3,791 个文件）已完整保存在 `final-delivery/` 中。本仓库为私有仓库。
 
 ## 当前结论（RTL 周期，逐位一致）
 
@@ -68,7 +68,7 @@ final-delivery/
   README-最终交付.md
   01-报告与评分/                         29 章报告、自评 v9（100.0）、评分机读 JSON
   02-证据与索引/                         evidence-index、negative-results
-  03-最终提交包/submission-final.zip     自包含提交包（约 207 MB 解压 / 3,546 文件）
+  03-最终提交包/submission-final.zip     自包含提交包（约 169 MB 解压 / 3,791 文件）
   04-核心数据/                           关键结果 JSON、GDS/LVS 与 OpenRAM 复算
   05-文档/                               交付说明、执行报告、STA/GDS/OpenRAM 等专项文档
   SHA256SUMS.txt                         交付文件校验和
@@ -76,7 +76,7 @@ delivery-materials/
   报告.pdf                               最终报告（v9，100.0/100）
   工作包.zip                             工作包归档（20 MB）
   工作包/                                展开目录：代码/脚本/结果/日志 + 文档/证据
-  SHA256SUMS.txt                         交付材料校验和（3,562 项）
+  SHA256SUMS.txt                         交付材料校验和（3,816 项）
 ```
 
 ## 验证入口
@@ -88,8 +88,8 @@ sha256sum -c SHA256SUMS.txt
 ```
 
 - 报告自评表：v1.1 快照为 `report/report-v1.1.md` 第 7 章（当时 90.2）；最新自评 v9（**100.0**，48 行逐项）在 `final-delivery/01-报告与评分/清单个人-自评-v9.md` 与 29 章报告 `final-delivery/01-报告与评分/report.pdf`；`delivery-materials/` 中提供同一份报告与自包含工作包。
-- 报告与交付的关系：`report/` 是面向两份清单的 v1.1 报告；`final-delivery/` 是 2026-12-17 17:13 的最终交付快照，其中 17:00 的 OpenRAM 真库复核结果已同步进报告 v1.1。
-- 复现说明：`final-delivery/README-最终交付.md`、提交包内 `run/README.md`、`run/oneclick-repro.sh`。
+- 报告与交付的关系：`report/` 是面向两份清单的 v1.1 报告；`final-delivery/` 是 2026-12-21 04:20 的最终交付快照，其中 17:00 的 OpenRAM 真库复核结果已同步进报告 v1.1。
+- 复现说明：`final-delivery/README-最终交付.md`、提交包内的 `工作包/文档/复现说明-第三方.md`、`工作包/一键复现/oneclick-repro.sh`。
 
 ## 已补齐（v9，2026-12-20）
 
@@ -109,6 +109,13 @@ sha256sum -c SHA256SUMS.txt
 - 修复 A2 原始证据（新增 `checklist_a2_rtl.json` 按 8 臂 `A2_inputs` 统计 + `raw_evidence_sha256` 8 项）、A3.2 回答（两题开放问题：`你叫什么名字？`→`我是小助手。`、`明天天气怎么样？`→`我无法获知实时天气。`，CPU/GPU RTL token 相同）、CPU 整芯片签核（14/14 PASS）；
 - 重建 v9 报告（29 章 / 110,742 B）与自评 v9 完全对齐；发布门 10/10 PASS、冻结 483 文件、最终交付 158 文件 121,877,913 B；交付材料（`delivery-materials/`）同步为 3,469 文件工作包 + 报告 PDF + SHA256 清单（3,472 项）。
 
+### 2026-12-21 04:20 收尾：报告/路径清理与自包含一键复现
+
+- `oneclick-repro.sh` 的 ROOT/DELIVERY 以 v9 工作包自身为根；`复现说明-第三方.md`、`版本绑定表.md`、`report.html` 中的路径统一为 `工作包/...`，并在没有旧 course-plan 的干净副本上跑通 quick 模式（完整交付副本与仅工作包副本均通过）。
+- 29 章报告用同一份 v9 事实源重建：清理旧“门级 1000 题未做 / 全芯片门级未跑 / 仍缺 L6”等句子、旧 93.7 数字与旧文件数，删除原第 988 行 manifest external 原始 dump（改为文件计数），补回 `贡献与引用.md` 并在页脚正确引用；D.5 补全变慢题明细（CPU RTL -O2 84 题 / opt-src 168 题 / 布线后网表 354 题及最差值）。
+- A2 旧 HOLD JSON（`baseline-results.json`、`candidate-results.json`）移入 `结果/历史HOLD结果归档说明.md` 所示历史归档，不再作为 A1.4/A4.2 证据；评分证据改用当前 8 臂/网表/门级结果与版本绑定。自评复核仍为 **100.0/100**。
+- 重建：发布门 10/10 PASS、冻结 474 文件（manifest-20261220T201356Z）、最终交付 163 文件 121,715,433 B、工作包 3,813 文件 177,789,398 B（zip 19,679,616 B、SHA256SUMS 3,816 项）。
+
 ## 全量项目快照（2026-12-20）
 
 本仓库在 `final-delivery/` 之外补充了完整工作内容：
@@ -116,7 +123,7 @@ sha256sum -c SHA256SUMS.txt
 - `course-plan/`：**完整项目工作区**（约 2.6 GB，10,846 文件）。包括 `run/`（1.9 GB：全部 Python/Shell 驱动脚本、日志、结果 JSON、证据包、wp3/wp6/物理实现与签核产物、最终交付 zip）、`backup/`、`证据包/`、`最终交付/`、计划书与交付说明。
 - `course-package/`：**课程包基线**（约 809 MB，3,392 文件），含 `sources/`、`data/`、`physical/`、`power/`、`assets/` 与课程包自带文档/脚本。
 - `extras/routeB-env-record/`：route B 环境记录。
-- `final-delivery/`：清单自评 **100.0/100** 的整理版交付（158 文件）。
-- `delivery-materials/`：**交付材料**目录（报告 + 工作包 zip + 展开目录 + SHA256 清单；`cd delivery-materials && sha256sum -c SHA256SUMS.txt` 可校验全部 3,562 项）。
+- `final-delivery/`：清单自评 **100.0/100** 的整理版交付（163 文件）。
+- `delivery-materials/`：**交付材料**目录（报告 + 工作包 zip + 展开目录 + SHA256 清单；`cd delivery-materials && sha256sum -c SHA256SUMS.txt` 可校验全部 3,816 项）。
 
 **大文件说明**：GitHub 拒绝单文件 >100 MB，因此原始 >80 MB 的文件以 `.gz` 存放（如 141 MB SAIF、140 MB SPEF、108 MB LVSDB、92 MB STA 日志）。原始 sha256 记录在 `LARGE-FILES.sha256`，运行 `bash restore-large-files.sh` 可解压并逐个校验还原。`_github_repo/` 自身不纳入版本控制。

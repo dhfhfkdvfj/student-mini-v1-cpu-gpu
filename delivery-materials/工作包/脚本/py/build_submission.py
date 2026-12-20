@@ -78,6 +78,11 @@ def main():
         (RUN / 'oneclick-repro.sh', '00-一键复现/oneclick-repro.sh'),
         (RUN / '复现说明-第三方.md', '01-文档/复现说明-第三方.md'),
         (RUN / '版本绑定表.md', '01-文档/版本绑定表.md'),
+        (RUN / '贡献与引用.md', '01-文档/贡献与引用.md'),
+        (RUN / 'dist/historical-hold/README-HOLD.md', '01-文档/历史HOLD结果归档说明.md'),
+        (RUN / '版本绑定原始.txt', '01-文档/版本绑定原始.txt'),
+        (RUN / '版本绑定原始2.txt', '01-文档/版本绑定原始2.txt'),
+        (RUN / '版本绑定原始3.txt', '01-文档/版本绑定原始3.txt'),
     ]
     for src, arc in docs:
         add(STAGE, src, arc, plan, skipped)
@@ -114,18 +119,26 @@ def main():
 
     # 04: primary results + derived JSON (dedupe by content hash).
     data = [
-        (RUN / 'baseline-results.json', '04-结果数据/cpu/baseline-results.json'),
-        (RUN / 'candidate-results.json', '04-结果数据/cpu/candidate-results.json'),
         (RUN / 'gpu-results.json', '04-结果数据/gpu/gpu-results.json'),
         (RUN / 'gpu-results-r2.json', '04-结果数据/gpu/gpu-results-r2.json'),
         (RUN / 'gpu-fault-base-results.json', '04-结果数据/gpu/gpu-fault-base-results.json'),
         (RUN / 'gpu-fault-opt-results.json', '04-结果数据/gpu/gpu-fault-opt-results.json'),
         (RUN / 'gate-gpu-opt-results.json', '04-结果数据/gpu/gate-gpu-opt-results.json'),
         (RUN / 'gate-gpu-base-results.json', '04-结果数据/gpu/gate-gpu-base-results.json'),
+        (RUN / 'wp5-cpu-nano12-o2b.json', '04-结果数据/root-json/wp5-cpu-nano12-o2b.json'),
         (RUN / 'gate-gpu-opt-results.json', '04-结果数据/gpu/gate-gpu-opt-results.json'),
         (RUN / 'logs/cpu1000_final.json', '04-结果数据/cpu/cpu1000_final.json'),
         (RUN / 'logs/ablation_ladder.json', '04-结果数据/cpu/ablation_ladder.json'),
         (RUN / 'wp5-cpu-nano12.json', '04-结果数据/cpu/nano12_arm_os.json'),
+        (RUN / 'wp5-cpu-nano12.json', '04-结果数据/cpu/wp5-cpu-nano12.json'),
+        (RUN / 'wp5-cpu/accel4-pow2.log', '04-结果数据/cpu/accel4-pow2.log'),
+        (RUN / 'wp5-cpu/accel5-o2.log', '04-结果数据/cpu/accel5-o2.log'),
+        (RUN / 'wp5-cpu/accel6-o3.log', '04-结果数据/cpu/accel6-o3.log'),
+        (RUN / 'wp3-p3/b1_route_path.tcl', '04-结果数据/算子/b1_route_path.tcl'),
+        (RUN / 'wp3-p3/sta_path_pow2_fresh.log', '04-结果数据/算子/sta_path_pow2_fresh.log'),
+        (RUN / 'wp3-p3/synth-summary.txt', '04-结果数据/算子/synth-summary.txt'),
+        (RUN / 'wp3-p3/tb_p3_trace.cpp', '04-结果数据/算子/tb_p3_trace.cpp'),
+        (RUN / 'report/data.json', '04-结果数据/评分自评/data.json'),
         (RUN / 'wp5-cpu-nano12-o2b.json', '04-结果数据/cpu/nano12_arm_o2b.json'),
         (RUN / 'logs/gpu_opt_compare.json', '04-结果数据/gpu/gpu_opt_compare.json'),
         (RUN / 'logs/gpu_recompute.json', '04-结果数据/gpu/gpu_recompute.json'),
@@ -156,6 +169,8 @@ def main():
     for p in (STAGE).rglob('*'):
         if p.is_file():
             seen.add(sha256(p))
+    for f in sorted((RUN / 'release').glob('manifest-*.json')):
+        add(STAGE, f, f'04-结果数据/清单与审计/{f.name}', plan, skipped)
     for f in sorted(RUN.glob('*.json')):
         if f.stat().st_size > 1_500_000:
             continue
@@ -171,10 +186,13 @@ def main():
             'gpu_opt_run_full.log', 'gpu_build_rebuild.log',
             'nanogpu12_os.out', 'nanogpu12_o2b.out', 'nanogpu_run1.out']
     logs += [f'gpu_opt_shard{i}.log' for i in range(8)]
-    logs += ['chip_audit_cpu.json', 'chip_audit_gpu.json', 'chip_sta_summary.json', 'gpu_gate_1000.log']
+    logs += ['chip_audit_cpu.json', 'chip_audit_gpu.json', 'chip_sta_summary.json', 'gpu_gate_1000.log',
+             'quant_model.json', 'l6_coldstart.json', 'n7b_resume.log', 'klayout_gds.json', 'g8_sta.log',
+             'nanogpu_openq_rtl.json', 'openq_cpu_console.json', 'ant_sim2.log',
+             'nanogpu_openq_gate.json', 'gds_stats.txt', 'structural_lvs.json']
     for name in logs:
         add(STAGE, RUN / 'logs' / name, f'05-日志/{name}', plan, skipped)
-    for pat in ('nanogpu_rtl12_*.log', 'nanogpu_first12_*.log', 'gpu_abl_build_*.log'):
+    for pat in ('nanogpu_rtl12_*.log', 'nanogpu_first12_*.log', 'gpu_abl_build_*.log', 'nano12*.out', 'nanogpu_first12_*.json'):
         for f in sorted((RUN / 'logs').glob(pat)):
             add(STAGE, f, f'05-日志/{f.name}', plan, skipped)
     for name in ['nanogpu_rtltry.build.log', 'nanogpu_rtltry.run.log', 'nanogpu_rtl12.out', 'gpu_abl_all.out']:
@@ -188,6 +206,8 @@ def main():
             add(STAGE, f, f'05-日志/{f.name}', plan, skipped)
     for f in sorted((RUN / 'logs' / 'signoff').glob('sta_*.json')):
         add(STAGE, f, f'05-日志/signoff/{f.name}', plan, skipped)
+    for nm in ('sta_cpu_top.tcl', 'sta_cpu_top.log', 'sta_gpu_top.tcl', 'sta_gpu_top.log', 'sta_cpu_rom_00.tcl', 'sta_cpu_rom_00.log'):
+        add(STAGE, RUN / 'logs' / 'signoff' / nm, f'05-日志/signoff/{nm}', plan, skipped)
     add(STAGE, RUN / 'logs' / 'signoff' / 'gpu_fullchip_repro.json', '05-日志/signoff/gpu_fullchip_repro.json', plan, skipped)
     add(STAGE, RUN / 'logs' / 'signoff' / 'gpu_fullchip_repro_real.json', '05-日志/signoff/gpu_fullchip_repro_real.json', plan, skipped)
     add(STAGE, RUN / 'logs' / 'signoff' / 'sta_blocks.log', '05-日志/signoff/sta_blocks.log', plan, skipped)
@@ -208,6 +228,8 @@ def main():
         add(STAGE, src, arc, plan, skipped)
     for f in sorted((RUN / 'wp3-p3').glob('*.sv')):
         add(STAGE, f, f'06-源码与脚本/源码/{f.name}', plan, skipped)
+    for f in sorted((RUN / 'wp3-p3' / 'rtl10ns').glob('*.sv')):
+        add(STAGE, f, f'04-结果数据/算子/rtl10ns/{f.name}', plan, skipped)
     for d, arc in [('py', '06-源码与脚本/drivers-py'), ('sh', '06-源码与脚本/drivers-sh')]:
         for f in sorted((RUN / d).glob('*')):
             if f.is_file() and f.suffix in {'.py', '.sh', '.ps1'}:
@@ -217,6 +239,8 @@ def main():
     # (SPEC, golden vectors, frozen nano sessions, resources, records and manifests).
     for name in ['SPEC.json', 'MANIFEST.sha256', 'release.json', 'README.md', 'verify_release.py']:
         add(STAGE, COURSE / name, f'07-课程包依赖/{name}', plan, skipped)
+    add(STAGE, COURSE / 'sources/integration/litex/native_nano_bios/Makefile',
+        '07-课程包依赖/sources/integration/litex/native_nano_bios/Makefile', plan, skipped)
     for f in sorted((COURSE / 'data').rglob('*')):
         if f.is_file():
             rel = f.relative_to(COURSE).as_posix()

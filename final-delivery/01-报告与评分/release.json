@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:11:20Z",
+  "generated_at": "2026-12-20T20:14:15Z",
   "root": "/mnt/c/1/course-plan",
   "gates": [
     {
@@ -15,19 +15,19 @@
       "id": "G02",
       "title": "冻结清单 verify",
       "status": "PASS",
-      "evidence": "OK: 483 files match"
+      "evidence": "OK: 474 files match"
     },
     {
       "id": "G03",
       "title": "报告章闭合与锚点",
       "status": "PASS",
-      "evidence": "29 章 / 29 闭合 / 85648 字符 / 关键锚点 5/5"
+      "evidence": "29 章 / 29 闭合 / 91862 字符 / 关键锚点 5/5"
     },
     {
       "id": "G04",
       "title": "自评可复算且三处一致",
       "status": "PASS",
-      "evidence": "score_project TOTAL=93.7；report.html 含该值=True；执行报告含该值=True"
+      "evidence": "checklist_metrics self_score_v9=100.0；report.html 含该值=True；执行报告含该值=True"
     },
     {
       "id": "G05",
@@ -37,7 +37,7 @@
       "detail": {
         "missing": [],
         "keys": {
-          "自评": "93.7",
+          "自评": "100.0",
           "GPU 优化比": "1.2373",
           "门级回放": "330/330",
           "CPU 1000 题": "32,691,143",
@@ -58,7 +58,7 @@
       "id": "G07",
       "title": "提交包 sha256 与文件清单",
       "status": "PASS",
-      "evidence": "sha256 匹配=True；清单 3538 项全部在包内=True；包内多出 8 项（校验和文件）=True"
+      "evidence": "sha256 匹配=True；清单 3791 项全部在包内=True；包内多出 8 项（校验和文件）=True"
     },
     {
       "id": "G08",

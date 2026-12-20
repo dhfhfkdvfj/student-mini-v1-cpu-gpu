@@ -1,0 +1,74 @@
+[
+ {
+  "tag": "q_name",
+  "question": "你叫什么名字？",
+  "text": "我是小助手。",
+  "expected": [
+   67,
+   73,
+   58,
+   30,
+   68,
+   8,
+   4
+  ],
+  "tokens": [
+   67,
+   73,
+   58,
+   30,
+   68,
+   8,
+   4
+  ],
+  "match_expected": true,
+  "rc": 0,
+  "complete": true,
+  "instrs": 1398509,
+  "cycles": 14377698,
+  "image_directory": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image/8701961522da6edc783418819d9ae2145c75e0e8354127de9184564382a356fa",
+  "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/1bf47f721765d137f0da0d3b857e3aca5b250cd3fcfcf24d770a98e869bd3533",
+  "dst": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-rtl/openq_q_name",
+  "seconds": 111.6
+ },
+ {
+  "tag": "q_weather",
+  "question": "明天天气怎么样？",
+  "text": "我无法获知实时天气。",
+  "expected": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "match_expected": true,
+  "rc": 0,
+  "complete": true,
+  "instrs": 2013784,
+  "cycles": 20716658,
+  "image_directory": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image/b984f212de1478d292e1adbf46f21ed2e34fc8762769f982d34194c636e7e7a2",
+  "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/f2069802e268e4a40dd766d981a3b34817741407f7b26e9e121f45dd6ef71463",
+  "dst": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-rtl/openq_q_weather",
+  "seconds": 148.0
+ }
+]

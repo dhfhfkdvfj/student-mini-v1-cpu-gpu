@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """A1.2 数值范围合规证据：split∈{1,2,4}、K≤4、饱和/上下界边界用例 + 结果。
 
-输入：run/baseline-results.json（CPU RTL，numeric_matches=1000）、
+输入：run/dist/cpu_netlist_pre.json（CPU 布线后网表 1000 题全 PASS）、
       run/gpu-results.json（GPU RTL，PASS=1000）、SPEC.json attention/leaky。
 输出：run/dist/checklist_a1_2.json、run/清单边界合规-A1.2.md
 """
@@ -10,7 +10,7 @@ import json
 
 RUN = '/mnt/c/1/course-plan/run'
 SPEC = '/mnt/c/1/student-mini-v1-cpu-gpu/SPEC.json'
-src = json.load(open(RUN + '/baseline-results.json'))
+src = json.load(open(RUN + '/dist/cpu_netlist_pre.json'))
 spec = json.load(open(SPEC, encoding='utf-8'))
 
 splits = collections.Counter()
@@ -37,7 +37,7 @@ bnd = {k: v for k, v in scen.items()
                 'rne-negative-even', 'rne-negative-odd', 'two-splits', 'four-splits',
                 'unequal-splits', 'bad-split', 'topk-exceeds-length', 'bad-length')}
 gpu = json.load(open(RUN + '/gpu-results.json'))
-cpu_num = src.get('numeric_matches')
+cpu_num = (src.get('counts') or {}).get('PASS', 0)
 out = dict(
     spec_splits=spec['hardware']['attention']['splits'],
     spec_topk_capacity=spec['hardware']['attention']['topk_capacity'],
@@ -65,9 +65,9 @@ json.dump(out, open(RUN + '/dist/checklist_a1_2.json', 'w'), ensure_ascii=False,
 
 md = f"""# 清单 A1.2 数值范围合规证据
 
-- 数据源：`run/baseline-results.json`（CPU RTL，{out['cpu_records']} 条，numeric_matches={out['cpu_numeric_matches']}）；
+- 数据源：`run/dist/cpu_netlist_pre.json`（CPU 布线后网表，{out['cpu_records']} 条，numeric_matches={out['cpu_numeric_matches']}）；
   `run/gpu-results.json`（GPU RTL，{out['gpu_records']} 条，PASS={out['gpu_counts'].get('PASS')} FAIL={out['gpu_counts'].get('FAIL')}）。
-- 机读：`run/dist/checklist_a1_2.json`。
+- 机读：`run/dist/checklist_a1_2.json`。早期 `run/baseline-results.json`（HOLD）已移至 `run/dist/historical-hold/` 归档，不作证据。
 
 ## 1. 取值范围与饱和
 

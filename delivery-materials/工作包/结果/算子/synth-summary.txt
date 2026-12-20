@@ -1,0 +1,21 @@
+P3 operator synthesis summary (yosys 0.52)
+generic synth -top (tech-independent cells):
+  baseline  p3_dma_operator_b0        cells=110254
+  candidate p3_dma_operator_actcache  cells=111525  (+1.15%)
+  full logs (14 MB each, not packed):
+    synth_p3_dma_operator_b0.log        sha256 e1a63dc47429fdb61438e01b641a9d0d7114b2161e4532dd263079c1f602c7cd
+    synth_p3_dma_operator_actcache.log  sha256 c2c73d7d03d7304e7b29ead799f7ccebb2ded5823ae9294d5f0b372063010894
+
+sky130hd tt 25C 1.8V mapping (explicit flow: proc/opt/techmap -> dfflibmap -liberty -> abc -liberty -fast -D 10000):
+  baseline  p3_dma_operator_b0        cells=125869  area=741871.51 um2  WNS(10ns)=-461.03 ns  WNS(hold)=0.45 ns
+  candidate p3_dma_operator_actcache  cells=127104  area=764692.15 um2  WNS(10ns)=-460.36 ns  WNS(hold)=0.45 ns
+  delta: cells +0.98%, area +3.08%, setup slack +0.67 ns (still far from 10 ns closure)
+  logs:
+    synth_abc_p3_dma_operator_b0.log        (mapped netlists synth_*_mapped.v)
+    synth_abc_p3_dma_operator_actcache.log
+    sta_p3_dma_operator_b0.log / sta_p3_dma_operator_actcache.log  (OpenSTA 2.3.1, sky130hd tt lib)
+  IMPORTANT: absolute 10 ns timing does not close for either variant. The critical path is a
+  pre-existing combinational scale multiply inside the frozen core (u_core/u_gate_scale_mul),
+  ~461 ns deep after gate mapping; it is identical in both variants and is NOT introduced by
+  the cache cut. A meaningful 10 ns signoff needs pipelining/retiming of the core multiply,
+  which is outside this one-cut change. Area delta is the comparable synthesis result.

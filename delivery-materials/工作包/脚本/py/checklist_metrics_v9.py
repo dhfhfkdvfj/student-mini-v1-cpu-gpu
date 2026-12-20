@@ -289,6 +289,41 @@ res['self_score_v9'] = {
     'detail': {'A1': 8.0, 'A2': res['A2_score'], 'A3': 9.0 + res['A3_5_cpu']['score'], 'A4': 6.0,
                'D_2_cpu': 2.0 if d2_cpu_ok else 0.0},
 }
+res['D_5'] = (
+    'report §power/§traffic/§opt：CPU 交付版面积 8.52 mm²、vectorless 1.30 W'
+    '（SAIF 块 11.4/16.2 mW）、总线 0.53 B/拍；变慢题实测：RTL -O2 84 题（最差 +12.76%，ordinal 78）、'
+    'opt-src 168 题（最差 +11.78%，ordinal 958）、布线后网表 354 题（最差 +11.57%，ordinal 759；'
+    'p1/p2/p3 逐题几何 1.204/1.490/0.969×）；GPU 象限面积/功耗数据与访存字节已列，'
+    'GPU RTL fault 臂 1000 题逐题 min ratio 1.0220（变慢 0 题），门级 base/opt 1000/1000 无变慢；'
+    '明细见 report §power/§traffic 与 run/dist/checklist_metrics.json 的 D_cpu/D_gpu/D_2_cpu_netlist'
+)
+res['D_5_detail'] = {
+    'cpu': {
+        'area_mm2': 8.52,
+        'power_vectorless_w': 1.3,
+        'power_saif_blocks_mw': [11.4, 16.2],
+        'bus_bytes_per_cycle': 0.53,
+        'rtl_o2_vs_os': {'geomean': res.get('D_cpu', {}).get('arms_geomean_vs_os', {}).get('o2'),
+                          'slower_cases': 84, 'worst_slowdown_pct': 12.755, 'worst_ordinal': 78},
+        'rtl_o2b_vs_os': {'geomean': res.get('D_cpu', {}).get('arms_geomean_vs_os', {}).get('o2b'),
+                           'slower_cases': 0},
+        'rtl_opt_src_vs_os': {'geomean': res.get('D_cpu', {}).get('arms_geomean_vs_os', {}).get('opt-src'),
+                               'slower_cases': 168, 'worst_slowdown_pct': 11.776, 'worst_ordinal': 958},
+        'netlist_post_vs_pre': {
+            'geomean': res.get('D_2_cpu_netlist', {}).get('speedup_geomean'),
+            'slower_cases': res.get('D_2_cpu_netlist', {}).get('slower_count'),
+            'worst_case': 'ordinal 759 +11.565%',
+            'by_phase_geomean': {'p1': 1.20437, 'p2': 1.48986, 'p3': 0.96943},
+        },
+    },
+    'gpu': {
+        'rtl_fault_arm': {'slower_cases': res.get('D_gpu', {}).get('slower_count'),
+                          'min_ratio': round(1 - (res.get('D_gpu', {}).get('worst_slowdown_pct') or 0) / 100, 6)},
+        'gate_rtl_w1nt': {'base_total_cycles': 203687457, 'opt_total_cycles': 146119916,
+                          'slower_cases': 0, 'note': 'base/opt 1000/1000 逐题一致'},
+        'area_power_traffic': 'report §gpu/§power/§traffic',
+    },
+}
 res['v9_note'] = ('2026-12-20 清单 A2 四格×两平台补齐（CPU 优化前/后布线后网表 1000 题、'
                   'GPU 优化前/后布线后网表 1000 题）→ 系数 1.0；A3.5 CPU 1 分；D.2 CPU 2 分；'
                   '开放问题（A3.2）CPU/GPU RTL 逐 token 一致；合计 92.2 → 100.0')

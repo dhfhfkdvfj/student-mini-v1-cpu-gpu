@@ -1,0 +1,1323 @@
+{
+  "frozen_at": "20261213T105508Z",
+  "root": "/mnt/c/1/course-plan",
+  "fingerprint": "dcf03266f7c24156ffe2a7e5f877d9673a3b8676b2afb1d0bc125d0bb84a2b43",
+  "external_fingerprint": "4f22694d0cf491b2914a58e63015ee8cd810ac1447a81aeb97078b9838ebc61f",
+  "files": [
+    {
+      "path": "run/C:\\1\\course-plan\\run\\_report_plain.txt",
+      "size": 177,
+      "sha256": "ab4c3b048e6ff0f14056fea3dc5963b8fc7601afc73d7823e4a5ae5287bf943d"
+    },
+    {
+      "path": "run/LLM-on-VexRiscv-根号5.md",
+      "size": 5963,
+      "sha256": "94afeb674efd2e7786ae55f9d3c2f2ef830b9762786148e310173d56486d027e"
+    },
+    {
+      "path": "run/README.md",
+      "size": 6407,
+      "sha256": "788369fa1f4396b0d61ba5185a99bf6de0d37b0bf0c0406f23712b640e892287"
+    },
+    {
+      "path": "run/SOC双芯片签核指南-查漏补缺表.md",
+      "size": 10006,
+      "sha256": "1808ee79f2fd5ffc18c8317938fb02987f258c5bb75e05bd1e18d76cf3155aa8"
+    },
+    {
+      "path": "run/SOC项目方向执行台账.md",
+      "size": 49233,
+      "sha256": "ec20c72b88898e8c82283f58e410906b418fe809d9095b708ef679c5572dc41b"
+    },
+    {
+      "path": "run/WP1-环境核验.md",
+      "size": 3806,
+      "sha256": "869c759d4370195a22e7172462a92fde72cf266035930d469fa62b9b70fad7f9"
+    },
+    {
+      "path": "run/WP2-CPU-计数差异分析.md",
+      "size": 2606,
+      "sha256": "9046535b118e14655ea0cfda21e8041d4f01142dc60d65e7acce09efc76d86df"
+    },
+    {
+      "path": "run/WP2-CPU比对.md",
+      "size": 1513,
+      "sha256": "a3f8e1b4ca62b0d3c06b6f5966356dc01b4b0b95ba9395e33ec23368407c6340"
+    },
+    {
+      "path": "run/WP2-GPU说明.md",
+      "size": 3384,
+      "sha256": "aab8aff37a8e33830e854c0f60ebd505e375f82a33c4b88e00cc16a58fa5d42b"
+    },
+    {
+      "path": "run/WP2-GPU逆向重建.md",
+      "size": 13256,
+      "sha256": "1b16b4d993c29874d53dbfff23c069c7c2518533406fef01c7a4d00a7ab64ae5"
+    },
+    {
+      "path": "run/WP3-门级与物理静态核验.md",
+      "size": 8565,
+      "sha256": "0eabaa67ba899728fdcac27c445504bc7c26b6a0a1ccbfd043382b9124e8868d"
+    },
+    {
+      "path": "run/WP3-门级仿真与等价证据.md",
+      "size": 2643,
+      "sha256": "d50451f9564fff5f04876925855190541cd5940cc72579fb71ef580aebbbb121"
+    },
+    {
+      "path": "run/WP4-ITL-序列.md",
+      "size": 2615,
+      "sha256": "f812f12dfa4509272fc655413b0148adda0126b0bf75bf9f3514eb6b1edad5b7"
+    },
+    {
+      "path": "run/WP4-剖析.md",
+      "size": 2735,
+      "sha256": "f3240b1a15aad9ff2828f07e329f7f9acdc2732a312a6df206de0a9beebeb632"
+    },
+    {
+      "path": "run/WP5-CPU-P3-cut.md",
+      "size": 14234,
+      "sha256": "4f26503f6fa3e0bf9a8889ecde063923425690486992d43c281df12c88314dfb"
+    },
+    {
+      "path": "run/WP5-CPU-P3-加速器平台级验证.md",
+      "size": 8635,
+      "sha256": "40bf4f5da9c6a29ddec1d15a2e03928244bc1172e09e8a9c94e5a792d495513b"
+    },
+    {
+      "path": "run/WP5-CPU-布局敏感性与门禁修订.md",
+      "size": 4982,
+      "sha256": "8cc7933c1d89f5f7f1caa5c57d09fc5657fa663aecd594a8bf36f17bb6e4109a"
+    },
+    {
+      "path": "run/WP5-CPU候选.md",
+      "size": 8187,
+      "sha256": "cea26c19a492da81a58c2b1185852cf34e9fae456e69bda933bfd7fa089fb31a"
+    },
+    {
+      "path": "run/WP5-GPU候选说明.md",
+      "size": 2846,
+      "sha256": "fe1eae9aee6dc8c5334a33c60afc3ad7feab4b4cbe04ff4314b6aae63f31fa96"
+    },
+    {
+      "path": "run/WP5-软件优化剩余项与不可行清单.md",
+      "size": 2858,
+      "sha256": "0ee1ee35ee5516951120d753034bc63b1fe2b57f1d9f6aa08ead8a47c4d6b7c0"
+    },
+    {
+      "path": "run/WP6-CPU-GPU签核.md",
+      "size": 7095,
+      "sha256": "00ea0e7d8ecd5706db2345777122167d5d0ffddd2ead7294a6e2649d2f8b28b0"
+    },
+    {
+      "path": "run/WP6-物理实现与10ns分析.md",
+      "size": 28923,
+      "sha256": "3ad9744ba48f984d3f4b2ec203805af78324026649da5828c6119662c8065eff"
+    },
+    {
+      "path": "run/WP6-物理签核重放.md",
+      "size": 11028,
+      "sha256": "44feae1f3a0d8968188079145dfb77469e2ceaab90903a4b718a3cd4c1b6b9d4"
+    },
+    {
+      "path": "run/WP7-功耗分析.md",
+      "size": 1899,
+      "sha256": "d3003ce6b574559ccfd063c1a2a43d58951bf90eccc7ee47b31cf07b2bdbabe4"
+    },
+    {
+      "path": "run/_4q_append.md",
+      "size": 2158,
+      "sha256": "84d85783bcb0759ab0a022f0cf95c299af112841c6b2aa775ee81526da754e33"
+    },
+    {
+      "path": "run/_7_11_append.md",
+      "size": 989,
+      "sha256": "e35cbd20bc1083884c8f467378365d72eef08a94536d66a69d39a0544cac0124"
+    },
+    {
+      "path": "run/_gate4am.md",
+      "size": 3370,
+      "sha256": "4a2fc8007a37d1bdd25dafdb185cf4a0ed2b00b40dbaa568c4d9c7573d2a5b2b"
+    },
+    {
+      "path": "run/_gate_section.md",
+      "size": 6376,
+      "sha256": "9230674bd4d53905d854fce333962ac9183a0e5b31b3f7124cbf1c1e5c8808c9"
+    },
+    {
+      "path": "run/_gate_z_section.md",
+      "size": 4930,
+      "sha256": "dd6631f2f9fb474dc6f559146340338bce9a4c818984ea61a2347232f0da528f"
+    },
+    {
+      "path": "run/_ledger714.md",
+      "size": 1135,
+      "sha256": "94d82a8ec0868dcc8a15d8db1d9822d47dfe711799182fafe56b772c45b9e1e5"
+    },
+    {
+      "path": "run/_orfs_section.md",
+      "size": 4209,
+      "sha256": "b7fb7eacae97d5bf34a60b67803f2b516362ef839af125b2aebce83b6d95365a"
+    },
+    {
+      "path": "run/_p3doc_add.md",
+      "size": 1873,
+      "sha256": "d63ed504a44f79d64d8a80631f4feafe2fa1db3c840b27ebdcd657a1a013428f"
+    },
+    {
+      "path": "run/_readme_unfinished.md",
+      "size": 2065,
+      "sha256": "659b7c76157aafa996e70e28b88202e5c67d0d7dd91ab6ebbe78ecae99df67c0"
+    },
+    {
+      "path": "run/_report_D.json",
+      "size": 1627394,
+      "sha256": "0ef27cd526ba038a4dc4daa831cbb977f2c9ef84142c469659c517ca0076394d"
+    },
+    {
+      "path": "run/_sec4u.md",
+      "size": 4133,
+      "sha256": "744d2694827a231d4e449a6e3057e0619d2ed6f49bb37233b28154133d7ab0b0"
+    },
+    {
+      "path": "run/_sec4v.md",
+      "size": 3439,
+      "sha256": "7cb6e87d0eec730caf64cf549fa577050a1463c91f97ea3f85c40b5d7d044ded"
+    },
+    {
+      "path": "run/_sec4w.md",
+      "size": 1864,
+      "sha256": "0779768e08647e2dcf757351144c2f211142d9ef9f23c14937f1acda798c3091"
+    },
+    {
+      "path": "run/_sec_4aa.md",
+      "size": 4505,
+      "sha256": "d04a95d3507e454aed5971f140a88800486af43bde03d3a5473e841719f455d7"
+    },
+    {
+      "path": "run/_sec_4ac.md",
+      "size": 2210,
+      "sha256": "fb2e8151f179617556ce4f6878b582ea5776258b99218877e0832679ed50e782"
+    },
+    {
+      "path": "run/baseline-results-rerun.json",
+      "size": 19315949,
+      "sha256": "5e9a4edee09d92347cf49176927c21f2836f5c827625a55422a86e332668ee1a"
+    },
+    {
+      "path": "run/baseline-results.json",
+      "size": 19315949,
+      "sha256": "4d6158f11748fc6bc9dbe047f6499a21d58d86e54ef8d7ae39457e4515b93627"
+    },
+    {
+      "path": "run/candidate-results-2215.json",
+      "size": 19315656,
+      "sha256": "62ba216588ca968d2ac30ae80593d8d1e2d45f4493ad837a0706c593e5088196"
+    },
+    {
+      "path": "run/candidate-results.json",
+      "size": 19315656,
+      "sha256": "4a55e614aa214c8818790194e664a076befb52f8c4b0dd1b34ce0a93d48fff1b"
+    },
+    {
+      "path": "run/gpu-results.json",
+      "size": 19677857,
+      "sha256": "887cf24cb544147daa1d476073238a6b55ed073fa802ba05c5abd9cf2875ea34"
+    },
+    {
+      "path": "run/nano-noaccel.json",
+      "size": 1546,
+      "sha256": "287378b269974f906ce70e668573d2aaa562cb9120a848165a6fc6fb5958ee03"
+    },
+    {
+      "path": "run/oneclick-repro.sh",
+      "size": 5350,
+      "sha256": "74f6e048a8921d07ba7245542f2395e04047925563003eedeadb30ac141e0c94"
+    },
+    {
+      "path": "run/results-probe.json",
+      "size": 19315645,
+      "sha256": "d33caa8aa7db1035569864489a7d3b68e6b4238d39ac73de51de243c0a6bfc1d"
+    },
+    {
+      "path": "run/results-probe2.json",
+      "size": 19315681,
+      "sha256": "124d51ff7707b4536317bfe223c225638ceec41ba470542024246f94b0af104e"
+    },
+    {
+      "path": "run/results-v4b.json",
+      "size": 19315656,
+      "sha256": "256e82390e1d6d2123e8d9d24b0b41cd10e185b1ccdada3cace5c8d10b95f8c1"
+    },
+    {
+      "path": "run/signoff/block-saif-20261213/README.md",
+      "size": 1598,
+      "sha256": "4a365b87eb93ac2fe679166d1f6160b14c5b5dcbae062e27d3f8a180ffc4a1fa"
+    },
+    {
+      "path": "run/signoff/block-saif-20261213/SHA256SUMS.txt",
+      "size": 699,
+      "sha256": "ec18e404b5927099ca593e5932c26541c6ef2c4dcc239a050362f473e78c99e5"
+    },
+    {
+      "path": "run/signoff/block-saif-20261213/activity-annotation-saif.rpt",
+      "size": 54,
+      "sha256": "821baeb58630459443ed2a8056ae9ded37383f811529c4366df6e5cf9145ec5e"
+    },
+    {
+      "path": "run/signoff/block-saif-20261213/block-window.saif",
+      "size": 7013292,
+      "sha256": "e0beb55303bcad04107869fa5ba62b6863f78556247cec5a1ea7df1ad0eb82f3"
+    },
+    {
+      "path": "run/signoff/block-saif-20261213/gatesim-compile.json",
+      "size": 1871,
+      "sha256": "6f48439ee788fcb5088911421bcced4a7f62ce047a987e59385d9b5673de5788"
+    },
+    {
+      "path": "run/signoff/block-saif-20261213/gatesim.json",
+      "size": 542,
+      "sha256": "3499953cac0f46fe50b4f5468d94e4db571aaf56524975935b77939c1970a277"
+    },
+    {
+      "path": "run/signoff/block-saif-20261213/openroad-saif.log",
+      "size": 137210,
+      "sha256": "cc50cf346f3da8a761ae1923693c5ddd5c0042e57b5cc16f033fbea12fc7df47"
+    },
+    {
+      "path": "run/signoff/block-saif-20261213/openroad-vectorless.log",
+      "size": 137148,
+      "sha256": "b0fed4538bed02c677219f1bb77346121ea8047492896a2d904f6442153e6e71"
+    },
+    {
+      "path": "run/signoff/block-saif-20261213/port-trace.txt",
+      "size": 24070,
+      "sha256": "4dd255491b80d57adc053ec338a11c17bf3aca92dd5538272664c6152eafacc0"
+    },
+    {
+      "path": "run/signoff/block-saif-20261213/power-saif.json",
+      "size": 1034,
+      "sha256": "a6e7ef89dc14e1ce2e1f7b461e671f96c16afe31e8c4c5fc47f4fc9984e7a2ff"
+    },
+    {
+      "path": "run/signoff/block-saif-20261213/power-saif.rpt",
+      "size": 754,
+      "sha256": "e442429a883330c675288ef838d8975f4d94d058f6fe61ca55b2433092f1113f"
+    },
+    {
+      "path": "run/signoff/block-saif-20261213/power-vectorless.json",
+      "size": 1132,
+      "sha256": "08e1b339a562b570c02ce97078e725c63d1353915ad37bf2bfaee8378ae882f7"
+    },
+    {
+      "path": "run/signoff/block-saif-20261213/power-vectorless.rpt",
+      "size": 754,
+      "sha256": "e0d1ed91686f397155f706bc2f07c57372018af089ba10663ede6b775c18818b"
+    },
+    {
+      "path": "run/signoff/cpu_final.sdc",
+      "size": 39690,
+      "sha256": "27c0ce337f21a5c6fa8ff1f2cb803fb8c3a810fbeb55cadd757d4e1425addd6f"
+    },
+    {
+      "path": "run/signoff/cpu_final.v",
+      "size": 10063305,
+      "sha256": "61fae7826ea8a187a77044acdb06fa795c14851279d8ad6025fdc05ecaeeb32a"
+    },
+    {
+      "path": "run/signoff/cpu_sta.tcl",
+      "size": 2756,
+      "sha256": "bf6ca01e4b99e091118322e5f76e733b6a674575e9cc72532f240f3d3b09c526"
+    },
+    {
+      "path": "run/signoff/gates-20261212/5_2_route_more_drc.rpt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "run/signoff/gates-20261212/6_finish_key_lines.txt",
+      "size": 494,
+      "sha256": "e4722f89e56aa547ddbbb06ae1628fadb4a614c02f81a506c7f5bce04e06f48b"
+    },
+    {
+      "path": "run/signoff/gates-20261212/g11_pdn.log",
+      "size": 567,
+      "sha256": "758a8fb90c5cc52058a8144c45495fd7747a5c763b6fbef8c508bb847d8d385e"
+    },
+    {
+      "path": "run/signoff/gates-20261212/g8_sta.log",
+      "size": 99,
+      "sha256": "d2d69d41f0017ef24999cb5c886dff223be9c3256e8e90785e6a0faa8032807a"
+    },
+    {
+      "path": "run/signoff/gates-20261212/gate_key_lines.txt",
+      "size": 858,
+      "sha256": "9e81a6b33f8abd8d233aee6441e8515083ae3a342fa85c2e1a43c7449367e5b9"
+    },
+    {
+      "path": "run/signoff/gates-20261212/gds_stats.txt",
+      "size": 279,
+      "sha256": "7619fe80c20245ad1dcd9685a3ca2658cf26d68b93282f7d4c8acc69f4959121"
+    },
+    {
+      "path": "run/signoff/gates-20261212/n9_antenna.log",
+      "size": 20876,
+      "sha256": "b2318802ed5a962dd24d79afbb44c6643918f64c67343894000cfe65f53a07cc"
+    },
+    {
+      "path": "run/signoff/gates-20261212/n9b_antenna.log",
+      "size": 11047,
+      "sha256": "3d74267509f36bdaf7c8eb89eeaf10bd7d106fa31206f96ddb69bce9313884ca"
+    },
+    {
+      "path": "run/signoff/gates-20261212/platform-1000-actcache.json",
+      "size": 345,
+      "sha256": "fd6c98395e2de11125bb6eaba4c17ec12b919b3c81a4ed5ff6248f3713b1a8fb"
+    },
+    {
+      "path": "run/signoff/gates-20261212/platform-1000-pow2.json",
+      "size": 350,
+      "sha256": "662a9e84275b5ca9e93b263fd47d54c184121c03ffeb246117aab47ac5b4ad06"
+    },
+    {
+      "path": "run/signoff/gates-20261212/structural_lvs.json",
+      "size": 528,
+      "sha256": "ec66f2e50eb1d491bd5f26d4d55393de0ed775c7e1242ccafaf4334795883a17"
+    },
+    {
+      "path": "run/signoff/gates-20261213/README.md",
+      "size": 1101,
+      "sha256": "cffa07ee40b8c450efc37b005af017b6fa94ba76fbd80695b5580b9ea48f5cab"
+    },
+    {
+      "path": "run/signoff/gates-20261213/antbest_odb.txt",
+      "size": 79,
+      "sha256": "2e8f3d6acf48a33d20a978142f4495e3dd886be4b1249064ac61ea0b769187af"
+    },
+    {
+      "path": "run/signoff/gates-20261213/antloop.log",
+      "size": 40701,
+      "sha256": "b755525ab1d50aa6a9f144aab265b73474b396b68c18b818ea702d39c4275ab3"
+    },
+    {
+      "path": "run/signoff/gates-20261213/cpu1000/README.md",
+      "size": 779,
+      "sha256": "8624d3e01d564532575fb22741ba455cd358194c49a2c3dcbb1c23dd0ed51f03"
+    },
+    {
+      "path": "run/signoff/gates-20261213/cpu1000/build_soc_cpu1000.py",
+      "size": 1995,
+      "sha256": "63739e0a2e560589711b50471e53319e1ef23a618ed696836d6000bc0f292cf1"
+    },
+    {
+      "path": "run/signoff/gates-20261213/cpu1000/cpu1000_arm.py",
+      "size": 2137,
+      "sha256": "532e49b29db2a47b7ea68cdb01c093dd5bf26e86d8a96703061273d005320fb5"
+    },
+    {
+      "path": "run/signoff/gates-20261213/cpu1000/cpu1000_cmp.py",
+      "size": 2889,
+      "sha256": "0d86e3d1f1376d429338a1e6b1af864b760d5e9ff646c50094b78aff640c6b7c"
+    },
+    {
+      "path": "run/signoff/gates-20261213/cpu1000/cpu1000_final.json",
+      "size": 1619,
+      "sha256": "675bc544fe31974d46a1683e84bc258e5507f6529bb479fc16052ad6b81d290d"
+    },
+    {
+      "path": "run/signoff/gates-20261213/cpu1000/cpu1000_final.py",
+      "size": 3167,
+      "sha256": "b2b3b7c373afba15a69fcb843ef7eb571b4e3bee3c13ba4f2435a35f9758e220"
+    },
+    {
+      "path": "run/signoff/gates-20261213/cpu1000/cpu1000_score.py",
+      "size": 3730,
+      "sha256": "0fd91faa5378399da504d7d1796d6dbe5a6ab49a150da77197b2da9cadbeb4a4"
+    },
+    {
+      "path": "run/signoff/gates-20261213/cpu1000/cpuonly-o2.log",
+      "size": 211163,
+      "sha256": "5225c1f4602122abcba61453e22ada2f6fd33092d3bbb6a0b9abf4cff4f78cf6"
+    },
+    {
+      "path": "run/signoff/gates-20261213/cpu1000/cpuonly-o2b.log",
+      "size": 210697,
+      "sha256": "0c78b762c7ee56dfcec827ee2a15c51ba1d7dc3c9027ba4317d63eaf09e74789"
+    },
+    {
+      "path": "run/signoff/gates-20261213/cpu1000/cpuonly-os.log",
+      "size": 211134,
+      "sha256": "3350474ed8e39282c07f80292221a2223ee9f099de227311cb026b2e1d4c5701"
+    },
+    {
+      "path": "run/signoff/gates-20261213/cpu1000/cpuonly_o2_build.log",
+      "size": 62363,
+      "sha256": "41e5658f23f203a01ce75e493784097b41d00345357d39989fb77de28e433ce8"
+    },
+    {
+      "path": "run/signoff/gates-20261213/cpu1000/cpuonly_o2b_build.log",
+      "size": 62365,
+      "sha256": "ea91879ebf7252c828ecc92c95673eb5202c01a7f3a768bdf056f4caad37f42c"
+    },
+    {
+      "path": "run/signoff/gates-20261213/cpu1000/cpuonly_os_build.log",
+      "size": 62363,
+      "sha256": "0bd70c5c1c67e037c2202363fdfa36628e41c26b73b74a199f67f851549bfd36"
+    },
+    {
+      "path": "run/signoff/gates-20261213/cpu1000/l7b3_cpu1000.sh",
+      "size": 3316,
+      "sha256": "967ea08faff6479caa8ad0016f065eba3fbb98691eee065f772b6651eb27cae9"
+    },
+    {
+      "path": "run/signoff/gates-20261213/cpu1000/l7c_o2b.sh",
+      "size": 2259,
+      "sha256": "9b55868394dbce0c4d3a73a4c06738c8173df01493fae313c1acbda7a825df35"
+    },
+    {
+      "path": "run/signoff/gates-20261213/g14_sweep.log",
+      "size": 3618,
+      "sha256": "afad65746c4a342475935431b85f4fdb852a42531ead0490127fbcc6d5968dc6"
+    },
+    {
+      "path": "run/signoff/gates-20261213/g3_equiv.log",
+      "size": 1981046,
+      "sha256": "2a64ebaf45814f1111e9d4aa67f6aabe2bb976a332136a628d42a433a9be5df3"
+    },
+    {
+      "path": "run/signoff/gates-20261213/n9_antenna.log",
+      "size": 20876,
+      "sha256": "b2318802ed5a962dd24d79afbb44c6643918f64c67343894000cfe65f53a07cc"
+    },
+    {
+      "path": "run/signoff/gates-20261213/nano-o2b/README.md",
+      "size": 794,
+      "sha256": "dbf882c3bb69aa4023be10c70ca84e2191291a6fed93224bbf54f8b982ea7574"
+    },
+    {
+      "path": "run/signoff/gates-20261213/nano-o2b/nano12_arm.py",
+      "size": 3846,
+      "sha256": "d9b5b199bb12ecf5c058456748552547303296e5449110aa40f3a460d73de25e"
+    },
+    {
+      "path": "run/signoff/gates-20261213/nano-o2b/nano12_arm_o2b.out",
+      "size": 691,
+      "sha256": "ba17c484f4d2db21a59438263f658faec6c668632e2d34f07b1e253952bd82d1"
+    },
+    {
+      "path": "run/signoff/gates-20261213/nano-o2b/nano_o2b_cmp.py",
+      "size": 1179,
+      "sha256": "00c280e94c0e37b096258d997afdf68f304c825bad456aec7851adc9f9a5e0a2"
+    },
+    {
+      "path": "run/signoff/gates-20261213/nano-o2b/probe_meson.py",
+      "size": 615,
+      "sha256": "966dc63f2a4d0b0d18390bc2b8316d0e50d2ef73f0d7b2bc1d08278ee8cfabaf"
+    },
+    {
+      "path": "run/signoff/gates-20261213/nano-o2b/wp5-cpu-nano12-o2b.json",
+      "size": 3795,
+      "sha256": "bcd72dcb3e5a8658be383b656e1b866de09186792772562039f41ca1e25df22a"
+    },
+    {
+      "path": "run/signoff/gates-20261213/vcd_activity.txt",
+      "size": 819,
+      "sha256": "0184b75315ddcafdd7f5da9af83b9d75c6ccedd79d34281a5134dfde3c61e8ca"
+    },
+    {
+      "path": "run/signoff/gates-20261213b/README.md",
+      "size": 883,
+      "sha256": "95c8ff414c3ab0f1c6467572f9d6d8892770f64395e2472f013c807d1734ca68"
+    },
+    {
+      "path": "run/signoff/gates-20261213b/artifacts.txt",
+      "size": 413,
+      "sha256": "48fd111abcaac4088efc9177de3fe3c001344dd26396f6f9644a2014749949bb"
+    },
+    {
+      "path": "run/signoff/gates-20261213b/drc_zero_evidence.txt",
+      "size": 168,
+      "sha256": "d935a8fab3d9eb954cf39a3ec233a88a87e456f985e60ea4eb405e6a3bcb4741"
+    },
+    {
+      "path": "run/signoff/gates-20261213b/gds_via_count.txt",
+      "size": 8,
+      "sha256": "28c90d5caa9c47a5b4324f01480e667c2e899094c6fd2940665cf88590dd28bd"
+    },
+    {
+      "path": "run/signoff/gates-20261213b/m3_downstream.log",
+      "size": 7382,
+      "sha256": "14a3e913cf1a197debdfa82a3f61c32f8c99f4e469deb9f53d041eb68c05d6ae"
+    },
+    {
+      "path": "run/signoff/gates-20261213b/m4_cdl_gds.log",
+      "size": 2459,
+      "sha256": "12b0ce7afb1224f04e6078719f8c63921f5fe001f242435843ee753e66b7b3ae"
+    },
+    {
+      "path": "run/signoff/gates-20261213b/n7b_resume2.log",
+      "size": 19571,
+      "sha256": "25007a895772f586f3d24c1fe9696eb667097b876ebff3bdb55bb42c83628afd"
+    },
+    {
+      "path": "run/signoff/gates-20261213b/qor_6_finish.txt",
+      "size": 128,
+      "sha256": "29d397b60050896d19abe80867c6efd58fa1d5062bd700c7afbc44525d2d705c"
+    },
+    {
+      "path": "run/signoff/gpu_final.sdc",
+      "size": 236077,
+      "sha256": "786307b748e83ada7928d8bfe38f19f483e70b868a798a2cd920d4b6a54496ec"
+    },
+    {
+      "path": "run/signoff/gpu_final.v",
+      "size": 2122489,
+      "sha256": "1986b073afda29bed1003432daefb23c2595b6367156281050a462c5b5edde55"
+    },
+    {
+      "path": "run/signoff/gpu_sta.tcl",
+      "size": 826,
+      "sha256": "1b1c9e02a2726db3b024efb822a598ac640a8ab32a544234cc112f17ec3a29f4"
+    },
+    {
+      "path": "run/signoff/nano-20261213/README.md",
+      "size": 490,
+      "sha256": "4ae50ee72b9becba7cc724069eae530b1abef35eaccb3b07f6d51e7dbde4c8b7"
+    },
+    {
+      "path": "run/signoff/nano-20261213/nano12.json",
+      "size": 12961,
+      "sha256": "020e46c53ce728e8948c4a83fdc9b59fd0232028bbcb0958c69032a0b09f1e65"
+    },
+    {
+      "path": "run/signoff/nano-20261213/nano12.out",
+      "size": 1620,
+      "sha256": "1b24032961dd47437f0c202302b8ac8390911f0b4c1b1d3b65a8e0fa91e0b32a"
+    },
+    {
+      "path": "run/signoff/nano-20261213/nano12_resume.out",
+      "size": 1606,
+      "sha256": "052b539bc9a473f8a356615bc65cbc95821b2d5ea429c6fdc7c639ea88a3978f"
+    },
+    {
+      "path": "run/signoff/pkg/cpu-top-completion.json",
+      "size": 17156,
+      "sha256": "f7d3e3f1d0c18ba3e0d0c8e8ff916559d2c25707c93cc218e750ffd276d64d71"
+    },
+    {
+      "path": "run/signoff/pkg/gpu-fullchip-completion.json",
+      "size": 5672,
+      "sha256": "2b52e31f9f1302f3023a38f675d86284c16387b03963b5db093d6450a0697e31"
+    },
+    {
+      "path": "run/signoff/pkg/gpu-fullchip-rpt-head.txt",
+      "size": 9981,
+      "sha256": "2b8fa2a9cef95a7bb64e6fa1fbef7fd769f3e0e9847c32efefce618c9f6d6c6c"
+    },
+    {
+      "path": "run/signoff/pkg/gpu-fullchip.rpt.gz",
+      "size": 27461,
+      "sha256": "39167ca0042b862861fc16f93721d89760bb94911795104545ab1f206a66b13b"
+    },
+    {
+      "path": "run/signoff/pkg/gpu-partition-summary.json",
+      "size": 2092,
+      "sha256": "763dbd3a5cc8d3369a5be42b87569b298097a836682de66d600320490fab3d37"
+    },
+    {
+      "path": "run/signoff/pkg/gpu-top-completion.json",
+      "size": 12686,
+      "sha256": "7dc054692555a0fcdd652d8adeb432f9c2241e217617dabffcd7301f19151872"
+    },
+    {
+      "path": "run/signoff/report-gaps-20261213/README.md",
+      "size": 641,
+      "sha256": "deb44ad5415471510b538d51f724f94a2db8767f61bb5b8baa5021bc63bbfcac"
+    },
+    {
+      "path": "run/signoff/report-gaps-20261213/WP4-ITL-序列.md",
+      "size": 2615,
+      "sha256": "f812f12dfa4509272fc655413b0148adda0126b0bf75bf9f3514eb6b1edad5b7"
+    },
+    {
+      "path": "run/signoff/report-gaps-20261213/nano-cpu-sqrt5-console.log",
+      "size": 17371,
+      "sha256": "6e2b12eec2c654ca0691eac6336231a31c45ae8188abe651e387178450a8aac4"
+    },
+    {
+      "path": "run/signoff/report-gaps-20261213/nano-tokens.txt",
+      "size": 15796,
+      "sha256": "23f5527000959d7291685493be1db6e93a75cfe4ebfad5c94970189be51f7253"
+    },
+    {
+      "path": "run/signoff/report-gaps-20261213/wp4-nano-itl.json",
+      "size": 1463,
+      "sha256": "8c7996e58f5a16ddcf6fe170ad36adcb7e44491c1e28fd1b4a95d253257cd968"
+    },
+    {
+      "path": "run/signoff/report-gaps-20261213/报告缺口关闭矩阵.md",
+      "size": 3961,
+      "sha256": "6c735d375f732babf5cc9baa61fef9de7c52e7b2f695705c64f251cea3a945b8"
+    },
+    {
+      "path": "run/signoff/soc-trace-20261213/README.txt",
+      "size": 526,
+      "sha256": "423e53f1a3bfd15f09c0b7ebe1cf6df6ef2b493d8577a7aa39516933b3d90ce0"
+    },
+    {
+      "path": "run/signoff/soc-trace-20261213/SHA256SUMS.txt",
+      "size": 1010,
+      "sha256": "3c2d3a66b706a24d85f7554f3c733a465305fab59354333c9347995ff7fd20ae"
+    },
+    {
+      "path": "run/signoff/soc-trace-20261213/gatesim-200k.json",
+      "size": 584,
+      "sha256": "c9a189eb3eb79d4a73b0aa1186aaecd067ddd96b95d686f70321556cb3a712b7"
+    },
+    {
+      "path": "run/signoff/soc-trace-20261213/mismatch-200k.log",
+      "size": 2290,
+      "sha256": "dfa82aa04fa2ab123e9c44c08b430341c302a26bb7f6786b1ba7d21334083780"
+    },
+    {
+      "path": "run/signoff/soc-trace-20261213/patch_sim_porttrace.py",
+      "size": 3390,
+      "sha256": "e2491f5df5ec9f518f2980d689abfc9c7e1035dd95f60f348263fd6b52c8b61b"
+    },
+    {
+      "path": "run/signoff/soc-trace-20261213/port-trace-first200k.txt",
+      "size": 4417473,
+      "sha256": "b7c99be683f285be93c986f2d2d862861502064a6ffe8c0886484e020bec9787"
+    },
+    {
+      "path": "run/signoff/soc-trace-20261213/replay-200k.log",
+      "size": 954,
+      "sha256": "48a9080ed7a3ef651f1b8b1d1b84b2808ed214470130c49481a086ced23efbfd"
+    },
+    {
+      "path": "run/signoff/soc-trace-20261213/soc_phase_probe.sh",
+      "size": 514,
+      "sha256": "b0bf39cef3b5c6ceb72bcafaa80220b9f0ca37608f4bed0bac60da749646bd33"
+    },
+    {
+      "path": "run/signoff/soc-trace-20261213/soc_porttrace_run.sh",
+      "size": 1008,
+      "sha256": "14a80a89cee5182898fd182fca94b3a70a383069cbc1592eda6f4050edc1741b"
+    },
+    {
+      "path": "run/signoff/soc-trace-20261213/soc_replay.sh",
+      "size": 529,
+      "sha256": "0b88ae37780014e7d1eb2c95064282a09684953af28cfe13b07995bf87a8116f"
+    },
+    {
+      "path": "run/signoff/soc-trace-20261213/soc_saif_power.tcl",
+      "size": 782,
+      "sha256": "bba6bef17a262963d75ddb81391fc332d42d25ed33763594536838d23639e392"
+    },
+    {
+      "path": "run/signoff/soc-trace-20261213/soc_trace_to_stim.py",
+      "size": 2448,
+      "sha256": "c953673cb33ae1cfd5dd63b31ed44a7ce68df0df1cda46ed12ebeb5ad0744558"
+    },
+    {
+      "path": "run/signoff/soc-trace-20261213/stim-20k.txt",
+      "size": 3978,
+      "sha256": "06a823a6596b07cff5c8e9388e95c0e295cca9a56d844f452beb6211feae0b5c"
+    },
+    {
+      "path": "run/signoff/toolchain-route-b-20261213/README.md",
+      "size": 500,
+      "sha256": "37b3426f24defe2c57a8786d832479951affb4eb5b4e0b81a2106537d7897ed3"
+    },
+    {
+      "path": "run/signoff/toolchain-route-b-20261213/annot.rpt",
+      "size": 54,
+      "sha256": "59e60161abbfe3768dce99ce63f5eed63f5260948454658ab295d2ab4c51ad56"
+    },
+    {
+      "path": "run/signoff/toolchain-route-b-20261213/p.tcl",
+      "size": 496,
+      "sha256": "45a6a80c4c73ebf37e15af75160a333207f4cf3c5ecd8152a0dbbbd8a246fbb3"
+    },
+    {
+      "path": "run/signoff/toolchain-route-b-20261213/power.json",
+      "size": 818,
+      "sha256": "84efbeb791c33eb782fd05354b3cbef956dd70addb2f744d53fa84808e6ce174"
+    },
+    {
+      "path": "run/signoff/toolchain-route-b-20261213/t.saif",
+      "size": 364,
+      "sha256": "66e4f55f61df05fb3a0529a639e7eacf119346046827009b07c629a2d25c58fe"
+    },
+    {
+      "path": "run/signoff/toolchain-route-b-20261213/t.v",
+      "size": 100,
+      "sha256": "506dd3b616a381a09a26aa380ca8a3e429423ff9c75b33c0d17316623f8fd0b5"
+    },
+    {
+      "path": "run/soc_800_1000.txt",
+      "size": 10788,
+      "sha256": "faab91c7f24fdcc5c86e6f85183e66703505cd8315e972cb585e7d0b4ef54212"
+    },
+    {
+      "path": "run/soc_args.txt",
+      "size": 1384,
+      "sha256": "14371dd3c26e6bbb2b71f3afd5ff396ef42ad773a270d479bb745d0dcf18a321"
+    },
+    {
+      "path": "run/soc_cli.txt",
+      "size": 2131,
+      "sha256": "6f61f30bf284be5ab0bdd678f6bdab0766dfc4a771a7fbe395b420a735f1e03c"
+    },
+    {
+      "path": "run/soc_probe.txt",
+      "size": 5977,
+      "sha256": "dd2549f2c116ac7a334eaf1a5c0e702f40db60d69c2c74ffa19c912e5be8dd12"
+    },
+    {
+      "path": "run/wp1-env.json",
+      "size": 7159,
+      "sha256": "882e7e889ab485413837a6fe2e8aee38588156d2ad15707fee54e668e33c6144"
+    },
+    {
+      "path": "run/wp2-cpu-compare.json",
+      "size": 2184,
+      "sha256": "201be1d471ef454160e915db63877476d0ec620c1ad4f9a191491a63c63bcc70"
+    },
+    {
+      "path": "run/wp2-cpu-fit.json",
+      "size": 1333,
+      "sha256": "17ee6610954a12c639989476cd4e30bd35dfd544c1f6cf0870c258313ec0a052"
+    },
+    {
+      "path": "run/wp2-fresh-baseline-2.json",
+      "size": 496,
+      "sha256": "b04590bb138d1fed8ece047f966d67783bd35edf1566cb07a15122c23c5fea1b"
+    },
+    {
+      "path": "run/wp2-fresh-baseline.json",
+      "size": 496,
+      "sha256": "b04590bb138d1fed8ece047f966d67783bd35edf1566cb07a15122c23c5fea1b"
+    },
+    {
+      "path": "run/wp3-p3/GATE-FINDING.md",
+      "size": 2837,
+      "sha256": "ff34ddcfb18e0005f3b37216a8a49487c2301a0eff7edcae7c4cf5ff2e740dad"
+    },
+    {
+      "path": "run/wp3-p3/accel-p3-batch.json",
+      "size": 291692,
+      "sha256": "d513fdd87551d85208af16f4058bc053573dcde417ff358e3c663ffb9965d161"
+    },
+    {
+      "path": "run/wp3-p3/accel-p3-gate.json",
+      "size": 266743,
+      "sha256": "d68005841210f14b6660c48f5f2ffbc08336ad2841716e49dee141661908b781"
+    },
+    {
+      "path": "run/wp3-p3/accel-p3-pow2.json",
+      "size": 266968,
+      "sha256": "05b1f2c65920a4173ea2b87bfc5279bb8b1f03e5a4e124c3c06af4fc9629d5ae"
+    },
+    {
+      "path": "run/wp3-p3/batch-pow2.json",
+      "size": 65054,
+      "sha256": "66667310d69d4337a081a15a4ebca29a0a47736a895f55cabc55b5b21b8d1d6c"
+    },
+    {
+      "path": "run/wp3-p3/gate-equiv.json",
+      "size": 326,
+      "sha256": "bda09211d4cf6de053dc5dcd3a5c295955960fe6b1f6244a4327c3bb1cdfe821"
+    },
+    {
+      "path": "run/wp3-p3/gatemodel/sky130_hd_models.v",
+      "size": 59384,
+      "sha256": "c911f34642786857265d180f02b644fb0f4cc79f0aaf269bb123e0876a39c5df"
+    },
+    {
+      "path": "run/wp3-p3/rtl10ns/fp32_pow2_mul.sv",
+      "size": 793,
+      "sha256": "613f293e5227efb586aef2ff21c454143993e8ef363bff917875d8c0b85bc6be"
+    },
+    {
+      "path": "run/wp3-p3/rtl10ns/fp32_pow2_times_fp32.sv",
+      "size": 1156,
+      "sha256": "f41c132b98caa2e66f815e3b7041bc5d42dd01e8d158a5cc37360988a7307442"
+    },
+    {
+      "path": "run/wp3-p3/rtl10ns/int32_scale_to_q5_11_pow2.sv",
+      "size": 2023,
+      "sha256": "13c703cdeb758f6aad3be68ec6086546106f15d1622301a6a2b46887481da188"
+    },
+    {
+      "path": "run/wp3-p3/rtl10ns/int32_scale_to_q5_11_pow2_pipe.sv",
+      "size": 3362,
+      "sha256": "437688afd8ac99fc0587d2801a2a4051b738559dc2bb2aa966e22eb7e25e7b62"
+    },
+    {
+      "path": "run/wp3-p3/rtl10ns/int32_times_fp32_to_bf16_pow2.sv",
+      "size": 2113,
+      "sha256": "2f6184d51aac7a392063082e6f12af03fa74c0f7ddd4a4dd16fdb744854fbefb"
+    },
+    {
+      "path": "run/wp3-p3/rtl10ns/int32_times_fp32_to_bf16_pow2_pipe.sv",
+      "size": 3171,
+      "sha256": "ba400d4dffa25f790d9ebdcf0eaf9627c2a85a41e4cf99e1711ab16ef92e4fbb"
+    },
+    {
+      "path": "run/wp3-p3/rtl10ns/p3_dma_operator_actcache_pow2.sv",
+      "size": 20076,
+      "sha256": "95669a3050c6eae1af1c0e09f39f66bf90128fdcb59f715fb8661160cb9511e4"
+    },
+    {
+      "path": "run/wp3-p3/rtl10ns/p3_dma_operator_b0_pow2.sv",
+      "size": 15571,
+      "sha256": "00f458e5bf1ba693dc6d3ab9c03a220cd1efd8c86ea28504d797d8fee0d7e2fa"
+    },
+    {
+      "path": "run/wp3-p3/rtl10ns/p3_expert_row_b0_pow2.sv",
+      "size": 13574,
+      "sha256": "a8a7529847fe3b7fbcfa38db64f15af1e6bc06a3c6fae8611c445a1318292604"
+    },
+    {
+      "path": "run/wp3-p3/rtl10ns/q22_requantize_int8_pow2_pipe.sv",
+      "size": 2490,
+      "sha256": "55b811ead51ad8b8d61c9f9b7896716eb3d3c1008a937b92ad333a9a7b9d634f"
+    },
+    {
+      "path": "run/wp3-p3/rtl10ns/tb_cmp_pipe.cpp",
+      "size": 1247,
+      "sha256": "10fc8a273cc4f3208a36e13af0420b31f42da3acbbc1be319abe0c7525a55d7f"
+    },
+    {
+      "path": "run/wp3-p3/rtl10ns/tb_p3_pow2.cpp",
+      "size": 4589,
+      "sha256": "4f5c4695383985035fc5237192f8226bd1f23b3f48dd80c737ada85b52d77f09"
+    },
+    {
+      "path": "run/wp3-p3/rtl10ns/tb_wrap.sv",
+      "size": 633,
+      "sha256": "6f18ab66ebeadb6934e97f0cfc1fecde30c7f26d6cf912cdb2f905154b61759d"
+    },
+    {
+      "path": "run/wp4-data.json",
+      "size": 3622,
+      "sha256": "9a2777780037dd6b62618a2d5a02fd6fb52599fb4b3dd30258a2322d99fba5a3"
+    },
+    {
+      "path": "run/wp4-nano-itl.json",
+      "size": 1463,
+      "sha256": "8c7996e58f5a16ddcf6fe170ad36adcb7e44491c1e28fd1b4a95d253257cd968"
+    },
+    {
+      "path": "run/wp5-cpu-attribution.json",
+      "size": 1065,
+      "sha256": "9cc9ef17b0eef8936d9338559cbbfbf27979777d69c08682ab8e42f40202407a"
+    },
+    {
+      "path": "run/wp5-cpu-candidate.json",
+      "size": 1329,
+      "sha256": "0de9afa7d8f9fc6b11ac9bdc1a415c30f3618e75b76284a0ae04bbd431514c78"
+    },
+    {
+      "path": "run/wp5-cpu-integrated-accel.json",
+      "size": 113,
+      "sha256": "a3136c007a869772bb8b3f3fe6a20e294e57dcf5cbc1da0ca798ba8b192df1b7"
+    },
+    {
+      "path": "run/wp5-cpu-integrated-accel.prev.json",
+      "size": 1157,
+      "sha256": "6eef5bef8df6893d42a2709caabafccb40fbe44443d4abbb6befaa18b99d3127"
+    },
+    {
+      "path": "run/wp5-cpu-integrated-projection.json",
+      "size": 979,
+      "sha256": "80f9b11bfd2ec9bb6234a09f547dfce42f9f340bff6eccc8aa63b362ccfe97a8"
+    },
+    {
+      "path": "run/wp5-cpu-integrated.json",
+      "size": 2958,
+      "sha256": "f5755b47621dc86da083a7eb646ead3ac7ee1afa577567a7f382c988913db86b"
+    },
+    {
+      "path": "run/wp5-cpu-nano12-o2.json",
+      "size": 3801,
+      "sha256": "679cbe2d1a33709293f783cafa691c48ab62dfcc4320681af8569737957b4e3c"
+    },
+    {
+      "path": "run/wp5-cpu-nano12-o2b.json",
+      "size": 3795,
+      "sha256": "bcd72dcb3e5a8658be383b656e1b866de09186792772562039f41ca1e25df22a"
+    },
+    {
+      "path": "run/wp5-cpu-nano12-o3.json",
+      "size": 3805,
+      "sha256": "05ce19f3d973ff43a30043e022ac2e63782b6a0dad4729fa9da42d47315bc27f"
+    },
+    {
+      "path": "run/wp5-cpu-nano12-os.json",
+      "size": 3804,
+      "sha256": "2ac11e9cca658fc1353782368b94bfe2a6e6de150e6e7612451f1a148de05bd2"
+    },
+    {
+      "path": "run/wp5-cpu-nano12.json",
+      "size": 12961,
+      "sha256": "020e46c53ce728e8948c4a83fdc9b59fd0232028bbcb0958c69032a0b09f1e65"
+    },
+    {
+      "path": "run/wp5-cpu-platform-1000-actcache.json",
+      "size": 345,
+      "sha256": "fd6c98395e2de11125bb6eaba4c17ec12b919b3c81a4ed5ff6248f3713b1a8fb"
+    },
+    {
+      "path": "run/wp5-cpu-platform-1000-pow2.json",
+      "size": 350,
+      "sha256": "662a9e84275b5ca9e93b263fd47d54c184121c03ffeb246117aab47ac5b4ad06"
+    },
+    {
+      "path": "run/wp5-cpu-platform-1000.json",
+      "size": 373,
+      "sha256": "9e8743d7cc81bf4abfcced58bfb95ff2bea57765a133418af131443a6a397420"
+    },
+    {
+      "path": "run/wp5-cpu-platform-measured.json",
+      "size": 2205,
+      "sha256": "d755ca437d5da04a74ba899e652433bf86b15d9169fbf7ac34770dac749b083c"
+    },
+    {
+      "path": "run/wp5-cpu-promo1.json",
+      "size": 19315949,
+      "sha256": "400410bbe5937e0af11b30cc17f01a4375cdde7527128a36d645940cc9bb309b"
+    },
+    {
+      "path": "run/wp5-cpu-rerun.json",
+      "size": 605,
+      "sha256": "4117fcb4b9dcb765fb23c508f56098f65c55829c82169ff2004bb0ae0debf2f8"
+    },
+    {
+      "path": "run/wp5-cpu/accel4-pow2.log",
+      "size": 212068,
+      "sha256": "f9aef3a5d5654ab14663837be5f38666f88617cfc725b772b4dcf7904693d757"
+    },
+    {
+      "path": "run/wp5-cpu/accel4.log",
+      "size": 212068,
+      "sha256": "31a4d5ae6083e09815f09427ef782afde39a106ccc20b5d9b29524d741c75b50"
+    },
+    {
+      "path": "run/wp5-cpu/accel5-o2.log",
+      "size": 211929,
+      "sha256": "5c0db667036ec83bc72ffeaef275a185cd16becd1a8c1cdd113b4772332f9d42"
+    },
+    {
+      "path": "run/wp5-cpu/accel6-o3.log",
+      "size": 211701,
+      "sha256": "5f15f01703a3922aac9477f241be6295c1093981d6bdcc9d03ec3d421a358d76"
+    },
+    {
+      "path": "run/wp5-cpu/console.log",
+      "size": 226704,
+      "sha256": "1408fb03a4d34e7c4de01915979812077e5addb5fb750e48d4a75b6f4a50f979"
+    },
+    {
+      "path": "run/wp5-cpu/files.json",
+      "size": 497,
+      "sha256": "fb3d831512d3640c668c00f101e717cbb8f266f98428395e8818c1c592b36bb2"
+    },
+    {
+      "path": "run/wp5-cpu/results.json",
+      "size": 19315656,
+      "sha256": "5715e02dcf7bffc259d839f0ab143d9e0b96aebb7bcfa3a6e4bad61a412c975b"
+    },
+    {
+      "path": "run/wp5-gpu-compare.json",
+      "size": 2019,
+      "sha256": "5fea4c7b7d38ca21a33645cfc20a9ef8928020d00601638fd1ef78c37790058c"
+    },
+    {
+      "path": "run/wp5-gpu-summary.json",
+      "size": 1544,
+      "sha256": "4f58c49774b88494bdb0c546b5737ac1b54f801de760e39ad6600b50543a1efe"
+    },
+    {
+      "path": "run/wp5-p3-cut.json",
+      "size": 3797,
+      "sha256": "3049952c942cbb0a894beedf26a04f5f8ff629c59ffe2d3730447616936e404a"
+    },
+    {
+      "path": "run/wp5row.txt",
+      "size": 747,
+      "sha256": "de8ef4b86f8b791ca0ccc733d99259ec12212d4919b96a395d46dd9d6d2367ef"
+    },
+    {
+      "path": "run/wp6-10ns-final.json",
+      "size": 5438,
+      "sha256": "eb1ccacbeb3f2dacdd8690591e15c2a1709839ca1fc35cb1bd5a5db791284767"
+    },
+    {
+      "path": "run/wp6-cpu-gpu-signoff.json",
+      "size": 4049,
+      "sha256": "b3902618f544dfea208832cf6b4745a367891281e5ad0f05e51c19fd44f534ce"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/6_final.sdc",
+      "size": 99462,
+      "sha256": "5f4412ab9d60d428186a1b7f388a898f7adc9a0e1e4cb787deaebebacfa12675"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/6_finish.rpt",
+      "size": 169,
+      "sha256": "65ebaab2740ed73f96b7813b3bc4108809ae8b13305a4e7586bfeeeaac258635"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/batch-pow2.json",
+      "size": 65054,
+      "sha256": "66667310d69d4337a081a15a4ebca29a0a47736a895f55cabc55b5b21b8d1d6c"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/fp32_pow2_mul.sv",
+      "size": 793,
+      "sha256": "613f293e5227efb586aef2ff21c454143993e8ef363bff917875d8c0b85bc6be"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/fp32_pow2_times_fp32.sv",
+      "size": 1156,
+      "sha256": "f41c132b98caa2e66f815e3b7041bc5d42dd01e8d158a5cc37360988a7307442"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/int32_scale_to_q5_11_pow2.sv",
+      "size": 2023,
+      "sha256": "13c703cdeb758f6aad3be68ec6086546106f15d1622301a6a2b46887481da188"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/int32_scale_to_q5_11_pow2_pipe.sv",
+      "size": 3362,
+      "sha256": "437688afd8ac99fc0587d2801a2a4051b738559dc2bb2aa966e22eb7e25e7b62"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/int32_times_fp32_to_bf16_pow2.sv",
+      "size": 2113,
+      "sha256": "2f6184d51aac7a392063082e6f12af03fa74c0f7ddd4a4dd16fdb744854fbefb"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/int32_times_fp32_to_bf16_pow2_pipe.sv",
+      "size": 3171,
+      "sha256": "ba400d4dffa25f790d9ebdcf0eaf9627c2a85a41e4cf99e1711ab16ef92e4fbb"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/ord-SHA256SUMS.txt",
+      "size": 637,
+      "sha256": "b12281b03a569a6c95e8dc70677aeed9948c9c3e8fcdc5df0d2540f81ec89a15"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/ord/6_drc_count.rpt",
+      "size": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/ord/6_final.cdl",
+      "size": 8327820,
+      "sha256": "a85cd361a60820794927b8362508fb35278d245a84b85fa85844e0f43cd15c58"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/ord/6_final.def",
+      "size": 33412673,
+      "sha256": "10f416cc81c9f435394bd48d7f78f8429b9183296a02ab2652034b241eb32df0"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/ord/6_final.sdc",
+      "size": 99462,
+      "sha256": "5f4412ab9d60d428186a1b7f388a898f7adc9a0e1e4cb787deaebebacfa12675"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/ord/6_final.sdf",
+      "size": 11197923,
+      "sha256": "35ca23a10db3deaa66626d7774f9565a1d702bca445ec2393541e41063f54bc0"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/ord/6_final.v",
+      "size": 2800007,
+      "sha256": "ff358c0c397c18896e4abc1f57ff5acd9cc40a03f9941350db3785e726b206b6"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/ord/6_finish.rpt",
+      "size": 54321,
+      "sha256": "049ae1362b15067c811da0d7a48e427f700554ba183950048a0558c26c9d213e"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/ord/6_lvs.log",
+      "size": 22731,
+      "sha256": "994505e42862f3046e649b9eb400841fba464154fd0bf66db9265f679c9c12e2"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/ord/SHA256SUMS.txt",
+      "size": 948,
+      "sha256": "e5d146df9b12322f5a90fda260bfa57f7632da1371ab085653e1aa05e6bd81d7"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/ord/drt_antennas.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/ord/grt_antennas.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/ord/ord-SHA256SUMS.txt",
+      "size": 550,
+      "sha256": "b2d82418775907b4d74546b3f20594caa57004c4806c0819d589821e05c619f7"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/ord/sta-final-checks.log",
+      "size": 1624,
+      "sha256": "711bb8482fea63c40d7232e53a3786d9e478ebe49957467a9547db3667c8f2dd"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/p3_dma_operator_actcache_pow2.sv",
+      "size": 20076,
+      "sha256": "95669a3050c6eae1af1c0e09f39f66bf90128fdcb59f715fb8661160cb9511e4"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/p3_dma_operator_b0_pow2.sv",
+      "size": 15571,
+      "sha256": "00f458e5bf1ba693dc6d3ab9c03a220cd1efd8c86ea28504d797d8fee0d7e2fa"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/p3_expert_row_b0_pow2.sv",
+      "size": 13574,
+      "sha256": "a8a7529847fe3b7fbcfa38db64f15af1e6bc06a3c6fae8611c445a1318292604"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/q22_requantize_int8_pow2_pipe.sv",
+      "size": 2490,
+      "sha256": "55b811ead51ad8b8d61c9f9b7896716eb3d3c1008a937b92ad333a9a7b9d634f"
+    },
+    {
+      "path": "run/wp6-orfs-10ns/tb_wrap.sv",
+      "size": 633,
+      "sha256": "6f18ab66ebeadb6934e97f0cfc1fecde30c7f26d6cf912cdb2f905154b61759d"
+    },
+    {
+      "path": "run/wp6-physical-replay.json",
+      "size": 11797,
+      "sha256": "db320fa2b394a7149bd6efc3f21a158bb42bb4cb285158e2b0ea429e00c182c9"
+    },
+    {
+      "path": "run/wp8row.txt",
+      "size": 149,
+      "sha256": "dadce2770016b64b3aa2e76a8f9078e11981e2da3bdb051d09396b925e417ddb"
+    },
+    {
+      "path": "run/复现说明-第三方.md",
+      "size": 3286,
+      "sha256": "013b3699bb7eba30d7ca7a247569067de775c05a455b67fd839cddb15504d199"
+    },
+    {
+      "path": "run/复算报告.md",
+      "size": 2856,
+      "sha256": "ff7d502dcaf724b90f65c8c74a13ad67bb4bc55519e3bca414844bee2ecfe8e6"
+    },
+    {
+      "path": "run/复算结果.json",
+      "size": 6366,
+      "sha256": "f886f0afa306c3cdb3b756e1facdef439e5102ef1f6830e208d48edad4dfe1f7"
+    },
+    {
+      "path": "run/工具链补齐评估-route-b.md",
+      "size": 7433,
+      "sha256": "8f51125b3e5d5db0435da54960b1150f51bb0aadb8dde719794b3a1729b7d449"
+    },
+    {
+      "path": "run/归档与备份规范.md",
+      "size": 2137,
+      "sha256": "854c64182f90a5a2bdadbed6ebfc2e0778fce8c1c1ec9385f3ad7b2fb6339e11"
+    },
+    {
+      "path": "run/执行报告.md",
+      "size": 133157,
+      "sha256": "73cd6714e325f5d22f649f381aa641cc645dda13bfdaebd4eac32c81f10d3932"
+    },
+    {
+      "path": "run/报告缺口关闭矩阵.md",
+      "size": 3961,
+      "sha256": "6c735d375f732babf5cc9baa61fef9de7c52e7b2f695705c64f251cea3a945b8"
+    },
+    {
+      "path": "run/版本绑定原始.txt",
+      "size": 28955,
+      "sha256": "fa3764783ca73b4605d7a235fa3966c5d0f6c2db927cff8ba58b40c3bc76f798"
+    },
+    {
+      "path": "run/版本绑定原始2.txt",
+      "size": 2476,
+      "sha256": "0e3c77f87588f37443c4c9a1f85c99bf0542566da6af3c6389fe9d5a5cd3d97d"
+    },
+    {
+      "path": "run/版本绑定原始3.txt",
+      "size": 3307,
+      "sha256": "30dd3578b3bab10de893d0ab53c2ba93b428be1e78934b4fcc0a45f4238f6a95"
+    },
+    {
+      "path": "run/版本绑定表.md",
+      "size": 8836,
+      "sha256": "d58a641cd691ced76348dc929149e9be5d22ad19ab1202457874c4692b910a30"
+    },
+    {
+      "path": "run/贡献与引用.md",
+      "size": 5342,
+      "sha256": "637cd5465148c7e38fdf18f4a9b9ef7022407efe56827e95564f8959584263a8"
+    },
+    {
+      "path": "run/进度看板.md",
+      "size": 32472,
+      "sha256": "bb2d791436bec900e23c8e6e414d4b54d842642cfe698a4448d18f7479236a86"
+    }
+  ],
+  "count": 254,
+  "external": [
+    {
+      "path": "/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.gds",
+      "present": "yes",
+      "size": 1040261456,
+      "sha256": "5d4258608784a1ff1953dec547f725f679dc6f57fadfcfb109818231811da9a3"
+    },
+    {
+      "path": "/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.cdl",
+      "present": "yes",
+      "size": 338643506,
+      "sha256": "9f1353d8929f2a18fe930a560b6db3eac356cfa8dbfa56811100aef418d0cc45"
+    },
+    {
+      "path": "/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.sdc",
+      "present": "yes",
+      "size": 3148,
+      "sha256": "8b3ca72f00474bdc6aefa4b1e7972f0a2e33670910b0ee8c941a98a90f10d7fe"
+    },
+    {
+      "path": "/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.v",
+      "present": "yes",
+      "size": 81573763,
+      "sha256": "3b9baccb30d1a73edd0062d028143a5aacf7622a543d984c366efe4fa85e4b5d"
+    },
+    {
+      "path": "/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.odb",
+      "present": "yes",
+      "size": 2366812837,
+      "sha256": "96466e90b191840f00923c42095bcb32a8068f0289b7c991b8da077e0e8ca47d"
+    },
+    {
+      "path": "/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.spef",
+      "present": "yes",
+      "size": 732615011,
+      "sha256": "ca27be0184981242839e45cc4e7cfea4fe4b8edc1d1b1c0ae12bbfef00e70430"
+    },
+    {
+      "path": "/home/h18/orfs/flow/results/sky130hd/sim/base/route.guide",
+      "present": "no",
+      "size": 0,
+      "sha256": ""
+    }
+  ]
+}

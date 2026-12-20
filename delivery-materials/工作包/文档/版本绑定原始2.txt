@@ -1,0 +1,53 @@
+== openroad ==
+bazel-nostamp 
+
+== key RTL (route A under test) ==
+806f35f05311ecc5459c3fc5451054db10cddffea9723e9e0f73d25938246ef7  sources/shared/rtl/p3_expert_row_b0.sv
+6bd9af1f535021b68c6de120245ee2b677427ad6b9bd079c8a448269388b8256  sources/shared/rtl/silu_q11.sv
+-rwxrwxrwx 1 h18 h18 13024 Oct 14 22:23 sources/shared/rtl/p3_expert_row_b0.sv
+
+== SoC build identity (gateware/bios) ==
+
+== ORFS final artifacts ==
+-rw-r--r-- 1 h18 h18  338643506 Dec 13 13:32 6_final.cdl
+-rw-r--r-- 1 h18 h18 1149674621 Dec 13 12:36 6_final.def
+-rw-r--r-- 1 h18 h18 1040261456 Dec 13 13:33 6_final.gds
+-rw-r--r-- 1 h18 h18 2366812837 Dec 13 12:36 6_final.odb
+-rw-r--r-- 1 h18 h18       3148 Dec 13 12:35 6_final.sdc
+-rw-r--r-- 1 h18 h18  732615011 Dec 13 12:37 6_final.spef
+-rw-r--r-- 1 h18 h18   81573763 Dec 13 12:36 6_final.v
+96466e90b191840f00923c42095bcb32a8068f0289b7c991b8da077e0e8ca47d  6_final.odb
+7345ae517e171aa7192e648c8430256d57a3564ac38e36a560ccebdc48486985  6_final.def
+3b9baccb30d1a73edd0062d028143a5aacf7622a543d984c366efe4fa85e4b5d  6_final.v
+8b3ca72f00474bdc6aefa4b1e7972f0a2e33670910b0ee8c941a98a90f10d7fe  6_final.sdc
+ca27be0184981242839e45cc4e7cfea4fe4b8edc1d1b1c0ae12bbfef00e70430  6_final.spef
+9f1353d8929f2a18fe930a560b6db3eac356cfa8dbfa56811100aef418d0cc45  6_final.cdl
+5d4258608784a1ff1953dec547f725f679dc6f57fadfcfb109818231811da9a3  6_final.gds
+
+== quantization model / arrays toolchain ==
+/mnt/c/1/student-mini-v1-cpu-gpu/data/arrays/cpu.npz
+/mnt/c/1/student-mini-v1-cpu-gpu/data/arrays/gpu.npz
+/mnt/c/1/student-mini-v1-cpu-gpu/sources/build/student-mini/native-nano/876398eac822028468e275044f350988a847429d5c3a2f3aed2be1e74ca47572/ptq.npz
+-- npz contents --
+data/arrays/cpu.npz ['actual_bits', 'golden_bits', 'length', 'ordinal', 'seed', 'signed_delta']
+    actual_bits (1000, 32) uint16
+    golden_bits (1000, 32) uint16
+    length (1000,) int32
+    ordinal (1000,) int32
+    seed (1000,) int32
+    signed_delta (1000, 32) float64
+data/arrays/gpu.npz ['actual_bits', 'golden_bits', 'length', 'ordinal', 'seed', 'signed_delta']
+    actual_bits (1000, 32) uint16
+    golden_bits (1000, 32) uint16
+    length (1000,) int32
+    ordinal (1000,) int32
+    seed (1000,) int32
+    signed_delta (1000, 32) float64
+
+== relevant python/driver versions ==
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+klayout                   0.30.14
+numpy                     2.3.5

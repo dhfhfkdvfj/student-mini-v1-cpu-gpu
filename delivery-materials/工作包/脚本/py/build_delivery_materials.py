@@ -14,13 +14,14 @@ Sources:
 """
 from __future__ import annotations
 import difflib
+import os
 import hashlib
 import shutil
 import sys
 import zipfile
 from pathlib import Path
 
-BASE = Path('/mnt/c/1/交付材料')
+BASE = Path(os.environ.get('DELIV_BASE', '/mnt/c/1/交付材料'))
 STAGE = BASE / '_stage'
 OUT = BASE / '工作包'
 FINAL = Path('/mnt/c/1/course-plan/最终交付')
@@ -206,6 +207,8 @@ for n in ('checklist_metrics.json', 'checklist_metrics_v9.json', 'checklist_a2_r
 cp_tree(STAGE / '05-日志', OUT / '日志')
 cp_tree(STAGE / '01-文档', OUT / '文档')
 cp_tree(STAGE / '03-证据包', OUT / '证据')
+cp_tree(STAGE / '00-一键复现', OUT / '一键复现')
+cp_tree(STAGE / '07-课程包依赖', OUT / '课程包依赖')
 for n in ('00-PACKAGE-README.md',):
     p = STAGE / n
     if p.exists():
@@ -215,12 +218,12 @@ for n in ('00-PACKAGE-README.md',):
 def stat(name):
     return tree_stats(OUT / name)
 
-stats = {n: stat(n) for n in ('代码', '脚本', '结果', '日志', '文档', '证据')}
+stats = {n: stat(n) for n in ('代码', '脚本', '结果', '日志', '文档', '证据', '一键复现', '课程包依赖')}
 total_n, total_b = tree_stats(OUT)
 
 pkg_readme = f"""# 工作包
 
-本项目《student-mini 前端设计与分析》的工作包，对应报告 `../报告.pdf`（v9，2026-12-20）。
+本项目《student-mini 前端设计与分析》的工作包，对应报告 `../报告.pdf`（v9，2026-12-21）。
 （压缩归档 `../工作包.zip` 是本目录的完整副本。）
 
 ## 目录结构
@@ -233,12 +236,14 @@ pkg_readme = f"""# 工作包
 | `日志/` | {stats['日志'][0]} | {stats['日志'][1] / 1e6:.1f} MB | 仿真/构建/签核原始日志（含 `signoff/`） |
 | `文档/` | {stats['文档'][0]} | {stats['文档'][1] / 1e6:.2f} MB | 执行报告、交付说明、各专题复核、清单自评 v4–v9 等 |
 | `证据/` | {stats['证据'][0]} | {stats['证据'][1] / 1e6:.1f} MB | 证据包（各轮签核/门级/物理证据，300 个文件） |
+| `一键复现/` | {stats['一键复现'][0]} | {stats['一键复现'][1] / 1e6:.2f} MB | 一键复现入口（quick/report/metrics/signoff/CPU/GPU/all） |
+| `课程包依赖/` | {stats['课程包依赖'][0]} | {stats['课程包依赖'][1] / 1e6:.2f} MB | SPEC、golden、冻结会话、MANIFEST、release 等课程包依赖 |
 | 合计（不含本 README） | {total_n} | {total_b / 1e6:.1f} MB | |
 
 ## 结果要点（详见 `结果/` 与 `../报告.pdf`）
 
 - 清单自评 v9：**100.0 / 100**（A 40 · B 20 · C 20 · D 20），明细见 `结果/评分自评/清单个人-自评-v9.md` 与 `checklist_metrics.json`。
-- CPU：RTL 三档/优化源码臂均 1000/1000 与 golden 一致（os 42,654,314 拍、o2b 32,691,143 拍、优化源码 37,912,744 拍）；布线后网表前 47,514,384 拍 → 后 41,109,644 拍（1.1558×，逐题几何 1.2052×），1000/1000 正确；优化后网表 11 个 nano token 与 RTL 相同。
+- CPU：RTL 三档/优化源码臂均 1000/1000 与 golden 一致（os 42,654,314 拍、o2b 32,691,143 拍、优化源码 37,912,744 拍）；布线后网表前 47,514,384 拍 → 后 41,109,644 拍（1.1558×，逐题几何 1.2052×），1000/1000 正确；优化前网表 11 个 nano token 与 RTL 相同（优化后网表镜像 prompt_tokens=0，A3.5 判据用优化前网表）。
 - GPU：优化后 RTL 1000/1000、门级优化前后各 1000/1000；RTL 逐题几何 1.2373×（总周期 187,088,542 → 134,027,053）；门级后臂总周期 146,119,916。
 - 25 个 ROM bank 重综合后 DRC/天线违规 0；CPU top 布线后 STA setup +0.1071 ns / hold +0.2189 ns（真实 OpenRAM 宏库）。
 
@@ -254,9 +259,15 @@ sha256sum -c SHA256SUMS.txt
 
 ## 来源与生成方式
 
-本目录由 `run/py/build_delivery_materials.py` 从 `run/dist/submission-final.zip`（2026-12-20 07:09 冻结版本，3,392 文件）解包重组，并从 `最终交付/01-报告与评分/` 与 `run/` 源文件补充基线源码、评分 JSON 与报告 HTML；未修改任何结果/日志/脚本内容。
+本目录由 `run/py/build_delivery_materials.py` 从 `run/dist/submission-final.zip`（2026-12-21 当前冻结版本）解包重组，并从 `最终交付/01-报告与评分/` 与 `run/` 源文件补充基线源码、评分 JSON 与报告 HTML；未修改任何结果/日志/脚本内容。
 """
 (OUT / 'README.md').write_text(pkg_readme, encoding='utf-8')
+# 工作包自身校验清单：让 `quick` 在只拷贝 工作包/ 的干净副本上也能做完整 sha256 自检
+_wp_lines = []
+for _p in sorted(OUT.rglob('*')):
+    if _p.is_file() and _p != OUT / 'SHA256SUMS.txt':
+        _wp_lines.append(f'{sha256(_p)}  {_p.relative_to(OUT).as_posix()}')
+(OUT / 'SHA256SUMS.txt').write_text('\n'.join(_wp_lines) + '\n', encoding='utf-8')
 pkg_total_n, pkg_total_b = tree_stats(OUT)
 
 # ---------------------------------------------------------------- report + top README
@@ -265,7 +276,7 @@ report_size = (BASE / '报告.pdf').stat().st_size
 
 top_readme = f"""# 交付材料
 
-- 日期：2026-12-20
+- 日期：2026-12-21
 - 项目：student-mini 前端设计与分析（《清单-个人-设计与分析》v9，自评 100.0 / 100）
 
 ## 内容

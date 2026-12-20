@@ -29,11 +29,14 @@ for f in dist/pin_compat_full.json dist/gds_lvs.json dist/openram_lib_repro.json
          logs/gpu_opt_compare.json; do
   cp "$P/run/$f" "$D/04-核心数据/$(basename $f)"
 done
-for f in 执行报告.md README.md 复算报告.md 复现说明-第三方.md 版本绑定表.md GPU门级仿真-开放问题.md GPU整芯片STA复核.md 签核阶梯复核.md 物理版图GDS-LVS补齐.md OpenRAM宏时序库重建与STA复核.md 整芯片签核实证补齐.md LLM-on-VexRiscv-开放问题.md LLM-on-VexRiscv-根号5.md CPU布线后网表1000题与A3.5-CPU复现.md \
+for f in 执行报告.md README.md 复算报告.md 复现说明-第三方.md 版本绑定表.md 贡献与引用.md GPU门级仿真-开放问题.md GPU整芯片STA复核.md 签核阶梯复核.md 物理版图GDS-LVS补齐.md OpenRAM宏时序库重建与STA复核.md 整芯片签核实证补齐.md LLM-on-VexRiscv-开放问题.md LLM-on-VexRiscv-根号5.md CPU布线后网表1000题与A3.5-CPU复现.md \
          physical-signoff/README.md physical-signoff/gates.csv; do
   cp "$P/run/$f" "$D/05-文档/$(basename $f)"
 done
 cp "$P/交付说明.md" "$D/05-文档/交付说明.md"
+cp "$P/run/版本绑定原始.txt" "$D/05-文档/版本绑定原始.txt"
+cp "$P/run/版本绑定原始2.txt" "$D/05-文档/版本绑定原始2.txt"
+cp "$P/run/版本绑定原始3.txt" "$D/05-文档/版本绑定原始3.txt"
 mkdir -p "$D/05-文档/规划"
 cp "$P/清单-个人-设计与分析.md" "$D/05-文档/规划/清单-个人-设计与分析.md" 2>/dev/null || cp "/mnt/c/Users/27638/Downloads/清单-个人-设计与分析.md" "$D/05-文档/规划/清单-个人-设计与分析.md"
 for n in SPEC.json MANIFEST.sha256 release.json README.md verify_release.py; do
@@ -43,6 +46,8 @@ cp -r "$C/data" "$D/06-课程包依赖/data"
 # 课程包冻结会话文件（nano 12 会话冻结 + model-card）显式列出，便于评审直达
 cp "$C/data/nano/sessions.json" "$D/06-课程包依赖/冻结会话-sessions.json"
 cp "$C/data/nano/model-card.json" "$D/06-课程包依赖/冻结会话-model-card.json"
+mkdir -p "$D/06-课程包依赖/sources/integration/litex/native_nano_bios"
+cp "$C/sources/integration/litex/native_nano_bios/Makefile" "$D/06-课程包依赖/sources/integration/litex/native_nano_bios/Makefile"
 cat > "$D/README-最终交付.md" <<'EOF'
 # 最终交付（2026-12-20 终审修复：清单满分 100.0，报告与自评一致）
 

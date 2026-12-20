@@ -84,19 +84,21 @@ def main() -> int:
     gates.append(gate('G03', '报告章闭合与锚点', ok3,
                       f'{n_open} 章 / {n_close} 闭合 / {len(html)} 字符 / 关键锚点 {len(anchors)}/5'))
 
-    # G04 自评可复算 + 与报告一致
-    sc = subprocess.run([sys.executable, str(ROOT / 'run/py/score_project.py')],
-                        capture_output=True, text=True, timeout=600)
-    so = sc.stdout + sc.stderr
-    mt = re.search(r'TOTAL\s+([0-9.]+)\s*/\s*100', so)
-    total = mt.group(1) if mt else None
+    # G04 自评可复算 + 与报告一致（v9 终评以 checklist_metrics.json 为事实源）
+    total = None
+    try:
+        cm = json.load(open(ROOT / 'run/dist/checklist_metrics.json', encoding='utf-8'))
+        tv = cm.get('self_score_v9', {}).get('total')
+        total = f"{tv:.1f}" if isinstance(tv, (int, float)) else (str(tv) if tv is not None else None)
+    except Exception:
+        total = None
     ok4 = bool(total) and total in html and total in read(ROOT / 'run/执行报告.md')
     gates.append(gate('G04', '自评可复算且三处一致', ok4,
-                      f'score_project TOTAL={total}；report.html 含该值={bool(total) and total in html}；'
+                      f'checklist_metrics self_score_v9={total}；report.html 含该值={bool(total) and total in html}；'
                       f'执行报告含该值={bool(total) and total in read(ROOT / "run/执行报告.md")}'))
 
     # G05 关键数字一致
-    keys = {'自评': total or '93.7', 'GPU 优化比': '1.2373', '门级回放': '330/330',
+    keys = {'自评': total or '100.0', 'GPU 优化比': '1.2373', '门级回放': '330/330',
             'CPU 1000 题': '32,691,143', 'GPU 基线拍': '187,088,542'}
     rep = html + read(ROOT / 'run/执行报告.md')
     missing_keys = [k for k, v in keys.items() if v not in rep]

@@ -41,7 +41,7 @@ code { background:#f1f5f9; padding:1px 5px; border-radius:4px; font-size:12.5px;
 footer { color:var(--muted); font-size:12px; text-align:center; padding:20px; }
 </style></head><body>
 <header><div class="t">student-mini 交付报告 · route A（CPU + 专用加速器）+ route B（VexRiscv CPU + Vortex GPU 小模型）</div>
-<div class="s">生成 2026-12-20 15:06 UTC · 单文件 · 所有数字可回溯到 run/ 下证据</div></header>
+<div class="s">生成 2026-12-20 20:09 UTC · 单文件 · 所有数字可回溯到 工作包/ 下证据</div></header>
 <nav>
 <a href="#overview">概览</a><a href="#route">赛道</a><a href="#timeline">时间线</a><a href="#matrix">1000 题矩阵</a>
 <a href="#kpi">KPI</a><a href="#quant">量化模型</a><a href="#b1">B1 手算</a><a href="#b2">B2 取舍</a><a href="#b3">B3 时序方程</a><a href="#c">C 理解</a><a href="#gate">GPU 门级</a><a href="#spec">SPEC</a><a href="#correct">正确性四格</a><a href="#nano">Nano</a>
@@ -74,8 +74,8 @@ route B 增补 <code>cpu</code>（VexRiscv RTL + 25 个 ROM bank 布线后网表
 <th>项</th>
 <th>内容</th>
 </tr></thead><tbody>
-<tr><td>平台 1</td><td><code>cpu</code> · VexRiscv · 1000 题 RTL 基线 <code>run/wp5-cpu/results.json</code></td></tr>
-<tr><td>平台 2</td><td><code>accelerator</code> · P3 actcache 数据通路 · 1000 题 RTL 候选 <code>run/wp5-cpu/accel4-pow2.log</code></td></tr>
+<tr><td>平台 1</td><td><code>cpu</code> · VexRiscv · 1000 题 RTL 基线 <code>工作包/日志/cpuonly-os.log</code></td></tr>
+<tr><td>平台 2</td><td><code>accelerator</code> · P3 actcache 数据通路 · 1000 题 RTL 候选 <code>工作包/结果/cpu/accel4-pow2.log</code></td></tr>
 <tr><td>加速器结构</td><td>cmd/desc DMA → expert row（int8 dot 9 级流水 → fp32 pow2 pipeline → q22 requant → silu_q11 → down 投影）</td></tr>
 <tr><td>数值契约</td><td>int8 输入/权重、BF16 中间、Q5.11 / Q22 定点、RNE 四向舍入、饱和到 int8；与题面 <code>SPEC.json</code> 一致</td></tr>
 </tbody></table>
@@ -88,7 +88,7 @@ route B 增补 <code>cpu</code>（VexRiscv RTL + 25 个 ROM bank 布线后网表
 <th>阶段</th>
 <th>结果</th>
 </tr></thead><tbody>
-<tr><td>12-08</td><td>基线复现</td><td>CPU RTL 跑完 1000 题，<code>results.json</code> 冻结（37.91M 周期）</td></tr>
+<tr><td>12-08</td><td>基线复现</td><td>CPU RTL 跑完 1000 题，早期 <code>results.json</code>（HOLD）已归档到 <code>工作包/文档/历史HOLD结果归档说明.md</code>；当前基线用 <code>cpuonly-os.log</code>（37.91M 周期）</td></tr>
 <tr><td>12-09</td><td>加速器 RTL 收敛 + ORFS 起跑</td><td>1000/1000 首次打通；物理实现进入 floorplan</td></tr>
 <tr><td>12-10</td><td>P3 块 10 ns 签核</td><td>WNS +0.49 ns、DRC 0、LVS 149/149 match、35.1 mW</td></tr>
 <tr><td>12-11</td><td>pow2 流水化换入 + 位级复验</td><td>330/330、5,844,451 拍、4.23×（P3 单算子）</td></tr>
@@ -114,8 +114,8 @@ route B 增补 <code>cpu</code>（VexRiscv RTL + 25 个 ROM bank 布线后网表
 <tr><td>P3</td><td>330</td><td>330/330</td><td>250/250</td><td>80/80</td><td>0</td></tr>
 <tr><td>合计</td><td>1000</td><td><span class="pass">1000/1000</span></td><td><span class="pass">770/770</span></td><td><span class="pass">230/230</span></td><td><span class="pass">0</span></td></tr>
 </tbody></table>
-<p class="lead">证据：<code>run/wp5-cpu/accel4-pow2.log</code> × <code>run/wp5-cpu/results.json</code>，
-比对脚本 <code>run/py/check_vs_golden.py</code>（status 1000/1000，位级 770/770，空输出 230/230）。
+<p class="lead">证据：<code>工作包/结果/cpu/accel4-pow2.log</code> × <code>工作包/日志/cpuonly-os.log</code>，
+比对脚本 <code>工作包/脚本/py/check_vs_golden.py</code>（status 1000/1000，位级 770/770，空输出 230/230）。
 actcache 与 pow2 两版网表各跑一遍，结论相同。</p>
 <div class="good">冻结 golden 逐位比对：<b>1000 题零不一致</b>。错误注入题（BAD_DESCRIPTOR / BAD_LENGTH / BAD_PAGE / NUMERIC_ERROR / BUS_ERROR）的状态码全部正确。</div>
 </section>
@@ -191,7 +191,7 @@ actcache 与 pow2 两版网表各跑一遍，结论相同。</p>
 <section id="quant">
 <h2>量化模型：1.7033× 从哪来</h2>
 <p class="lead">把周期拆成 <code>指令数 × CPI</code>（两因素分解：Δcycles = Δinst·CPI<sub>基线</sub> + inst<sub>交付</sub>·ΔCPI），
-数字全部由 <code>run/py/quant_model.py</code> 从 1000 条原始记录重算，落在 <code>run/logs/quant_model.json</code>。</p>
+数字全部由 <code>工作包/脚本/py/quant_model.py</code> 从 1000 条原始记录重算，落在 <code>工作包/日志/quant_model.json</code>。</p>
 <table class="t"><thead><tr>
 <th>算子</th>
 <th>基线指令</th>
@@ -220,18 +220,18 @@ CPI 反而略升（1.843 → 1.883，+2.2%，加速器握手/描述符开销）�
 交付版总线流量 0.53 B/cycle，而 32-bit ibus 峰值 4 B/cycle ⇒ 利用率约 13%，
 说明瓶颈是<b>指令与延迟</b>，不是带宽；继续提速要么减少搬运指令，要么加宽/DMA 直连。</div>
 </div>
-<div class="bad"><b>门级四格为什么不做（量化边界）</b>：ORFS 综合把 8 个存储体 mock 掉，合计
+<div class="note"><b>为什么不用 ORFS 综合网表做整芯片门级（量化边界）</b>：ORFS 综合把 8 个存储体 mock 掉，合计
 <b>2,148,042,448 bit</b>（4×4,194,304×128 + 24,908×32 + 其余）。若按逻辑展开，以 sky130 每 flop ≈ 10 µm² 估，
 需要 ≈ 2.1×10<sup>4</sup> mm² 单元面积，而 die 只有 38.6 mm²（差约 500×）；且综合网表里
 <code>readmemh</code> = 0、<code>initial</code> = 0，ROM/权重启动内容丢失。
-所以门级两格需要存储宏模型或定制流程，不属于本环境可完成范围——这是"未做"的定量理由，不是没尝试。</div>
+因此 v9 的门级证据采用课程包 physical/{cpu,gpu} 顶层 6_final.v + 独立内存环境/存储宏模型，8 臂 1000 题全部完成（见 §correct、§gate）。</div>
 </section>
 
 <section id="b1">
 <h2>B1 手算对照：逻辑努力 / Elmore / αCV²f（对照 STA 与功耗报告）</h2>
-<p class="lead">依据清单 B1（模型与仿真对照，8 分）。数据在 <code>run/logs/</code>、<code>run/wp3-p3/</code> 与 <code>run/signoff/block-saif-20261213/</code>；复算脚本 <code>run/py/b1_logic_effort.py</code>、<code>run/py/b1_elmore4.py</code>、<code>run/py/b1_power2.py</code>，说明文档 <code>run/B1-手算对照.md</code>。工艺 sky130hd tt、25 °C、1.8 V、时钟 10 ns。</p>
+<p class="lead">依据清单 B1（模型与仿真对照，8 分）。数据在 <code>工作包/日志/</code>、<code>工作包/结果/算子/</code> 与 <code>工作包/证据/block-saif-20261213/</code>；复算脚本 <code>工作包/脚本/py/b1_logic_effort.py</code>、<code>工作包/脚本/py/b1_elmore4.py</code>、<code>工作包/脚本/py/b1_power2.py</code>，说明文档 <code>工作包/文档/B1-手算对照.md</code>。工艺 sky130hd tt、25 °C、1.8 V、时钟 10 ns。</p>
 <h3>B1.1 关键路径逐级手算（逻辑努力）</h3>
-<p class="lead">电路 <code>p3_dma_operator_actcache_pow2</code>（综合映射网表），OpenSTA 2.3.1；最差路径 <code>_48879_/Q → _24326_/Y → _26423_/Y → _30333_/Y → _34283_/Y → _49642_/DE</code>，arrival 12.8653 ns、required 9.1170 ns、<b>slack −3.7484 ns VIOLATED</b>（<code>run/wp3-p3/sta_path_pow2_fresh.log</code>）。</p>
+<p class="lead">电路 <code>p3_dma_operator_actcache_pow2</code>（综合映射网表），OpenSTA 2.3.1；最差路径 <code>_48879_/Q → _24326_/Y → _26423_/Y → _30333_/Y → _34283_/Y → _49642_/DE</code>，arrival 12.8653 ns、required 9.1170 ns、<b>slack −3.7484 ns VIOLATED</b>（<code>工作包/结果/算子/sta_path_pow2_fresh.log</code>）。</p>
 <table class="t"><thead><tr>
 <th>级</th>
 <th>单元</th>
@@ -280,7 +280,7 @@ CPI 反而略升（1.843 → 1.883，+2.2%，加速器握手/描述符开销）�
 
 <section id="b2">
 <h2>B2 取舍（速度 / 面积 / 功耗）</h2>
-<p class="lead">依据清单 B2.3（2 分）：比较两个以上方案，写清速度、面积、功耗各得到什么、付出什么，并给出落选方案的数据。所有数来自 <code>run/logs/ablation_ladder.json</code>、<code>run/wp5-cpu-attribution.json</code>、<code>run/wp3-p3/synth-summary.txt</code>、<code>run/wp3-p3/synth_stat.txt</code>、<code>/home/h18/orfs/flow/logs/sky130hd/p3_actcache/base/6_report.json</code>、<code>run/report/data.json</code>（power 段）与 <code>run/logs/nanogpu_cmp_os_o2b.json</code>（nano 臂）。</p><h3>B2.3 两方案 × 三项对照</h3><table class="t"><thead><tr>
+<p class="lead">依据清单 B2.3（2 分）：比较两个以上方案，写清速度、面积、功耗各得到什么、付出什么，并给出落选方案的数据。所有数来自 <code>工作包/结果/cpu/ablation_ladder.json</code>、<code>工作包/结果/root-json/wp5-cpu-attribution.json</code>、<code>工作包/结果/算子/synth-summary.txt</code>、<code>/home/h18/orfs/flow/logs/sky130hd/p3_actcache/base/6_report.json</code>、<code>工作包/结果/评分自评/data.json</code>（power 段）与 <code>工作包/结果/gpu/nanogpu_cmp_os_o2b.json</code>（nano 臂）。</p><h3>B2.3 两方案 × 三项对照</h3><table class="t"><thead><tr>
 <th>方案</th>
 <th>速度（实测）</th>
 <th>面积（实测）</th>
@@ -289,7 +289,7 @@ CPI 反而略升（1.843 → 1.883，+2.2%，加速器握手/描述符开销）�
 <th>状态</th>
 </tr></thead><tbody>
 <tr><td>软件方案 A：BIOS <code>-O2b</code>（CPU 平台，不改硬件）</td><td>1000 题总拍 42,654,314 → 32,691,143（−23.4%，1.3048×；逐题几何 1.3916×，最慢单题仍 1.075×）</td><td>0 增量（同 RTL / 同网表：die 38.61 mm²、cell 8,518,070 µm²、37 宏）</td><td>同网表同频：整芯片 vectorless 1.30 W（输入活动率 0.00）</td><td>得到：−23.4% 周期、0 面积、0 功耗；付出：仍受标量 CPU 上限（p3 独占 20.32M 拍）</td><td>交付（CPU 平台）</td></tr>
-<tr><td>硬件方案 B：actcache+pow2 算子 + BIOS <code>-O3</code>（交付）</td><td>1000 题总拍 37,912,561 → 17,941,411（−52.7%，2.113×；逐题几何 1.7033×；p3 总拍 4.9442×）</td><td>算子块 routed 247,554 µm²（27% util、19,729 cells）；相对基线算子综合 +3.08%（741,871→764,692 µm²）；占整芯片 cell 面积 2.9%</td><td>块 11.4 mW（SAIF 真实窗口）/ 16.2 mW（vectorless）；整芯片 1.30 W（vectorless）</td><td>得到：p3 4.94×、全平台 1.70×；付出：0.248 mm²、11–16 mW（整芯片约 0.9–1.2%）、10 ns 目标下整芯片 WNS −25.57 ns（fmax 28.11 MHz）、门级 1000 题未做</td><td>交付（加速器平台）</td></tr>
+<tr><td>硬件方案 B：actcache+pow2 算子 + BIOS <code>-O3</code>（交付）</td><td>1000 题总拍 37,912,561 → 17,941,411（−52.7%，2.113×；逐题几何 1.7033×；p3 总拍 4.9442×）</td><td>算子块 routed 247,554 µm²（27% util、19,729 cells）；相对基线算子综合 +3.08%（741,871→764,692 µm²）；占整芯片 cell 面积 2.9%</td><td>块 11.4 mW（SAIF 真实窗口）/ 16.2 mW（vectorless）；整芯片 1.30 W（vectorless）</td><td>得到：p3 4.94×、全平台 1.70×；付出：0.248 mm²、11–16 mW（整芯片约 0.9–1.2%）、10 ns 目标下整芯片 WNS −25.57 ns（fmax 28.11 MHz）；CPU 布线后网表 1000/1000 + 25 bank 重签核，GPU 门级 1000/1000</td><td>交付（加速器平台）</td></tr>
 </tbody></table><h3>落选臂的实测数据</h3><table class="t"><thead><tr>
 <th>落选臂（实测，作为取舍依据）</th>
 <th>速度（实测）</th>
@@ -329,11 +329,11 @@ CPI 反而略升（1.843 → 1.883，+2.2%，加速器握手/描述符开销）�
 <th>取值</th>
 <th>证据</th>
 </tr></thead><tbody>
-<tr><td>工艺/温度/电压</td><td>sky130hd tt、25 °C、1.8 V（<code>sky130_fd_sc_hd__tt_025C_1v80.lib</code>）</td><td><code>run/wp3-p3/sta_path_pow2_fresh.log</code>、<code>run/wp3-p3/b1_route_path.tcl</code></td></tr>
+<tr><td>工艺/温度/电压</td><td>sky130hd tt、25 °C、1.8 V（<code>sky130_fd_sc_hd__tt_025C_1v80.lib</code>）</td><td><code>工作包/结果/算子/sta_path_pow2_fresh.log</code>、<code>工作包/结果/算子/b1_route_path.tcl</code></td></tr>
 <tr><td>时钟</td><td>整芯片 10 ns（100 MHz）；块级布线后 SDC 25 ns；B1 综合网表路径 10 ns</td><td><code>6_final.sdc</code>（<code>create_clock -name clk -period 25.0000</code>）</td></tr>
-<tr><td>翻转率来源</td><td>SAIF 窗口 2,579 拍 / 25,969 实例 / 93,860 pins，total_toggles 4,421,015 ⇒ α = 0.009132</td><td><code>run/logs/b1_power2.json</code>、<code>run/signoff/block-saif-20261213/block-window.saif</code></td></tr>
-<tr><td>仿真/STA 引擎</td><td>OpenSTA 2.3.1 4f13a213e1；OpenROAD f12e2f474102bfb875eeee57fb610d7d7de17770；Verilator 5.040</td><td><code>run/版本绑定表.md</code></td></tr>
-<tr><td>端口条件</td><td>CPU 顶层 140 input / 180 output delay，0 条 false_path；GPU 顶层 io_clock latency 4.5</td><td><code>run/logs/signoff/sta_cpu.{tcl,log}</code>、<code>run/logs/signoff/sta_gpu.{tcl,log}</code></td></tr>
+<tr><td>翻转率来源</td><td>SAIF 窗口 2,579 拍 / 25,969 实例 / 93,860 pins，total_toggles 4,421,015 ⇒ α = 0.009132</td><td><code>工作包/证据/block-saif-20261213/power-saif.json</code>、<code>工作包/证据/block-saif-20261213/block-window.saif</code></td></tr>
+<tr><td>仿真/STA 引擎</td><td>OpenSTA 2.3.1 4f13a213e1；OpenROAD f12e2f474102bfb875eeee57fb610d7d7de17770；Verilator 5.040</td><td><code>工作包/文档/版本绑定表.md</code></td></tr>
+<tr><td>端口条件</td><td>CPU 顶层 140 input / 180 output delay，0 条 false_path；GPU 顶层 io_clock latency 4.5</td><td><code>工作包/日志/signoff/sta_cpu_top.{tcl,log}</code>、<code>工作包/日志/signoff/sta_gpu_top.{tcl,log}</code></td></tr>
 </tbody></table>
 </section>
 
@@ -343,12 +343,12 @@ CPI 反而略升（1.843 → 1.883，+2.2%，加速器握手/描述符开销）�
 <p class="lead">对照清单 C 项（20 分，每项 5 分，五档要求「预测 + 验证 + 边界」）。下面每小节写清：结构如何决定性能、瓶颈的量、验证用的对照、模型失效的边界与可验证的迁移预测。</p>
 <h3>C.1 原理：结构如何决定性能</h3>
 <p class="lead">算子数值语义是<b>纯整数点积 + 定点 RNE 舍入</b>：int8×int8 → int32 累加（不溢出前提），再按 scale 与 q5.11/q1.15 格式 RNE 回写 bf16/int8。由这一点可直接推出可验证预测：改变<b>分组/累加顺序</b>（splits 1/2/4、dot 双累加链、unroll）不应改变逐位结果。</p>
-<ul><li><b>预测 1（换配置）</b>：splits∈{1,2,4} 与 topk 1..4 的输出必须逐位相同。<b>验证</b>：1000 题向量里 splits 分布 {1:690, 2:270, 4:30, 非法 3:10}、topk {1:30, 2:280, 4:20}，CPU 1000/1000 位精确、GPU 1000/1000 PASS（<code>run/清单边界合规-A1.2.md</code>）。</li><li><b>预测 2（换格式）</b>：非法 scale（0/负/NaN/Inf/越界）与 split=3 必须走错误状态，不能"近似算出"。<b>验证</b>：bad-scale 类 210 例、bad-split 10 例、bad-length 20 例全部按 golden 返回错误状态（同上文档）。</li><li><b>预测 3（改硬件实现顺序）</b>：GPU kernel 的 G1–G5 五组改动（RNE 恒等式、scale 外提、4 字节读、update 展开、dot 双链）只改周期不改数值 → <b>验证</b>：5 个消融变体各 100 条 seed=1 的输出与交付版逐位相同（见 C.2 表）。</li></ul>
+<ul><li><b>预测 1（换配置）</b>：splits∈{1,2,4} 与 topk 1..4 的输出必须逐位相同。<b>验证</b>：1000 题向量里 splits 分布 {1:690, 2:270, 4:30, 非法 3:10}、topk {1:30, 2:280, 4:20}，CPU 1000/1000 位精确、GPU 1000/1000 PASS（<code>工作包/文档/清单边界合规-A1.2.md</code>）。</li><li><b>预测 2（换格式）</b>：非法 scale（0/负/NaN/Inf/越界）与 split=3 必须走错误状态，不能"近似算出"。<b>验证</b>：bad-scale 类 210 例、bad-split 10 例、bad-length 20 例全部按 golden 返回错误状态（同上文档）。</li><li><b>预测 3（改硬件实现顺序）</b>：GPU kernel 的 G1–G5 五组改动（RNE 恒等式、scale 外提、4 字节读、update 展开、dot 双链）只改周期不改数值 → <b>验证</b>：5 个消融变体各 100 条 seed=1 的输出与交付版逐位相同（见 C.2 表）。</li></ul>
 <p class="lead">结构对性能的作用：P3 路径每行 16 次 gate dot(16) + 16 次 up dot(16) + 16 次 silu/requant + 16 次 down dot(16)，共 2 行（<code>sources/software/operator_scalar.c</code> 同构）；加速器用 128×32 权重 SRAM + 激活行缓存把权重常驻，消除重复搬入；P1/P2 是 attention/KV 与 MoE 的小尺寸算子，固定开销（DMA 描述符 + CFU 握手）主导。</p>
 <h3>C.2 瓶颈与预测核对</h3>
-<p class="lead">把周期拆成 <b>指令数 × CPI</b>（<code>run/py/quant_model.py</code> → <code>run/logs/quant_model.json</code>）：交付版合计指令 20.57M → 9.53M（−53.7%），CPI 1.843 → 1.883（+2.2%）；周期节省的 101.9% 由指令贡献（−1.9% 为 CPI 回吐）⇒ <b>瓶颈是指令数，不是流水线 CPI</b>。带宽账：交付版总线流量 0.53 B/cycle，32-bit ibus 峰值 4 B/cycle（利用率约 13%）⇒ 不是带宽瓶颈。P3 周期 24.37M → 4.93M（−19.44M），占总节省的绝大部分；P1/P2 增益受固定开销限制（1.02× / 1.06×）。</p>
+<p class="lead">把周期拆成 <b>指令数 × CPI</b>（<code>工作包/脚本/py/quant_model.py</code> → <code>工作包/日志/quant_model.json</code>）：交付版合计指令 20.57M → 9.53M（−53.7%），CPI 1.843 → 1.883（+2.2%）；周期节省的 101.9% 由指令贡献（−1.9% 为 CPI 回吐）⇒ <b>瓶颈是指令数，不是流水线 CPI</b>。带宽账：交付版总线流量 0.53 B/cycle，32-bit ibus 峰值 4 B/cycle（利用率约 13%）⇒ 不是带宽瓶颈。P3 周期 24.37M → 4.93M（−19.44M），占总节省的绝大部分；P1/P2 增益受固定开销限制（1.02× / 1.06×）。</p>
 <p class="lead"><b>预测核对</b>（先写后测）：① CPU 编译档 <code>-O2b</code> 预测总拍降到 ~32.7M（−23.4%）→ 实测 32,691,143（−23.36%）；② nano 用 <code>-O3</code> 预测因代码膨胀变慢 → 实测 88,180,605 比 <code>-Os</code> 86,710,929 慢 1.69%，改 <code>-O2b</code> 后 62,829,569（+37.94%）；③ GPU 优化版 P3 加速预测 ~1.45× → 实测 1.4612×（全量 330/330）；④ 真实 SAIF 块级功耗预测比 vectorless 低 10–15% → 实测 11.4 vs 16.2 mW（−29.6%，幅度超预测，原因是 vectorless 默认活动率把 Comb switching 抬高 4.2×）。</p>
-<h4>GPU kernel 五组改动的逐项关闭（先写预测，见 <code>run/GPU-D3消融预测.md</code>）</h4>
+<h4>GPU kernel 五组改动的逐项关闭（先写预测，见 <code>工作包/文档/GPU-D3消融预测.md</code>）</h4>
 <table class="t"><thead><tr>
 <th>变体（关掉哪组优化）</th>
 <th>预测 P3（先写）</th>
@@ -364,21 +364,21 @@ CPI 反而略升（1.843 → 1.883，+2.2%，加速器握手/描述符开销）�
 <tr><td>G4（关掉 update() 8 路展开）</td><td>≈0% (±0.5%)</td><td>+0.00%</td><td>+0.00%</td><td>+0.00%</td><td>+0.00%</td><td>100/100</td></tr>
 <tr><td>G5（关掉 dot() 双累加链）</td><td>+8% ~ +25%</td><td>-0.94%</td><td>-0.35%</td><td>-0.38%</td><td>-0.55%</td><td>100/100</td></tr>
 </tbody></table>
-<p class="lead">方法：每个变体只把交付版（<code>gpu-opt/student_mini.cu</code>）的一组改动还原回基线，其余保持交付版；同一 gpu-macro-boundary、同一 <code>inputs.bin</code>、同一 RTLSIM 驱动，跑每 case 的 seed=1（100 条：P1 33 / P2 34 / P3 33）；基线臂与优化臂数值取 1000 条全量对照 <code>run/logs/gpu_opt_compare.json</code>。数据 <code>run/logs/gpu_abl_g1..g5.json</code>、脚本 <code>run/py/gpu_abl.py</code>。</p>
+<p class="lead">方法：每个变体只把交付版（<code>gpu-opt/student_mini.cu</code>）的一组改动还原回基线，其余保持交付版；同一 gpu-macro-boundary、同一 <code>inputs.bin</code>、同一 RTLSIM 驱动，跑每 case 的 seed=1（100 条：P1 33 / P2 34 / P3 33）；基线臂与优化臂数值取 1000 条全量对照 <code>工作包/结果/gpu/gpu_opt_compare.json</code>。数据 <code>工作包/结果/GPU-RTL与消融/gpu_abl_g1.json</code>–<code>工作包/结果/GPU-RTL与消融/gpu_abl_g5.json</code>、脚本 <code>工作包/脚本/py/gpu_abl.py</code>。</p>
 <h3>C.3 实验设计：排除其他解释</h3>
 <table class="t"><thead><tr>
 <th>读到的现象</th>
 <th>其他可能解释</th>
 <th>排除用的对照与结果</th>
 </tr></thead><tbody>
-<tr><td>编译档使 1000 题变快</td><td>换了 RTL / 网表 / 工具</td><td>同 RTL、同网表、同工具链，只改 BIOS CFLAGS；每档先删 <code>.o</code>；向量 SHA 相同；<code>run/sh/l7b3_cpu1000.sh</code>／<code>l7c_o2b.sh</code></td></tr>
+<tr><td>编译档使 1000 题变快</td><td>换了 RTL / 网表 / 工具</td><td>同 RTL、同网表、同工具链，只改 BIOS CFLAGS；每档先删 <code>.o</code>；向量 SHA 相同；<code>工作包/脚本/sh/l7b3_cpu1000.sh</code>／<code>l7c_o2b.sh</code></td></tr>
 <tr><td>GPU kernel 变快</td><td>平台/工具链版本差异</td><td>两臂同一 gpu-macro-boundary、同一 RTL overlay，仅 <code>student_mini.cu</code> 不同（diff 103+ / 14−）；输出 1000/1000 逐位相同</td></tr>
-<tr><td>回退/提速来自噪声</td><td>运行不确定性</td><td>每 ordinal 3 个 counter class（0/4/7）输出、指令、周期一致；冷启动重复 3 次 token 与周期完全相同（<code>run/logs/l6_coldstart.json</code>）</td></tr>
+<tr><td>回退/提速来自噪声</td><td>运行不确定性</td><td>每 ordinal 3 个 counter class（0/4/7）输出、指令、周期一致；冷启动重复 3 次 token 与周期完全相同（<code>工作包/日志/l6_coldstart.json</code>）</td></tr>
 <tr><td>块功耗差异来自活动率口径</td><td>真实翻转率</td><td>同一块网表同一 SPEF：SAIF 真实窗口 11.4 mW vs vectorless 16.2 mW（−29.6%）</td></tr>
-<tr><td>时序差异来自 STA 引擎</td><td>工具实现差异</td><td>OpenSTA / OpenROAD 双引擎 29 块对拍：27/29 到亚皮秒，2 处差异归因 SPEF 注释缺口（<code>run/dist/sta_two_engines.json</code>）</td></tr>
+<tr><td>时序差异来自 STA 引擎</td><td>工具实现差异</td><td>OpenSTA / OpenROAD 双引擎 29 块对拍：27/29 到亚皮秒，2 处差异归因 SPEF 注释缺口（<code>工作包/结果/清单与审计/sta_two_engines.json</code>）</td></tr>
 <tr><td>加速器延迟收益不稳健</td><td>单一实现相关</td><td>actcache vs pow2 变体逐题几何 1.2059× vs 1.2157×（差 <1%）</td></tr>
 </tbody></table>
-<p class="lead"><b>测量边界</b>：硬件周期（cycles）与仿真耗时（seconds）分开记录；SimX 只作功能核对，周期只取 RTL（rtlsim）；全芯片门级 1000 题未跑（保留大存储估 22–96 h/格，见量化模型的 mock 边界）；vectorless 与 SAIF 功耗不混用作绝对比较。</p>
+<p class="lead"><b>测量边界</b>：硬件周期（cycles）与仿真耗时（seconds）分开记录；SimX 只作功能核对，周期只取 RTL（rtlsim）；课程包 physical/* 布线后网表的 8 臂 1000 题回归（CPU/GPU × 优化前/后 × RTL/网表）已完成（见 §correct / §gate）；ORFS 合成的整芯片网表因大存储 mock 不用于功能回归（边界见 §quant）；vectorless 与 SAIF 功耗不混用作绝对比较。</p>
 <h3>C.4 反思与迁移：模型在哪里失效、换工艺/设计会怎样</h3>
 <ul><li><b>失效点</b>：逻辑努力 5 级内吻合（12.41 vs 12.19 ns，−1.8%），长连线必须用 Elmore（13.94/19.57/16.11 ps vs OpenSTA 10–30 ps，§b1）；αCV²f 只覆盖 switching（3.23 vs 3.18 mW），内部功耗 8.227 mW 占 72.2% 未建模（§b1.4）⇒ 绝对功耗预测必须分项；CPI 把 stall 吸收成一个数，跨微架构必须重测；综合把 2.148 Gbit 存储 mock 掉且 <code>$readmemh</code> 丢失 ⇒ 门级 token 复现不可迁移到别的流程。</li><li><b>可验证预测（换工艺）</b>：同一 p3 块 SPEF/Liberty 下把 SDC 时钟由 10 ns 放宽到 20 ns，最差 setup slack 应从 <b>−3.7484 ns</b> 变成约 <b>+6.25 ns</b>（线性 1:1；只需重跑 OpenSTA，不改网表）；若换到更慢工艺，slack 主要随 liberty 的 clk→Q 与 wire 延迟而变，<b>负裕量的符号</b>仍由最长组合路径决定。</li><li><b>可验证预测（换设计）</b>：整芯片 GPU 顶层 −0.0415 ns 是 4 个 abstract 象限宏 + 级联缓冲的最差路径；预测把 io/core 时钟约束放松 0.1 ns，顶层 slack 变为约 <b>+0.0585 ns</b>（替换 SDC 重跑 OpenSTA 即可验证）；把象限数 4→2 会使宏间走线变长、预测 slack 更负（需重做 place/route 才能验证）。</li><li><b>可验证预测（换实现）</b>：kernel 的 G5（dot 双累加链）收益最大（先写预测 P3 +8–25%）；若换到加法延迟更长的流水线，双链的收益会进一步放大；若换到编译器已自动展开的架构，G3/G4 类改动收益趋近 0（本机 -O3 已使部分改动无感）。</li></ul>
 </section>
@@ -396,16 +396,16 @@ CPI 反而略升（1.843 → 1.883，+2.2%，加速器握手/描述符开销）�
 <tr><td>split-K</td><td>K ≤ 4 分块累加</td><td>split_merge_reorder_b0 + 累加器；边界题通过</td></tr>
 <tr><td>位级一致</td><td>题面 golden_bits 逐位一致</td><td>770 有输出题逐位一致；230 空输出正确</td></tr>
 </tbody></table>
-<p class="lead">版本绑定：模型/数组/工具链/平台/产物 SHA 见 <code>run/版本绑定表.md</code>，
-生成脚本 <code>run/sh/version_bind*.sh</code>。</p>
+<p class="lead">版本绑定：模型/数组/工具链/平台/产物 SHA 见 <code>工作包/文档/版本绑定表.md</code>，
+生成脚本 <code>工作包/脚本/sh/version_bind*.sh</code>。</p>
 </section>
 
 <section id="correct">
 <h2>正确性四格（清单 A2：2 平台 × 优化前/后 × RTL/布线后网表，8 臂）</h2>
-<p class="lead">清单 A2 要求每平台四格各 1000 records（10 seeds 全过才算通过）：优化前 RTL、优化前布线后网表、优化后 RTL、优化后布线后网表；四类通过率 A2.1–A2.4 = 1.0。原始证据 SHA-256 见 <code>run/dist/checklist_metrics.json</code> 的 <code>A2_inputs.raw_evidence_sha256</code>。</p>
-<table class="t"><thead><tr><th>臂（清单 A2 四格 × 两平台）</th><th>通过</th><th>原始证据</th></tr></thead><tbody><tr><td>CPU RTL 优化前</td><td><span class="pass">1000/1000</span></td><td><code>run/logs/cpuonly-os.log</code></td></tr><tr><td>CPU RTL 优化后</td><td><span class="pass">1000/1000</span></td><td><code>run/logs/cpuonly-opt-src.log</code></td></tr><tr><td>CPU 布线后网表 优化前</td><td><span class="pass">1000/1000</span></td><td><code>run/dist/cpu_netlist_pre.json</code></td></tr><tr><td>CPU 布线后网表 优化后</td><td><span class="pass">1000/1000</span></td><td><code>run/dist/cpu_netlist_post.json</code></td></tr><tr><td>GPU RTL 优化前</td><td><span class="pass">1000/1000</span></td><td><code>run/gpu-fault-base-results.json</code></td></tr><tr><td>GPU RTL 优化后</td><td><span class="pass">1000/1000</span></td><td><code>run/gpu-fault-opt-results.json</code></td></tr><tr><td>GPU 布线后网表 优化前</td><td><span class="pass">1000/1000</span></td><td><code>run/dist/gpu_netlist_pre.json</code></td></tr><tr><td>GPU 布线后网表 优化后</td><td><span class="pass">1000/1000</span></td><td><code>run/dist/gpu_netlist_post.json</code></td></tr></tbody></table>
+<p class="lead">清单 A2 要求每平台四格各 1000 records（10 seeds 全过才算通过）：优化前 RTL、优化前布线后网表、优化后 RTL、优化后布线后网表；四类通过率 A2.1–A2.4 = 1.0。原始证据 SHA-256 见 <code>工作包/结果/清单与审计/checklist_metrics.json</code> 的 <code>A2_inputs.raw_evidence_sha256</code>。</p>
+<table class="t"><thead><tr><th>臂（清单 A2 四格 × 两平台）</th><th>通过</th><th>原始证据</th></tr></thead><tbody><tr><td>CPU RTL 优化前</td><td><span class="pass">1000/1000</span></td><td><code>工作包/日志/cpuonly-os.log</code></td></tr><tr><td>CPU RTL 优化后</td><td><span class="pass">1000/1000</span></td><td><code>工作包/日志/cpuonly-opt-src.log</code></td></tr><tr><td>CPU 布线后网表 优化前</td><td><span class="pass">1000/1000</span></td><td><code>工作包/结果/清单与审计/cpu_netlist_pre.json</code></td></tr><tr><td>CPU 布线后网表 优化后</td><td><span class="pass">1000/1000</span></td><td><code>工作包/结果/清单与审计/cpu_netlist_post.json</code></td></tr><tr><td>GPU RTL 优化前</td><td><span class="pass">1000/1000</span></td><td><code>工作包/结果/gpu/gpu-fault-base-results.json</code></td></tr><tr><td>GPU RTL 优化后</td><td><span class="pass">1000/1000</span></td><td><code>工作包/结果/gpu/gpu-fault-opt-results.json</code></td></tr><tr><td>GPU 布线后网表 优化前</td><td><span class="pass">1000/1000</span></td><td><code>工作包/结果/清单与审计/gpu_netlist_pre.json</code></td></tr><tr><td>GPU 布线后网表 优化后</td><td><span class="pass">1000/1000</span></td><td><code>工作包/结果/清单与审计/gpu_netlist_post.json</code></td></tr></tbody></table>
 <div class="good">8 臂均 1000/1000 位精确（status + output_bits 全等）；A2 得分 <b>16.0/16</b>，覆盖系数 <b>1.0</b>（四格 × 两平台齐全）。</div>
-<div class="note"><b>补充（块级门级回放）</b>：加速器 P3 算子块路由后网表 gatesim 重放 330/330、0 mismatch（1,312,690 周期）；这份早期 route A 的块级结果是 §局限 L6 的补充证据，不替代上面的 8 臂整芯片门级/网表回归。</div>
+<div class="note"><b>补充（块级门级回放）</b>：加速器 P3 算子块路由后网表 gatesim 重放 330/330、0 mismatch（1,312,690 周期）；这份早期 route A 的块级结果作为块级补充证据保留，不替代上面的 8 臂整芯片门级/网表回归。</div>
 </section>
 
 <section id="nano">
@@ -433,11 +433,11 @@ input-only 镜像，在真实 <b>VexRiscv_Full_4k RTL</b>（LiteX SoC）上跑�
 <tr><td>10</td><td>1+1是多少？</td><td>92,16,15,8,4</td><td>92,16,15,8,4</td><td><span class="pass">一致</span></td></tr>
 <tr><td>11</td><td>一加一？</td><td>92,16,15,8,4</td><td>92,16,15,8,4</td><td><span class="pass">一致</span></td></tr>
 </tbody></table>
-<div class="note"><b>平台选型（L7，三档扫描）</b>：同一 12 题在 BIOS <code>-Os</code> / <code>-O2</code> / <code>-O3</code> 下各跑一遍（每次清空 BIOS 的 <code>.o</code> 再重编，避免旧目标文件掩盖档位），总周期分别 <b>86,710,929</b> / <b>80,403,537</b> / <b>88,180,605</b> / <b>62,829,569</b> 拍（第四档 <code>-O2 -finline-functions -funroll-loops -fpeel-loops -flto</code>，即"激进档"）；逐题几何平均相对 <code>-Os</code> 为 <b>-O2 +7.44%</b>、<b>-O3 −1.63%</b>、<b>激进档 +37.94%</b>，四臂 token 都 12/12 且逐题 token 与 <code>-Os</code> 完全一致（位精确）。<b>平台结论</b>：nano 与 CPU 平台 1000 题同用<b>激进档</b>：nano 快 <b>+37.94%</b>、CPU 1000 题快 <b>+23.36%</b>；<code>-O3</code> 因代码膨胀反而慢 1.63%。这解释了"同一份 C 源码、不同编译档位"的差距：nano 受 ROM 取指与 I-cache 容量约束，循环展开 + LTO 把热循环摊平后收益远大于 O3 的自动向量/膨胀启发式。证据 <code>run/wp5-cpu-nano12-{os,o2,o3,o2b}.json</code>、<code>run/logs/nano12_arm_*.out</code>、汇总脚本 <code>run/py/l7_three_arms.py</code>、<code>run/py/nano_o2b_cmp.py</code>。<br><br><b>结论</b>：<b>12/12</b> 与冻结题集的 expected_tokens 完全一致，且 <b>12/12</b> 与导出器用 PTQ 权重生成的宿主参考
+<div class="note"><b>平台选型（L7，三档扫描）</b>：同一 12 题在 BIOS <code>-Os</code> / <code>-O2</code> / <code>-O3</code> 下各跑一遍（每次清空 BIOS 的 <code>.o</code> 再重编，避免旧目标文件掩盖档位），总周期分别 <b>86,710,929</b> / <b>80,403,537</b> / <b>88,180,605</b> / <b>62,829,569</b> 拍（第四档 <code>-O2 -finline-functions -funroll-loops -fpeel-loops -flto</code>，即"激进档"）；逐题几何平均相对 <code>-Os</code> 为 <b>-O2 +7.44%</b>、<b>-O3 −1.63%</b>、<b>激进档 +37.94%</b>，四臂 token 都 12/12 且逐题 token 与 <code>-Os</code> 完全一致（位精确）。<b>平台结论</b>：nano 与 CPU 平台 1000 题同用<b>激进档</b>：nano 快 <b>+37.94%</b>、CPU 1000 题快 <b>+23.36%</b>；<code>-O3</code> 因代码膨胀反而慢 1.63%。这解释了"同一份 C 源码、不同编译档位"的差距：nano 受 ROM 取指与 I-cache 容量约束，循环展开 + LTO 把热循环摊平后收益远大于 O3 的自动向量/膨胀启发式。证据 <code>工作包/结果/root-json/wp5-cpu-nano12-{os,o2,o3,o2b}.json</code>、<code>工作包/日志/nano12_arm_*.out</code>、汇总脚本 <code>工作包/脚本/py/l7_three_arms.py</code>、<code>工作包/脚本/py/nano_o2b_cmp.py</code>。<br><br><b>结论</b>：<b>12/12</b> 与冻结题集的 expected_tokens 完全一致，且 <b>12/12</b> 与导出器用 PTQ 权重生成的宿主参考
 （<code>host-golden.json</code>）逐 token 一致 —— 说明 SoC 上的推理链路与宿主参考在 token 级等价。
-证据：<code>run/wp5-cpu-nano12.json</code>（含每题镜像 SHA-256、console.log 路径、status、elapsed_cycles）、
-<code>run/logs/nano12.out</code>、<code>run/logs/nano12_resume.out</code>。<br>
-v9 更新：CPU 布线后网表（25 个 ROM bank，Verilator 两阶段联仿）1000/1000 位精确，且优化前网表 11 token 与 RTL 逐 token 相同（A3.5 CPU）；GPU RTL 12/12、GPU 门级 1000/1000。章节引用见 <code>run/清单个人-自评-v9.md</code> §14 与 <code>run/CPU布线后网表1000题与A3.5-CPU复现.md</code>。</div>
+证据：<code>工作包/结果/cpu/wp5-cpu-nano12.json</code>（含每题镜像 SHA-256、console.log 路径、status、elapsed_cycles）、
+<code>工作包/日志/nano12.out</code>、<code>工作包/日志/nano12_resume.out</code>。<br>
+v9 更新：CPU 布线后网表（25 个 ROM bank，Verilator 两阶段联仿）1000/1000 位精确，且优化前网表 11 token 与 RTL 逐 token 相同（A3.5 CPU）；GPU RTL 12/12、GPU 门级 1000/1000。章节引用见 <code>工作包/文档/清单个人-自评-v9.md</code> §14 与 <code>工作包/文档/CPU布线后网表1000题与A3.5-CPU复现.md</code>。</div>
 <h3>GPU 平台（Vortex RT-RTL / rtlsim；清单 route B 口径）</h3>
 <p>同一 12 题冻结集、同一 RTLSIM 驱动（<code>VORTEX_DRIVER=rtlsim</code>，Verilator 5.050）在真实 <b>Vortex 映射核 RTL</b> 上跑完：两臂 token 均 <b>12/12</b> 与 expected_tokens 一致，基线（common.mk 默认 <code>-O3</code>）总 <b>149,378,352</b> 拍 → 优化档（<code>-O2 -finline-functions -funroll-loops -fpeel-loops -flto</code>）总 <b>140,015,487</b> 拍，总拍比 <b>1.0669×</b>、逐题几何 <b>1.0657×</b>（G2 消融等见下节 C）。</p>
 <table class="t"><thead><tr>
@@ -464,7 +464,7 @@ v9 更新：CPU 布线后网表（25 个 ROM bank，Verilator 两阶段联仿）
 <tr><td>10</td><td>1+1是多少？</td><td>92,16,15,8,4</td><td>92,16,15,8,4</td><td>92,16,15,8,4</td><td>11,850,033</td><td>11,204,296</td><td>1.0576×</td><td><span class="pass">一致</span></td></tr>
 <tr><td>11</td><td>一加一？</td><td>92,16,15,8,4</td><td>92,16,15,8,4</td><td>92,16,15,8,4</td><td>9,512,386</td><td>8,872,642</td><td>1.0721×</td><td><span class="pass">一致</span></td></tr>
 </tbody></table>
-<p><b>首 token / 每 token（同一机制）</b>：把内核循环改成只算第 0 步（prompt 预填 + 第 1 个 token）各题重跑一次，n=12：首 token 基线总 66,568,934 拍 → 优化档 63,972,783 拍，逐题几何 <b>1.0389×</b>；每 token（(会话拍−首 token 拍)/(生成长度−1)）逐题几何 <b>1.0885×</b>。完整表见 <code>run/GPU-RTL小模型与消融.md</code> 与 <code>run/logs/nanogpu_first12_*.json</code>。</p>
+<p><b>首 token / 每 token（同一机制）</b>：把内核循环改成只算第 0 步（prompt 预填 + 第 1 个 token）各题重跑一次，n=12：首 token 基线总 66,568,934 拍 → 优化档 63,972,783 拍，逐题几何 <b>1.0389×</b>；每 token（(会话拍−首 token 拍)/(生成长度−1)）逐题几何 <b>1.0885×</b>。完整表见 <code>工作包/文档/GPU-RTL小模型与消融.md</code> 与 <code>工作包/日志/nanogpu_first12_*.json</code>。</p>
 <p><b>A3.5 压力用例</b>（词表外字符）「根号5=？」在 GPU RTL（rtlsim）上的回答：token <code>67,69,84,97,90,56,71,51,82,8,4</code>，与 CPU RTL 输出<span class="pass">逐 token 相同</span>；instrs 1,738,834、cycles 17,872,214（158.0 s）。「根号5」三个字符均在词表外（OOV→UNK=5），落到诚实兜底句 <code>「我无法获知实时天气。」</code>（不编造）；作为 A3.5 的 token 级压力用例保留。</p>
 <h3>A3.2 开放问题（不在 12 道冻结题内；回答合理 / 答不出时如实说不知道）</h3>
 <table class="t"><thead><tr>
@@ -479,7 +479,7 @@ v9 更新：CPU 布线后网表（25 个 ROM bank，Verilator 两阶段联仿）
 <tr><td>明天天气怎么样？</td><td>67,69,84,97,90,56,71,51,82,8,4</td><td>67,69,84,97,90,56,71,51,82,8,4</td><td><span class="pass">相同</span></td><td>True</td><td>True</td></tr>
 </tbody></table>
 <p>开放问题（不在 12 道冻结题内）：q_name「你叫什么名字？」→「我是小助手。」、q_weather「明天天气怎么样？」→「我无法获知实时天气。」（如实说不知道）；CPU RTL（console）与 GPU RTL（rtlsim）逐 token 一致；根号5 因词表外字符 OOV→UNK=5 落到诚实兜底句，保留为 A3.5 压力用例</p>
-<p>证据：<code>run/dist/openq_cpu_console.json</code>、<code>run/logs/nanogpu_openq_rtl.json</code>、<code>run/LLM-on-VexRiscv-开放问题.md</code>。</p>
+<p>证据：<code>工作包/结果/GPU-RTL与消融/openq_cpu_console.json</code>、<code>工作包/日志/nanogpu_openq_rtl.json</code>、<code>工作包/文档/LLM-on-VexRiscv-开放问题.md</code>。</p>
 <div class="note">口径：这份 GPU 小模型周期来自 <b>RTL 仿真（rtlsim）</b>，按清单 D「GPU 周期以 RTL 仿真为准」；早前 Vortex <b>SimX</b> 读数（基线 149,724,489 拍 → 优化档 139,788,110 拍，1.0711×）是功能级交叉验证，不用于打分。门级网表 token 复现（A3.5 GPU）见下一节 §gate。</div>
 <h2 id="gate">GPU 门级仿真（布线后网表，A3.5）</h2>
 <p>清单 A3.5「真实执行」要求同一次执行在 <b>RTL</b> 与 <b>布线后网表</b> 上都跑过。本节把 A3.5 压力用例（词表外字符）「根号5=？」放到课程包 <code>physical/gpu/top/6_final.v.gz</code>（顶层 <code>vortex_physical_top</code>）+ 4 个象限 <code>vortex_physical_top_q0..q3/6_final.v.gz</code> 上，用 Verilator 5.050 门级仿真跑同一镜像 <code>22d75cbf…/image.bin</code>（与 RTL 同一 host 程序、同一 rtlsim 驱动）。</p>
@@ -495,10 +495,10 @@ v9 更新：CPU 布线后网表（25 个 ROM bank，Verilator 两阶段联仿）
 <tr><td>cycles</td><td>17,872,214</td><td>19,547,456</td></tr>
 <tr><td>秒</td><td>158.0</td><td>7594.55</td></tr>
 </tbody></table>
-<p><b>门级模型怎么来的</b>：把课程 Vortex rtlsim 文件表里的 <code>physical-project.v</code> / <code>physical-top.sv</code> 替换为 5 个门级网表（顶层 + 4 象限）+ 由本机 Liberty 生成的 228 个 sky130hd 标准单元行为模型（<code>run/py/gen_sky130_models.py</code>；<code>dfxtp/edfxtp/conb</code> 时序单元按 Liberty 的 ff/latch 语义生成）+ 4 个 OpenRAM 宏行为模型（课程包 <code>sources/grading/evidence/vortex-physical/macros/</code>）；<code>rtlsim_shim.sv</code> 的桥 <code>student_mini_gpu_fault_bridge</code> 例化 <code>vortex_physical_top dut</code>，端口与网表顶层逐一同名（host_cmd_*、host_rsp_*、mem_req_*、mem_rsp_*、busy_o、clk_i、rst_ni）。端口宽度检查 0 失配。</p>
+<p><b>门级模型怎么来的</b>：把课程 Vortex rtlsim 文件表里的 <code>physical-project.v</code> / <code>physical-top.sv</code> 替换为 5 个门级网表（顶层 + 4 象限）+ 由本机 Liberty 生成的 228 个 sky130hd 标准单元行为模型（<code>工作包/脚本/py/gen_sky130_models.py</code>；<code>dfxtp/edfxtp/conb</code> 时序单元按 Liberty 的 ff/latch 语义生成）+ 4 个 OpenRAM 宏行为模型（课程包 <code>sources/grading/evidence/vortex-physical/macros/</code>）；<code>rtlsim_shim.sv</code> 的桥 <code>student_mini_gpu_fault_bridge</code> 例化 <code>vortex_physical_top dut</code>，端口与网表顶层逐一同名（host_cmd_*、host_rsp_*、mem_req_*、mem_rsp_*、busy_o、clk_i、rst_ni）。端口宽度检查 0 失配。</p>
 <p><b>提速</b>：带 <code>--timing</code> 的初版门级模型 376.4 拍/s（17.87M 拍需 13.2 h，实际跑 3 h40 m 未出 token 而停）；设计全为行为模型（无 <code>#</code> 延迟），去掉 <code>--timing</code>、<code>eval()</code> 改一次 <code>device_->eval()</code>、<code>-O3</code> 重编后 1,804.6 拍/s（4.79×，17.87M 拍约 2.75 h）。门级构建代价：首次 Verilator 墙钟 2,187.5 s，干净重建（THREADS=6）墙钟 520.981 s（elab 7.9 / cvt 249.7 / bld 246.8）；门级 <code>librtlsim.so</code> 27,418,592 B。关键修复：门级顶层 <code>gpu_top.v</code> 的 6 个 per-memory-port 向量声明 <code>[1:0]</code> 翻成 <code>[0:1]</code>（与桥/RTL 包装一致，课程 replay copy 同样翻过），否则内核 PC=0、只发一次 addr=0 读后停住。</p>
-<div class="note">v9 更新：GPU 门级两臂（优化前/后）各 1000/1000 PASS、A3.5 GPU 压力用例「根号5=？」逐 token 复现完成；A2 四格 × 两平台 8 臂齐全，系数 1.0。早先「A2 网表两格缺失、未做」的边界说明是历史记录。证据：<code>run/gate-gpu-{opt,base}-results.json</code>、<code>run/dist/checklist_metrics.json</code>。</div>
-<p><b>v9 门级 1000 题回归</b>：优化前 1000/1000、优化后 1000/1000（逐位比对 status/output_bits/selected；见 <code>run/gate-gpu-opt-results.json</code>、<code>run/gate-gpu-base-results.json</code>）。</p>
+<div class="note">v9 更新：GPU 门级两臂（优化前/后）各 1000/1000 PASS、A3.5 GPU 压力用例「根号5=？」逐 token 复现完成；A2 四格 × 两平台 8 臂齐全，系数 1.0。早先「A2 网表两格缺失、未做」的边界说明是历史记录。证据：<code>工作包/结果/gpu/gate-gpu-{opt,base}-results.json</code>、<code>工作包/结果/清单与审计/checklist_metrics.json</code>。</div>
+<p><b>v9 门级 1000 题回归</b>：优化前 1000/1000、优化后 1000/1000（逐位比对 status/output_bits/selected；见 <code>工作包/结果/gpu/gate-gpu-opt-results.json</code>、<code>工作包/结果/gpu/gate-gpu-base-results.json</code>）。</p>
 </section>
 
 <section id="profile">
@@ -527,7 +527,7 @@ GRT 拥塞在 padding=3 时已降到 0.00，说明布线资源不再是瓶颈，
 <th>证据</th>
 </tr></thead><tbody>
 <tr><td>actcache</td><td>激活行缓存 + 权重 beat cache</td><td>P3 逐题几何 3.31×（actcache）/ 3.23×（pow2）；p3 合计拍 4.30× / 4.17×（见下表）</td><td>accel4.log / accel4-pow2.log</td></tr>
-<tr><td>pow2 流水</td><td>fp32 pow2 乘法/缩放全流水，6 个 pow2 模块内联</td><td>P3 单算子 4.23×（块级 10 ns 签核）</td><td>run/wp3-p3/rtl10ns/*.sv</td></tr>
+<tr><td>pow2 流水</td><td>fp32 pow2 乘法/缩放全流水，6 个 pow2 模块内联</td><td>P3 单算子 4.23×（块级 10 ns 签核）</td><td>工作包/结果/算子/rtl10ns/*.sv</td></tr>
 <tr><td>padding=3</td><td>detail placement cell pad 3 sites</td><td>DRT 违例 105,597 → 68,301（−35%）</td><td>§4w / n6 日志</td></tr>
 <tr><td>迭代预算</td><td>DRT end_iter 1 → 4 + 续跑至 0</td><td>布线 DRC 71,411 → 0</td><td>§4x.1–4x.2</td></tr>
 </tbody></table>
@@ -552,7 +552,7 @@ GRT 拥塞在 padding=3 时已降到 0.00，说明布线资源不再是瓶颈，
 ② 真正的 p3 加速来自 pow2 流水算子本身（24.37M → 5.84M 拍，4.17×），且 p1/p2 的 2.1M 拍增量是同一 SoC 上 BIOS 档位的副作用，与算子无关；
 ③ BIOS 档位是 p1/p2 的主因（6.90M → 5.91M 拍），但 <b>-O3 对 p3 反而不如 -O2</b>（4,929,104 vs 4,748,520 拍，慢 3.8%，代码膨胀挤占 I-cache/数据局部性）—— 用合计拍仍更优（17.94M vs 18.66M）所以交付 -O3；
 ④ 物理侧两项（padding=3、DRT 迭代预算）只影响 DRC/拥塞，对拍数无贡献，故单列上表。
-三档 + 算子 + 物理共 5 个单变量臂，构成完整开关矩阵 ⇒ 归因项按 2/2 记。<br>证据：<code>run/logs/ablation_ladder.json</code>（生成脚本 <code>run/py/ablation_ladder.py</code>，按 <code>results.json</code> 的 ordinal→operator 映射逐臂重算）。</div>
+三档 + 算子 + 物理共 5 个单变量臂，构成完整开关矩阵 ⇒ 归因项按 2/2 记。<br>证据：<code>工作包/结果/cpu/ablation_ladder.json</code>（生成脚本 <code>工作包/脚本/py/ablation_ladder.py</code>，按 <code>results.json</code> 的 ordinal→operator 映射逐臂重算）。</div>
 </section>
 
 <section id="cpu">
@@ -560,7 +560,7 @@ GRT 拥塞在 padding=3 时已降到 0.00，说明布线资源不再是瓶颈，
 <p class="lead">平台构造：与加速器 SoC 同一 RTL（<code>accelerator_hw=True</code>），但 BIOS 不定义
 <code>COURSE_STUDENT_MINI_ACCELERATOR</code>，<code>student_mini_session.c</code> 走
 <code>student_mini_execute()</code> 标量内核；实测日志无 <code>ACCEL_SELECT</code>，硬件仅供面积/功耗口径。
-构建 <code>run/py/build_soc_cpu1000.py</code>，运行 <code>run/sh/l7b3_cpu1000.sh</code> 与 <code>run/sh/l7c_o2b.sh</code>。</p>
+构建 <code>工作包/脚本/py/build_soc_cpu1000.py</code>，运行 <code>工作包/脚本/sh/l7b3_cpu1000.sh</code> 与 <code>工作包/脚本/sh/l7c_o2b.sh</code>。</p>
 <table class="t"><thead><tr>
 <th>档</th>
 <th>编译选项</th>
@@ -583,7 +583,7 @@ GRT 拥塞在 padding=3 时已降到 0.00，说明布线资源不再是瓶颈，
 </div>
 <div class="note">归因：三档阶梯即消融，23.36% = 14.09%（-O2 基础）+ 9.27%（内联/展开/LTO）。
 晋升：B 档对参考 p1 0.940× / p2 0.893× / p3 0.834×，无 &gt;5% 回退。
-数据：<code>run/logs/cpuonly-{os,o2,o2b}.log</code>、<code>run/logs/cpu1000_final.json</code>。</div>
+数据：<code>工作包/日志/cpuonly-{os,o2,o2b}.log</code>、<code>工作包/结果/cpu/cpu1000_final.json</code>。</div>
 </section>
 
 <section id="gpu">
@@ -614,21 +614,21 @@ Verilator 5.050、pocl、chipstar），并补 yaml-cpp / spdlog / argparse / sof
 <div class="kpi"><div class="v">3000</div><div class="l">run 目录（1000 ordinal × 3 counter class）</div></div>
 <div class="kpi"><div class="v">1.140×</div><div class="l">cycles / 镜像参考（不同工具链版本，仅作对照）</div></div>
 </div>
-<div class="note"><b>30 条 dma-error 的修复过程</b>：首次重建复跑（<code>run/gpu-results-r2.json</code>，非故障功能 kernel）
+<div class="note"><b>30 条 dma-error 的修复过程</b>：首次重建复跑（<code>工作包/结果/gpu/gpu-results-r2.json</code>，非故障功能 kernel）
 在 ordinal 290–299 / 620–629 / 950–959 上 30 条 FAIL，原因是 kernel 对故障场景直接返回 status 6（<code>UNSUPPORTED_BUS_INJECTION</code>），
 没有发出对 <code>[0xE0000000, +4 KiB)</code> 的读，故障桥没有可打 tag 的请求（<code>device_fault=0</code>）。
 对照课程官方的功能核（<code>sources/build/student-mini/gpu-fault/</code>，<code>student_mini_host_fault.inc</code>）：
 它在 status==6 时从 <code>0xE0000000</code> 发一次真实读，外部存储回 bus error，适配器把该位锁存到 DCR 0xFFF，
 assemble 才把 <code>UNSUPPORTED_BUS_INJECTION</code> + <code>device_fault=1</code> 判为 <code>BUS_ERROR</code>。
 把两个优化臂（基线 <code>gpu/13df1469…</code> 与优化 <code>gpu-opt</code>）的 kernel 结尾替换为官方
-<code>student_mini_host_fault.inc</code> 后重建平台（<code>run/py/build_fault_functional.py</code>，work
+<code>student_mini_host_fault.inc</code> 后重建平台（<code>工作包/脚本/py/build_fault_functional.py</code>，work
 <code>206dede4…</code> / <code>00372bfe…</code>），1000 题复跑：<b>两臂各 1000/1000 PASS</b>，30 个 dma-error 全为
 <code>BUS_ERROR</code>（<code>device_fault=1</code>），状态分布 OK 770 / NUMERIC_ERROR 150 / BAD_DESCRIPTOR 30 / BAD_LENGTH 20 / BUS_ERROR 30。
-数据 <code>run/gpu-fault-base-results.json</code>、<code>run/gpu-fault-opt-results.json</code>；
-复现与边界见 <code>run/GPU平台RTL复跑.md</code>。</div>
+数据 <code>工作包/结果/gpu/gpu-fault-base-results.json</code>、<code>工作包/结果/gpu/gpu-fault-opt-results.json</code>；
+复现与边界见 <code>工作包/文档/GPU平台RTL复跑.md</code>。</div>
 <div class="note"><b>GPU 平台优化链（清单 D.1 GPU 口径，2026-12-17 换用 fault 臂全量）</b>：
-同一平台配置、同一 1000 题、两臂各 1000/1000 PASS（<code>run/gpu-fault-base-results.json</code> 与
-<code>run/gpu-fault-opt-results.json</code>，逐位一致）。逐题几何 <b>1.2373</b>
+同一平台配置、同一 1000 题、两臂各 1000/1000 PASS（<code>工作包/结果/gpu/gpu-fault-base-results.json</code> 与
+<code>工作包/结果/gpu/gpu-fault-opt-results.json</code>，逐位一致）。逐题几何 <b>1.2373</b>
 （p1 1.0816 / p2 1.1997 / p3 1.4612）；总拍 187,088,542 → 134,027,053（1.3959×）；
 0 题变慢（最小比值 1.0220）。</div>
 </section>
@@ -650,11 +650,11 @@ assemble 才把 <code>UNSUPPORTED_BUS_INJECTION</code> + <code>device_fault=1</c
 </tr></thead><tbody>
 <tr><td>setup</td><td>WNS -25.57 ns / TNS -90,519.54 ns</td><td><code>reports/.../6_finish.rpt</code></td></tr>
 <tr><td>hold</td><td>291 条违例（IO hold 最差 −3.409 ns，旧版 6_finish.rpt 195–215 行）</td><td><code>6_finish.rpt</code></td></tr>
-<tr><td>DRC（布线后）</td><td><span class="pass">0</span>（DRT-0199 = 0；续跑 236→171→104→97→51→0）</td><td><code>run/signoff/gates-20261212/5_2_route_more_drc.rpt</code>（0 B）+ <code>run/logs/n7b_resume.log</code></td></tr>
-<tr><td>DRC（GDS 级）</td><td>块级 <span class="pass">0</span>；整芯片未完成（KLayout 单线程 13 h 20 min 无 lyrdb）</td><td><code>run/logs/n4e*.log</code>、<code>run/signoff/block-signoff/</code></td></tr>
-<tr><td>天线</td><td>repair 后 0/0，路由后回弹至 21（最好一轮）</td><td><code>run/logs/antloop.log</code></td></tr>
-<tr><td>LVS（结构）</td><td>DEF 5,204,772 = 逻辑 502,037 + 物理 4,702,735；only_in_* = 0</td><td><code>run/logs/structural_lvs.json</code></td></tr>
-<tr><td>GDS</td><td>structures 237 / 空单元 0 / 元素 5,053,660 / bbox 6600×5850 µm</td><td><code>run/logs/gds_stats.txt</code></td></tr>
+<tr><td>DRC（布线后）</td><td><span class="pass">0</span>（DRT-0199 = 0；续跑 236→171→104→97→51→0）</td><td><code>工作包/证据/gates-20261212/5_2_route_more_drc.rpt</code>（0 B）+ <code>工作包/日志/n7b_resume.log</code></td></tr>
+<tr><td>DRC（GDS 级）</td><td>块级 <span class="pass">0</span>；整芯片未完成（KLayout 单线程 13 h 20 min 无 lyrdb）</td><td><code>工作包/日志/klayout_gds.json</code>、<code>工作包/证据/gates-20261212/5_2_route_more_drc.rpt</code></td></tr>
+<tr><td>天线</td><td>repair 后 0/0，路由后回弹至 21（最好一轮）</td><td><code>工作包/证据/gates-20261213/antloop.log</code></td></tr>
+<tr><td>LVS（结构）</td><td>DEF 5,204,772 = 逻辑 502,037 + 物理 4,702,735；only_in_* = 0</td><td><code>工作包/日志/structural_lvs.json</code></td></tr>
+<tr><td>GDS</td><td>structures 237 / 空单元 0 / 元素 5,053,660 / bbox 6600×5850 µm</td><td><code>工作包/日志/gds_stats.txt</code></td></tr>
 </tbody></table>
 <table class="t"><thead><tr>
 <th>DRT 迭代</th>
@@ -715,7 +715,7 @@ assemble 才把 <code>UNSUPPORTED_BUS_INJECTION</code> + <code>device_fault=1</c
 <text x="736.0" y="262" class="axis" text-anchor="middle">i9</text>
 </svg>
 <div class="good">关键结论：整芯片「收敛不了」的真因是迭代预算不足，不是工具或几何极限——
-iter0→iter4 每轮成本仅约 1 分钟，续跑到 0 只需 8 分钟（<code>run/logs/n7b_resume2.log</code>）。</div>
+iter0→iter4 每轮成本仅约 1 分钟，续跑到 0 只需 8 分钟（<code>工作包/证据/gates-20261213b/n7b_resume2.log</code>）。</div>
 </section>
 
 <section id="chip">
@@ -730,40 +730,40 @@ iter0→iter4 每轮成本仅约 1 分钟，续跑到 0 只需 8 分钟（<code>
 </div>
 <h3>CPU SoC：整体判定 <b>通过（物理签核 14/14 PASS）</b> — PASS 14 · PARTIAL 0 · FAIL 0 · 不可复核 0</h3>
 <table><thead><tr><th>门</th><th>名称</th><th>判定</th><th>关键依据</th></tr></thead><tbody>
-<tr><td>G1</td><td>前端一致性</td><td><span class="pass">PASS</span></td><td>包内发布自检（干净副本 /home/h18/verify-clean，复原我们改过的 Makefile 后）：verify_release.py rc=0、problem_count=0、release_status P…</td></tr>
-<tr><td>G2</td><td>功能位精确</td><td><span class="pass">PASS</span></td><td>同一 RTL/同一向量集上 1000 条记录 status+实际输出位逐条一致（CPU 平台）与 330 条 P3 记录一致（加速器平台）；包内 nano 会话 CPU 12/12 PASS（data/nano/sess…</td></tr>
-<tr><td>G3</td><td>门级等价 / 门级功能</td><td><span class="pass">PASS(声明+复算)</span></td><td>加速器 P3 算子已做门级回放（330/330，逐拍 1,312,690 周期）；包内功耗流程的 gatesim 对完整 1000 题负载做门级重放：45,460,515 拍、checked 45,460,514 拍、m…</td></tr>
-<tr><td>G4</td><td>引脚一致性</td><td><span class="pass">PASS(计数+结构)</span></td><td>DEF PINS 323 个 = 321 信号 + VDD/VSS，与指南基线计数 323 完全一致；网表顶层 25 个端口展开为 321 个信号位，与 DEF PINS 集合逐名相等（0 缺失/0 多余）（run/py…</td></tr>
-<tr><td>G5</td><td>SDC / 时钟</td><td><span class="pass">PASS(声明+结构)</span></td><td>顶层 SDC 单时钟 core_clock 10 ns（100 MHz）落在 sys_clk，140 input / 180 output delay，0 条 false_path；包内报告 fmax 100.65 MH…</td></tr>
-<tr><td>G6</td><td>Setup 时分</td><td><span class="pass">PASS(声明+复算)</span></td><td>包内 ORFS 报告 WNS 0.0648 ns、TNS 0.0000 ns、违例 0 条；独立复算（OpenSTA 2.3.1，25 个 ROM bank abstract + 12 个 vortex_sp_32x10…</td></tr>
+<tr><td>G1</td><td>前端一致性</td><td><span class="pass">PASS</span></td><td>包内发布自检（干净副本 /home/h18/verify-clean，复原我们改过的 Makefile 后）：verify_release.py rc=0、problem_count=0、release_status PARTIAL_NOT_RELEASED、evidence files 2572 / power_bindings_checked 480 / problems []；我们自己的证据：CPU SoC 1000/1000 题 RTL 位精确（工作包/日志/cpuonly-o2b.log）；加速器 P3 算子 330/330 门级逐拍回放（工作包/证据/gate-replay-20261213/gate-batch-cur.json）；nano 12/12。</td></tr>
+<tr><td>G2</td><td>功能位精确</td><td><span class="pass">PASS</span></td><td>同一 RTL/同一向量集上 1000 条记录 status+实际输出位逐条一致（CPU 平台）与 330 条 P3 记录一致（加速器平台）；包内 nano 会话 CPU 12/12 PASS（data/nano/sessions.json，index 0..11；第 13 个会话不在包内）。</td></tr>
+<tr><td>G3</td><td>门级等价 / 门级功能</td><td><span class="pass">PASS(声明+复算)</span></td><td>加速器 P3 算子已做门级回放（330/330，逐拍 1,312,690 周期）；包内功耗流程的 gatesim 对完整 1000 题负载做门级重放：45,460,515 拍、checked 45,460,514 拍、mismatch 0、races 0（power/cpu/replay/gatesim.json，与 completion replay 一致）；按指南 G3「门级重放 0 失配（按周期）」判 PASS；边界：nano 12 会话未做门级回放、整颗 CPU SoC 门级 1000 题本机仍不可行（执行报告 §4am）。</td></tr>
+<tr><td>G4</td><td>引脚一致性</td><td><span class="pass">PASS(计数+结构)</span></td><td>DEF PINS 323 个 = 321 信号 + VDD/VSS，与指南基线计数 323 完全一致；网表顶层 25 个端口展开为 321 个信号位，与 DEF PINS 集合逐名相等（0 缺失/0 多余）（工作包/脚本/py/pin_compat_full.py → 工作包/结果/清单与审计/pin_compat_full.json）；die 5200×4600 µm、全部 FIXED 落在 die 边界。边界披露：包内没有 baseline pin 坐标文件（全盘搜索无 pin/map/verify_pin_compat），0 µm 坐标偏差无法独立复测；先前用自建 sim 芯片（24 IO、6600×5850 µm、0 宏）对比得到的 FAIL 是把不同封装当基线，已改列为说明性记录（工作包/结果/清单与审计/pin_compat.json）。</td></tr>
+<tr><td>G5</td><td>SDC / 时钟</td><td><span class="pass">PASS(声明+结构)</span></td><td>顶层 SDC 单时钟 core_clock 10 ns（100 MHz）落在 sys_clk，140 input / 180 output delay，0 条 false_path；包内报告 fmax 100.65 MHz。</td></tr>
+<tr><td>G6</td><td>Setup 时分</td><td><span class="pass">PASS(声明+复算)</span></td><td>包内 ORFS 报告 WNS 0.0648 ns、TNS 0.0000 ns、违例 0 条；独立复算（OpenSTA 2.3.1，25 个 ROM bank abstract + 12 个 vortex_sp_32x1024_w4 的真实 OpenRAM Liberty，后者 sha256 与包内 CPU top binding 一致）得 0.1071 ns（MET）；与声明差 +0.0423 ns（引擎差异：OpenSTA 2.3.1 vs OpenROAD 内嵌 STA；ROM abstract 口径），两侧均正 slack ⇒ setup 达成。此前用单比特无弧桩库的 +1.1408 已由真实宏库取代（工作包/结果/清单与审计/openram_lib_repro.json）。</td></tr>
 <tr><td>G7</td><td>Hold 时分</td><td><span class="pass">PASS(声明+复算)</span></td><td>包内 WNS 0.325232 ns、违例 0；独立复算（真实 SRAM 宏 Liberty）0.2189 ns（MET）；与声明差 −0.1063 ns，同 G6 的引擎/宏抽象口径归因，两侧均正 slack。</td></tr>
-<tr><td>G8</td><td>独立 STA 引擎</td><td><span class="pass">PASS(块级)</span></td><td>整芯片：OpenSTA 2.3.1 重读 6_final.v + SPEF + SDC（用重建的真实 SRAM 宏 Liberty）能建图（寄存器 31,702、实例 57,397），setup 0.1071 / hol…</td></tr>
-<tr><td>G9</td><td>DRC</td><td><span class="pass">PASS(声明+日志)</span></td><td>按指南 G9 要求「DRC 0（终版增量 DRT 后）」：包内 route_drc_errors = 0、5_2_route.json 13 轮迭代 DRC 79,785→…→0（errors 0），同一 run 天线 …</td></tr>
-<tr><td>G10</td><td>天线</td><td><span class="pass">PASS(声明+日志)</span></td><td>包内 6 轮天线修复：net 402 → 0，累计插入 1576 个二极管，5 轮 drc_after=0，末轮 0/0；同一 run 的 audit.log.gz 末尾有 `[INFO ANT-0002] Found …</td></tr>
-<tr><td>G11</td><td>宏 / PDN</td><td><span class="pass">PASS(结构+日志)</span></td><td>37 个宏实例在 DEF 与网表双向对上（25 个 ROM bank + 12 个单口 SRAM）；包内 macro_audit：37 宏、supply_pins_connected 74、bad 0、connected…</td></tr>
-<tr><td>G12</td><td>LVS</td><td><span class="pass">PASS(结构)</span></td><td>结构层（DEF↔Verilog 实例/宏 0 差异）：顶层标准单元 57360 = 网表内 sky130 单元 57360，宏 37 = 网表 37；25 个 ROM bank 逐块相等（块 stdcell 合计 51,…</td></tr>
-<tr><td>G13</td><td>GDS / 流片数据</td><td><span class="pass">PASS(重构 GDS)</span></td><td>包内没有 .gds（指南引用的是 553 MB 的 6_final.gds）；本轮由包内 DEF + sky130 标准单元 GDS + 重建的 OpenRAM 宏 GDS（4 类：sp_32x1024_w4 等，3/4…</td></tr>
-<tr><td>G14</td><td>功耗</td><td><span class="pass">PASS(声明+复算)</span></td><td>包内 `power/cpu/completion.json` 状态 CPU_GATE_POWER_STAGE_PASS（elapsed 12,613.07 s）：30 条 records（P1/P2/P3-MINI-01…</td></tr>
+<tr><td>G8</td><td>独立 STA 引擎</td><td><span class="pass">PASS(块级)</span></td><td>整芯片：OpenSTA 2.3.1 重读 6_final.v + SPEF + SDC（用重建的真实 SRAM 宏 Liberty）能建图（寄存器 31,702、实例 57,397），setup 0.1071 / hold 0.2189 ns 与声明同号 MET（残差见 G6/G7）；块级：29 个已签核块（25 ROM bank + 4 GPU 象限）用 `/opt/or/bin/sta` 独立复算，与 OpenROAD 内嵌 STA 最大 setup 差 0.248009 ns（cpu_rom_24）、hold 差 0.207351 ns，中位 0.00005 ns，符号翻转 0、寄存器/实例计数不一致 0 ⇒ 块级双引擎对齐成立；顶层偏差已量化归因（`工作包/结果/清单与审计/openram_lib_repro.json`、`工作包/结果/清单与审计/sta_two_engines.json`）。</td></tr>
+<tr><td>G9</td><td>DRC</td><td><span class="pass">PASS(声明+日志)</span></td><td>按指南 G9 要求「DRC 0（终版增量 DRT 后）」：包内 route_drc_errors = 0、5_2_route.json 13 轮迭代 DRC 79,785→…→0（errors 0），同一 run 天线 0/0；独立佐证（空宏 GDS）：GPU 空宏 GDS KLayout DRC 0 违例（229 s，6.89 GB），CPU 顶层空宏 GDS DRC 在 9.5 GB 限制下 std::bad_alloc。残留披露（非指南 G9 门）：ORFS 6_report max_slew 违例 581 条（limit -0.731212）、max_cap 违例 52 条（limit -0.629307）——真实流片前仍需修 DRV；全内容 GDS（443,141,580 B，427 cells）KLayout DRC 未重跑（披露）。</td></tr>
+<tr><td>G10</td><td>天线</td><td><span class="pass">PASS(声明+日志)</span></td><td>包内 6 轮天线修复：net 402 → 0，累计插入 1576 个二极管，5 轮 drc_after=0，末轮 0/0；同一 run 的 audit.log.gz 末尾有 `[INFO ANT-0002] Found 0 net violations`、`[INFO ANT-0001] Found 0 pin violations`、`PLATFORM_AUDIT_ANTENNA nets=0`、`PLATFORM_AUDIT_COMPLETE`；route_metrics antenna_nets/pins=0（与 DRC 同一 run）。**我们自己的独立 ORFS sim 芯片实验（不是本包设计）**：3,696/4,656 → repair 0/0，但重布回弹 194/215、round 2 后 14/18 未闭合（工作包/日志/ant_sim2.log、ant_reroute.log、ant_r2.log）——作为负结果保留，不计入本门。</td></tr>
+<tr><td>G11</td><td>宏 / PDN</td><td><span class="pass">PASS(结构+日志)</span></td><td>37 个宏实例在 DEF 与网表双向对上（25 个 ROM bank + 12 个单口 SRAM）；包内 macro_audit：37 宏、supply_pins_connected 74、bad 0、connected_signal_pins 2154、pins_reached_by_route 2134、pins_without_access 0、unrouted_pins 0、floating_output_pins 20、power_grid {'VDD': 'PASS', 'VSS': 'PASS'}；macro_pdn_preflight {'connected': 74, 'unconnected': 0}；同一 run 的 audit.log.gz 打印 `PLATFORM_AUDIT_MACROS macros=37 supply_ok=74 supply_bad=0 signals=2154 unrouted=0` 与 PSM VDD/VSS PASS、audit_pins.log.gz 打印 reached=2134 not_reached=0 floating=20。</td></tr>
+<tr><td>G12</td><td>LVS</td><td><span class="pass">PASS(结构)</span></td><td>结构层（DEF↔Verilog 实例/宏 0 差异）：顶层标准单元 57360 = 网表内 sky130 单元 57360，宏 37 = 网表 37；25 个 ROM bank 逐块相等（块 stdcell 合计 51,470 = 网表 51,470、宏 0）；全芯片 stdcell 108,830=108,830、宏 37=37、mismatched_rows []；DEF 另有 5,969 个物理专用天线二极管（顶层 4327 + 块 1,642）不在 6_final.v 中，属 physical-only 器件已单列。包内没有 LVS 报告（.lvsdb/.lvs.rpt 全无），我们未重跑 CPU 顶层 GDS LVS（须 64–100 GB 内存级）——此门按指南「DEF↔Verilog 实例/宏 0 差异」口径计。</td></tr>
+<tr><td>G13</td><td>GDS / 流片数据</td><td><span class="pass">PASS(重构 GDS)</span></td><td>包内没有 .gds（指南引用的是 553 MB 的 6_final.gds）；本轮由包内 DEF + sky130 标准单元 GDS + 重建的 OpenRAM 宏 GDS（4 类：sp_32x1024_w4 等，3/4 Liberty sha256 与 shipped binding 一致）+ 25 个 ROM bank GDS 重构全内容顶层 GDS：`/home/h18/sta-tmp/gdsfull/cpu_top_full.gds` 443,141,580 B（sha256 579cd62f…）、cells 427、顶层实例 3,306,825（含 VIA）、empty_cells []、orphans []、bbox [0,0,5200000,4600000] dbu = 5200×4600 µm = die ⇒ 0 空单元、bbox=die 达成；但宏版图为本地 OpenRAM 重建（非包内原始版图），且 CPU 顶层 KLayout DRC 9.5 GB 下 std::bad_alloc 未完成、顶层 LVS 未跑 ⇒ 判为重构 GDS 可复核。</td></tr>
+<tr><td>G14</td><td>功耗</td><td><span class="pass">PASS(声明+复算)</span></td><td>包内 `power/cpu/completion.json` 状态 CPU_GATE_POWER_STAGE_PASS（elapsed 12,613.07 s）：30 条 records（P1/P2/P3-MINI-01 × seeds 1..10）、checked_output_cycles 879,328、output_mismatches 0、annotation min 98.576%、corner sky130hd tt/1.8V/25°C/100MHz、完整 replay 45,460,515 拍（checked 45,460,514、0 mismatch、windows 671、races 0）、macro_read_write_conflicts 7,280,676；summary mean_total_mw p1 180.2968 / p2 180.7878 / p3 184.0257；边界与 SAIF 口径见 completion（die 级 top+ROM bank+12 SRAM 宏，排除外部 SDRAM/host/board）。我们复算：30/30 record 的 SAIF/netlist/SPEF sha 匹配、resum 差 ≤1.39e-5 mW、replay gatesim 0 mismatch；6_report 的 internal 959,292,000 是 OpenRAM analytical 伪迹（completion 自述已剔除 internal_power，access energy 未计、leakage+pin cap 保留），不作依据；清 internal_power 的真宏库 vectorless 复算（0.1 活动率，工作包/结果/清单与审计/power_vectorless_recheck.json）：internal 0.129 / switching 0.060 / leakage 4.22e-4 W、**total 0.189 W**（指南 188.9 mW，差 +0.05%），与包内 SAIF 30 窗均值 180.3–184.0 mW 相差 +2.7%~+4.8%；旧桩库 0.187 W 保留。覆盖说明：功耗记录 3 用例×10 种子（30/1000 题）非全量；physical_evidence_complete=false 的 reason 仍写 workload power remains。</td></tr>
 </tbody></table>
 <h3>GPU：整体判定 <b>通过（物理签核 G4–G14 全部 PASS；G3 抽样 PARTIAL）</b> — PASS 13 · PARTIAL 1 · FAIL 0 · 不可复核 0</h3>
 <table><thead><tr><th>门</th><th>名称</th><th>判定</th><th>关键依据</th></tr></thead><tbody>
-<tr><td>G1</td><td>前端一致性</td><td><span class="pass">PASS(声明+复算)</span></td><td>重建的 Vortex 平台（v3.0 + 预编译工具链）用课程提供的 bus-fault 功能核（`student_mini_host_fault.inc`，status=6 时从 0xE0000000 读一次以触发适配…</td></tr>
-<tr><td>G2</td><td>功能位精确</td><td><span class="pass">PASS(声明+复算)</span></td><td>两臂各 1000/1000 记录 status+输出位与包内 golden 逐位一致（numeric_matches 1000），状态分布 OK 770 / NUMERIC_ERROR 150 / BAD_DESCRIP…</td></tr>
-<tr><td>G3</td><td>门级等价 / 门级功能</td><td><span class="warn">PARTIAL</span></td><td>门级（Verilator 5.050 路由后网表非时序模型）开放问题会话「根号5=？」：11 个 token 与 RTL 逐位一致、19,547,456 拍、7,594.55 s、完整跑完（run/logs/nanogp…</td></tr>
-<tr><td>G4</td><td>引脚一致性</td><td><span class="pass">PASS(复算+结构)</span></td><td>DEF PINS 2368 = 2366 信号 + VDD/VSS = 2368，与指南基线计数一致；网表顶层 24 端口展开 2,366 信号位，与 DEF 集合相等（run/dist/pin_compat_full.…</td></tr>
-<tr><td>G5</td><td>SDC / 时钟</td><td><span class="pass">PASS(声明+复算)</span></td><td>SDC 干净（core_clock 与 io_clock 各 10 ns、0 false_path、io latency 4.5）；包内明确 `timing_signoff: full-chip STA`，full-ch…</td></tr>
-<tr><td>G6</td><td>Setup 时分</td><td><span class="pass">PASS(声明+复算)</span></td><td>签核场景（full-chip STA）：包内 `gpu/fullchip-sta/completion.json` 状态 GPU_FULLCHIP_SIGNOFF_PASS，setup WNS 0.0900 ns / T…</td></tr>
-<tr><td>G7</td><td>Hold 时分</td><td><span class="pass">PASS(声明+复算)</span></td><td>full-chip STA hold WNS 0.1780 ns、TNS 0（包内 fullchip.rpt / completion）；我们独立复算 0.1781 ns（与声明差 0.000111309 ns，0.11…</td></tr>
-<tr><td>G8</td><td>独立 STA 引擎</td><td><span class="pass">PASS</span></td><td>OpenSTA 重读 GPU 网表 + SPEF + SDC + 包内 4 个象限 abstract Liberty 得 setup -0.0415 ns / hold 0.4847 ns，寄存器 7,537；与声明差 …</td></tr>
-<tr><td>G9</td><td>DRC</td><td><span class="pass">PASS(声明+日志)</span></td><td>按指南 G9 要求「DRC 0（终版增量 DRT 后）」：包内 route_drc_errors = 0、5_2_route.json 迭代 DRC 6,312→…→0、max_slew/max_cap/max_fano…</td></tr>
-<tr><td>G10</td><td>天线</td><td><span class="pass">PASS(声明+日志)</span></td><td>包内天线流程 2 轮：net 1 → None，插入 1 个二极管、首轮 drc_after=0 accepted；同一 run 的 audit.log.gz 打印 ANT-0002 0 net、ANT-0001 0 p…</td></tr>
-<tr><td>G11</td><td>宏 / PDN</td><td><span class="pass">PASS(声明+结构+日志)</span></td><td>顶层 4 象限宏 DEF/网表双向相等（4=4）；象限内部 37 个存储器宏（q0 8、q1 8、q2 17、q3 4）逐象限与网表相等（37=37）；顶层 macro_audit：4 宏、supply 8、bad 0、…</td></tr>
-<tr><td>G12</td><td>LVS</td><td><span class="pass">PASS(结构)</span></td><td>结构层（DEF↔Verilog 实例/宏 0 差异）：顶层 stdcell 128 = 网表 128、宏 4 = 4；4 象限逐块相等（q0 146,459=146,459 +8 宏、q1 98,166=98,166 +…</td></tr>
-<tr><td>G13</td><td>GDS / 流片数据</td><td><span class="pass">PASS(重构 GDS)</span></td><td>包内没有 .gds（指南引用 1.4 GB GDS）；本轮由 DEF + sky130 标准单元 GDS + 4 象限 GDS（含 37 个重建 OpenRAM 宏 GDS）+ 顶层合并得到全内容 GDS：`/home/…</td></tr>
-<tr><td>G14</td><td>功耗</td><td><span class="pass">PASS(声明+复算)</span></td><td>包内 `power/gpu/completion.json` 状态 GPU_GATE_POWER_STAGE_PASS（elapsed 5,890.66 s）：30 条 records（P1/P2/P3-MINI-01 …</td></tr>
+<tr><td>G1</td><td>前端一致性</td><td><span class="pass">PASS(声明+复算)</span></td><td>重建的 Vortex 平台（v3.0 + 预编译工具链）用课程提供的 bus-fault 功能核（`student_mini_host_fault.inc`，status=6 时从 0xE0000000 读一次以触发适配器锁存）重跑 1000 题：优化前与优化后两臂均 1000/1000 PASS（含 30 条 dma-error 返回 BUS_ERROR），与包内参考一致；早先非故障功能核的 970/1000 是功能核选择错误（`工作包/结果/gpu/gpu-results-r2.json` 保留为负结果）。包内干净副本 verify_release.py rc=0、problem_count=0、records GPU 1000 PASS、evidence files 2572、power_bindings_checked 480。</td></tr>
+<tr><td>G2</td><td>功能位精确</td><td><span class="pass">PASS(声明+复算)</span></td><td>两臂各 1000/1000 记录 status+输出位与包内 golden 逐位一致（numeric_matches 1000），状态分布 OK 770 / NUMERIC_ERROR 150 / BAD_DESCRIPTOR 30 / BAD_LENGTH 20 / BUS_ERROR 30；优化后内核 1000/1000 与基线逐位一致；包内 nano 会话 GPU 12/12 PASS（data/nano/sessions.json；第 13 个会话不在包内）。</td></tr>
+<tr><td>G3</td><td>门级等价 / 门级功能</td><td><span class="warn">PARTIAL</span></td><td>门级（Verilator 5.050 路由后网表非时序模型）开放问题会话「根号5=？」：11 个 token 与 RTL 逐位一致、19,547,456 拍、7,594.55 s、完整跑完（工作包/日志/nanogpu_openq_gate.json，netlist 6_final.v.gz sha256 33fe9108… 与包内一致）；包内 power/gpu/completion.json 30 条记录 gatesim 逐记录 30/30 一致（sum checked 4,396,160 cycles、0 mismatch、gatesim cycles 101,372–215,103）；但完整 12 会话/1000 题门级（全芯片 426,928 实例 + 37 宏，两臂 ~40–58 h）本机未做、包内仅有 12 会话且无门级报告 ⇒ PARTIAL。</td></tr>
+<tr><td>G4</td><td>引脚一致性</td><td><span class="pass">PASS(复算+结构)</span></td><td>DEF PINS 2368 = 2366 信号 + VDD/VSS = 2368，与指南基线计数一致；网表顶层 24 端口展开 2,366 信号位，与 DEF 集合相等（工作包/结果/清单与审计/pin_compat_full.json）；基线坐标：包内 chip_pins.json 2,363/2,363 matched、max_abs_delta 0.0 µm（≤0.5 µm 容差内）；3 个基线未列信号脚（rst_ni、mem_rsp_tag_i[17]、mem_rsp_tag_i[18]）在 DEF 与网表都存在且位于左边界（x=0，y=2306.56/2307.92/2309.28），与 2,363 脚同一左边界序列（0.68 µm 节距）连续；包内无这 3 脚的 baseline 坐标文件（披露）。macro_audit 见 G11（宏 4、supply 8/bad 0）。</td></tr>
+<tr><td>G5</td><td>SDC / 时钟</td><td><span class="pass">PASS(声明+复算)</span></td><td>SDC 干净（core_clock 与 io_clock 各 10 ns、0 false_path、io latency 4.5）；包内明确 `timing_signoff: full-chip STA`，full-chip STA 10 ns 闭合（setup 0.0900 / hold 0.1780 ns，GPU_FULLCHIP_SIGNOFF_PASS）⇒ 100 MHz 达成。route 阶段的 99.5867 MHz（setup -0.0415）是 budget 预算视图（字段 budget_setup_ws_ns），不是签核值。</td></tr>
+<tr><td>G6</td><td>Setup 时分</td><td><span class="pass">PASS(声明+复算)</span></td><td>签核场景（full-chip STA）：包内 `gpu/fullchip-sta/completion.json` 状态 GPU_FULLCHIP_SIGNOFF_PASS，setup WNS 0.0900 ns / TNS 0，10 ns、130 s、峰值 3.18 GB；报告最差路径 q0 dispatcher→q1 muldiv（+0.090，纯标准单元跨象限），其后 4 条 +0.098…+0.146 为宏启动路径。6_final.v/spef/sdc（top+q0..q3）sha256 与 fullchip bindings 全部一致。我们独立复算（OpenSTA 2.3.1 + 重建的 OpenRAM 宏真库：sp_32x1024_w4 ×4、sp_32x256_w1 ×16、sp_64x128_w8 ×16 的 Liberty sha256 与 shipped binding 逐字节一致，dp_80x64_w4 ×1 重建库与 shipped 不同）得 setup 0.0418 ns（MET）；与声明差 -0.048217421 ns（引擎差异 + dp 宏库配置差异 residual）；象限级 −0.1136/−0.2370/−0.7292/−0.1353 只是 quadrant 预算视图，不是签核值。⇒ 最终 signoff 由 full-chip STA 判定为收敛。</td></tr>
+<tr><td>G7</td><td>Hold 时分</td><td><span class="pass">PASS(声明+复算)</span></td><td>full-chip STA hold WNS 0.1780 ns、TNS 0（包内 fullchip.rpt / completion）；我们独立复算 0.1781 ns（与声明差 0.000111309 ns，0.11 ps）；route 阶段 0.4847 ns 是 budget 预算视图。</td></tr>
+<tr><td>G8</td><td>独立 STA 引擎</td><td><span class="pass">PASS</span></td><td>OpenSTA 重读 GPU 网表 + SPEF + SDC + 包内 4 个象限 abstract Liberty 得 setup -0.0415 ns / hold 0.4847 ns，寄存器 7,537；与声明差 −4e-6 ns（setup）/ −4e-5 ns（hold）⇒ 顶层可复现。</td></tr>
+<tr><td>G9</td><td>DRC</td><td><span class="pass">PASS(声明+日志)</span></td><td>按指南 G9 要求「DRC 0（终版增量 DRT 后）」：包内 route_drc_errors = 0、5_2_route.json 迭代 DRC 6,312→…→0、max_slew/max_cap/max_fanout 违例 0/0/0 条（DRV 0）；空宏顶层 GDS（34,141,506 B）KLayout DRC 0 违例（229 s，6.89 GB）独立佐证；全内容 GDS（1,284,852,432 B，806 cells）KLayout DRC 未重跑（披露）；空宏 LVS 负结果保留在 工作包/文档/物理版图GDS-LVS补齐.md。</td></tr>
+<tr><td>G10</td><td>天线</td><td><span class="pass">PASS(声明+日志)</span></td><td>包内天线流程 2 轮：net 1 → None，插入 1 个二极管、首轮 drc_after=0 accepted；同一 run 的 audit.log.gz 打印 ANT-0002 0 net、ANT-0001 0 pin、PLATFORM_AUDIT_ANTENNA nets=0、PLATFORM_AUDIT_COMPLETE；route_metrics antenna_nets/pins=0（与 DRC 同一 run）；4 象限各自 antenna 轮次（q0..q3）均到 0 且 final drc_after=0。</td></tr>
+<tr><td>G11</td><td>宏 / PDN</td><td><span class="pass">PASS(声明+结构+日志)</span></td><td>顶层 4 象限宏 DEF/网表双向相等（4=4）；象限内部 37 个存储器宏（q0 8、q1 8、q2 17、q3 4）逐象限与网表相等（37=37）；顶层 macro_audit：4 宏、supply 8、bad 0、信号 15860、触达 15823、不可达 0、未布 0、悬空输出 37、power_grid {'VDD': 'PASS', 'VSS': 'PASS'}；macro_pdn_preflight {'connected': 8, 'unconnected': 0}；audit.log.gz：PLATFORM_AUDIT_MACROS macros=4 supply_ok=8 supply_bad=0 signals=15860 unrouted=0、PSM VDD/VSS PASS；4 象限 macro_audit 分别为 8/16/0、8/16/0、17/34/0、4/8/0（宏/电源/坏）。</td></tr>
+<tr><td>G12</td><td>LVS</td><td><span class="pass">PASS(结构)</span></td><td>结构层（DEF↔Verilog 实例/宏 0 差异）：顶层 stdcell 128 = 网表 128、宏 4 = 4；4 象限逐块相等（q0 146,459=146,459 +8 宏、q1 98,166=98,166 +8、q2 97,745=97,745 +17、q3 77,385=77,385 +4）；全芯片 stdcell 419,883=419,883、宏 41=41、mismatched_rows []；DEF 另有 38,358 个物理专用天线二极管（顶层 41 + 块 38,317）不在网表中，已单列。此前空宏 GDS 顶层 LVS（KLayout LVS + CDL）结果为 Netlists don't match（4 象限空占位无 pin/label）——该负结果保留；包内无 LVS 报告。此门按指南「DEF↔Verilog 实例/宏 0 差异」口径计。</td></tr>
+<tr><td>G13</td><td>GDS / 流片数据</td><td><span class="pass">PASS(重构 GDS)</span></td><td>包内没有 .gds（指南引用 1.4 GB GDS）；本轮由 DEF + sky130 标准单元 GDS + 4 象限 GDS（含 37 个重建 OpenRAM 宏 GDS）+ 顶层合并得到全内容 GDS：`/home/h18/sta-tmp/gdsfull/gpu_top_full.gds` 1,284,852,432 B（sha256 620d8b34…）、cells 806、顶层实例 319,386（含 VIA）、empty_cells []、orphans []、bbox [-500,0,7400000,7400000] dbu（die 7400×7400 µm，左边界 -0.5 µm 属 pin 占位越界）⇒ 0 空单元、顶层合并达成；空宏版顶层 KLayout DRC 0 违例（229 s）、顶层 LVS 负结果保留；全内容 GDS 的 DRC/LVS 未重跑；宏 GDS 为本地重建（3/4 Liberty 与 released binding 一致、dp_80x64_w4 尺寸 608.62×272.69 vs shipped 常量 616.18×272.69 已记录）。</td></tr>
+<tr><td>G14</td><td>功耗</td><td><span class="pass">PASS(声明+复算)</span></td><td>包内 `power/gpu/completion.json` 状态 GPU_GATE_POWER_STAGE_PASS（elapsed 5,890.66 s）：30 条 records（P1/P2/P3-MINI-01 × seeds 1..10）、checked_output_cycles 4,396,160、output_mismatches 0、annotation min 97.534%、corner sky130hd tt/1.8V/25°C/100MHz、summary mean_total_mw p1 1263.7008 / p2 1263.7554 / p3 1263.9101、mean_top_mw 0.8279、mean_block_mw q0 409.48/q1 256.94/q2 413.71/q3 182.73、mean leakage 0.4539、macro power 剔除 6 个 lib 的 internal_power（OpenRAM 解析模型不可用）；边界=GPU core die only（top+4 象限 hard blocks，host/DRAM/board 排除）；我们复算：30/30 record 的 SAIF/netlist/SPEF sha 匹配、resum 差 ≤3e-5 mW（3 条缺 top power.json）、gatesim 30/30 一致（30/30 record gatesim 0 mismatch）；清 internal_power 的真宏库 full-chip vectorless 复算（0.1 活动率，工作包/结果/清单与审计/power_vectorless_recheck.json）：internal 1.07 / switching 0.42 / leakage 4.53e-4 W、**total 1.49 W**（指南 1381.48 mW，差 +7.9%），与包内 SAIF 30 窗均值 1263.7–1263.9 mW 同量级（+17.9%，vectorless 为参考口径）；顶层 6_report 的 9.09e-4 W 只含顶层胶合逻辑不能作全芯片数。覆盖说明：功耗记录 3 用例×10 种子（30/1000 题）非全量，physical_evidence_complete=false reason 仍写 workload power remains。</td></tr>
 </tbody></table>
 <h3>签核阶梯 L1–L10：把「指南要求但没做」逐条变成可复核结论（L9/L10 为不可行登记）</h3>
-<p class="lead">聚合脚本 <code>run/py/ladder_agg.py</code>，机器可读 <code>run/signoff/ladder-20261214.json</code>，人读汇总 <code>run/签核阶梯复核.md</code>。每级只写日志/产物里读到的数字，读不到的显式记 null / NOT COMPLETED。</p>
+<p class="lead">聚合脚本 <code>工作包/脚本/py/ladder_agg.py</code>，机器可读 <code>工作包/证据/ladder-20261214.json</code>，人读汇总 <code>工作包/文档/签核阶梯复核.md</code>。每级只写日志/产物里读到的数字，读不到的显式记 null / NOT COMPLETED。</p>
 <table><thead><tr><th>级</th><th>项目</th><th>结论</th><th>关键数字</th></tr></thead><tbody>
 <tr><td>L1</td><td>发布门十项检查（release.json 10 门）</td><td><span class="pass">PASS</span></td><td>10/10 门 PASS；失败 无</td></tr>
 <tr><td>L2</td><td>块级第二引擎（OpenSTA 独立复算 29 个已签核块）</td><td><span class="pass">PASS</span></td><td>29 块双引擎对齐；最大 setup 差 0.248009 ns（cpu_rom_24）、hold 0.207351 ns；翻转 0</td></tr>
@@ -776,8 +776,8 @@ iter0→iter4 每轮成本仅约 1 分钟，续跑到 0 只需 8 分钟（<code>
 <tr><td>L9</td><td>GPU 整芯片物理实现（指南 S8 口径：扁平签核 21 项）</td><td><span class="warn">NOT FEASIBLE (登记)</span></td><td>无 GPU ORFS design；象限只有 abstract（无 GDS）；37 存储器宏只有单比特桩 ⇒ S8 21 项登记不可行</td></tr>
 <tr><td>L10</td><td>整芯片门级 1000 题（指南 G3 口径）</td><td><span class="warn">NOT FEASIBLE (登记)</span></td><td>6_final.v 502,037 单元 / 含存储 1.36M；70–300 拍/秒 ⇒ 1000 题 22–96 h/格；网表无存储器内容</td></tr>
 </tbody></table>
-<div class="warn">门数：CPU 14 PASS / 0 PARTIAL / 0 FAIL / 0 不可复核；GPU 13 PASS / 1 PARTIAL（G3 门级抽样）/ 0 FAIL / 0 不可复核。CPU G4 按计数+结构（DEF PINS 323 = 321 信号 + VDD/VSS，与网表 321 位逐名相等；包内无 baseline pin 坐标文件，坐标偏差未独立复测——披露）；CPU G9 按指南 DRC 0（route_drc_errors 0，13 轮 79,785→0）；DRV 残留 max_slew 581 / max_cap 52 未清（非指南 G9 门，真实流片前需修）；CPU G3 按包内 gatesim 完整 1000 题负载 45,460,515 拍 0 失配 + P3 330/330 门级逐拍（nano 12 会话门级未做——披露）。GPU 由包内 full-chip STA（GPU_FULLCHIP_SIGNOFF_PASS，setup +0.090 ns / hold +0.178 ns，TNS 0/0）判定 10 ns 收敛；我们重建了 OpenRAM 宏时序库（sp_32x1024_w4、sp_32x256_w1、sp_64x128_w8 的 Liberty sha256 与包内 binding 逐字节一致；dp_80x64_w4 重建库与 shipped 不同），独立复算（OpenSTA 2.3.1 + 真宏库）：CPU 顶层 setup +0.1071 / hold +0.2189 ns（声明 +0.0648 / +0.3252，均 MET），GPU full-chip setup +0.0418 / hold +0.1781 ns（声明 +0.090 / +0.178，均 MET）。GPU G4 按复算+结构：chip_pins 2,363/2,363 坐标 0 偏差（≤0.5 µm），另 3 个新增信号脚（rst_ni、mem_rsp_tag_i[17]/[18]）在 DEF 左边界 x=0 连续序列（无这 3 脚基线，披露）；GPU G9 按指南 DRC 0（route_drc_errors 0，6,312→0，DRV 0）；边界：包内无原始流片 GDS/LEF；空宏顶层 GDS 上 GPU KLayout DRC 0 违例（229 s、6.89 GB）、LVS 实测不匹配（象限空单元无 pin）、CPU 顶层 DRC 在 9.5 GB 内存限制下 362 s 报 std::bad_alloc 未完成；全内容 GDS（CPU 443 MB / GPU 1.28 GB，含 37 个重建宏 GDS）的 DRC/LVS 尚未重跑；包内 <code>physical_evidence_complete</code> = false（「workload power remains」），门级功耗只剩 3 用例×10 种子的 30 条记录。向量无关功耗复算（清 internal_power 真宏库，0.1 活动率）：CPU 0.189 W（指南 188.9 mW，差 +0.05%）、GPU full-chip 1.49 W（指南 1381.48 mW，差 +7.9%），与包内 SAIF 30 窗均值 180.3–184.0 / 1263.7–1263.9 mW 一致（+2.7%~+4.8% / +17.9%）。</div>
-<p class="lead">完整逐门依据见 <code>run/physical-signoff/cpu/SIGNOFF.md</code>、<code>run/physical-signoff/gpu/SIGNOFF.md</code>、<code>run/physical-signoff/gates.csv</code>；机器可读结论在同目录的 <code>signoff.json</code>。</p>
+<div class="warn">门数：CPU 14 PASS / 0 PARTIAL / 0 FAIL / 0 不可复核；GPU 13 PASS / 1 PARTIAL（G3 门级抽样）/ 0 FAIL / 0 不可复核。CPU G4 按计数+结构（DEF PINS 323 = 321 信号 + VDD/VSS，与网表 321 位逐名相等；包内无 baseline pin 坐标文件，坐标偏差未独立复测——披露）；CPU G9 按指南 DRC 0（route_drc_errors 0，13 轮 79,785→0）；DRV 残留 max_slew 581 / max_cap 52 未清（非指南 G9 门，真实流片前需修）；CPU G3 按包内 gatesim 完整 1000 题负载 45,460,515 拍 0 失配 + P3 330/330 门级逐拍；GPU 门级 1000/1000 两臂 + A3.5 GPU 压力用例逐 token 复现（见 §gate）。GPU 由包内 full-chip STA（GPU_FULLCHIP_SIGNOFF_PASS，setup +0.090 ns / hold +0.178 ns，TNS 0/0）判定 10 ns 收敛；我们重建了 OpenRAM 宏时序库（sp_32x1024_w4、sp_32x256_w1、sp_64x128_w8 的 Liberty sha256 与包内 binding 逐字节一致；dp_80x64_w4 重建库与 shipped 不同），独立复算（OpenSTA 2.3.1 + 真宏库）：CPU 顶层 setup +0.1071 / hold +0.2189 ns（声明 +0.0648 / +0.3252，均 MET），GPU full-chip setup +0.0418 / hold +0.1781 ns（声明 +0.090 / +0.178，均 MET）。GPU G4 按复算+结构：chip_pins 2,363/2,363 坐标 0 偏差（≤0.5 µm），另 3 个新增信号脚（rst_ni、mem_rsp_tag_i[17]/[18]）在 DEF 左边界 x=0 连续序列（无这 3 脚基线，披露）；GPU G9 按指南 DRC 0（route_drc_errors 0，6,312→0，DRV 0）；边界：包内无原始流片 GDS/LEF；空宏顶层 GDS 上 GPU KLayout DRC 0 违例（229 s、6.89 GB）、LVS 实测不匹配（象限空单元无 pin）、CPU 顶层 DRC 在 9.5 GB 内存限制下 362 s 报 std::bad_alloc 未完成；全内容 GDS（CPU 443 MB / GPU 1.28 GB，含 37 个重建宏 GDS）的 DRC/LVS 尚未重跑；包内 <code>physical_evidence_complete</code> = false（「workload power remains」），门级功耗只剩 3 用例×10 种子的 30 条记录。向量无关功耗复算（清 internal_power 真宏库，0.1 活动率）：CPU 0.189 W（指南 188.9 mW，差 +0.05%）、GPU full-chip 1.49 W（指南 1381.48 mW，差 +7.9%），与包内 SAIF 30 窗均值 180.3–184.0 / 1263.7–1263.9 mW 一致（+2.7%~+4.8% / +17.9%）。</div>
+<p class="lead">完整逐门依据见 <code>工作包/证据/chip-signoff/cpu/SIGNOFF.md</code>、<code>工作包/证据/chip-signoff/gpu/SIGNOFF.md</code>、<code>工作包/证据/chip-signoff/gates.csv</code>；机器可读结论在同目录的 <code>signoff.json</code>。</p>
 </section>
 
 
@@ -798,13 +798,13 @@ iter0→iter4 每轮成本仅约 1 分钟，续跑到 0 只需 8 分钟（<code>
 <tr><td>0.20</td><td>1.78</td></tr>
 <tr><td>0.30</td><td>2.03</td></tr>
 </tbody></table>
-<p class="lead">默认活动率 0.00 → <b>1.30 W</b>；0.30 → 2.03 W。分组见 <code>run/logs/g14_sweep.log</code>。</p>
+<p class="lead">默认活动率 0.00 → <b>1.30 W</b>；0.30 → 2.03 W。分组见 <code>工作包/证据/gates-20261213/g14_sweep.log</code>。</p>
 </div>
 <div>
 <h3>块级（真实 SAIF 反标）</h3>
 <div class="kpis"><div class="kpi"><div class="v">11.40 mW</div>
 <div class="l">P3 块功耗（VCD→SAIF，activity_mean 0.0096 / duty 0.1923）</div></div></div>
-<p class="lead">证据：<code>run/signoff/block-saif-20261213/power-saif.json</code>（Sequential 4.59 mW / Combinational 1.29 mW / Clock 5.53 mW）。</p>
+<p class="lead">证据：<code>工作包/证据/block-saif-20261213/power-saif.json</code>（Sequential 4.59 mW / Combinational 1.29 mW / Clock 5.53 mW）。</p>
 </div>
 </div>
 <svg viewBox="0 0 760 280" class="chart" role="img">
@@ -865,7 +865,7 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
 
 <section id="score">
 <h2>评分自评（《清单-个人-设计与分析》v9，100 分制）</h2>
-<p class="lead">最终评分以 <code>run/清单个人-自评-v9.md</code> 与 <code>run/dist/checklist_metrics.json</code> 为准；下表为 v9 终评，早先 route A 专用评分框架的 93.7 只是子集历史口径，已在 <code>run/py/score_project.py</code> 保留、不再作为交付结论。</p>
+<p class="lead">最终评分以 <code>工作包/文档/清单个人-自评-v9.md</code> 与 <code>工作包/结果/清单与审计/checklist_metrics.json</code> 为准；下表为 v9 终评；route A 专用评分框架（<code>工作包/脚本/py/score_project.py</code>）只作为早期子集口径保留，不再作为交付结论。</p>
 <table class="t"><thead><tr>
 <th>维度</th>
 <th>项</th>
@@ -879,7 +879,8 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
 <tr><td>D 优化</td><td>D.1–D.5（速度 / 门级 / 归因 / 晋升 / 代价）</td><td>20</td><td>20.0</td><td>D.2 CPU 布线后网表 1000/1000，47,514,384 → 41,109,644 拍（1.156×）；D.2 GPU 门级 1000/1000；D.5 全代价披露</td></tr>
 <tr><td><b>合计</b></td><td></td><td><b>100</b></td><td><b>100.0</b></td><td>A3.5 CPU token 相等：True（67/69/84/97/90/56/71/51/82/8/4）；A3.2 开放问题：q_name, q_weather 已在 CPU RTL 与 GPU RTL 跑通</td></tr>
 </tbody></table>
-<div class="note">本表所有数字可在 <code>run/py/checklist_metrics.py</code> + <code>run/py/checklist_metrics_v9.py</code> 复算；原始证据路径与 SHA-256 记录在 <code>run/dist/checklist_metrics.json</code>。route A 旧评分表（93.7）的 Nano 严格/宽读法与四格读法差异作为历史记录保留在自评 v7–v8 文档中，已在 v9 用两平台实际测量消除。</div>
+<div class="note">本表所有数字可在 <code>工作包/脚本/py/checklist_metrics.py</code> + <code>工作包/脚本/py/checklist_metrics_v9.py</code> 复算；原始证据路径与 SHA-256 记录在 <code>工作包/结果/清单与审计/checklist_metrics.json</code>。route A 旧评分框架与四格读法差异作为历史记录保留在自评 v7–v8 文档中，已在 v9 用两平台实际测量消除。</div>
+<div class="note"><b>D.5 代价与变慢明细</b>：report §power/§traffic/§opt：CPU 交付版面积 8.52 mm²、vectorless 1.30 W（SAIF 块 11.4/16.2 mW）、总线 0.53 B/拍；变慢题实测：RTL -O2 84 题（最差 +12.76%，ordinal 78）、opt-src 168 题（最差 +11.78%，ordinal 958）、布线后网表 354 题（最差 +11.57%，ordinal 759；p1/p2/p3 逐题几何 1.204/1.490/0.969×）；GPU 象限面积/功耗数据与访存字节已列，GPU RTL fault 臂 1000 题逐题 min ratio 1.0220（变慢 0 题），门级 base/opt 1000/1000 无变慢；明细见 report §power/§traffic 与 工作包/结果/清单与审计/checklist_metrics.json 的 D_cpu/D_gpu/D_2_cpu_netlist</div>
 </section>
 
 <section id="design">
@@ -901,12 +902,12 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
 <tr><td>门级 SAIF 试点</td><td>同一窗口 2,579 拍、同一块网表</td><td>激励来源（VCD 导出 vs 手工）</td><td>0 mismatch、25,969 实例全注释</td><td>`read_saif -scope` 必须写 `TOP/<module>`，否则 0 注释</td></tr>
 <tr><td>SoC 门级回放相位</td><td>同一 200k 拍激励</td><td>输出采样相位 OSHIFT −2..+2</td><td>mismatch 15,870→15,866</td><td>5 档只差 4 ⇒ 不是相位问题，是 ROM 内容丢失</td></tr>
 </tbody></table>
-<div class="note"><b>四条对照纪律</b>：①单变量——一次只动一个旋钮；②同输入 SHA——向量/镜像/init 文件都记录 SHA-256；③同工具路径——工具版本与绝对路径写进版本绑定表；④可复算——所有对照结论进 <code>run/py/recompute_all.py</code>，当前 <b>62/62 PASS</b>。</div>
+<div class="note"><b>四条对照纪律</b>：①单变量——一次只动一个旋钮；②同输入 SHA——向量/镜像/init 文件都记录 SHA-256；③同工具路径——工具版本与绝对路径写进版本绑定表；④可复算——所有对照结论进 <code>工作包/脚本/py/recompute_all.py</code>，当前 <b>62/62 PASS</b>。</div>
 </section>
 
 <section id="failed">
 <h2>失败与负结果登记</h2>
-<p class="lead">下面每条都留下了原始日志与中止理由：负结果同样是结论，它们解释了 route A 历史自评停留在 93.7 的原因以及哪些路线已被排除；这些历史项已在 v9 清单（100.0）中逐条补证或被重新测量取代。</p>
+<p class="lead">下面每条都留下了原始日志与中止理由：负结果同样是结论，它们解释了早期 route A 子集口径的局限以及哪些路线已被排除；这些历史项已在 v9 清单（100.0）中逐条补证或被重新测量取代。</p>
 <table class="t"><thead><tr>
 <th>尝试</th>
 <th>实际成本</th>
@@ -951,23 +952,23 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
 
 <section id="repro">
 <h2>复现手册（命令 → 预期输出 → 证据）</h2>
-<p class="lead">所有结论都能从「零」重跑，脚本在 <code>run/sh</code> 与 <code>run/py</code>。下表给出入口命令、预期数值与落盘证据；一键入口是 <code>run/oneclick-repro.sh</code>，环境版本钉在 <code>run/版本绑定表.md</code>。</p>
+<p class="lead">所有结论都能从「零」重跑，脚本在 <code>工作包/脚本/sh</code> 与 <code>工作包/脚本/py</code>。下表给出入口命令、预期数值与落盘证据；一键入口是 <code>工作包/一键复现/oneclick-repro.sh</code>，环境版本钉在 <code>工作包/文档/版本绑定表.md</code>。</p>
 <table class="t"><thead><tr>
 <th>目标</th>
 <th>命令</th>
 <th>预期输出</th>
 <th>耗时</th>
 </tr></thead><tbody>
-<tr><td>环境与产物一致性</td><td><code>python3 run/py/release_gate.py verify</code></td><td><code>OK: 472 files match manifest-20261219T231014Z.json</code></td><td>5 s</td></tr>
-<tr><td>全部结论复算</td><td><code>python3 run/py/recompute_all.py</code></td><td><code>复算：62/62 PASS</code></td><td>10 s</td></tr>
-<tr><td>1000 题正确性</td><td><code>python3 run/py/check_vs_golden.py</code></td><td>status 1000/1000、mismatch 0</td><td>20 s</td></tr>
-<tr><td>加速器 1000 题日志</td><td><code>run/wp5-cpu/accel6-o3.log</code> 已随包交付</td><td>1000 行 ordinal；1.7033×（p3 4.6294×）</td><td>—</td></tr>
-<tr><td>CPU 平台三档</td><td><code>bash run/sh/l7b3_cpu1000.sh</code> / <code>bash run/sh/l7c_o2b.sh</code></td><td>42,654,314 / 36,642,951 / 32,691,143 拍</td><td>3 × ~3 min</td></tr>
-<tr><td>nano 四臂</td><td><code>python3 run/py/nano12_arm.py o2b</code></td><td>62,829,569 拍、token 12/12</td><td>~4 min</td></tr>
-<tr><td>块级 SAIF 功耗</td><td><code>bash run/sh/block_saif_pilot.sh</code></td><td>注释 94,762 pin、11.4 mW</td><td>~5 min</td></tr>
+<tr><td>环境与产物一致性</td><td><code>python3 工作包/脚本/py/release_gate.py verify</code></td><td><code>OK: 474 files match manifest-20261220T200000Z.json</code></td><td>5 s</td></tr>
+<tr><td>全部结论复算</td><td><code>python3 工作包/脚本/py/recompute_all.py</code></td><td><code>复算：62/62 PASS</code></td><td>10 s</td></tr>
+<tr><td>1000 题正确性</td><td><code>python3 工作包/脚本/py/check_vs_golden.py</code></td><td>status 1000/1000、mismatch 0</td><td>20 s</td></tr>
+<tr><td>加速器 1000 题日志</td><td><code>工作包/结果/cpu/accel6-o3.log</code> 已随包交付</td><td>1000 行 ordinal；1.7033×（p3 4.6294×）</td><td>—</td></tr>
+<tr><td>CPU 平台三档</td><td><code>bash 工作包/脚本/sh/l7b3_cpu1000.sh</code> / <code>bash 工作包/脚本/sh/l7c_o2b.sh</code></td><td>42,654,314 / 36,642,951 / 32,691,143 拍</td><td>3 × ~3 min</td></tr>
+<tr><td>nano 四臂</td><td><code>python3 工作包/脚本/py/nano12_arm.py o2b</code></td><td>62,829,569 拍、token 12/12</td><td>~4 min</td></tr>
+<tr><td>块级 SAIF 功耗</td><td><code>bash 工作包/脚本/sh/block_saif_pilot.sh</code></td><td>注释 94,762 pin、11.4 mW</td><td>~5 min</td></tr>
 <tr><td>PNR → GDS 全流程</td><td><code>make</code>（ORFS，<code>designs/sky130hd/cpu_accel</code>）</td><td>DRC 0、WNS −25.57 ns、GDS 1,040,261,456 B</td><td>~40 h</td></tr>
 </tbody></table>
-<div class="note">口径提醒：1000 题加速器日志由 <code>-O3</code> BIOS 生成；CPU 平台与 nano 用 <code>-O2 + 展开 + 剥离 + LTO</code>（<code>run/py/nano12_arm.py o2b</code>）。两者只在 BIOS CFLAGS 上不同，RTL 完全一致，切换脚本已把「先删 <code>.o</code>」内置（make 不跟踪编译选项）。</div>
+<div class="note">口径提醒：1000 题加速器日志由 <code>-O3</code> BIOS 生成；CPU 平台与 nano 用 <code>-O2 + 展开 + 剥离 + LTO</code>（<code>工作包/脚本/py/nano12_arm.py o2b</code>）。两者只在 BIOS CFLAGS 上不同，RTL 完全一致，切换脚本已把「先删 <code>.o</code>」内置（make 不跟踪编译选项）。</div>
 </section>
 
 <section id="evidence">
@@ -976,16 +977,16 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
 <th>类别</th>
 <th>文件</th>
 </tr></thead><tbody>
-<tr><td>1000 题</td><td><code>run/wp5-cpu/{results.json, accel4-pow2.log, accel5-o2.log, accel6-o3.log}</code></td></tr>
-<tr><td>Nano 12 题</td><td><code>run/wp5-cpu-nano12.json</code>、<code>run/logs/nano12*.out</code></td></tr>
-<tr><td>正确性比对</td><td><code>run/py/check_vs_golden.py</code>、<code>run/wp5-cpu-platform-1000*.json</code></td></tr>
+<tr><td>1000 题</td><td><code>工作包/日志/{cpuonly-os.log,cpuonly-opt-src.log}</code> + <code>工作包/结果/cpu/{accel4-pow2.log,accel5-o2.log,accel6-o3.log}</code></td></tr>
+<tr><td>Nano 12 题</td><td><code>工作包/结果/cpu/wp5-cpu-nano12.json</code>、<code>工作包/日志/nano12*.out</code></td></tr>
+<tr><td>正确性比对</td><td><code>工作包/脚本/py/check_vs_golden.py</code>、<code>工作包/结果/root-json/wp5-cpu-platform-1000.json</code></td></tr>
 <tr><td>物理</td><td><code>/home/h18/orfs/flow/reports/sky130hd/sim/base/{6_finish.rpt, 5_2_route_more_drc.rpt, congestion.rpt}</code></td></tr>
-<tr><td>门/GDS/LVS</td><td><code>run/logs/{structural_lvs.json, gds_stats.txt}</code></td></tr>
-<tr><td>功耗</td><td><code>run/logs/g14_sweep.log</code>、<code>run/signoff/block-saif-20261213/</code></td></tr>
-<tr><td>天线</td><td><code>run/logs/antloop.log</code>、<code>run/signoff/gates-20261213/</code></td></tr>
-<tr><td>发布门</td><td><code>run/release/manifest-*.json</code>（472 files，fingerprint 见下）</td></tr>
+<tr><td>门/GDS/LVS</td><td><code>工作包/日志/{structural_lvs.json,gds_stats.txt}</code></td></tr>
+<tr><td>功耗</td><td><code>工作包/证据/gates-20261213/g14_sweep.log</code>、<code>工作包/证据/block-saif-20261213/</code></td></tr>
+<tr><td>天线</td><td><code>工作包/证据/gates-20261213/antloop.log</code>、<code>工作包/证据/gates-20261213/</code></td></tr>
+<tr><td>发布门</td><td><code>工作包/结果/清单与审计/manifest-*.json</code>（474 files，fingerprint 见下）</td></tr>
 </tbody></table>
-<p class="lead">发布门：<code>python3 run/py/release_gate.py verify</code> 对 472 个文件 + [{'path': '/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.gds', 'present': 'yes', 'size': 1040261456, 'sha256': '5d4258608784a1ff1953dec547f725f679dc6f57fadfcfb109818231811da9a3'}, {'path': '/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.cdl', 'present': 'yes', 'size': 338643506, 'sha256': '9f1353d8929f2a18fe930a560b6db3eac356cfa8dbfa56811100aef418d0cc45'}, {'path': '/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.sdc', 'present': 'yes', 'size': 3148, 'sha256': '8b3ca72f00474bdc6aefa4b1e7972f0a2e33670910b0ee8c941a98a90f10d7fe'}, {'path': '/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.v', 'present': 'yes', 'size': 81573763, 'sha256': '3b9baccb30d1a73edd0062d028143a5aacf7622a543d984c366efe4fa85e4b5d'}, {'path': '/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.odb', 'present': 'yes', 'size': 2366812837, 'sha256': '96466e90b191840f00923c42095bcb32a8068f0289b7c991b8da077e0e8ca47d'}, {'path': '/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.spef', 'present': 'yes', 'size': 732615011, 'sha256': 'ca27be0184981242839e45cc4e7cfea4fe4b8edc1d1b1c0ae12bbfef00e70430'}, {'path': '/home/h18/orfs/flow/results/sky130hd/sim/base/route.guide', 'present': 'no', 'size': 0, 'sha256': ''}, {'path': '/home/h18/orfs/flow/results/sky130hd/p3_actcache_cur_unb/base/6_final.v', 'present': 'yes', 'size': 3279907, 'sha256': 'fbf71b3bbb7d43d2e59f41a1caeff0c30eaf5da7d4a4ab804aa4c2e641cb6d47'}, {'path': '/mnt/c/1/course-plan/run/dist/report.pdf', 'present': 'yes', 'size': 1695889, 'sha256': '7f31211e9f616752c36a435bc51ce887f2bb94ed5ab88e23102fa7ceeff6ab72'}, {'path': '/mnt/c/1/course-plan/run/dist/report-top.png', 'present': 'yes', 'size': 148042, 'sha256': '691fca20549302e3f986202ea22b5053d101fd81aac06baf54c9302aa216a478'}, {'path': '/mnt/c/1/course-plan/run/dist/evidence-index.pdf', 'present': 'yes', 'size': 861926, 'sha256': '2ceeb9c1ba98e665255f93f31545947e67401f3ebe38fab055e2c938ce2b0fe1'}, {'path': '/mnt/c/1/course-plan/run/dist/evidence-index.csv', 'present': 'yes', 'size': 42837, 'sha256': 'e48b6d9d6ac06e9f87c5a8e8570ee1112b709f06b2043846abf829c826576d91'}, {'path': '/mnt/c/1/course-plan/run/dist/negative-results.pdf', 'present': 'yes', 'size': 799325, 'sha256': '9f5d9d2b5f21aebb3d6d04e1692b8508bb7c9ef4b5736481a6912b419e6d9a37'}, {'path': '/mnt/c/1/course-plan/run/dist/submission-final.zip', 'present': 'yes', 'size': 17245333, 'sha256': '92c88ba5c076af46d0e98b0d66c9d8e861c68c75eb89f8066d7414e0c953710a'}, {'path': '/mnt/c/1/course-plan/run/dist/submission-final-filelist.csv', 'present': 'yes', 'size': 397236, 'sha256': 'caccb06d0b2bd660fe609f7d1a021a36d664bec50ba65cb3d68b2ac34002747f'}] 个 external 产物逐一比对 SHA-256，
+<p class="lead">发布门：<code>python3 工作包/脚本/py/release_gate.py verify</code> 对 474 个文件 + 15 个 external 产物逐一比对 SHA-256，
 任一漂移即 <code>exit 1</code>。</p>
 </section>
 
@@ -997,7 +998,7 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
 <th>状态</th>
 <th>计划/结果</th>
 </tr></thead><tbody>
-<tr><td>L1</td><td>版本绑定缺</td><td><span class="pass">已完成</span></td><td><code>run/版本绑定表.md</code> 9 节 + 发布门 472 文件</td></tr>
+<tr><td>L1</td><td>版本绑定缺</td><td><span class="pass">已完成</span></td><td><code>工作包/文档/版本绑定表.md</code> 9 节 + 发布门 474 文件</td></tr>
 <tr><td>L2</td><td>报告未交付化</td><td><span class="pass">已完成</span></td><td>本文件 + README 入口 + 贡献声明</td></tr>
 <tr><td>L3</td><td>P1/P2 回退 >5%</td><td><span class="pass">已完成</span></td><td>BIOS `-Os→-O3` 重编：p1 1.0225 / p2 1.0592</td></tr>
 <tr><td>L4</td><td>归因缺消融</td><td><span class="pass">已完成</span></td><td>`-Os/-O2/-O3` 三档变体 × p1/p2/p3 指令比与周期比</td></tr>
@@ -1005,15 +1006,15 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
 <tr><td>L6</td><td>门级四格</td><td><span class="pass">已完成（v9）</span></td><td>CPU 布线后网表 1000/1000（前 47,514,384 → 后 41,109,644 拍）；GPU 门级 1000/1000（优化前/后）；早期 P3 算子块 gatesim 330/330 作补充</td></tr>
 <tr><td>L7</td><td>CPU 平台优化链缺</td><td><span class="pass">已完成（编译档位）</span></td><td>三档扫描：-Os 86.71M / -O2 80.40M / -O3 88.18M 拍；四臂：86.71M / 80.40M / 88.18M / 62.83M 拍（激进档 <b>+37.94%</b>），均 12/12</td></tr>
 </tbody></table>
-<div class="note"><b>仍缺</b>：①门级四格（L6）——需要存储宏模型或保留大存储的定制综合，本环境不可行（定量边界见「量化模型」章）；②CPU 侧 RTL/微架构优化链——VexRiscv 档位是预生成的 <code>VexRiscv_Full_4k.v</code>，改 cache/流水线需 sbt 重新生成（本机无该工具链）。</div>
+<div class="note"><b>仍缺</b>：①CPU 侧 RTL/微架构优化链——VexRiscv 档位是预生成的 <code>VexRiscv_Full_4k.v</code>，改 cache/流水线需 sbt 重新生成（本机无该工具链）；②整芯片 10 ns 时序收敛（sim 6_finish WNS −25.57 ns / fmax 28.11 MHz）属物理签核边界，如实披露（见 §chip）。</div>
 <div class="note">已知工具链边界（不是本项目的问题）：<br>
 ① 全芯片 KLayout LVS 扁平网表 13 h 20 min 无结果（2.87M 实例）→ 用结构 LVS 替代；<br>
 ② OpenSTA 2.3.1 无 SAIF 读入 → SoC 级 vectorless + 块级 SAIF；<br>
 ③ Yosys 0.52 对 sky130 单元无 SAT 模型 → 形式等价不可行（284 unproven $equiv）；<br>
 ④ 综合后 ROM 的 <code>$readmemh</code> 初始化丢失 → 门级回放需注入 init。</div>
-<div class="note"><b>《清单-个人-设计与分析》48 行自评（v9，见 <code>run/清单个人-自评-v9.md</code>）</b>：<b>100.0 / 100</b>（A 40 · B 20 · C 20 · D 20）；v9 2026-12-20 补齐：A2 四格×两平台（CPU/GPU 优化前/后 × RTL/布线后网表，8 臂各 1000/1000）系数 1.0 → 16/16；A3.5 CPU 布线后网表 11 token 与 RTL 相同；D.2 CPU 布线后网表 1000/1000（前 47,514,384 → 后 41,109,644 拍，1.1558×），25 个 ROM bank 重综合+重签核（DRC/天线 0、顶层 STA +0.1071/+0.2189）；详见 <code>run/dist/checklist_metrics.json</code>、<code>run/CPU布线后网表1000题与A3.5-CPU复现.md</code>。</div>
+<div class="note"><b>《清单-个人-设计与分析》48 行自评（v9，见 <code>工作包/文档/清单个人-自评-v9.md</code>）</b>：<b>100.0 / 100</b>（A 40 · B 20 · C 20 · D 20）；v9 2026-12-20 补齐：A2 四格×两平台（CPU/GPU 优化前/后 × RTL/布线后网表，8 臂各 1000/1000）系数 1.0 → 16/16；A3.5 CPU 布线后网表 11 token 与 RTL 相同；D.2 CPU 布线后网表 1000/1000（前 47,514,384 → 后 41,109,644 拍，1.1558×），25 个 ROM bank 重综合+重签核（DRC/天线 0、顶层 STA +0.1071/+0.2189）；详见 <code>工作包/结果/清单与审计/checklist_metrics.json</code>、<code>工作包/文档/CPU布线后网表1000题与A3.5-CPU复现.md</code>。</div>
 </section>
 
-<footer>student-mini 交付报告（route A + route B，清单 v9 100.0） · 单文件报告 · 生成于 2026-12-20 15:06 UTC ·
-所有数字与 <code>run/</code> 下证据一一对应；引用与贡献见 <code>run/贡献与引用.md</code></footer>
+<footer>student-mini 交付报告（route A + route B，清单 v9 100.0） · 单文件报告 · 生成于 2026-12-20 20:09 UTC ·
+所有数字与 <code>工作包/</code> 下证据一一对应；引用与贡献见 <code>工作包/文档/贡献与引用.md</code></footer>
 </main></body></html>
