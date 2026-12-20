@@ -44,7 +44,7 @@
 
 - **A2 四格×两平台**：CPU 优化前/后 RTL（`run/logs/cpuonly-os.log`、`cpuonly-opt-src.log`）、CPU 优化前/后布线后网表（包内 CPU 物理顶层网表 + 25 个 ROM bank；`run/dist/cpu_netlist_pre.json`、`post.json`）、GPU 优化前/后 RTL（`gpu-fault-base/opt-results.json`）、GPU 优化前/后布线后网表（gate-rtl-w1nt，`run/dist/gpu_netlist_pre.json`、`post.json`），8 臂各 **1000/1000 PASS**，系数 1.0 → A2 16/16。
 - **A3.5 CPU**：CPU 布线后网表 Verilator 联仿（含 169 位 DFI 输出 cut 寄存器，与 RTL 对齐）输出 11 token `[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4]`，与 RTL trace 相同。
-- **D.2 CPU**：优化前网表 47,514,384 拍 → 优化后网表 41,109,644 拍（1.1558×，逐题几何 1.2052×，0 题变慢）；25 个重建 ROM bank ORFS 签核 setup ≥1.794 / hold ≥3.155 ns、DRC 0、天线 0，顶层 OpenSTA（真 OpenRAM 宏库 + 重建 bank lib）setup +0.1071 / hold +0.2189 ns。
+- **D.2 CPU**：优化前网表 47,514,384 拍 → 优化后网表 41,109,644 拍（1.1558×，逐题几何 1.2052×，354 题变慢、最差 +11.57%（D.5 已披露））；25 个重建 ROM bank ORFS 签核 setup ≥1.794 / hold ≥3.155 ns、DRC 0、天线 0，顶层 OpenSTA（真 OpenRAM 宏库 + 重建 bank lib）setup +0.1071 / hold +0.2189 ns。
 - 自评 92.2 → **100.0**（A 40 / B 20 / C 20 / D 20）；报告重建 29 章；发布门 10/10 PASS，冻结 483 文件；最终交付 158 文件 121,877,913 B（提交包 3,546 项 / 206,652,088 B）；证据 `final-delivery/01-报告与评分/清单个人-自评-v9.md`、`final-delivery/05-文档/CPU布线后网表1000题与A3.5-CPU复现.md`。
 
 ### 物理版图边界（如实登记）
