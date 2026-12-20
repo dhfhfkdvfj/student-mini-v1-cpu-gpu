@@ -1,0 +1,74 @@
+{
+  "cycles_fit": {
+    "slope": 0.95705,
+    "intercept": -2887.69,
+    "r2": 0.986472,
+    "resid_median_abs": 2806.2
+  },
+  "instr_fit": {
+    "slope": 0.9993,
+    "intercept": 137.54,
+    "r2": 0.999786,
+    "resid_median_abs": 142.82
+  },
+  "delta_by_op": {
+    "p1": {
+      "cycles_median_delta": -4647.0,
+      "instr_median_delta": 117.0
+    },
+    "p2": {
+      "cycles_median_delta": -7275.0,
+      "instr_median_delta": 410.5
+    },
+    "p3": {
+      "cycles_median_delta": -3966.5,
+      "instr_median_delta": -175.0
+    }
+  },
+  "obs_keys_frozen": [
+    "actual",
+    "actual_bits",
+    "actual_status",
+    "backend",
+    "cache_bytes",
+    "case_id",
+    "counter_source",
+    "cycles",
+    "dbus_bytes",
+    "dma_bytes",
+    "ibus_bytes",
+    "instructions",
+    "missing_witnesses",
+    "numeric_match",
+    "operator",
+    "ordinal",
+    "platform",
+    "primitive",
+    "seed",
+    "selected"
+  ],
+  "obs_keys_mine": [
+    "actual",
+    "actual_bits",
+    "actual_status",
+    "backend",
+    "cache_bytes",
+    "case_id",
+    "counter_source",
+    "cycles",
+    "dbus_bytes",
+    "dma_bytes",
+    "ibus_bytes",
+    "instructions",
+    "missing_witnesses",
+    "numeric_match",
+    "operator",
+    "ordinal",
+    "platform",
+    "primitive",
+    "seed",
+    "selected"
+  ],
+  "only_frozen": [],
+  "only_mine": []
+}

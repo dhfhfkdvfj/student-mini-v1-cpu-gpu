@@ -1,0 +1,99 @@
+{
+  "top": "p3_dma_operator_actcache",
+  "nets": 36607,
+  "elements": 33266,
+  "flops": 2692,
+  "macros": 0,
+  "macro_instances": [],
+  "instances_simulated": 25969,
+  "physical_only_cells": {},
+  "max_level": 65,
+  "undriven_nets": 0,
+  "undriven_examples": [],
+  "ports": {
+    "clk_i": {
+      "direction": "input",
+      "width": 1
+    },
+    "cmd_ready_o": {
+      "direction": "output",
+      "width": 1
+    },
+    "cmd_valid_i": {
+      "direction": "input",
+      "width": 1
+    },
+    "dma_req_ready_i": {
+      "direction": "input",
+      "width": 1
+    },
+    "dma_req_valid_o": {
+      "direction": "output",
+      "width": 1
+    },
+    "dma_req_write_o": {
+      "direction": "output",
+      "width": 1
+    },
+    "dma_rsp_error_i": {
+      "direction": "input",
+      "width": 1
+    },
+    "dma_rsp_ready_o": {
+      "direction": "output",
+      "width": 1
+    },
+    "dma_rsp_valid_i": {
+      "direction": "input",
+      "width": 1
+    },
+    "rsp_ready_i": {
+      "direction": "input",
+      "width": 1
+    },
+    "rsp_valid_o": {
+      "direction": "output",
+      "width": 1
+    },
+    "rst_ni": {
+      "direction": "input",
+      "width": 1
+    },
+    "tile_start_o": {
+      "direction": "output",
+      "width": 1
+    },
+    "weight_switch_o": {
+      "direction": "output",
+      "width": 1
+    },
+    "descriptor_i": {
+      "direction": "input",
+      "width": 512
+    },
+    "dma_req_addr_o": {
+      "direction": "output",
+      "width": 32
+    },
+    "dma_req_wdata_o": {
+      "direction": "output",
+      "width": 128
+    },
+    "dma_req_wstrb_o": {
+      "direction": "output",
+      "width": 16
+    },
+    "dma_rsp_rdata_i": {
+      "direction": "input",
+      "width": 128
+    },
+    "rsp_cycles_o": {
+      "direction": "output",
+      "width": 64
+    },
+    "rsp_status_o": {
+      "direction": "output",
+      "width": 8
+    }
+  }
+}

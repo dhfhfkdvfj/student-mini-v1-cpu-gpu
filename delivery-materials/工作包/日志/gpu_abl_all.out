@@ -1,0 +1,47 @@
+== start 2026-12-15T02:56:38+08:00 ==
+== variant g1 start 2026-12-15T02:56:38+08:00 ==
+{"work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/c81c7f3f6d053fbadd578d9f78f6b81630af263f100be168ea87127ffa63ce04", "status": "GPU_PLATFORM_RTL_BUILD_STAGE_PASS", "reason": "Mapped core + bus-fault adapters built; run shards next", "rc": 0, "seconds": 128.33671153900013, "log": "/mnt/c/1/course-plan/run/logs/gpu_abl_build_g1.log"}
+run elapsed 56.2 s, bad shards 0
+{"variant": "g1", "ordinals": 100, "complete": 100}
+p1 {"n": 33, "variant_cycles": 3339227, "base_cycles": 3530242, "opt_cycles": 3250164, "geo_vs_opt": 1.0186914470575565, "geo_vs_base": 0.9523569372428071, "pct_vs_opt": 1.8691447057556543, "pct_vs_base": -4.764306275719288, "identical_to_opt": false}
+p2 {"n": 34, "variant_cycles": 3838696, "base_cycles": 4227262, "opt_cycles": 3402825, "geo_vs_opt": 1.0957677452599828, "geo_vs_base": 0.9239431890421266, "pct_vs_opt": 9.576774525998278, "pct_vs_base": -7.605681095787342, "identical_to_opt": false}
+p3 {"n": 33, "variant_cycles": 6873708, "base_cycles": 10890641, "opt_cycles": 6779652, "geo_vs_opt": 1.0075467045352284, "geo_vs_base": 0.694895914522103, "pct_vs_opt": 0.7546704535228432, "pct_vs_base": -30.5104085477897, "identical_to_opt": false}
+all {"n": 100, "variant_cycles": 14051631, "base_cycles": 18648145, "opt_cycles": 13432641, "geo_vs_opt": 1.040485143785504, "geo_vs_base": 0.8494871795532096, "pct_vs_opt": 4.048514378550405, "pct_vs_base": -15.051282044679038, "identical_to_opt": false}
+== variant g1 rc=0 2026-12-15T02:59:43+08:00 ==
+== variant g2 start 2026-12-15T02:59:43+08:00 ==
+{"work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/3ec9c10d8c032ef7a5e236cefcea008de64dda8f1c30364279aa5528a2863c5f", "status": "GPU_PLATFORM_RTL_BUILD_STAGE_PASS", "reason": "Mapped core + bus-fault adapters built; run shards next", "rc": 0, "seconds": 126.7768025989999, "log": "/mnt/c/1/course-plan/run/logs/gpu_abl_build_g2.log"}
+run elapsed 72.1 s, bad shards 0
+{"variant": "g2", "ordinals": 100, "complete": 100}
+p1 {"n": 33, "variant_cycles": 3375974, "base_cycles": 3530242, "opt_cycles": 3250164, "geo_vs_opt": 1.0261090358365859, "geo_vs_base": 0.9592915121346721, "pct_vs_opt": 2.610903583658586, "pct_vs_base": -4.070848786532788, "identical_to_opt": false}
+p2 {"n": 34, "variant_cycles": 3740578, "base_cycles": 4227262, "opt_cycles": 3402825, "geo_vs_opt": 1.0719360754959593, "geo_vs_base": 0.9038485028668675, "pct_vs_opt": 7.193607549595926, "pct_vs_base": -9.615149713313254, "identical_to_opt": false}
+p3 {"n": 33, "variant_cycles": 10689008, "base_cycles": 10890641, "opt_cycles": 6779652, "geo_vs_opt": 1.416242638523802, "geo_vs_base": 0.9767698301749379, "pct_vs_opt": 41.6242638523802, "pct_vs_base": -2.3230169825062097, "identical_to_opt": false}
+all {"n": 100, "variant_cycles": 17805560, "base_cycles": 18648145, "opt_cycles": 13432641, "geo_vs_opt": 1.158315079375192, "geo_vs_base": 0.9456875147995673, "pct_vs_opt": 15.831507937519195, "pct_vs_base": -5.431248520043274, "identical_to_opt": false}
+== variant g2 rc=0 2026-12-15T03:03:02+08:00 ==
+== variant g3 start 2026-12-15T03:03:02+08:00 ==
+{"work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/fc46039300959ee19c60e5a5b15e47ad5872662862e5388b89e3fc5173a1cb7e", "status": "GPU_PLATFORM_RTL_BUILD_STAGE_PASS", "reason": "Mapped core + bus-fault adapters built; run shards next", "rc": 0, "seconds": 122.41794035199996, "log": "/mnt/c/1/course-plan/run/logs/gpu_abl_build_g3.log"}
+run elapsed 56.3 s, bad shards 0
+{"variant": "g3", "ordinals": 100, "complete": 100}
+p1 {"n": 33, "variant_cycles": 3287458, "base_cycles": 3530242, "opt_cycles": 3250164, "geo_vs_opt": 1.0104032545629662, "geo_vs_base": 0.9446084500613092, "pct_vs_opt": 1.0403254562966202, "pct_vs_base": -5.539154993869078, "identical_to_opt": false}
+p2 {"n": 34, "variant_cycles": 3446601, "base_cycles": 4227262, "opt_cycles": 3402825, "geo_vs_opt": 1.0109586716281078, "geo_vs_base": 0.8524328107798502, "pct_vs_opt": 1.095867162810782, "pct_vs_base": -14.756718922014977, "identical_to_opt": false}
+p3 {"n": 33, "variant_cycles": 6763468, "base_cycles": 10890641, "opt_cycles": 6779652, "geo_vs_opt": 1.0012292294112008, "geo_vs_base": 0.6905388086588996, "pct_vs_opt": 0.12292294112008495, "pct_vs_base": -30.946119134110038, "identical_to_opt": false}
+all {"n": 100, "variant_cycles": 13497527, "base_cycles": 18648145, "opt_cycles": 13432641, "geo_vs_opt": 1.0075548111546877, "geo_vs_base": 0.8226017448544245, "pct_vs_opt": 0.7554811154687702, "pct_vs_base": -17.739825514557552, "identical_to_opt": false}
+== variant g3 rc=0 2026-12-15T03:06:01+08:00 ==
+== variant g4 start 2026-12-15T03:06:01+08:00 ==
+{"work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/28179c6011141775c13a4893a965f4de47a0c526a25cd3662865b296994d68bb", "status": "GPU_PLATFORM_RTL_BUILD_STAGE_PASS", "reason": "Mapped core + bus-fault adapters built; run shards next", "rc": 0, "seconds": 118.49375887199994, "log": "/mnt/c/1/course-plan/run/logs/gpu_abl_build_g4.log"}
+run elapsed 49.7 s, bad shards 0
+{"variant": "g4", "ordinals": 100, "complete": 100}
+p1 {"n": 33, "variant_cycles": 3250164, "base_cycles": 3530242, "opt_cycles": 3250164, "geo_vs_opt": 1.0, "geo_vs_base": 0.9348826280947448, "pct_vs_opt": 0.0, "pct_vs_base": -6.511737190525524, "identical_to_opt": true}
+p2 {"n": 34, "variant_cycles": 3402825, "base_cycles": 4227262, "opt_cycles": 3402825, "geo_vs_opt": 1.0, "geo_vs_base": 0.8431925406080566, "pct_vs_opt": 0.0, "pct_vs_base": -15.68074593919434, "identical_to_opt": true}
+p3 {"n": 33, "variant_cycles": 6779652, "base_cycles": 10890641, "opt_cycles": 6779652, "geo_vs_opt": 1.0, "geo_vs_base": 0.6896910201722626, "pct_vs_opt": 0.0, "pct_vs_base": -31.03089798277374, "identical_to_opt": true}
+all {"n": 100, "variant_cycles": 13432641, "base_cycles": 18648145, "opt_cycles": 13432641, "geo_vs_opt": 1.0, "geo_vs_base": 0.8164337421124499, "pct_vs_opt": 0.0, "pct_vs_base": -18.35662578875501, "identical_to_opt": true}
+== variant g4 rc=0 2026-12-15T03:08:49+08:00 ==
+== variant g5 start 2026-12-15T03:08:49+08:00 ==
+{"work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/3102c1808b40948741c7cd608e108c3be1024d22f82c28d3ca66cb2604a79911", "status": "GPU_PLATFORM_RTL_BUILD_STAGE_PASS", "reason": "Mapped core + bus-fault adapters built; run shards next", "rc": 0, "seconds": 119.45120968800029, "log": "/mnt/c/1/course-plan/run/logs/gpu_abl_build_g5.log"}
+run elapsed 57.2 s, bad shards 0
+{"variant": "g5", "ordinals": 100, "complete": 100}
+p1 {"n": 33, "variant_cycles": 3243166, "base_cycles": 3530242, "opt_cycles": 3250164, "geo_vs_opt": 0.9965131528761244, "geo_vs_base": 0.9316228352918113, "pct_vs_opt": -0.34868471238755916, "pct_vs_base": -6.837716470818867, "identical_to_opt": false}
+p2 {"n": 34, "variant_cycles": 3394231, "base_cycles": 4227262, "opt_cycles": 3402825, "geo_vs_opt": 0.9962290573923186, "geo_vs_base": 0.8400129099301985, "pct_vs_opt": -0.37709426076814045, "pct_vs_base": -15.99870900698015, "identical_to_opt": false}
+p3 {"n": 33, "variant_cycles": 6714856, "base_cycles": 10890641, "opt_cycles": 6779652, "geo_vs_opt": 0.9906213437881908, "geo_vs_base": 0.683222645201695, "pct_vs_opt": -0.9378656211809222, "pct_vs_base": -31.677735479830503, "identical_to_opt": false}
+all {"n": 100, "variant_cycles": 13352253, "base_cycles": 18648145, "opt_cycles": 13432641, "geo_vs_opt": 0.9944685794570434, "geo_vs_base": 0.8119177037393661, "pct_vs_opt": -0.5531420542956633, "pct_vs_base": -18.808229626063387, "identical_to_opt": false}
+== variant g5 rc=0 2026-12-15T03:11:46+08:00 ==
+== all done 2026-12-15T03:11:46+08:00 ==

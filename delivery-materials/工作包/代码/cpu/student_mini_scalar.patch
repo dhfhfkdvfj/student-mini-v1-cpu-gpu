@@ -1,0 +1,38 @@
+--- /home/h18/course/wp5-backup/student_mini_scalar.c	2026-10-14 22:24:00.000000000 +0800
++++ student_mini_scalar.c	2026-12-08 21:51:40.861623900 +0800
+@@ -13,6 +13,13 @@
+     return v.f;
+ }
+ static int valid_scale(float f) { return f>=0x1p-16f && f<=0x1p16f; }
++static int64_t rne_shift(int64_t n,unsigned s) {
++    uint64_t m=n<0 ? (uint64_t)(-(n+1))+1u : (uint64_t)n;
++    uint64_t q=m>>s, r=m&((UINT64_C(1)<<s)-1u), half=UINT64_C(1)<<(s-1u);
++    if (r>half || (r==half && (q&1u))) ++q;
++    return n<0 ? -(int64_t)q : (int64_t)q;
++}
++
+ static int64_t rne(int64_t n,int64_t d) {
+     uint64_t m=n<0 ? (uint64_t)(-(n+1))+1u : (uint64_t)n;
+     uint64_t q=m/(uint64_t)d,r=m%(uint64_t)d;
+@@ -28,8 +35,8 @@
+     }
+     int32_t m=s->max>score?s->max:score;
+     int32_t a=course_exp_neg_q15(s->max-m),b=course_exp_neg_q15(score-m);
+-    s->sum=(int32_t)rne((int64_t)s->sum*a,32768)+b;
+-    for(unsigned j=0;j<8;++j)s->value[j]=rne(s->value[j]*a,32768)+(int32_t)v[j]*b;
++    s->sum=(int32_t)rne_shift((int64_t)s->sum*a, 15)+b;
++    for(unsigned j=0;j<8;++j)s->value[j]=rne_shift(s->value[j]*a, 15)+(int32_t)v[j]*b;
+     s->max=m;
+ }
+ static void merge(state *a,const state *b) {
+@@ -37,8 +44,8 @@
+     if(!a->valid){*a=*b;return;}
+     int32_t m=a->max>b->max?a->max:b->max;
+     int32_t x=course_exp_neg_q15(a->max-m),y=course_exp_neg_q15(b->max-m);
+-    a->sum=(int32_t)(rne((int64_t)a->sum*x,32768)+rne((int64_t)b->sum*y,32768));
+-    for(unsigned j=0;j<8;++j)a->value[j]=rne(a->value[j]*x,32768)+rne(b->value[j]*y,32768);
++    a->sum=(int32_t)(rne_shift((int64_t)a->sum*x, 15)+rne_shift((int64_t)b->sum*y, 15));
++    for(unsigned j=0;j<8;++j)a->value[j]=rne_shift(a->value[j]*x, 15)+rne_shift(b->value[j]*y, 15);
+     a->max=m;
+ }
+ static int32_t dot(const int8_t *a,const int8_t *b,unsigned n) {

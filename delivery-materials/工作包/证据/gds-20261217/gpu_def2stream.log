@@ -1,0 +1,8 @@
+[INFO] Reporting cells prior to loading DEF ...
+	/home/h18/sta-tmp/gds/sky130_fd_sc_hd.gds
+[INFO] GDS_ALLOW_EMPTY=vortex_physical_top_q[0-9]
+[WARNING] LEF Cell 'vortex_physical_top_q0' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'vortex_physical_top_q1' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'vortex_physical_top_q2' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'vortex_physical_top_q3' ignored. Matches GDS_ALLOW_EMPTY.
+[INFO] No orphan cells in the final layout

@@ -1,0 +1,30 @@
+[INFO] Reporting cells prior to loading DEF ...
+	/home/h18/sta-tmp/gds/sky130_fd_sc_hd.gds
+[INFO] GDS_ALLOW_EMPTY=(student_mini_cpu_rom_bank_[0-9]+|vortex_sp_32x1024_w4)
+[WARNING] LEF Cell 'vortex_sp_32x1024_w4' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_00' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_01' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_02' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_03' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_04' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_05' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_06' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_07' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_08' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_09' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_10' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_11' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_12' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_13' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_14' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_15' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_16' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_17' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_18' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_19' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_20' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_21' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_22' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_23' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'student_mini_cpu_rom_bank_24' ignored. Matches GDS_ALLOW_EMPTY.
+[INFO] No orphan cells in the final layout

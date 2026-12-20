@@ -1,0 +1,75 @@
+{
+  "kind": "wp6-cpu-gpu-10ns-signoff",
+  "generated": "2026-12-09",
+  "clock_period_ns": 10,
+  "freq_mhz": 100,
+  "scope": "course package platforms (read-only), no RTL change",
+  "verdicts": {
+    "cpu": {"status": "PASS", "basis": "physical/cpu/top/completion.json (PLATFORM_PHYSICAL_ROUTE_STAGE_PASS)", "setup_wns_ns": 0.0648086, "hold_wns_ns": 0.325232},
+    "gpu": {"status": "PASS", "basis": "physical/gpu/fullchip-sta/completion.json (GPU_FULLCHIP_SIGNOFF_PASS)", "setup_wns_ns": 0.09, "hold_wns_ns": 0.178, "note": "top-level partition budget view is -0.0415 ns; flat full-chip STA is the signoff"}
+  },
+  "cpu": {
+    "top": "cpu_student_mini_physical_top_asic",
+    "status": "PLATFORM_PHYSICAL_ROUTE_STAGE_PASS",
+    "setup_wns_ns": 0.0648086,
+    "hold_wns_ns": 0.325232,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "area_um2": 8915120.0,
+    "die_area_um2": 23920000.0,
+    "stdcells": 270293,
+    "macros": 37,
+    "power_metric": 959292000.0,
+    "stage_seconds": {"1_2_yosys": 48.78, "2_1_floorplan": 42.54, "3_3_place_gp": 132.43, "3_5_place_dp": 58.85, "4_1_cts": 57.34, "5_1_grt": 831.24, "5_2_route": 3071.85, "6_report": 186.04},
+    "physical_evidence_complete": false,
+    "reason": "10 ns setup/hold, DRC/antenna zero, macro access and PDN connectivity pass; workload power remains",
+    "independent_replay": {"sta": "OpenSTA 2.3.1", "setup_wns_ns": 1.1408252443406657, "hold_wns_ns": 0.2189259946405092, "caveat": "reconstructed OpenRAM SRAM liberty (zero-latency approximation); optimistic"}
+  },
+  "gpu": {
+    "top": "vortex_physical_top",
+    "fullchip": {
+      "status": "GPU_FULLCHIP_SIGNOFF_PASS",
+      "setup_wns_ns": 0.09,
+      "setup_tns_ns": 0.0,
+      "hold_wns_ns": 0.178,
+      "hold_tns_ns": 0.0,
+      "elapsed_seconds": 130.07630533700285,
+      "peak_rss_bytes": 3176087552,
+      "worst_path": "q0 dispatcher FIFO FF -> q1 multiplier p10[32] FF, slack 0.090 MET",
+      "libs": ["vortex_dp_80x64_w4", "vortex_sp_128x128_w16", "vortex_sp_32x1024_w4", "vortex_sp_32x256_w1", "vortex_sp_32x512_w4", "vortex_sp_64x128_w8"]
+    },
+    "top_budget_view": {
+      "status": "PLATFORM_PHYSICAL_ROUTE_STAGE_PASS",
+      "timing_signoff": "full-chip STA",
+      "budget_setup_ws_ns": -0.0414961,
+      "budget_hold_ws_ns": 0.48474,
+      "drc": 0,
+      "antenna_nets": 0,
+      "antenna_pins": 0,
+      "area_um2": 52690000.0,
+      "die_area_um2": 54760000.0,
+      "stdcells": 20215,
+      "macros": 4,
+      "power_metric": 0.000908885,
+      "physical_evidence_complete": false
+    },
+    "block_budgets": {"q0": null, "q1": null, "q2": {"budget_setup_ws_ns": -0.577233, "budget_hold_ws_ns": 0.327178}, "q3": null},
+    "independent_replay": {"sta": "OpenSTA 2.3.1", "setup_wns_ns": -0.04149924965574758, "hold_wns_ns": 0.48473804120459646, "match": "budget view reproduced within 0.01 ps"}
+  },
+  "gaps": [
+    "power signoff pending on both platforms (reason: workload power remains; finish__power__total units inconsistent)",
+    "no GDS/CDL in package -> layout DRC/LVS of CPU/GPU not run (physical_evidence_complete=false)",
+    "GPU q2 block budget -0.577 ns (partition view); full-chip flat STA +0.09 ns is the signoff",
+    "CPU independent replay optimistic (missing OpenRAM SRAM liberty)"
+  ],
+  "artifacts": {
+    "physical/cpu/top/completion.json": "f7d3e3f1d0c18ba3e0d0c8e8ff916559d2c25707c93cc218e750ffd276d64d71",
+    "physical/gpu/top/completion.json": "7dc054692555a0fcdd652d8adeb432f9c2241e217617dabffcd7301f19151872",
+    "physical/gpu/fullchip-sta/completion.json": "2b52e31f9f1302f3023a38f675d86284c16387b03963b5db093d6450a0697e31",
+    "physical/gpu/fullchip-sta/fullchip.rpt.gz": "39167ca0042b862861fc16f93721d89760bb94911795104545ab1f206a66b13b",
+    "physical/gpu/partition/summary.json": "763dbd3a5cc8d3369a5be42b87569b298097a836682de66d600320490fab3d37",
+    "run/signoff/cpu_final.v": "61fae7826ea8a187a77044acdb06fa795c14851279d8ad6025fdc05ecaeeb32a",
+    "run/signoff/gpu_final.v": "1986b073afda29bed1003432daefb23c2595b6367156281050a462c5b5edde55"
+  }
+}

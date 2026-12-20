@@ -1,0 +1,7 @@
+== build faultbase 2026-12-17T00:27:56+08:00
+{"work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/206dede404dc431be6fe7a78a57a25213f243a3ae5d9f2895229ffeecc670d2e", "status": "GPU_PLATFORM_RTL_BUILD_STAGE_PASS", "reason": "Mapped core + bus-fault adapters built; run shards next"}
+rc=0 for faultbase 2026-12-17T00:30:30+08:00
+== build faultopt 2026-12-17T00:30:30+08:00
+{"work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/00372bfe366e21855ecf50acfbc3c218676b46b648cacd20e217c95710252351", "status": "GPU_PLATFORM_RTL_BUILD_STAGE_PASS", "reason": "Mapped core + bus-fault adapters built; run shards next"}
+rc=0 for faultopt 2026-12-17T00:32:58+08:00
+FAULT_BUILD2_DONE

@@ -4,7 +4,8 @@
 
 - 最终报告 **v1.1**（含技术交底书，26 页，基于 2026-12-17 快照，当时自评 90.2/100）；
 - **2026-12-20 的最终交付** 文件夹（`final-delivery/`，60 文件），含自包含提交包 `submission-final.zip`、证据索引、核心数据与文档，清单自评 **100.0/100**（v9，A2 四格 + A3.5 CPU + D.2 CPU 补齐）；
-- 群发布文本 v1.1 与报告重绘脚本/图表。
+- 群发布文本 v1.1 与报告重绘脚本/图表；
+- **交付材料** `delivery-materials/`（2026-12-20 22:00 整理）：`报告.pdf`、`工作包.zip`（3,405 文件，代码/脚本/结果/日志，另含文档与证据）、展开的 `工作包/` 目录与 `SHA256SUMS.txt`（3,408 项校验）。
 
 > 说明：原始完整工作目录（`C:\1\course-plan\run` 约 1.75 GB、基线课程包约 638 MB）未整体提交；其中的最终交付与**自包含提交包**（zip 解压约 192 MB、3,392 个文件）已完整保存在 `final-delivery/` 中。本仓库为私有仓库。
 
@@ -71,6 +72,11 @@ final-delivery/
   04-核心数据/                           关键结果 JSON、GDS/LVS 与 OpenRAM 复算
   05-文档/                               交付说明、执行报告、STA/GDS/OpenRAM 等专项文档
   SHA256SUMS.txt                         交付文件校验和
+delivery-materials/
+  报告.pdf                               最终报告（v9，100.0/100）
+  工作包.zip                             工作包归档（18 MB）
+  工作包/                                展开目录：代码/脚本/结果/日志 + 文档/证据
+  SHA256SUMS.txt                         交付材料校验和（3,408 项）
 ```
 
 ## 验证入口
@@ -81,17 +87,20 @@ cd final-delivery
 sha256sum -c SHA256SUMS.txt
 ```
 
-- 报告自评表：v1.1 快照为 `report/report-v1.1.md` 第 7 章（当时 90.2）；最新自评 v8（92.2，48 行逐项）在 `final-delivery/01-报告与评分/清单个人-自评-v8.md` 与 29 章报告 `final-delivery/01-报告与评分/report.pdf`。
+- 报告自评表：v1.1 快照为 `report/report-v1.1.md` 第 7 章（当时 90.2）；最新自评 v9（**100.0**，48 行逐项）在 `final-delivery/01-报告与评分/清单个人-自评-v9.md` 与 29 章报告 `final-delivery/01-报告与评分/report.pdf`；`delivery-materials/` 中提供同一份报告与自包含工作包。
 - 报告与交付的关系：`report/` 是面向两份清单的 v1.1 报告；`final-delivery/` 是 2026-12-17 17:13 的最终交付快照，其中 17:00 的 OpenRAM 真库复核结果已同步进报告 v1.1。
 - 复现说明：`final-delivery/README-最终交付.md`、提交包内 `run/README.md`、`run/oneclick-repro.sh`。
 
+## 已补齐（v9，2026-12-20）
+
+1. A2 系数 1.0：四格×两平台 8 臂各 1000/1000 PASS。
+2. D.2 CPU（+2 分）：25 个 ROM bank 重综合并重走签核（DRC/天线 0、顶层 STA +0.1071/+0.2189 ns），布线后网表 1000/1000，优化前 47,514,384 → 优化后 41,109,644 拍（1.1558×）。
+3. A3.5 CPU（+1 分）：CPU 布线后网表输出 11 个 nano token，与 RTL trace 相同。
+
 ## 已知缺口（后续可以补发）
 
-1. A2 系数 0.7：GPU 优化后网表已有（本次补齐），仍缺 GPU 优化前网表与 CPU 优化前后网表（+4.8 分不可得）。
-2. D.2 CPU（+2 分）：CPU 优化是改 25 个 ROM bank 固件，需重综合并重走物理签核。
-3. A3.5 CPU（+1 分）：CPU 物理网表上的 nano 门级 token 复现缺 harness。
-4. 原始 GDS/LEF 与 `vortex_dp_80x64_w4` 1 类宏的逐字节一致 Liberty 仍缺（GPU 优化前网表也需从原始包重建）。
-5. route A 加速器方案的 GDS/LVS 未闭合（不影响 route B 前端结论）。
+1. 原始 GDS/LEF 与 `vortex_dp_80x64_w4` 1 类宏的逐字节一致 Liberty 仍缺。
+2. route A 加速器方案的 GDS/LVS 未闭合（不影响 route B 前端结论）。
 
 ## 全量项目快照（2026-12-20）
 
@@ -101,5 +110,6 @@ sha256sum -c SHA256SUMS.txt
 - `course-package/`：**课程包基线**（约 809 MB，3,392 文件），含 `sources/`、`data/`、`physical/`、`power/`、`assets/` 与课程包自带文档/脚本。
 - `extras/routeB-env-record/`：route B 环境记录。
 - `final-delivery/`：清单自评 **100.0/100** 的整理版交付（60 文件）。
+- `delivery-materials/`：**交付材料**目录（报告 + 工作包 zip + 展开目录 + SHA256 清单；`cd delivery-materials && sha256sum -c SHA256SUMS.txt` 可校验全部 3,408 项）。
 
 **大文件说明**：GitHub 拒绝单文件 >100 MB，因此原始 >80 MB 的文件以 `.gz` 存放（如 141 MB SAIF、140 MB SPEF、108 MB LVSDB、92 MB STA 日志）。原始 sha256 记录在 `LARGE-FILES.sha256`，运行 `bash restore-large-files.sh` 可解压并逐个校验还原。`_github_repo/` 自身不纳入版本控制。

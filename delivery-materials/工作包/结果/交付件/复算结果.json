@@ -1,0 +1,463 @@
+{
+ "total": 57,
+ "pass": 57,
+ "fail": 0,
+ "checks": [
+  {
+   "id": "C1a",
+   "item": "1000 题记录完整",
+   "claimed": 1000,
+   "measured": 1000,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C1b",
+   "item": "位精确（1000/1000）",
+   "claimed": 1000,
+   "measured": 1000,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C1c",
+   "item": "状态码一致（1000/1000）",
+   "claimed": 1000,
+   "measured": 1000,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C1-p1",
+   "item": "p1 位精确",
+   "claimed": 330,
+   "measured": 330,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C1-p2",
+   "item": "p2 位精确",
+   "claimed": 340,
+   "measured": 340,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C1-p3",
+   "item": "p3 位精确",
+   "claimed": 330,
+   "measured": 330,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C2a",
+   "item": "几何平均加速比",
+   "claimed": 1.7033,
+   "measured": 1.7033,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C2-p1",
+   "item": "p1 几何平均",
+   "claimed": 1.0225,
+   "measured": 1.0225,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C2-p2",
+   "item": "p2 几何平均",
+   "claimed": 1.0592,
+   "measured": 1.0592,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C2-p3",
+   "item": "p3 几何平均",
+   "claimed": 4.6294,
+   "measured": 4.6294,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C2b",
+   "item": "总周期 基线",
+   "claimed": 37912561,
+   "measured": 37912561,
+   "pass": true,
+   "note": "results.json 汇总"
+  },
+  {
+   "id": "C2c",
+   "item": "总周期 优化后",
+   "claimed": 17941411,
+   "measured": 17941411,
+   "pass": true,
+   "note": "accel6-o3.log 汇总"
+  },
+  {
+   "id": "C2d",
+   "item": "总周期比（合计拍数，非几何平均）",
+   "claimed": 2.1131,
+   "measured": 2.1131,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C3a",
+   "item": "nano 12/12 通过",
+   "claimed": "12/12",
+   "measured": "12/12",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C3b",
+   "item": "nano host 一致",
+   "claimed": "12/12",
+   "measured": "12/12",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C3c",
+   "item": "nano -Os 总拍",
+   "claimed": 86710929,
+   "measured": 86710929,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C3d",
+   "item": "nano -O3 总拍",
+   "claimed": 88180605,
+   "measured": 88180605,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C3e",
+   "item": "-O3 / -Os 比值",
+   "claimed": 1.0169,
+   "measured": 1.0169,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C3f",
+   "item": "nano -O2 总拍",
+   "claimed": 80403537,
+   "measured": 80403537,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C3g",
+   "item": "nano -O2 token 12/12",
+   "claimed": 12,
+   "measured": 12,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C3h",
+   "item": "-O2 vs -Os 逐题几何",
+   "claimed": 1.0744,
+   "measured": 1.0744,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C3i",
+   "item": "nano 激进档总拍",
+   "claimed": 62829569,
+   "measured": 62829569,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C3j",
+   "item": "nano 激进档 token 12/12",
+   "claimed": 12,
+   "measured": 12,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C3k",
+   "item": "激进档 vs -Os 逐题几何",
+   "claimed": 1.3794,
+   "measured": 1.3794,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C3l",
+   "item": "激进档 token 与 -Os 逐题一致",
+   "claimed": 12,
+   "measured": 12,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4a",
+   "item": "TNS max (ns)",
+   "claimed": -90519.54,
+   "measured": -90519.54,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4b",
+   "item": "WNS max (ns)",
+   "claimed": -25.57,
+   "measured": -25.57,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4c",
+   "item": "最小时钟周期 (ns)",
+   "claimed": 35.57,
+   "measured": 35.57,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4d",
+   "item": "fmax (MHz)",
+   "claimed": 28.11,
+   "measured": 28.11,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4e",
+   "item": "总功耗 (W)",
+   "claimed": 1.3,
+   "measured": 1.3,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4f",
+   "item": "设计面积 (um^2)",
+   "claimed": 8518075,
+   "measured": 8518075,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4g",
+   "item": "利用率 (%)",
+   "claimed": 22,
+   "measured": 22,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4h",
+   "item": "LVS DEF 实例",
+   "claimed": 5204772,
+   "measured": 5204772,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4i",
+   "item": "LVS 逻辑实例",
+   "claimed": 502037,
+   "measured": 502037,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4j",
+   "item": "LVS only_in_def",
+   "claimed": 0,
+   "measured": 0,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4k",
+   "item": "LVS only_in_verilog",
+   "claimed": 0,
+   "measured": 0,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4l",
+   "item": "LVS master_mismatch",
+   "claimed": 0,
+   "measured": 0,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C5a",
+   "item": "GDS 字节数",
+   "claimed": 1040261456,
+   "measured": 1040261456,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C6a",
+   "item": "布线级 DRC 报告字节",
+   "claimed": 0,
+   "measured": 0,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C6-n7b_resume.log",
+   "item": "DRT 收敛到 0 的记录",
+   "claimed": ">=1",
+   "measured": 1,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C6-n7b_resume2.log",
+   "item": "DRT 收敛到 0 的记录",
+   "claimed": ">=1",
+   "measured": 1,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C7a",
+   "item": "被 mock 的 >=1Gbit 存储体个数",
+   "claimed": 4,
+   "measured": 4,
+   "pass": true,
+   "note": "[(128, 4194304), (128, 4194304), (128, 4194304), (128, 4194304)]"
+  },
+  {
+   "id": "C7b",
+   "item": "被 mock 存储位宽合计 >= 2.1e9",
+   "claimed": ">=2.1e9",
+   "measured": 2147483648,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C7c",
+   "item": "综合网表 readmemh 计数",
+   "claimed": 0,
+   "measured": 0,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C7d",
+   "item": "综合网表 initial 计数",
+   "claimed": 0,
+   "measured": 0,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C8a",
+   "item": "天线最终残留 net",
+   "claimed": 21,
+   "measured": 21,
+   "pass": true,
+   "note": "rounds=3"
+  },
+  {
+   "id": "C9a",
+   "item": "门级回放用例数",
+   "claimed": 330,
+   "measured": 330,
+   "pass": true,
+   "note": "batch.log DONE 行"
+  },
+  {
+   "id": "C9b",
+   "item": "门级回放通过用例",
+   "claimed": 330,
+   "measured": 330,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C9c",
+   "item": "门级回放不匹配周期",
+   "claimed": 0,
+   "measured": 0,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C9d",
+   "item": "门级回放比对周期数",
+   "claimed": 1312690,
+   "measured": 1312690,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C9e",
+   "item": "回放所用网表 sha256",
+   "claimed": "fbf71b3b&",
+   "measured": "fbf71b3b&",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C9f",
+   "item": "回放所用网表大小",
+   "claimed": 3279907,
+   "measured": 3279907,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "D2a",
+   "item": "nano-on-GPU 题数",
+   "claimed": 12,
+   "measured": 12,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "D2b",
+   "item": "nano-on-GPU 命中冻结 expected_tokens 的题数",
+   "claimed": 12,
+   "measured": 12,
+   "pass": true,
+   "note": "两臂 token 逐题一致 12/12"
+  },
+  {
+   "id": "D2c",
+   "item": "nano-on-GPU 基线总周期",
+   "claimed": 149724489,
+   "measured": 149724489,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "D2d",
+   "item": "nano-on-GPU 优化档总周期",
+   "claimed": 139788110,
+   "measured": 139788110,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "D2e",
+   "item": "nano-on-GPU 收益比（>=1.071）",
+   "claimed": ">=1.071",
+   "measured": 1.0711,
+   "pass": true,
+   "note": ""
+  }
+ ]
+}

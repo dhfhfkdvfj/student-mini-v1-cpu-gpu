@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-12-19T23:10:35Z",
+  "root": "/mnt/c/1/course-plan",
+  "gates": [
+    {
+      "id": "G01",
+      "title": "交付文件齐备",
+      "status": "PASS",
+      "evidence": "20/20 个必需文件存在且非空",
+      "detail": {
+        "missing": []
+      }
+    },
+    {
+      "id": "G02",
+      "title": "冻结清单 verify",
+      "status": "PASS",
+      "evidence": "OK: 472 files match"
+    },
+    {
+      "id": "G03",
+      "title": "报告章闭合与锚点",
+      "status": "PASS",
+      "evidence": "29 章 / 29 闭合 / 82838 字符 / 关键锚点 5/5"
+    },
+    {
+      "id": "G04",
+      "title": "自评可复算且三处一致",
+      "status": "PASS",
+      "evidence": "score_project TOTAL=93.7；report.html 含该值=True；执行报告含该值=True"
+    },
+    {
+      "id": "G05",
+      "title": "关键数字跨文档一致",
+      "status": "PASS",
+      "evidence": "5/5 个关键数字同时出现在 report.html 与执行报告",
+      "detail": {
+        "missing": [],
+        "keys": {
+          "自评": "93.7",
+          "GPU 优化比": "1.2373",
+          "门级回放": "330/330",
+          "CPU 1000 题": "32,691,143",
+          "GPU 基线拍": "187,088,542"
+        }
+      }
+    },
+    {
+      "id": "G06",
+      "title": "证据包 SHA256SUMS 自检",
+      "status": "PASS",
+      "evidence": "11/11 个证据包通过（200 个文件）",
+      "detail": {
+        "bad": []
+      }
+    },
+    {
+      "id": "G07",
+      "title": "提交包 sha256 与文件清单",
+      "status": "PASS",
+      "evidence": "sha256 匹配=True；清单 3384 项全部在包内=True；包内多出 8 项（校验和文件）=True"
+    },
+    {
+      "id": "G08",
+      "title": "物理签核包结构与自检",
+      "status": "PASS",
+      "evidence": "28 门（cpu 14 / gpu 14）；json 可解析=True；SHA256SUMS=OK"
+    },
+    {
+      "id": "G09",
+      "title": "独立复算项全部通过",
+      "status": "PASS",
+      "evidence": "复算项 62 / PASS 62 / FAIL 0；表内 C/D 行 62"
+    },
+    {
+      "id": "G10",
+      "title": "失败与负结果登记",
+      "status": "PASS",
+      "evidence": "11 条负结果"
+    }
+  ],
+  "passed": 10,
+  "total": 10,
+  "release_decision": "PASS",
+  "note": "发布门只判「交付完整性/一致性」，不判技术结论；技术结论见 run/physical-signoff/。"
+}

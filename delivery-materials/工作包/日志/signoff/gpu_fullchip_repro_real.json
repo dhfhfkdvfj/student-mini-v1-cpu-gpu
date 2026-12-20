@@ -1,0 +1,19 @@
+{
+ "our_setup_ns": 0.04178257857964501,
+ "our_hold_ns": 0.1781113085211063,
+ "our_setup_tns_ns": 0.0,
+ "our_hold_tns_ns": 0.0,
+ "clocks": 2.0,
+ "registers": 244751.0,
+ "instances": 132.0,
+ "delta_setup_ns": -0.048217421,
+ "delta_hold_ns": 0.000111309,
+ "log_sha256": "3816bc8c9cfc664ea7d61495b52382191636b8745adc70dcfe48d82de5a2dfeb",
+ "engine": "OpenSTA 2.3.1 (/opt/or/bin/sta)",
+ "stub_setup_ns": 0.11192025401015343,
+ "stub_hold_ns": 0.1781113085211063,
+ "files": {
+  "md": "run/OpenRAM\u5b8f\u65f6\u5e8f\u5e93\u91cd\u5efa\u4e0eSTA\u590d\u6838.md",
+  "dist": "run/dist/openram_lib_repro.json"
+ }
+}

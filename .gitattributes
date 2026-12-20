@@ -7,3 +7,4 @@
 course-plan/** -text
 course-package/** -text
 extras/** -text
+delivery-materials/** -text

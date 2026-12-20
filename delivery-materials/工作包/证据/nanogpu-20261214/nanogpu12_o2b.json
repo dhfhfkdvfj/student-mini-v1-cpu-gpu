@@ -1,0 +1,362 @@
+{
+ "tag": "o2b",
+ "flags": "-O2 -finline-functions -funroll-loops -fpeel-loops",
+ "patch": false,
+ "rows": [
+  {
+   "index": 0,
+   "question": "你好呀",
+   "expected": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "match_expected": true,
+   "instrs": 704662,
+   "cycles": 7138214,
+   "complete": true,
+   "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a82a2cc09d211ea84a6265eea6dde3776fbc5ab378efb03d8133196762f4025d",
+   "seconds": 18.4,
+   "flags": "-O2 -finline-functions -funroll-loops -fpeel-loops",
+   "patch": false
+  },
+  {
+   "index": 1,
+   "question": "早上好",
+   "expected": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "match_expected": true,
+   "instrs": 703437,
+   "cycles": 7126682,
+   "complete": true,
+   "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/49a7df84161a7aeb06150819aeda9a9c2839b0ab7ed55a9827fed6da41199932",
+   "seconds": 17.8,
+   "flags": "-O2 -finline-functions -funroll-loops -fpeel-loops",
+   "patch": false
+  },
+  {
+   "index": 2,
+   "question": "嗨",
+   "expected": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "match_expected": true,
+   "instrs": 564243,
+   "cycles": 5703615,
+   "complete": true,
+   "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/66958db3f4b6eb6cf968ea2f123d68651ea25c671bdffb2d343f59d58374ff1e",
+   "seconds": 20.8,
+   "flags": "-O2 -finline-functions -funroll-loops -fpeel-loops",
+   "patch": false
+  },
+  {
+   "index": 3,
+   "question": "你叫什么",
+   "expected": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+   ],
+   "tokens": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+   ],
+   "match_expected": true,
+   "instrs": 1093742,
+   "cycles": 11091934,
+   "complete": true,
+   "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/05c09927bff4a64461c74f26040adb0a82bfc391e6ddae99b9caf0bd86b8030a",
+   "seconds": 21.4,
+   "flags": "-O2 -finline-functions -funroll-loops -fpeel-loops",
+   "patch": false
+  },
+  {
+   "index": 4,
+   "question": "你是谁呀",
+   "expected": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+   ],
+   "tokens": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+   ],
+   "match_expected": true,
+   "instrs": 1092958,
+   "cycles": 11084345,
+   "complete": true,
+   "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/821a09eca15d60b77d4e94742fc29e140d7068c4e86d1882146d5b0f2c47484d",
+   "seconds": 21.0,
+   "flags": "-O2 -finline-functions -funroll-loops -fpeel-loops",
+   "patch": false
+  },
+  {
+   "index": 5,
+   "question": "介绍自己",
+   "expected": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+   ],
+   "tokens": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+   ],
+   "match_expected": true,
+   "instrs": 1093311,
+   "cycles": 11087432,
+   "complete": true,
+   "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/5af861a0e34b046c38999f872b3e0e8411c9ec98b10bf0f859cd58ecf60479aa",
+   "seconds": 20.6,
+   "flags": "-O2 -finline-functions -funroll-loops -fpeel-loops",
+   "patch": false
+  },
+  {
+   "index": 6,
+   "question": "今天天气怎么样？",
+   "expected": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "match_expected": true,
+   "instrs": 1895469,
+   "cycles": 19289605,
+   "complete": true,
+   "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/bea54df99ec6581a55c401bf8e04c59847a7ffc3e6c12cb2a52aaae2effbeda6",
+   "seconds": 23.2,
+   "flags": "-O2 -finline-functions -funroll-loops -fpeel-loops",
+   "patch": false
+  },
+  {
+   "index": 7,
+   "question": "今天会下雨吗？",
+   "expected": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "match_expected": true,
+   "instrs": 1820626,
+   "cycles": 18495813,
+   "complete": true,
+   "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/d44e9e3a3561fad5c6978aba8470a95389639786f83b3af37123a8468ebb166c",
+   "seconds": 22.9,
+   "flags": "-O2 -finline-functions -funroll-loops -fpeel-loops",
+   "patch": false
+  },
+  {
+   "index": 8,
+   "question": "现在冷不冷？",
+   "expected": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "match_expected": true,
+   "instrs": 1728855,
+   "cycles": 17561275,
+   "complete": true,
+   "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/c022781b1d86a1b1567d7f6740b013f79baef69fc1390ed83b4ca7fa28598149",
+   "seconds": 22.2,
+   "flags": "-O2 -finline-functions -funroll-loops -fpeel-loops",
+   "patch": false
+  },
+  {
+   "index": 9,
+   "question": "一加一等于几？",
+   "expected": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "match_expected": true,
+   "instrs": 1099486,
+   "cycles": 11163082,
+   "complete": true,
+   "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/d06c0b46e79e02e15545e818a9db3908d52d7b841777c109e399bfbe5c380312",
+   "seconds": 20.2,
+   "flags": "-O2 -finline-functions -funroll-loops -fpeel-loops",
+   "patch": false
+  },
+  {
+   "index": 10,
+   "question": "1+1是多少？",
+   "expected": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "match_expected": true,
+   "instrs": 1101731,
+   "cycles": 11184902,
+   "complete": true,
+   "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/948c06a55c703553fe80cdecb94aa5b9267ec827210f267ea58c879d5ace7b00",
+   "seconds": 18.8,
+   "flags": "-O2 -finline-functions -funroll-loops -fpeel-loops",
+   "patch": false
+  },
+  {
+   "index": 11,
+   "question": "一加一？",
+   "expected": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "match_expected": true,
+   "instrs": 873684,
+   "cycles": 8861211,
+   "complete": true,
+   "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f",
+   "seconds": 19.0,
+   "flags": "-O2 -finline-functions -funroll-loops -fpeel-loops",
+   "patch": false
+  }
+ ],
+ "total_cycles": 139788110
+}
