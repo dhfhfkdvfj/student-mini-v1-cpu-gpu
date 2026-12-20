@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2026-12-20T15:28:20Z",
+  "snapshot_utc": "2026-12-20T15:37:51Z",
   "snapshot_local": "2026-12-20 Asia/Shanghai",
   "source": {
     "report_workspace": "C:\\1\\student-mini-v1-cpu-gpu",
@@ -32,7 +32,10 @@
     "final-delivery/05-文档/版本绑定表.md": "6aeb6bc3a416ad95a53a15cbf70f30eca9aa84eefe88b34ab5d742f32c9669dc",
     "final-delivery/00-一键复现/oneclick-repro.sh": "bfa361ef3d1e7ce46157b1c6c241ad88c109473d801d427d7223deee300eb4c6",
     "final-delivery/06-课程包依赖/SPEC.json": "d7b8ee7fb1d1f985ab144c9b0207a226d3e4d5b3cef52f9d7924707dfe579e20",
-    "delivery-materials/报告.pdf": "dec54de1e5793b980693f968455206a6c1fa9f001c450a1a4158844b411dcea8"
+    "delivery-materials/报告.pdf": "dec54de1e5793b980693f968455206a6c1fa9f001c450a1a4158844b411dcea8",
+    "delivery-materials/工作包.zip": "c3d8a66d7079a1cb904a8ac91146c3b1139651afe6b7c48bc57528648e856c43",
+    "delivery-materials/SHA256SUMS.txt": "cd230f3aab25fa9e3574eaa2ab2f8152196c0d5fcbc002ffedad368c6673952e",
+    "delivery-materials/README.md": "914eca1fb070a65c159679072d8edb9bc2514611c23214b8053d788346f483b7"
   },
   "final_delivery": {
     "files": 158,
@@ -52,7 +55,7 @@
     "gitattributes_note": "course-plan/**、course-package/**、extras/** 设为 -text，逐字节保存（不归一化换行）"
   },
   "delivery_materials": {
-    "files": 3473,
-    "bytes": 216733557
+    "files": 3563,
+    "bytes": 228534797
   }
 }

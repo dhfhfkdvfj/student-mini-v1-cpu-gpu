@@ -5,7 +5,7 @@
 - 最终报告 **v1.1**（含技术交底书，26 页，基于 2026-12-17 快照，当时自评 90.2/100）；
 - **2026-12-20 的最终交付** 文件夹（`final-delivery/`，158 文件），含自包含提交包 `submission-final.zip`、证据索引、核心数据与文档，清单自评 **100.0/100**（v9，A2 四格 + A3.5 CPU + D.2 CPU 补齐）；
 - 群发布文本 v1.1 与报告重绘脚本/图表；
-- **交付材料** `delivery-materials/`（2026-12-20 23:20 整理）：`报告.pdf`、`工作包.zip`（3,469 文件，代码/脚本/结果/日志，另含文档与证据）、展开的 `工作包/` 目录与 `SHA256SUMS.txt`（3,472 项校验）。
+- **交付材料** `delivery-materials/`（2026-12-20 23:20 整理）：`报告.pdf`、`工作包.zip`（3,559 文件，代码/脚本/结果/日志，另含文档与证据）、展开的 `工作包/` 目录与 `SHA256SUMS.txt`（3,562 项校验）。
 
 > 说明：原始完整工作目录（`C:\1\course-plan\run` 约 1.75 GB、基线课程包约 638 MB）未整体提交；其中的最终交付与**自包含提交包**（zip 解压约 207 MB、3,546 个文件）已完整保存在 `final-delivery/` 中。本仓库为私有仓库。
 
@@ -74,9 +74,9 @@ final-delivery/
   SHA256SUMS.txt                         交付文件校验和
 delivery-materials/
   报告.pdf                               最终报告（v9，100.0/100）
-  工作包.zip                             工作包归档（18 MB）
+  工作包.zip                             工作包归档（20 MB）
   工作包/                                展开目录：代码/脚本/结果/日志 + 文档/证据
-  SHA256SUMS.txt                         交付材料校验和（3,472 项）
+  SHA256SUMS.txt                         交付材料校验和（3,562 项）
 ```
 
 ## 验证入口
@@ -117,6 +117,6 @@ sha256sum -c SHA256SUMS.txt
 - `course-package/`：**课程包基线**（约 809 MB，3,392 文件），含 `sources/`、`data/`、`physical/`、`power/`、`assets/` 与课程包自带文档/脚本。
 - `extras/routeB-env-record/`：route B 环境记录。
 - `final-delivery/`：清单自评 **100.0/100** 的整理版交付（158 文件）。
-- `delivery-materials/`：**交付材料**目录（报告 + 工作包 zip + 展开目录 + SHA256 清单；`cd delivery-materials && sha256sum -c SHA256SUMS.txt` 可校验全部 3,472 项）。
+- `delivery-materials/`：**交付材料**目录（报告 + 工作包 zip + 展开目录 + SHA256 清单；`cd delivery-materials && sha256sum -c SHA256SUMS.txt` 可校验全部 3,562 项）。
 
 **大文件说明**：GitHub 拒绝单文件 >100 MB，因此原始 >80 MB 的文件以 `.gz` 存放（如 141 MB SAIF、140 MB SPEF、108 MB LVSDB、92 MB STA 日志）。原始 sha256 记录在 `LARGE-FILES.sha256`，运行 `bash restore-large-files.sh` 可解压并逐个校验还原。`_github_repo/` 自身不纳入版本控制。
