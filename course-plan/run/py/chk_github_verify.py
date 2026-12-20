@@ -1,0 +1,11 @@
+import pathlib, subprocess, json, os
+r=pathlib.Path('/mnt/c/1/gh-verify')
+n=sum(1 for _ in (r/'final-delivery').rglob('*') if _.is_file())
+print('files', n)
+print('readme92', '92.2' in (r/'README.md').read_text(encoding='utf-8'))
+m=json.loads((r/'snapshot-manifest.json').read_text(encoding='utf-8'))
+print('manifest', m.get('self_score'), m['final_delivery'], m['snapshot_utc'])
+out=subprocess.run(['sha256sum','-c','SHA256SUMS.txt'],cwd=str(r/'final-delivery'),capture_output=True,text=True)
+print('checksum rc', out.returncode, out.stdout.strip().splitlines()[-1] if out.stdout.strip() else '')
+print('FAIL lines', [l for l in out.stdout.splitlines() if 'FAILED' in l][:3])
+print('git', subprocess.run(['git','-C',str(r),'log','--oneline','-1'],capture_output=True,text=True).stdout.strip())

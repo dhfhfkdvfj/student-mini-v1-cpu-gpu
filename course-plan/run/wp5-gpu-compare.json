@@ -1,0 +1,88 @@
+{
+  "records": 1000,
+  "field_mismatches": {},
+  "geomean_ratio_mine_over_frozen": {
+    "cycles": 0.915892170374829,
+    "instructions": 0.9999742151357744,
+    "dma_bytes": 1.013899840958547,
+    "cache_bytes": 1.0490012437301959,
+    "dcache_requests": 1.0490012437301959,
+    "memory_requests": 1.0126193303684194
+  },
+  "per_operator": {
+    "p1": {
+      "cycles": {
+        "mine": 33261451.0,
+        "frozen": 36922392.0,
+        "ratio": 0.9008476753077103
+      },
+      "instructions": {
+        "mine": 3116330.0,
+        "frozen": 3148963.0,
+        "ratio": 0.9896369058639305
+      },
+      "dma_bytes": {
+        "mine": 9901760.0,
+        "frozen": 10000768.0,
+        "ratio": 0.9900999603230471
+      },
+      "cache_bytes": {
+        "mine": 2614864.0,
+        "frozen": 2650216.0,
+        "ratio": 0.9866607099194934
+      },
+      "cases": 330
+    },
+    "p2": {
+      "cycles": {
+        "mine": 40562415.0,
+        "frozen": 43984627.0,
+        "ratio": 0.9221952706339877
+      },
+      "instructions": {
+        "mine": 3861742.0,
+        "frozen": 3811966.0,
+        "ratio": 1.0130578289523045
+      },
+      "dma_bytes": {
+        "mine": 11244224.0,
+        "frozen": 10464512.0,
+        "ratio": 1.0745101157129926
+      },
+      "cache_bytes": {
+        "mine": 4376568.0,
+        "frozen": 3551120.0,
+        "ratio": 1.2324472279168261
+      },
+      "cases": 340
+    },
+    "p3": {
+      "cycles": {
+        "mine": 90312917.0,
+        "frozen": 98464821.0,
+        "ratio": 0.9172099850768022
+      },
+      "instructions": {
+        "mine": 8910379.0,
+        "frozen": 8910929.0,
+        "ratio": 0.9999382780403704
+      },
+      "dma_bytes": {
+        "mine": 9440512.0,
+        "frozen": 9551232.0,
+        "ratio": 0.9884077781798202
+      },
+      "cache_bytes": {
+        "mine": 9170528.0,
+        "frozen": 9165568.0,
+        "ratio": 1.0005411557690695
+      },
+      "cases": 330
+    }
+  },
+  "counts": {
+    "PASS": 1000,
+    "FAIL": 0
+  },
+  "numeric_matches": 1000
+}

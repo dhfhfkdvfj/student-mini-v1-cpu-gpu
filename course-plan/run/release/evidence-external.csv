@@ -1,0 +1,16 @@
+path,present,size,sha256
+/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.gds,yes,1040261456,5d4258608784a1ff1953dec547f725f679dc6f57fadfcfb109818231811da9a3
+/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.cdl,yes,338643506,9f1353d8929f2a18fe930a560b6db3eac356cfa8dbfa56811100aef418d0cc45
+/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.sdc,yes,3148,8b3ca72f00474bdc6aefa4b1e7972f0a2e33670910b0ee8c941a98a90f10d7fe
+/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.v,yes,81573763,3b9baccb30d1a73edd0062d028143a5aacf7622a543d984c366efe4fa85e4b5d
+/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.odb,yes,2366812837,96466e90b191840f00923c42095bcb32a8068f0289b7c991b8da077e0e8ca47d
+/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.spef,yes,732615011,ca27be0184981242839e45cc4e7cfea4fe4b8edc1d1b1c0ae12bbfef00e70430
+/home/h18/orfs/flow/results/sky130hd/sim/base/route.guide,no,0,
+/home/h18/orfs/flow/results/sky130hd/p3_actcache_cur_unb/base/6_final.v,yes,3279907,fbf71b3bbb7d43d2e59f41a1caeff0c30eaf5da7d4a4ab804aa4c2e641cb6d47
+/mnt/c/1/course-plan/run/dist/report.pdf,yes,1695889,7f31211e9f616752c36a435bc51ce887f2bb94ed5ab88e23102fa7ceeff6ab72
+/mnt/c/1/course-plan/run/dist/report-top.png,yes,148042,691fca20549302e3f986202ea22b5053d101fd81aac06baf54c9302aa216a478
+/mnt/c/1/course-plan/run/dist/evidence-index.pdf,yes,861926,2ceeb9c1ba98e665255f93f31545947e67401f3ebe38fab055e2c938ce2b0fe1
+/mnt/c/1/course-plan/run/dist/evidence-index.csv,yes,42837,e48b6d9d6ac06e9f87c5a8e8570ee1112b709f06b2043846abf829c826576d91
+/mnt/c/1/course-plan/run/dist/negative-results.pdf,yes,799325,9f5d9d2b5f21aebb3d6d04e1692b8508bb7c9ef4b5736481a6912b419e6d9a37
+/mnt/c/1/course-plan/run/dist/submission-final.zip,yes,17245333,92c88ba5c076af46d0e98b0d66c9d8e861c68c75eb89f8066d7414e0c953710a
+/mnt/c/1/course-plan/run/dist/submission-final-filelist.csv,yes,397236,caccb06d0b2bd660fe609f7d1a021a36d664bec50ba65cb3d68b2ac34002747f

@@ -1,0 +1,68 @@
+{
+  "title": "P3 (MoE row) operator: activation-row + weight-beat register cache",
+  "date": "2026-12-09",
+  "baseline_rtl": "sources/shared/rtl/p3_dma_operator_b0.sv",
+  "candidate_rtl": "C:/1/course-plan/run/wp3-p3/p3_dma_operator_actcache.sv",
+  "candidate_sha256": "d4d7b4211419917ea14e7459c8e228b65c24976aefd95a91e39f7f087ba2e22d",
+  "tb": "C:/1/course-plan/run/wp3-p3/tb_p3.cpp (Verilator 5.050, 128-bit flat memory, exact DMA/DCR handshake, P3_INJECT_ERROR bus-fault injection)",
+  "vectors": "sources/build/student-mini/vectors/vectors.jsonl (330 P3 records)",
+  "coverage": {
+    "records": 330,
+    "executed": 330,
+    "skipped": 0,
+    "status_matches_golden_baseline": 330,
+    "status_matches_golden_candidate": 330,
+    "ok_cases": 250,
+    "bit_exact_baseline": 250,
+    "bit_exact_candidate": 250,
+    "bus_error_cases": 10,
+    "bus_error_status_baseline": 10,
+    "bus_error_status_candidate": 10,
+    "bus_error_clean_after_fault_baseline": 10,
+    "bus_error_clean_after_fault_candidate": 10
+  },
+  "cycles": {
+    "operator_cycles_baseline": 2324020,
+    "operator_cycles_candidate": 1602520,
+    "operator_speedup": 1.4502,
+    "tb_total_baseline": 1541020,
+    "tb_total_candidate": 1063270,
+    "tb_total_speedup": 1.4493,
+    "per_row_baseline": 4742.9,
+    "per_row_candidate": 3270.4,
+    "rows1_cases": 10,
+    "rows2_cases": 240
+  },
+  "synthesis": {
+    "tool": "yosys 0.52 + OpenSTA 2.3.1, sky130hd tt 25C 1.8V, 10 ns",
+    "flow": "read_verilog -sv -> hierarchy/proc/opt/fsm/wreduce/alumacc/share/memory -nomap -> memory_map -> techmap -> dfflibmap -liberty -> abc -liberty -fast -D 10000",
+    "generic_cells_baseline": 110254,
+    "generic_cells_candidate": 111525,
+    "generic_cells_delta_pct": 1.15,
+    "sky130_cells_baseline": 125869,
+    "sky130_cells_candidate": 127104,
+    "sky130_cells_delta_pct": 0.98,
+    "sky130_area_um2_baseline": 741871.51,
+    "sky130_area_um2_candidate": 764692.15,
+    "sky130_area_delta_pct": 3.08,
+    "wns_setup_ns_baseline": -461.03,
+    "wns_setup_ns_candidate": -460.36,
+    "delta_setup_slack_ns": 0.67,
+    "wns_hold_ns_baseline": 0.45,
+    "wns_hold_ns_candidate": 0.45,
+    "timing_note": "10 ns does not close for either variant; the critical path is the pre-existing combinational scale multiply u_core/u_gate_scale_mul (~461 ns after gate mapping), identical in both. Area delta is the comparable synthesis result; closing 10 ns needs core pipelining, outside this cut."
+  },
+  "mechanism": "p3_expert_row_b0 fetches one 128-bit beat per byte consumed (16 bytes fetched, 1 used). The candidate keeps the last activation beat and the last gate/up/down weight beat in registers and serves 16 consecutive lanes from them: per row 1024 byte fetches -> 49 beat fetches (act 1, gate 16, up 16, down 16).",
+  "limitations": [
+    "TB-level result; not yet wired into integration/litex SoC + BIOS dispatcher, so whole-case P3 gain is unmeasured.",
+    "Bus-fault injection is modelled by a single error response on the first DMA response (P3_INJECT_ERROR); the 10 BUS_ERROR records now run and match golden status 5 with no post-fault traffic, but multi-error / reset-reissue protocols are not modelled.",
+    "Absolute 10 ns timing fails in both variants because of the pre-existing core multiply; a real signoff needs pipelining and P&R.",
+    "TB memory model answers the beat in one cycle; real DMA latency would only increase the baseline cost, so 1.45x is conservative."
+  ],
+  "evidence": {
+    "batch_summary": "C:/1/course-plan/run/wp3-p3/batch/batch-summary.json",
+    "synth_summary": "C:/1/course-plan/run/wp3-p3/synth-summary.txt",
+    "sta_baseline_log": "C:/1/course-plan/run/wp3-p3/sta_p3_dma_operator_b0.log",
+    "sta_candidate_log": "C:/1/course-plan/run/wp3-p3/sta_p3_dma_operator_actcache.log"
+  }
+}

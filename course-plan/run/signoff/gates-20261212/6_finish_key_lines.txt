@@ -1,0 +1,12 @@
+== 6_finish.rpt key lines (copied 2026-12-12T15:02:52Z)
+tns max -90519.54
+wns max -25.57
+worst slack max -25.57
+core_clock period_min = 35.57 fmax = 28.11
+hold violation count 291
+== power
+Clock core_clock
+Sequential             6.00e-01   3.32e-05   1.26e-06   6.00e-01  46.1%
+Combinational          1.07e-04   1.53e-04   1.60e-06   2.62e-04   0.0%
+Clock                  4.13e-01   2.88e-01   3.00e-07   7.01e-01  53.9%
+Total                  1.01e+00   2.88e-01   3.16e-06   1.30e+00 100.0%

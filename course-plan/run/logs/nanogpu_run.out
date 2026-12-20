@@ -1,0 +1,3 @@
+WORK=/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/66958db3f4b6eb6cf968ea2f123d68651ea25c671bdffb2d343f59d58374ff1e
+{"work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/66958db3f4b6eb6cf968ea2f123d68651ea25c671bdffb2d343f59d58374ff1e/simx-0a00724321d17c94176c1ffdaa7dcc7423c2d064f74e5ebf71d0acbb1a415de6", "stage": "WAITING_FOR_SERIAL_QUEUE"}
+{"work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/66958db3f4b6eb6cf968ea2f123d68651ea25c671bdffb2d343f59d58374ff1e/simx-0a00724321d17c94176c1ffdaa7dcc7423c2d064f74e5ebf71d0acbb1a415de6", "complete": true, "reason": "Whole session executed on virtual GPU; independent complete-state join, quality and physical gates remain"}

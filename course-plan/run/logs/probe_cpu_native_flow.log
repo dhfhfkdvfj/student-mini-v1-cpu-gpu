@@ -1,0 +1,257 @@
+======== combined-cpu-v2 dir listing
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/loader.bin
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/build.log
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/inputs.json
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/litex.log
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/gateware
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/gateware/sim_header.h
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/gateware/sim_mem_4.init
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/gateware/sim.v
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/gateware/modules
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/gateware/sim_init.cpp
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/gateware/sim_mem.init
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/gateware/sim_config.js
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/gateware/build_sim.sh
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/gateware/sim_sram.init
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/gateware/sim_rom.init
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/gateware/sim_mem_3.init
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/gateware/variables.mak
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/gateware/sim_mem_1.init
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/gateware/sim_mem_2.init
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/gateware/shared
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/gateware/obj_dir
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/csr.csv
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/csr.json
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/software
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/software/libfatfs
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/software/libliteeth
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/software/liblitespi
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/software/libbase
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/software/libc
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/software/picolibc_src
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/software/bios
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/software/liblitesata
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/software/liblitesdcard
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/software/include
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/software/liblitedram
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/software/libcompiler_rt
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/console.log
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/completion.json
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/heartbeat.json
+======== cpu1000-soc gateware listing
+total 6880
+drwxr-xr-x  5 h18 h18    4096 Dec 13 18:36 .
+drwxr-xr-x  4 h18 h18    4096 Dec 13 18:16 ..
+-rw-r--r--  1 h18 h18    3328 Dec 13 18:36 build_sim.sh
+drwxr-xr-x 11 h18 h18    4096 Dec 13 18:16 modules
+drwxr-xr-x  2 h18 h18   12288 Dec 13 18:37 obj_dir
+drwxr-xr-x  3 h18 h18    4096 Dec 13 18:16 shared
+-rw-r--r--  1 h18 h18  606409 Dec 13 18:36 sim.v
+-rw-r--r--  1 h18 h18     380 Dec 13 18:16 sim_config.js
+-rw-r--r--  1 h18 h18     615 Dec 13 18:16 sim_header.h
+-rw-r--r--  1 h18 h18     928 Dec 13 18:16 sim_init.cpp
+-rw-r--r--  1 h18 h18      51 Dec 13 18:36 sim_mem.init
+-rw-r--r--  1 h18 h18 1554432 Dec 13 18:36 sim_mem_1.init
+-rw-r--r--  1 h18 h18 1554432 Dec 13 18:36 sim_mem_2.init
+-rw-r--r--  1 h18 h18 1546776 Dec 13 18:36 sim_mem_3.init
+-rw-r--r--  1 h18 h18 1537536 Dec 13 18:36 sim_mem_4.init
+-rw-r--r--  1 h18 h18  176976 Dec 13 18:36 sim_rom.init
+-rw-r--r--  1 h18 h18       0 Dec 13 18:36 sim_sram.init
+-rw-r--r--  1 h18 h18     205 Dec 13 18:16 variables.mak
+======== cpu1000-soc gateware obj_dir
+total 280348
+drwxr-xr-x 2 h18 h18    12288 Dec 13 18:37 .
+drwxr-xr-x 5 h18 h18     4096 Dec 13 18:36 ..
+-rwxr-xr-x 1 h18 h18 11815072 Dec 13 18:37 Vsim
+-rw-r--r-- 1 h18 h18     3324 Dec 13 18:37 Vsim.cpp
+-rw-r--r-- 1 h18 h18       29 Dec 13 18:37 Vsim.d
+-rw-r--r-- 1 h18 h18     3737 Dec 13 18:37 Vsim.h
+-rw-r--r-- 1 h18 h18     2373 Dec 13 18:37 Vsim.mk
+-rw-r--r-- 1 h18 h18   822464 Dec 13 18:37 Vsim.o
+-rw-r--r-- 1 h18 h18    33680 Dec 13 18:37 Vsim_VexRiscv.h
+-rw-r--r-- 1 h18 h18   150885 Dec 13 18:37 Vsim_VexRiscv__DepSet_h9f7c89a9__0.cpp
+-rw-r--r-- 1 h18 h18      124 Dec 13 18:37 Vsim_VexRiscv__DepSet_h9f7c89a9__0.d
+-rw-r--r-- 1 h18 h18   875472 Dec 13 18:37 Vsim_VexRiscv__DepSet_h9f7c89a9__0.o
+-rw-r--r-- 1 h18 h18     1277 Dec 13 18:37 Vsim_VexRiscv__DepSet_h9f7c89a9__1.cpp
+-rw-r--r-- 1 h18 h18      124 Dec 13 18:37 Vsim_VexRiscv__DepSet_h9f7c89a9__1.d
+-rw-r--r-- 1 h18 h18   792096 Dec 13 18:37 Vsim_VexRiscv__DepSet_h9f7c89a9__1.o
+-rw-r--r-- 1 h18 h18    82420 Dec 13 18:37 Vsim_VexRiscv__DepSet_hda50bfa8__0.cpp
+-rw-r--r-- 1 h18 h18      108 Dec 13 18:37 Vsim_VexRiscv__DepSet_hda50bfa8__0.d
+-rw-r--r-- 1 h18 h18   821248 Dec 13 18:37 Vsim_VexRiscv__DepSet_hda50bfa8__0.o
+-rw-r--r-- 1 h18 h18   174542 Dec 13 18:37 Vsim_VexRiscv__DepSet_hda50bfa8__0__Slow.cpp
+======== native_cpu script head
+"""Execute the input-only native Nano image on the actual Full_4k VexRiscv.
+
+An isolated BIOS package leaves all historical CPU sources/results untouched.
+The existing mini loader accepts 1936-byte blocks: trailing zero padding is only
+a transport container, not test cases, and its count is never used by this BIOS.
+"""
+import argparse
+from datetime import datetime, timezone
+import hashlib
+import json
+import os
+from pathlib import Path
+import queue
+import signal
+import subprocess
+import sys
+import threading
+import time
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from scripts.student_mini import sha
+
+
+def build_child(work, image_dir):
+    os.cpu_count = lambda: min(2, len(os.sched_getaffinity(0)))
+    from litex.soc.integration.builder import Builder
+    from integration.litex.soc import build_soc
+    original = Builder.add_software_package
+    def add_package(self, name, *args, **kwargs):
+        if name == 'bios':
+            return original(self, name, str(ROOT/'integration/litex/native_nano_bios'))
+        return original(self, name, *args, **kwargs)
+    Builder.add_software_package = add_package
+    os.environ.update(COURSE_ROOT=str(ROOT), COURSE_NATIVE_IMAGE_DIR=str(image_dir))
+    image = work/'loader.bin'
+    build_soc(output_dir=work/'soc', run=False, cpu_b0=True, control_smoke=True,
+              cpu_variant='full', student_mini_image=image,
+              student_mini_count=image.stat().st_size//1936,
+              accelerator_hw=os.environ.get('COURSE_NO_ACCEL') != '1')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--image-dir', type=Path, required=True)
+    parser.add_argument('--build-child', type=Path)
+    args = parser.parse_args()
+    image_dir = args.image_dir.resolve()
+    if args.build_child:
+        build_child(args.build_child.resolve(), image_dir)
+        return 0
+    import fcntl
+    manifest_path = image_dir/'manifest.json'
+    manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
+    if manifest.get('contains_expected_tokens') is not False or sha(image_dir/'image.bin') != manifest['image_sha256']:
+        raise ValueError('input-only image binding required')
+    for name, digest in manifest['bindings'].items():
+        if sha(ROOT/name) != digest:
+            raise ValueError('image source changed: '+name)
+    paths = [Path(__file__), manifest_path, image_dir/'image.bin', image_dir/'student_mini_native_image.h',
+        ROOT/'integration/litex/soc.py', ROOT/'integration/litex/bios/Makefile',
+        ROOT/'software/student_mini_native_nano.c', ROOT/'software/operator_scalar.c',
+        ROOT/'build/vexriscv-profiles/VexRiscv_Full_4k.v']
+    paths += list((ROOT/'integration/litex/native_nano_bios').glob('*'))
+    paths += list((ROOT/'software/include').glob('*.h'))
+    paths += list((ROOT/'shared/rtl').glob('*.sv'))+list((ROOT/'shared/rtl').glob('*.svh'))
+    paths += [ROOT/'exercises/05-integration/05.01-ibex-accelerator/solution/rtl/accelerator_shell.sv']
+    bindings = {str(p): sha(p) for p in paths if p.is_file()}
+    identity = hashlib.sha256(json.dumps(bindings, sort_keys=True).encode()).hexdigest()
+    work = ROOT/'build/student-mini/native-cpu'/identity
+    work.mkdir(parents=True, exist_ok=False)
+    (work/'inputs.json').write_text(json.dumps(dict(bindings=bindings,
+        runtime_input_contains_golden=False, loader_block_bytes=1936), indent=2)+'\n')
+    blob = (image_dir/'image.bin').read_bytes()
+    (work/'loader.bin').write_bytes(blob+bytes((-len(blob)) % 1936))
+    result = dict(status='HOLD', formal_baseline=False, accepted_nano_session=False,
+                  bindings=bindings, target='VexRiscv_Full_4k', target_run_complete=False)
+    started = time.monotonic()
+    child = None
+    def heartbeat(stage):
+        (work/'heartbeat.json').write_text(json.dumps(dict(stage=stage,
+            updated_at=datetime.now(timezone.utc).isoformat(), elapsed_seconds=time.monotonic()-started))+'\n')
+    env = dict(os.environ, COURSE_ROOT=str(ROOT), COURSE_NATIVE_IMAGE_DIR=str(image_dir),
+        COURSE_VERILATOR_BIN='/usr/bin/verilator',
+        MAKEFLAGS='-j2', PYTHONUNBUFFERED='1', CUDA_VISIBLE_DEVICES='', HIP_VISIBLE_DEVICES='')
+    env.pop('COURSE_STUDENT_MINI', None)
+    try:
+        with Path('/mnt/e/open-soc-ai-labs-temp/persistent-ppa/matrix.lock').open('a') as lock:
+            heartbeat('WAITING_FOR_SERIAL_QUEUE')
+            print(json.dumps(dict(work=str(work), stage='WAITING_FOR_SERIAL_QUEUE')), flush=True)
+            fcntl.flock(lock, fcntl.LOCK_EX)
+            if any(sha(Path(p)) != digest for p, digest in bindings.items()):
+                raise ValueError('source changed while queued')
+            heartbeat('BUILDING')
+            with (work/'build.log').open('x') as log:
+                child = subprocess.Popen([sys.executable, str(Path(__file__)), '--image-dir', str(image_dir),
+                    '--build-child', str(work)], cwd=ROOT, env=env, stdout=log,
+                    stderr=subprocess.STDOUT, start_new_session=True)
+                code = child.wait(timeout=1500)
+                if code:
+                    raise RuntimeError('CPU build failed: '+str(code))
+            heartbeat('VEXRISCV_EXECUTING')
+            child = subprocess.Popen([str(work/'soc/gateware/obj_dir/Vsim')], cwd=work/'soc/gateware',
+                env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
+                errors='replace', bufsize=1, start_new_session=True)
+            messages = queue.Queue()
+            def drain():
+                for line in child.stdout:
+                    messages.put(line)
+                messages.put(None)
+            threading.Thread(target=drain, daemon=True).start()
+            deadline = time.monotonic()+3600
+            complete = False
+            with (work/'console.log').open('x', buffering=1) as log:
+                while time.monotonic() < deadline:
+                    try:
+                        line = messages.get(timeout=1)
+                    except queue.Empty:
+                        continue
+                    if line is None:
+                        break
+                    log.write(line)
+                    if line.startswith('STUDENT_NATIVE_CPU_COMPLETE '):
+                        complete = True
+                        break
+            if not complete:
+                raise RuntimeError('missing real CPU completion marker')
+            if any(sha(Path(p)) != digest for p, digest in bindings.items()):
+                raise ValueError('source changed during target execution')
+            result.update(target_run_complete=True,
+                reason='Actual target transcript collected; independent token/state join, quality, physical and release gates remain separate')
+    except Exception as error:
+        result['reason'] = f'{type(error).__name__}: {error}'
+    finally:
+        if child and child.poll() is None:
+            os.killpg(child.pid, signal.SIGTERM)
+            try:
+                child.wait(timeout=5)
+            except subprocess.TimeoutExpired:
+                os.killpg(child.pid, signal.SIGKILL)
+======== combined_cpu_v2 script
+assemble_student_mini_combined_cpu_results.py
+export_student_mini_combined_cpu_boundary.py
+run_student_mini_combined_cpu.py
+run_student_mini_combined_cpu_v2.py
+run_student_mini_native_cpu.py
+student_mini_cpu_v2_header.py
+======== software backups
+-rwxrwxrwx  1 h18 h18  6224 Dec 13 22:53 student_mini_scalar.c
+-rwxr-xr-x  1 h18 h18  5929 Dec 13 22:53 student_mini_scalar.c.bak_baseline
+======== Makefile flags current
+11:CFLAGS += -ffp-contract=off -fno-fast-math -I$(UPSTREAM_BIOS_DIRECTORY) -I$(COURSE_NATIVE_IMAGE_DIR) -I$(COURSE_ROOT)/software/include
+12:CFLAGS += -O2 -finline-functions -funroll-loops -fpeel-loops -flto
+4:CFLAGS += -DCOURSE_MINI_BASELINE_RECORD_COUNT=$(COURSE_MINI_BASELINE_RECORD_COUNT) -DCOURSE_NATIVE_BASE_OFFSET=$(COURSE_NATIVE_BASE_OFFSET)
+9:CFLAGS += -DCOURSE_STUDENT_MINI_ACCELERATOR
+======== native-image dir
+total 1072
+drwxr-xr-x  2 h18 h18    4096 Dec  9 00:05 .
+drwxr-xr-x 15 h18 h18    4096 Dec 13 16:47 ..
+-rw-r--r--  1 h18 h18     464 Dec  9 00:05 host-golden.json
+-rw-r--r--  1 h18 h18 1066432 Dec  9 00:05 image.bin
+-rw-r--r--  1 h18 h18    4544 Dec  9 00:05 manifest.json
+-rw-r--r--  1 h18 h18    5296 Dec  9 00:05 student_mini_native_image.h
+======== CPU physical top inputs bindings summary
+['status', 'platform', 'bindings', 'variant', 'clock_period_ns', 'drt_batch_size', 'threads', 'result_directory', 'metrics_directory', 'reports_directory', 'formal_baseline', 'physical_evidence_complete', 'reaudit_of']
+status HOLD
+bindings 28
+/mnt/c/Users/admin/Downloads/open-soc-ai-labs/scripts/run_student_mini_platform_physical.py 951c374bb503092c517be2ab96fb975bd5b766a5229f8fff31d5f635e29304c1
+/mnt/c/Users/admin/Downloads/open-soc-ai-labs/scripts/audit_student_mini_route.py 44db6baab75a512bb3505b930480882d035e7432017b941db1426fdcbced93ac
+/mnt/c/Users/admin/Downloads/open-soc-ai-labs/integration/student-mini/audit_platform_route.tcl 7cf48afca1deffd4850c5fc2e04e2966266d2655732f960666e143f790c5c92c
+/mnt/c/Users/admin/Downloads/open-soc-ai-labs/build/student-mini/cpu-top-physical-config/f6033baf7f88e18d4a056e05dcb1d45bcad229217832d46c5b8195404d8d48c7/config.mk c48e35cd2552b4761a3285eb15e615375ff776c419c0888a8ee1846cae3ccfb8
+/mnt/c/Users/admin/Downloads/open-soc-ai-labs/build/student-mini/cpu-rombanks-replay-launch/ca895382fa391545572ada3735d7a9e15df98491f89436c93b556d4fb468b0b8/completion.json cbb49f452fe3585805e8e55cd264bf83ba724b02f16a49ce1bec084536bb9aa9

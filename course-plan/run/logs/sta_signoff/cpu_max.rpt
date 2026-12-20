@@ -1,0 +1,268 @@
+Startpoint: asic_reset_i (input port clocked by core_clock)
+Endpoint: accelerator_shell.cycles_q[46]$_DFFE_PP0P_
+          (recovery check against rising-edge clock core_clock)
+Path Group: **async_default**
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+   0.5000    0.5000 v input external delay
+   0.0000    0.5000 v asic_reset_i (in)
+   0.5283    1.0283 v hold20288/X (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.5448    1.5731 v hold20284/X (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.5569    2.1300 v hold20289/X (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.1601    2.2901 v input75/X (sky130_fd_sc_hd__buf_4)
+   0.6883    2.9784 v hold20290/X (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.2140    3.1924 v hold20285/X (sky130_fd_sc_hd__buf_12)
+   0.2787    3.4711 v place18838/X (sky130_fd_sc_hd__buf_4)
+   0.2014    3.6725 ^ _48494_/Y (sky130_fd_sc_hd__inv_1)
+   0.1844    3.8569 ^ place18135/X (sky130_fd_sc_hd__buf_4)
+   0.4913    4.3482 ^ place18130/X (sky130_fd_sc_hd__buf_4)
+   0.6900    5.0381 ^ place18129/X (sky130_fd_sc_hd__buf_4)
+   0.5711    5.6093 ^ place18128/X (sky130_fd_sc_hd__buf_4)
+   0.5545    6.1637 ^ place18127/X (sky130_fd_sc_hd__buf_4)
+   0.0042    6.1679 ^ accelerator_shell.cycles_q[46]$_DFFE_PP0P_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+             6.1679   data arrival time
+
+  10.0000   10.0000   clock core_clock (rise edge)
+   2.9840   12.9840   clock network delay (propagated)
+   0.0000   12.9840   clock reconvergence pessimism
+            12.9840 ^ accelerator_shell.cycles_q[46]$_DFFE_PP0P_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.1096   13.0936   library recovery time
+            13.0936   data required time
+-------------------------------------------------------------
+            13.0936   data required time
+            -6.1679   data arrival time
+-------------------------------------------------------------
+             6.9257   slack (MET)
+
+
+Startpoint: asic_reset_i (input port clocked by core_clock)
+Endpoint: litex_descriptor_engine.rsp_cycles_o[46]$_DFF_PP0_
+          (recovery check against rising-edge clock core_clock)
+Path Group: **async_default**
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+   0.5000    0.5000 v input external delay
+   0.0000    0.5000 v asic_reset_i (in)
+   0.5283    1.0283 v hold20288/X (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.5448    1.5731 v hold20284/X (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.5569    2.1300 v hold20289/X (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.1601    2.2901 v input75/X (sky130_fd_sc_hd__buf_4)
+   0.6883    2.9784 v hold20290/X (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.2140    3.1924 v hold20285/X (sky130_fd_sc_hd__buf_12)
+   0.2787    3.4711 v place18838/X (sky130_fd_sc_hd__buf_4)
+   0.2014    3.6725 ^ _48494_/Y (sky130_fd_sc_hd__inv_1)
+   0.1844    3.8569 ^ place18135/X (sky130_fd_sc_hd__buf_4)
+   0.4913    4.3482 ^ place18130/X (sky130_fd_sc_hd__buf_4)
+   0.6900    5.0381 ^ place18129/X (sky130_fd_sc_hd__buf_4)
+   0.5711    5.6093 ^ place18128/X (sky130_fd_sc_hd__buf_4)
+   0.5545    6.1637 ^ place18127/X (sky130_fd_sc_hd__buf_4)
+   0.0194    6.1831 ^ litex_descriptor_engine.rsp_cycles_o[46]$_DFF_PP0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+             6.1831   data arrival time
+
+  10.0000   10.0000   clock core_clock (rise edge)
+   3.0533   13.0533   clock network delay (propagated)
+   0.0000   13.0533   clock reconvergence pessimism
+            13.0533 ^ litex_descriptor_engine.rsp_cycles_o[46]$_DFF_PP0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.1091   13.1624   library recovery time
+            13.1624   data required time
+-------------------------------------------------------------
+            13.1624   data required time
+            -6.1831   data arrival time
+-------------------------------------------------------------
+             6.9792   slack (MET)
+
+
+Startpoint: asic_reset_i (input port clocked by core_clock)
+Endpoint: accelerator_shell.cycles_q[47]$_DFFE_PP0P_
+          (recovery check against rising-edge clock core_clock)
+Path Group: **async_default**
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+   0.5000    0.5000 v input external delay
+   0.0000    0.5000 v asic_reset_i (in)
+   0.5283    1.0283 v hold20288/X (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.5448    1.5731 v hold20284/X (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.5569    2.1300 v hold20289/X (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.1601    2.2901 v input75/X (sky130_fd_sc_hd__buf_4)
+   0.6883    2.9784 v hold20290/X (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.2140    3.1924 v hold20285/X (sky130_fd_sc_hd__buf_12)
+   0.2787    3.4711 v place18838/X (sky130_fd_sc_hd__buf_4)
+   0.2014    3.6725 ^ _48494_/Y (sky130_fd_sc_hd__inv_1)
+   0.1844    3.8569 ^ place18135/X (sky130_fd_sc_hd__buf_4)
+   0.4913    4.3482 ^ place18130/X (sky130_fd_sc_hd__buf_4)
+   0.6900    5.0381 ^ place18129/X (sky130_fd_sc_hd__buf_4)
+   0.5711    5.6093 ^ place18128/X (sky130_fd_sc_hd__buf_4)
+   0.5545    6.1637 ^ place18127/X (sky130_fd_sc_hd__buf_4)
+   0.0194    6.1831 ^ accelerator_shell.cycles_q[47]$_DFFE_PP0P_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+             6.1831   data arrival time
+
+  10.0000   10.0000   clock core_clock (rise edge)
+   3.0533   13.0533   clock network delay (propagated)
+   0.0000   13.0533   clock reconvergence pessimism
+            13.0533 ^ accelerator_shell.cycles_q[47]$_DFFE_PP0P_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.1091   13.1624   library recovery time
+            13.1624   data required time
+-------------------------------------------------------------
+            13.1624   data required time
+            -6.1831   data arrival time
+-------------------------------------------------------------
+             6.9793   slack (MET)
+
+
+Startpoint: VexRiscv.execute_RS2[3]$_DFFE_PN_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: VexRiscv.execute_to_memory_MUL_LL[29]$_DFFE_PN_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   2.8371    2.8371   clock network delay (propagated)
+   0.0000    2.8371 ^ VexRiscv.execute_RS2[3]$_DFFE_PN_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   1.0706    3.9077 ^ VexRiscv.execute_RS2[3]$_DFFE_PN_/Q (sky130_fd_sc_hd__edfxtp_1)
+   0.5725    4.4801 ^ place18392/X (sky130_fd_sc_hd__buf_4)
+   0.2468    4.7269 ^ _41834_/X (sky130_fd_sc_hd__and2_1)
+   0.4323    5.1592 v _65143_/SUM (sky130_fd_sc_hd__fa_1)
+   0.4778    5.6369 v _64341_/SUM (sky130_fd_sc_hd__fa_1)
+   0.5482    6.1851 ^ _64486_/SUM (sky130_fd_sc_hd__fa_1)
+   0.4517    6.6369 v _64321_/SUM (sky130_fd_sc_hd__fa_1)
+   0.5825    7.2194 ^ _65116_/SUM (sky130_fd_sc_hd__fa_1)
+   0.4510    7.6704 v _64557_/SUM (sky130_fd_sc_hd__fa_1)
+   0.3613    8.0317 v _65495_/SUM (sky130_fd_sc_hd__ha_1)
+   0.1826    8.2144 v _45712_/X (sky130_fd_sc_hd__a21o_1)
+   0.3231    8.5375 v _45713_/X (sky130_fd_sc_hd__a211o_1)
+   0.5937    9.1312 ^ _45721_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.4031    9.5344 ^ _46179_/X (sky130_fd_sc_hd__o311a_1)
+   0.1435    9.6778 v _54552_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.2999    9.9777 v _54843_/X (sky130_fd_sc_hd__a41o_1)
+   0.7131   10.6908 ^ _54847_/Y (sky130_fd_sc_hd__o41ai_1)
+   0.1767   10.8675 v _54849_/Y (sky130_fd_sc_hd__o21bai_1)
+   0.3532   11.2207 ^ _54850_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.1260   11.3467 v _54851_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.0002   11.3469 v VexRiscv.execute_to_memory_MUL_LL[29]$_DFFE_PN_/D (sky130_fd_sc_hd__edfxtp_1)
+            11.3469   data arrival time
+
+  10.0000   10.0000   clock core_clock (rise edge)
+   2.7486   12.7486   clock network delay (propagated)
+   0.0000   12.7486   clock reconvergence pessimism
+            12.7486 ^ VexRiscv.execute_to_memory_MUL_LL[29]$_DFFE_PN_/CLK (sky130_fd_sc_hd__edfxtp_1)
+  -0.2609   12.4877   library setup time
+            12.4877   data required time
+-------------------------------------------------------------
+            12.4877   data required time
+           -11.3469   data arrival time
+-------------------------------------------------------------
+             1.1408   slack (MET)
+
+
+Startpoint: VexRiscv.execute_RS2[3]$_DFFE_PN_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: VexRiscv.execute_to_memory_MUL_LL[31]$_DFFE_PN_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   2.8371    2.8371   clock network delay (propagated)
+   0.0000    2.8371 ^ VexRiscv.execute_RS2[3]$_DFFE_PN_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   1.0706    3.9077 ^ VexRiscv.execute_RS2[3]$_DFFE_PN_/Q (sky130_fd_sc_hd__edfxtp_1)
+   0.5725    4.4801 ^ place18392/X (sky130_fd_sc_hd__buf_4)
+   0.2468    4.7269 ^ _41834_/X (sky130_fd_sc_hd__and2_1)
+   0.4323    5.1592 v _65143_/SUM (sky130_fd_sc_hd__fa_1)
+   0.4778    5.6369 v _64341_/SUM (sky130_fd_sc_hd__fa_1)
+   0.5482    6.1851 ^ _64486_/SUM (sky130_fd_sc_hd__fa_1)
+   0.4517    6.6369 v _64321_/SUM (sky130_fd_sc_hd__fa_1)
+   0.5825    7.2194 ^ _65116_/SUM (sky130_fd_sc_hd__fa_1)
+   0.4510    7.6704 v _64557_/SUM (sky130_fd_sc_hd__fa_1)
+   0.3613    8.0317 v _65495_/SUM (sky130_fd_sc_hd__ha_1)
+   0.1826    8.2144 v _45712_/X (sky130_fd_sc_hd__a21o_1)
+   0.3231    8.5375 v _45713_/X (sky130_fd_sc_hd__a211o_1)
+   0.5937    9.1312 ^ _45721_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.4031    9.5344 ^ _46179_/X (sky130_fd_sc_hd__o311a_1)
+   0.1435    9.6778 v _54552_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.2999    9.9777 v _54843_/X (sky130_fd_sc_hd__a41o_1)
+   0.7131   10.6908 ^ _54847_/Y (sky130_fd_sc_hd__o41ai_1)
+   0.2630   10.9538 v _55564_/Y (sky130_fd_sc_hd__o2111ai_1)
+   0.2529   11.2068 ^ _55565_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.0892   11.2960 v _55566_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.0001   11.2961 v VexRiscv.execute_to_memory_MUL_LL[31]$_DFFE_PN_/D (sky130_fd_sc_hd__edfxtp_1)
+            11.2961   data arrival time
+
+  10.0000   10.0000   clock core_clock (rise edge)
+   2.7486   12.7486   clock network delay (propagated)
+   0.0000   12.7486   clock reconvergence pessimism
+            12.7486 ^ VexRiscv.execute_to_memory_MUL_LL[31]$_DFFE_PN_/CLK (sky130_fd_sc_hd__edfxtp_1)
+  -0.2515   12.4972   library setup time
+            12.4972   data required time
+-------------------------------------------------------------
+            12.4972   data required time
+           -11.2961   data arrival time
+-------------------------------------------------------------
+             1.2011   slack (MET)
+
+
+Startpoint: VexRiscv.execute_RS2[3]$_DFFE_PN_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: VexRiscv.execute_to_memory_MUL_HL[33]$_DFFE_PN_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   2.8371    2.8371   clock network delay (propagated)
+   0.0000    2.8371 ^ VexRiscv.execute_RS2[3]$_DFFE_PN_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   1.0706    3.9077 ^ VexRiscv.execute_RS2[3]$_DFFE_PN_/Q (sky130_fd_sc_hd__edfxtp_1)
+   0.5725    4.4801 ^ place18392/X (sky130_fd_sc_hd__buf_4)
+   0.2850    4.7651 ^ _61254_/X (sky130_fd_sc_hd__and2_1)
+   0.4512    5.2163 v _65004_/SUM (sky130_fd_sc_hd__fa_1)
+   0.4785    5.6948 v _64491_/SUM (sky130_fd_sc_hd__fa_1)
+   0.2179    5.9127 v _65750_/COUT (sky130_fd_sc_hd__ha_1)
+   0.5227    6.4355 ^ _64916_/SUM (sky130_fd_sc_hd__fa_1)
+   0.4536    6.8891 v _64877_/SUM (sky130_fd_sc_hd__fa_1)
+   0.4973    7.3863 v _64397_/SUM (sky130_fd_sc_hd__fa_1)
+   0.3645    7.7509 ^ _65520_/SUM (sky130_fd_sc_hd__ha_1)
+   0.1427    7.8936 ^ _53105_/X (sky130_fd_sc_hd__o21a_1)
+   0.1999    8.0935 v _53116_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.9567    9.0502 ^ _62808_/Y (sky130_fd_sc_hd__o311ai_0)
+   0.3474    9.3975 v _62816_/Y (sky130_fd_sc_hd__nand3_1)
+   0.3040    9.7015 v _62822_/X (sky130_fd_sc_hd__a21o_1)
+   0.3485   10.0500 ^ _62828_/Y (sky130_fd_sc_hd__a31oi_1)
+   0.2955   10.3455 v _62832_/Y (sky130_fd_sc_hd__a41oi_1)
+   0.2948   10.6402 ^ _55388_/Y (sky130_fd_sc_hd__a211oi_1)
+   0.1044   10.7447 v _55389_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.1087   10.8534 ^ _55390_/Y (sky130_fd_sc_hd__nand2b_1)
+   0.0738   10.9272 v _55391_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.0001   10.9273 v VexRiscv.execute_to_memory_MUL_HL[33]$_DFFE_PN_/D (sky130_fd_sc_hd__edfxtp_1)
+            10.9273   data arrival time
+
+  10.0000   10.0000   clock core_clock (rise edge)
+   2.6625   12.6625   clock network delay (propagated)
+   0.0000   12.6625   clock reconvergence pessimism
+            12.6625 ^ VexRiscv.execute_to_memory_MUL_HL[33]$_DFFE_PN_/CLK (sky130_fd_sc_hd__edfxtp_1)
+  -0.2562   12.4063   library setup time
+            12.4063   data required time
+-------------------------------------------------------------
+            12.4063   data required time
+           -10.9273   data arrival time
+-------------------------------------------------------------
+             1.4790   slack (MET)
+
+

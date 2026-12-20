@@ -1,0 +1,313 @@
+{
+ "tag": "os",
+ "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a82a2cc09d211ea84a6265eea6dde3776fbc5ab378efb03d8133196762f4025d",
+ "rows": [
+  {
+   "index": 0,
+   "question": "你好呀",
+   "expected": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "match_expected": true,
+   "instrs": 739002,
+   "cycles": 7607336,
+   "jit_seconds": null,
+   "rc": 0,
+   "complete": true,
+   "seconds": 6.3
+  },
+  {
+   "index": 1,
+   "question": "早上好",
+   "expected": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "match_expected": true,
+   "instrs": 737788,
+   "cycles": 7595844,
+   "jit_seconds": null,
+   "rc": 0,
+   "complete": true,
+   "seconds": 6.2
+  },
+  {
+   "index": 2,
+   "question": "嗨",
+   "expected": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "tokens": [
+    15,
+    8,
+    4
+   ],
+   "match_expected": false,
+   "instrs": 629572,
+   "cycles": 6482027,
+   "jit_seconds": null,
+   "rc": 0,
+   "complete": true,
+   "seconds": 5.7
+  },
+  {
+   "index": 3,
+   "question": "你叫什么",
+   "expected": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+   ],
+   "tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "match_expected": false,
+   "instrs": 737911,
+   "cycles": 7597114,
+   "jit_seconds": null,
+   "rc": 0,
+   "complete": true,
+   "seconds": 6.1
+  },
+  {
+   "index": 4,
+   "question": "你是谁呀",
+   "expected": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+   ],
+   "tokens": [
+    30,
+    68,
+    8,
+    4
+   ],
+   "match_expected": false,
+   "instrs": 736228,
+   "cycles": 7580628,
+   "jit_seconds": null,
+   "rc": 0,
+   "complete": true,
+   "seconds": 6.6
+  },
+  {
+   "index": 5,
+   "question": "介绍自己",
+   "expected": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+   ],
+   "tokens": [
+    30,
+    68,
+    8,
+    4
+   ],
+   "match_expected": false,
+   "instrs": 735982,
+   "cycles": 7578089,
+   "jit_seconds": null,
+   "rc": 0,
+   "complete": true,
+   "seconds": 6.2
+  },
+  {
+   "index": 6,
+   "question": "今天天气怎么样？",
+   "expected": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "tokens": [
+    8,
+    4
+   ],
+   "match_expected": false,
+   "instrs": 520722,
+   "cycles": 5365554,
+   "jit_seconds": null,
+   "rc": 0,
+   "complete": true,
+   "seconds": 5.2
+  },
+  {
+   "index": 7,
+   "question": "今天会下雨吗？",
+   "expected": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "tokens": [
+    4
+   ],
+   "match_expected": false,
+   "instrs": 416574,
+   "cycles": 4295166,
+   "jit_seconds": null,
+   "rc": 0,
+   "complete": true,
+   "seconds": 10.4
+  },
+  {
+   "index": 8,
+   "question": "现在冷不冷？",
+   "expected": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "tokens": [
+    16,
+    15,
+    8,
+    4
+   ],
+   "match_expected": false,
+   "instrs": 735617,
+   "cycles": 7575593,
+   "jit_seconds": null,
+   "rc": 0,
+   "complete": true,
+   "seconds": 6.3
+  },
+  {
+   "index": 9,
+   "question": "一加一等于几？",
+   "expected": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "tokens": [
+    16,
+    15,
+    8,
+    4
+   ],
+   "match_expected": false,
+   "instrs": 735570,
+   "cycles": 7574473,
+   "jit_seconds": null,
+   "rc": 0,
+   "complete": true,
+   "seconds": 6.1
+  },
+  {
+   "index": 10,
+   "question": "1+1是多少？",
+   "expected": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "tokens": [
+    58,
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "match_expected": false,
+   "instrs": 959947,
+   "cycles": 9883287,
+   "jit_seconds": null,
+   "rc": 0,
+   "complete": true,
+   "seconds": 7.1
+  },
+  {
+   "index": 11,
+   "question": "一加一？",
+   "expected": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "tokens": [
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "match_expected": false,
+   "instrs": 847273,
+   "cycles": 8723853,
+   "jit_seconds": null,
+   "rc": 0,
+   "complete": true,
+   "seconds": 6.6
+  }
+ ],
+ "total_cycles": 87858964
+}

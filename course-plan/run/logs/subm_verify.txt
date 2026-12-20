@@ -1,0 +1,38 @@
+zip: submission-final.zip
+submission-final.zip: OK
+extracted files: 1957
+verify rc=0
+1951
+== key files ==
+-rwxrwxrwx 1 h18 h18    1948 Dec 14 23:24 00-PACKAGE-README.md
+-rwxrwxrwx 1 h18 h18  174516 Dec 14 23:22 01-文档/执行报告.md
+-rwxrwxrwx 1 h18 h18 1283359 Dec 14 23:22 02-报告与交付件/report.pdf
+-rwxrwxrwx 1 h18 h18    6045 Dec 14 11:32 04-结果数据/gpu/nanogpu12_os.json
+== top-level ==
+00-PACKAGE-README.md
+01-文档
+02-报告与交付件
+03-证据包
+04-结果数据
+05-日志
+06-源码与脚本
+SHA256SUMS.txt
+== 03 bundles ==
+block-saif-20261213
+chip-signoff
+gate-replay-20261213
+gates-20261212
+gates-20261213
+gates-20261213b
+gpu-opt-20261214
+gpu-rtl-20261213
+ladder-20261214.json
+logs
+nano-20261213
+nanogpu-20261214
+pkg
+report-gaps-20261213
+soc-trace-20261213
+toolchain-route-b-20261213
+== du ==
+89M	/tmp/subm.H25iYJ

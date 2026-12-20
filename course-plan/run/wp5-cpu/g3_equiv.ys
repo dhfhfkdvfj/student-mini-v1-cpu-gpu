@@ -1,0 +1,35 @@
+# G3 (scoped): formal equivalence between the P3 operator RTL and its ORFS-synthesized
+# sky130 netlist. Run only for the accelerator block (the SoC-level G3 is infeasible:
+# 3.02M cells, SYNTH_MOCK_LARGE_MEMORIES mock ROM/RAM, no gate-level firmware path).
+#
+# usage: yosys -s g3_equiv.ys   (paths below are absolute)
+# NB: silu_q11.sv defaults SILU_Q11_MEM_FILE to "shared/rtl/silu_q11_q6.mem";
+# run yosys with cwd=/home/h18/orfs/flow so that relative path resolves.
+read_verilog -sv \
+    /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_dma_operator_actcache.sv \
+    /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_expert_row_b0.sv \
+    /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/silu_q11.sv
+hierarchy -top p3_dma_operator_actcache
+proc
+flatten
+memory
+opt_clean
+proc
+async2sync
+opt_clean
+rename p3_dma_operator_actcache gold
+design -stash gold
+
+read_liberty -lib /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_verilog /home/h18/orfs/flow/results/sky130hd/p3_actcache_cur/base/1_2_yosys.v
+hierarchy -top p3_dma_operator_actcache
+rename p3_dma_operator_actcache gate
+design -stash gate
+
+design -copy-from gold -as gold gold
+design -copy-from gate -as gate gate
+equiv_make gold gate equiv
+hierarchy -top equiv
+equiv_simple -undef
+equiv_induct -undef
+equiv_status -assert

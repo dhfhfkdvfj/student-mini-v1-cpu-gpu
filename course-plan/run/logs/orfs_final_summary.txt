@@ -1,0 +1,24 @@
+==== ORFS final summary 2026-12-10 15:09:09 ====
+--- chain2 尾部 ---
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel #0 [list source $::env(STEP_TCL)] "
+    invoked from within
+"if { [catch { uplevel #0 [list source $::env(STEP_TCL)] } msg opts] != 0 } {
+  if { [catch { write_failure_checkpoint } checkpoint_error] } {
+    puts..."
+    (file "/home/h18/orfs/flow/scripts/run_step.tcl" line 26)
+Elapsed time: 4:03.12[h:]min:sec. CPU time: user 192.05 sys 50.86 (99%). Peak memory: 6664976KB.
+make: *** [Makefile:685: do-6_report] Error 1
+[15:08:42] END report rc=2 missing=0
+[15:08:42] chain3: REPORT FAILED - stop
+--- 产物 ---
+-rw-r--r-- 1 h18 h18  913012097 Dec 10 15:03 /home/h18/orfs/flow/results/sky130hd/sim/base/5_2_route.odb
+-rw-r--r-- 1 h18 h18 1625356290 Dec 10 15:04 /home/h18/orfs/flow/results/sky130hd/sim/base/5_route.odb
+-rw-r--r-- 1 h18 h18 1625356290 Dec 10 15:04 /home/h18/orfs/flow/results/sky130hd/sim/base/6_1_fill.odb
+-rw-r--r-- 1 h18 h18  871258806 Dec 10 15:05 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.def
+-rw-r--r-- 1 h18 h18 1625356290 Dec 10 15:05 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.odb
+-rw-r--r-- 1 h18 h18   83493390 Dec 10 15:05 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.v
+--- 6_report 指标 ---
+--- DRC ---
+--- LVS ---

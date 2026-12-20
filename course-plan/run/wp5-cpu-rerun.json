@@ -1,0 +1,13 @@
+{
+  "kind": "candidate-rerun-determinism",
+  "date": "2026-12-08T23:40:00+08:00",
+  "candidate_source_sha256": "f2a3e9aebd71e89845842776f75cdd9bd1904219f27c45a13a1d87588d3202f9",
+  "work_identity": "bb900b9977145719a4f3601ac3b77f28f0bfb5203298a1a000a39f549511f924",
+  "first_run_records_file": "wp5-cpu/results.json",
+  "rerun_records_file": "candidate-results.json",
+  "field_mismatches": {},
+  "records": 1000,
+  "total_cycles_first": 37912561,
+  "total_cycles_rerun": 37912561,
+  "note": "artefact sha256 differs between runs because console.log timing text is embedded; record content is identical"
+}

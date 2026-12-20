@@ -1,0 +1,187 @@
+[gpu_flat] rc=0 26s wns_setup=1.7090525034475201 tns_setup=0.0 wns_hold=-0.5687712684043064 tns_hold=-449.60456896755585 regs=242213.0 power=2.56e-06
+wrote /mnt/c/1/course-plan/run/logs/signoff/chip_sta_summary_gpu_flat.json 1 targets
+am_asic.genblk1.genblk1.g_vortex_sp_32x1024_w4.u_macro .
+Warning: /tmp/sta_plain/6_final.v_2083 line 406326, module vortex_sp_32x256_w1 not found. Creating black box for \core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_data.g_data_slice[0].data_store.g_asic.sp_ram_asic.g_vortex_sp_32x256_w1.u_macro .
+Warning: /tmp/sta_plain/6_final.v_2083 line 412913, module vortex_dp_80x64_w4 not found. Creating black box for \core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_tags.tag_store.g_asic.dp_ram_asic.g_vortex_dp_80x64_w4.u_macro .
+Warning: /tmp/sta_plain/6_final.v_2083 line 451352, module vortex_sp_64x128_w8 not found. Creating black box for \core.g_clusters[0].cluster.g_sockets[0].socket.dcache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_data.g_data_slice[0].data_store.g_asic.sp_ram_asic.genblk1.genblk1.genblk1.g_vortex_sp_64x128_w8.u_macro .
+Warning: /tmp/sta_plain/6_final.spef_5487 line 229361, instance ANTENNA_1 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 229366, net ANTENNA_1 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 229397, net ANTENNA_1 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 229515, instance ANTENNA_41 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 229520, net ANTENNA_41 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 229551, net ANTENNA_41 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 230079, net ANTENNA_9 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 230159, net ANTENNA_16 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 230548, net ANTENNA_11 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 230853, net ANTENNA_5 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 231091, net ANTENNA_18 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 231825, net ANTENNA_6 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 250149, net ANTENNA_10 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 250563, net ANTENNA_8 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 250594, net ANTENNA_12 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 250674, net ANTENNA_4 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 250704, net ANTENNA_2 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 250766, net ANTENNA_13 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 250845, net ANTENNA_4 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 251070, net ANTENNA_14 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 251101, net ANTENNA_10 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267709, instance ANTENNA_16 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267710, instance ANTENNA_27 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267711, instance ANTENNA_38 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267712, instance ANTENNA_14 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267713, instance ANTENNA_25 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267714, instance ANTENNA_36 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267716, instance ANTENNA_13 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267717, instance ANTENNA_24 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267718, instance ANTENNA_35 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267719, instance ANTENNA_4 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267720, instance ANTENNA_26 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267721, instance ANTENNA_37 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267722, instance ANTENNA_2 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267723, instance ANTENNA_28 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267724, instance ANTENNA_39 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267725, instance ANTENNA_8 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267726, instance ANTENNA_19 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267727, instance ANTENNA_30 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267728, instance ANTENNA_10 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267729, instance ANTENNA_21 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267730, instance ANTENNA_32 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267731, instance ANTENNA_12 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267732, instance ANTENNA_23 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267733, instance ANTENNA_34 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267734, instance ANTENNA_6 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267735, instance ANTENNA_15 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267736, instance ANTENNA_17 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267737, instance ANTENNA_5 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267738, instance ANTENNA_7 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267739, instance ANTENNA_3 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267740, instance ANTENNA_11 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267741, instance ANTENNA_22 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267742, instance ANTENNA_33 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267743, instance ANTENNA_9 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267744, instance ANTENNA_20 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267745, instance ANTENNA_31 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267746, instance ANTENNA_18 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267747, instance ANTENNA_29 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267748, instance ANTENNA_40 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267752, net ANTENNA_16 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267753, net ANTENNA_27 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267754, net ANTENNA_38 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267755, net ANTENNA_14 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267756, net ANTENNA_25 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267757, net ANTENNA_36 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267759, net ANTENNA_13 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267760, net ANTENNA_24 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267761, net ANTENNA_35 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267762, net ANTENNA_4 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267763, net ANTENNA_26 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267764, net ANTENNA_37 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267765, net ANTENNA_2 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267766, net ANTENNA_28 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267767, net ANTENNA_39 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267768, net ANTENNA_8 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267769, net ANTENNA_19 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267770, net ANTENNA_30 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267771, net ANTENNA_10 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267772, net ANTENNA_21 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267773, net ANTENNA_32 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267774, net ANTENNA_12 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267775, net ANTENNA_23 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267776, net ANTENNA_34 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267777, net ANTENNA_6 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267778, net ANTENNA_15 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267779, net ANTENNA_17 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267780, net ANTENNA_5 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267781, net ANTENNA_7 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267782, net ANTENNA_3 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267783, net ANTENNA_11 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267784, net ANTENNA_22 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267785, net ANTENNA_33 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267786, net ANTENNA_9 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267787, net ANTENNA_20 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267788, net ANTENNA_31 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267789, net ANTENNA_18 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267790, net ANTENNA_29 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267791, net ANTENNA_40 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267836, net ANTENNA_11 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267841, net ANTENNA_5 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267845, net ANTENNA_18 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267849, net ANTENNA_6 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267854, net ANTENNA_9 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267857, net ANTENNA_16 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267865, net ANTENNA_10 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267868, net ANTENNA_8 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267870, net ANTENNA_12 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267872, net ANTENNA_4 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267874, net ANTENNA_2 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267876, net ANTENNA_13 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267881, net ANTENNA_4 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267885, net ANTENNA_14 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267888, net ANTENNA_10 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267907, net ANTENNA_40 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267909, net ANTENNA_29 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267910, net ANTENNA_18 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267912, net ANTENNA_31 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267914, net ANTENNA_20 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267915, net ANTENNA_9 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267917, net ANTENNA_33 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267919, net ANTENNA_22 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267920, net ANTENNA_11 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267922, net ANTENNA_3 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267924, net ANTENNA_7 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267925, net ANTENNA_5 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267926, net ANTENNA_40 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267936, net ANTENNA_17 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267938, net ANTENNA_15 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267939, net ANTENNA_6 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267941, net ANTENNA_34 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267943, net ANTENNA_23 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267944, net ANTENNA_12 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267946, net ANTENNA_32 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267948, net ANTENNA_21 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267949, net ANTENNA_10 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267951, net ANTENNA_30 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267953, net ANTENNA_19 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267954, net ANTENNA_8 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267956, net ANTENNA_39 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267958, net ANTENNA_28 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267959, net ANTENNA_2 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267961, net ANTENNA_37 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267963, net ANTENNA_26 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267964, net ANTENNA_4 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267966, net ANTENNA_35 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267968, net ANTENNA_24 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267969, net ANTENNA_13 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267972, net ANTENNA_36 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267974, net ANTENNA_25 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267975, net ANTENNA_14 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267977, net ANTENNA_38 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267979, net ANTENNA_27 not found.
+Warning: /tmp/sta_plain/6_final.spef_5487 line 267980, net ANTENNA_16 not found.
+Warning: sta_gpu_flat.tcl line 12, virtual clock io_clock can not be propagated.
+MEASURE wns_setup 1.7090525034475201
+MEASURE tns_setup 0.0
+MEASURE wns_hold -0.5687712684043064
+MEASURE tns_hold -449.60456896755585
+MEASURE clocks 2
+MEASURE registers 242213
+MEASURE instances 132
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power
+----------------------------------------------------------------
+Sequential             6.13e-01   8.46e-03   1.22e-06   6.21e-01  48.4%
+Combinational          4.65e-01   1.99e-01   1.34e-06   6.64e-01  51.7%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.08e+00   2.07e-01   2.56e-06   1.28e+00 100.0%
+                          83.9%      16.1%       0.0%
+No paths found.
+Startpoint                           Endpoint                               Slack
+--------------------------------------------------------------------------------
+vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_data_q[42]$_SDFFE_PN0P_/Q (vortex_physical_top) mem_req_data_o[554] (output)           -0.57
+vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_data_q[47]$_SDFFE_PN0P_/Q (vortex_physical_top) mem_req_data_o[559] (output)           -0.57
+vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_data_q[146]$_SDFFE_PN0P_/Q (vortex_physical_top) mem_req_data_o[658] (output)           -0.57
+vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_tag_q[5]$_SDFFE_PN0P_/Q (vortex_physical_top) mem_req_tag_o[15] (output)             -0.55
+vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_tag_q[6]$_SDFFE_PN0P_/Q (vortex_physical_top) mem_req_tag_o[16] (output)             -0.54
+

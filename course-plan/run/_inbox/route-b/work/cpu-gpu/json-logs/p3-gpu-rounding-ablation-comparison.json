@@ -1,0 +1,117 @@
+{
+  "status": "GPU_ROUNDING_ABLATION_PASS",
+  "checked_at": "2026-12-07T08:42:48.681861+00:00",
+  "scope": "same baseline GPU RTL; software Q511, RQ8 and both",
+  "groups": {
+    "P1": {
+      "cases": 330,
+      "baseline_cycles": 36916316,
+      "variants": {
+        "q511": {
+          "cycles": 35707281,
+          "cycles_saved": 1209035,
+          "time_reduction": 0.0327506948418147,
+          "geometric_speedup": 1.0304972424735117
+        },
+        "rq8": {
+          "cycles": 36822131,
+          "cycles_saved": 94185,
+          "time_reduction": 0.002551310916289684,
+          "geometric_speedup": 1.004059984831086
+        },
+        "combined": {
+          "cycles": 35901321,
+          "cycles_saved": 1014995,
+          "time_reduction": 0.02749448238551211,
+          "geometric_speedup": 1.0241449656584596
+        }
+      },
+      "combined_minus_separate_savings_cycles": -288225,
+      "combined_minus_separate_savings_ratio": -0.007807523372592216
+    },
+    "P2": {
+      "cases": 340,
+      "baseline_cycles": 43978166,
+      "variants": {
+        "q511": {
+          "cycles": 41341274,
+          "cycles_saved": 2636892,
+          "time_reduction": 0.059959116985460414,
+          "geometric_speedup": 1.0534476575920602
+        },
+        "rq8": {
+          "cycles": 43878308,
+          "cycles_saved": 99858,
+          "time_reduction": 0.0022706267469180252,
+          "geometric_speedup": 1.00400113216686
+        },
+        "combined": {
+          "cycles": 41604344,
+          "cycles_saved": 2373822,
+          "time_reduction": 0.053977285000925246,
+          "geometric_speedup": 1.0460021315546992
+        }
+      },
+      "combined_minus_separate_savings_cycles": -362928,
+      "combined_minus_separate_savings_ratio": -0.008252458731453239
+    },
+    "P3": {
+      "cases": 330,
+      "baseline_cycles": 98459220,
+      "variants": {
+        "q511": {
+          "cycles": 67234200,
+          "cycles_saved": 31225020,
+          "time_reduction": 0.31713657695033537,
+          "geometric_speedup": 1.350600638587025
+        },
+        "rq8": {
+          "cycles": 73924744,
+          "cycles_saved": 24534476,
+          "time_reduction": 0.24918413938278205,
+          "geometric_speedup": 1.2522402325269895
+        },
+        "combined": {
+          "cycles": 45396011,
+          "cycles_saved": 53063209,
+          "time_reduction": 0.5389359066626772,
+          "geometric_speedup": 1.8369088201485504
+        }
+      },
+      "combined_minus_separate_savings_cycles": -2696287,
+      "combined_minus_separate_savings_ratio": -0.02738480967044021
+    },
+    "all": {
+      "cases": 1000,
+      "baseline_cycles": 179353702,
+      "variants": {
+        "q511": {
+          "cycles": 144282755,
+          "cycles_saved": 35070947,
+          "time_reduction": 0.195540691989731,
+          "geometric_speedup": 1.1351879069145059
+        },
+        "rq8": {
+          "cycles": 154625183,
+          "cycles_saved": 24728519,
+          "time_reduction": 0.13787570997558785,
+          "geometric_speedup": 1.0799589349068979
+        },
+        "combined": {
+          "cycles": 122901676,
+          "cycles_saved": 56452026,
+          "time_reduction": 0.31475249950513984,
+          "geometric_speedup": 1.2508615840730022
+        }
+      },
+      "combined_minus_separate_savings_cycles": -3347440,
+      "combined_minus_separate_savings_ratio": -0.018663902460178936
+    }
+  },
+  "inputs": {
+    "q511": "432a70230a14d19af6c68329375202d1a6c6d1f77a3b365be7256cb282b7212b",
+    "rq8": "a16b7b0b784eedc5ae165ed39061830e3a4fea64b213b4956e4d681c542b19c6",
+    "combined": "8b40e287563ba420a3035fae654603fd40659bd42a1fe8665f877854fe3628d4",
+    "cases": "c3da46c732481fa6155c0841d030fde70f1a2441fb3e4ff0d10cf0d356451600"
+  }
+}

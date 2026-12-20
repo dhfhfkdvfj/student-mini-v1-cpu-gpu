@@ -1,0 +1,24 @@
+Warning: /home/h18/sta-tmp/6_final.spef_3564 line 12000, instance ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_3564 line 12005, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_3564 line 12011, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_3564 line 12035, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_3564 line 33152, net ANTENNA_1 not found.
+MEASURE wns_setup 3.560601692046551
+MEASURE tns_setup 0.0
+MEASURE wns_hold 3.4235044657057094
+MEASURE tns_hold 0.0
+MEASURE clocks 1
+MEASURE registers 32
+MEASURE instances 693
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power
+----------------------------------------------------------------
+Sequential             1.34e-04   2.83e-06   2.70e-10   1.37e-04  23.9%
+Combinational          1.88e-04   2.49e-04   1.46e-09   4.38e-04  76.1%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  3.23e-04   2.52e-04   1.73e-09   5.75e-04 100.0%
+                          56.1%      43.9%       0.0%
+No paths found.
+No paths found.

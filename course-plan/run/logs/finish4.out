@@ -1,0 +1,8 @@
+[16:07:38] finish4: 铺 mtime（依赖顺序单调）
+00:20:07 /home/h18/orfs/flow/results/sky130hd/sim/base/4_cts.odb
+00:20:08 /home/h18/orfs/flow/results/sky130hd/sim/base/5_1_grt.odb
+00:20:09 /home/h18/orfs/flow/results/sky130hd/sim/base/5_2_route.odb
+00:20:12 /home/h18/orfs/flow/results/sky130hd/sim/base/6_1_fill.odb
+00:20:13 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.odb
+00:20:15 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.v
+[16:07:38] BEGIN cdl :: make ./results/sky130hd/sim/base/6_final.cdl

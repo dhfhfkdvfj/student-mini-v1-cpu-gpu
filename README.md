@@ -92,3 +92,14 @@ sha256sum -c SHA256SUMS.txt
 3. A3.5 CPU（+1 分）：CPU 物理网表上的 nano 门级 token 复现缺 harness。
 4. 原始 GDS/LEF 与 `vortex_dp_80x64_w4` 1 类宏的逐字节一致 Liberty 仍缺（GPU 优化前网表也需从原始包重建）。
 5. route A 加速器方案的 GDS/LVS 未闭合（不影响 route B 前端结论）。
+
+## 全量项目快照（2026-12-20）
+
+本仓库在 `final-delivery/` 之外补充了完整工作内容：
+
+- `course-plan/`：**完整项目工作区**（约 2.6 GB，10,846 文件）。包括 `run/`（1.9 GB：全部 Python/Shell 驱动脚本、日志、结果 JSON、证据包、wp3/wp6/物理实现与签核产物、最终交付 zip）、`backup/`、`证据包/`、`最终交付/`、计划书与交付说明。
+- `course-package/`：**课程包基线**（约 809 MB，3,392 文件），含 `sources/`、`data/`、`physical/`、`power/`、`assets/` 与课程包自带文档/脚本。
+- `extras/routeB-env-record/`：route B 环境记录。
+- `final-delivery/`：清单自评 **100.0/100** 的整理版交付（60 文件）。
+
+**大文件说明**：GitHub 拒绝单文件 >100 MB，因此原始 >80 MB 的文件以 `.gz` 存放（如 141 MB SAIF、140 MB SPEF、108 MB LVSDB、92 MB STA 日志）。原始 sha256 记录在 `LARGE-FILES.sha256`，运行 `bash restore-large-files.sh` 可解压并逐个校验还原。`_github_repo/` 自身不纳入版本控制。

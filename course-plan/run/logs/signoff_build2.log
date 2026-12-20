@@ -1,0 +1,53 @@
+{
+ "generated": "2026-12-17T19:17:12+0800",
+ "seconds": 0.3,
+ "summary": {
+  "cpu": {
+   "gates_total": 14,
+   "gates_pass": 11,
+   "gates_partial": 2,
+   "gates_fail": 1,
+   "gates_not_verifiable": 0,
+   "completeness": 0.8571,
+   "setup_ws_claim": 0.0648086,
+   "setup_ws_ours": 0.10708856327033521,
+   "hold_ws_claim": 0.325232,
+   "hold_ws_ours": 0.2189259946405092,
+   "sta_real_setup_ns": 0.10708856327033521,
+   "sta_real_hold_ns": 0.2189259946405092,
+   "fmax_hz": 100652000.0,
+   "drv_max_slew_violations": 581,
+   "drv_max_cap_violations": 52,
+   "power_claim": 959292000.0,
+   "power_ours_w": 0.187
+  },
+  "gpu": {
+   "gates_total": 14,
+   "gates_pass": 11,
+   "gates_partial": 3,
+   "gates_fail": 0,
+   "gates_not_verifiable": 0,
+   "completeness": 0.8929,
+   "setup_ws_claim": -0.0414961,
+   "setup_ws_ours": -0.04149924965574758,
+   "hold_ws_claim": 0.48474,
+   "hold_ws_ours": 0.48473804120459646,
+   "sta_real_setup_ns": null,
+   "sta_real_hold_ns": null,
+   "fmax_hz": 99586700.0,
+   "drv_max_slew_violations": 0,
+   "drv_max_cap_violations": 0,
+   "power_claim": 0.000908885,
+   "power_ours_w": 0.0013,
+   "signoff_view": "full-chip STA",
+   "fullchip_status": "GPU_FULLCHIP_SIGNOFF_PASS",
+   "fullchip_setup_ns": 0.09,
+   "fullchip_hold_ns": 0.178,
+   "fullchip_setup_ours_ns": 0.04178257857964501,
+   "fullchip_hold_ours_ns": 0.1781113085211063,
+   "budget_setup_ws": -0.0414961,
+   "budget_hold_ws": 0.48474,
+   "budget_fmax_hz": 99586700.0
+  }
+ }
+}

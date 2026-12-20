@@ -1,0 +1,11 @@
+[16:27:33] finish5: 铺 mtime（1_synth < … < 6_1_fill < 6_report.log < 6_final.*）
+00:45:00 /home/h18/orfs/flow/logs/sky130hd/sim/base/6_report.log
+00:40:12 /home/h18/orfs/flow/results/sky130hd/sim/base/6_1_fill.odb
+00:50:03 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.def
+00:50:01 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.odb
+00:50:04 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.v
+[16:27:33] BEGIN cdl :: make ./results/sky130hd/sim/base/6_final.cdl
+/mnt/c/1/course-plan/run/sh/orfs_finish5.sh: line 48: 12204 Killed                     ( cd "$F" && nice -n 5 make DESIGN_CONFIG="$DESIGN_CONFIG" "$target" ) >> "$LOG" 2>&1
+[16:38:17] MISSING /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.cdl
+[16:38:17] END cdl rc=137 missing=1
+[16:38:17] finish5: CDL FAILED

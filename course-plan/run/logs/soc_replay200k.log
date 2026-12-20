@@ -1,0 +1,6 @@
+[15:36:28] start replay stim=/tmp/soc_stim_full.txt end=200000
+[15:39:20] rc=1
+cycles=200001 checked=200001 mismatched=200001 races=0 windows=1
+	Command being timed: "/tmp/gatesim /tmp/gs_soc/program.txt /tmp/gs_soc/saifmap.txt /tmp/soc_stim_full.txt /tmp/gs_soc_run200k --mismatch-log 200 --stop"
+	Maximum resident set size (kbytes): 385312
+140365625 /tmp/gs_soc_run200k/window.saif

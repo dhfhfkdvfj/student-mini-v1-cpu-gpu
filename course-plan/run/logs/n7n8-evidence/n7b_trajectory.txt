@@ -1,0 +1,11 @@
+    Completing 100% with 171 violations.
+[INFO DRT-0199]   Number of violations = 171.
+    Completing 100% with 104 violations.
+[INFO DRT-0199]   Number of violations = 104.
+    Completing 100% with 97 violations.
+[INFO DRT-0199]   Number of violations = 97.
+    Completing 100% with 51 violations.
+[INFO DRT-0199]   Number of violations = 51.
+    Completing 100% with 0 violations.
+[INFO DRT-0199]   Number of violations = 0.
+N7B: done, db written

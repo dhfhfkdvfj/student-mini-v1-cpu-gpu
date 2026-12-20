@@ -1,0 +1,38 @@
+p3 records 330
+done 25
+done 50
+done 75
+done 100
+done 125
+done 150
+done 175
+done 200
+done 225
+done 250
+done 275
+done 300
+done 325
+{
+ "cases": 330,
+ "ran": 330,
+ "skipped": 0,
+ "numeric_ok_cases": 250,
+ "status_match_b0": 330,
+ "status_match_cache": 330,
+ "bits_match_ok_b0": 250,
+ "bits_match_ok_cache": 250,
+ "bus_cases": 10,
+ "bus_status_b0": 10,
+ "bus_status_cache": 10,
+ "bus_clean_b0": 10,
+ "bus_clean_cache": 10,
+ "cycles_b0": 2324020,
+ "cycles_cache": 1602520,
+ "total_b0": 1541020,
+ "total_cache": 1063270,
+ "rows1": 10,
+ "rows2": 240,
+ "speedup_cycles": 1.4502,
+ "speedup_total": 1.4493
+}
+wrote /mnt/c/1/course-plan/run/wp3-p3/batch/batch-summary.json

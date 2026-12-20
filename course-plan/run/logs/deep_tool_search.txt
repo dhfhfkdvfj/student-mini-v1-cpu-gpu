@@ -1,0 +1,5 @@
+== llvm-spirv
+== libpocl.so
+== riscv32-unknown-elf
+== vxbin
+== done ==

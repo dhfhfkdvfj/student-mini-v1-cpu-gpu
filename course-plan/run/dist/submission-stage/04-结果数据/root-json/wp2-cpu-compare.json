@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-08T21:34:14",
+  "records": 1000,
+  "frozen": "/mnt/c/1/student-mini-v1-cpu-gpu/data/records/cpu.jsonl",
+  "mine": "/home/h18/course/student-mini-v1-cpu-gpu/sources/grading/evidence/student-mini-v1/results/6f98b7e16370683de6952dd83c074c08476bebd851c4cae6fcd62bcb213b3824/results.json",
+  "mismatch_count": {
+    "actual_status": 0,
+    "actual_bits": 0,
+    "selected": 0,
+    "cycles": 1000,
+    "instructions": 800,
+    "ibus_bytes": 991,
+    "dbus_bytes": 885,
+    "dma_bytes": 0
+  },
+  "samples": {
+    "cycles": [
+      {
+        "ordinal": 0,
+        "frozen": 17566,
+        "mine": 12567
+      },
+      {
+        "ordinal": 1,
+        "frozen": 16829,
+        "mine": 11743
+      },
+      {
+        "ordinal": 2,
+        "frozen": 16693,
+        "mine": 11686
+      }
+    ],
+    "instructions": [
+      {
+        "ordinal": 0,
+        "frozen": 5997,
+        "mine": 6053
+      },
+      {
+        "ordinal": 1,
+        "frozen": 6128,
+        "mine": 6178
+      },
+      {
+        "ordinal": 2,
+        "frozen": 6098,
+        "mine": 6160
+      }
+    ],
+    "ibus_bytes": [
+      {
+        "ordinal": 0,
+        "frozen": 9664,
+        "mine": 5536
+      },
+      {
+        "ordinal": 1,
+        "frozen": 8672,
+        "mine": 4256
+      },
+      {
+        "ordinal": 2,
+        "frozen": 8576,
+        "mine": 4224
+      }
+    ],
+    "dbus_bytes": [
+      {
+        "ordinal": 0,
+        "frozen": 2723,
+        "mine": 2843
+      },
+      {
+        "ordinal": 1,
+        "frozen": 2703,
+        "mine": 2599
+      },
+      {
+        "ordinal": 2,
+        "frozen": 2671,
+        "mine": 2567
+      }
+    ]
+  },
+  "cycles_ratio": {
+    "median": 0.869,
+    "min": 0.6693,
+    "max": 1.0192,
+    "mean": 0.8709
+  },
+  "by_operator": {
+    "p1": {
+      "n": 330,
+      "exact_all_fields": 0,
+      "cycles_ratio_median": 0.8505,
+      "instr_ratio_median": 1.008
+    },
+    "p2": {
+      "n": 340,
+      "exact_all_fields": 0,
+      "cycles_ratio_median": 0.8367,
+      "instr_ratio_median": 1.0175
+    },
+    "p3": {
+      "n": 330,
+      "exact_all_fields": 0,
+      "cycles_ratio_median": 0.9582,
+      "instr_ratio_median": 0.9962
+    }
+  }
+}

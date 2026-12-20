@@ -1,0 +1,69 @@
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14078, instance ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14092, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14111, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14112, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14113, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14114, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14115, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14116, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14117, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14118, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14119, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14120, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14121, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14122, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14123, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14124, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14125, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14126, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14127, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14234, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14252, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14606, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 14775, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 16875, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 17412, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 19011, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 19012, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 23913, instance ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 23922, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 23934, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 23935, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 23989, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 24014, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 24055, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 24057, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 24131, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 27171, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 27739, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 31276, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 31791, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 33285, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 35455, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 49789, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 50828, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 50829, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 51453, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 51454, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 55069, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 55070, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_9583 line 55071, net ANTENNA_1 not found.
+MEASURE wns_setup 3.1526564473594956
+MEASURE tns_setup 0.0
+MEASURE wns_hold 3.6563935136772265
+MEASURE tns_hold 0.0
+MEASURE clocks 1
+MEASURE registers 32
+MEASURE instances 874
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power
+----------------------------------------------------------------
+Sequential             1.34e-04   2.45e-06   2.70e-10   1.37e-04  21.7%
+Combinational          2.00e-04   2.94e-04   1.74e-09   4.95e-04  78.3%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  3.35e-04   2.97e-04   2.01e-09   6.31e-04 100.0%
+                          53.0%      47.0%       0.0%
+No paths found.
+No paths found.

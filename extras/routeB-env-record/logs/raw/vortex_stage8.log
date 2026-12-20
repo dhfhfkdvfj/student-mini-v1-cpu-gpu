@@ -1,0 +1,43 @@
+== demo vecadd (2 cores) ==
+In file included from /mnt/d/open-soc-ai-labs-vortex/sim/simx/mem/lsu_mem_adapter.h:16,
+                 from /mnt/d/open-soc-ai-labs-vortex/sim/simx/mem/lsu_mem_adapter.cpp:14:
+/mnt/d/open-soc-ai-labs-vortex/sim/simx/types.h:442:12: warning: ISO C++ prohibits anonymous structs [-Wpedantic]
+  442 |     struct {
+      |            ^
+In file included from /mnt/d/open-soc-ai-labs-vortex/sim/simx/dtm/debug_module.h:9,
+                 from /mnt/d/open-soc-ai-labs-vortex/sim/simx/dtm/debug_module.cpp:1:
+/mnt/d/open-soc-ai-labs-vortex/sim/simx/types.h:442:12: warning: ISO C++ prohibits anonymous structs [-Wpedantic]
+  442 |     struct {
+      |            ^
+In file included from /mnt/d/open-soc-ai-labs-vortex/sim/simx/dtm/debug_module.h:9,
+                 from /mnt/d/open-soc-ai-labs-vortex/sim/simx/dtm/jtag_dtm.h:3,
+                 from /mnt/d/open-soc-ai-labs-vortex/sim/simx/dtm/jtag_dtm.cpp:1:
+/mnt/d/open-soc-ai-labs-vortex/sim/simx/types.h:442:12: warning: ISO C++ prohibits anonymous structs [-Wpedantic]
+  442 |     struct {
+      |            ^
+In file included from /mnt/d/open-soc-ai-labs-vortex/sim/simx/dtm/debug_module.h:9,
+                 from /mnt/d/open-soc-ai-labs-vortex/sim/simx/dtm/jtag_dtm.h:3,
+                 from /mnt/d/open-soc-ai-labs-vortex/sim/simx/dtm/remote_bitbang.h:6,
+                 from /mnt/d/open-soc-ai-labs-vortex/sim/simx/dtm/remote_bitbang.cpp:18:
+/mnt/d/open-soc-ai-labs-vortex/sim/simx/types.h:442:12: warning: ISO C++ prohibits anonymous structs [-Wpedantic]
+  442 |     struct {
+      |            ^
+In file included from /mnt/d/open-soc-ai-labs-vortex/sim/simx/instr_trace.h:20,
+                 from /mnt/d/open-soc-ai-labs-vortex/sim/simx/operands.h:16,
+                 from /mnt/d/open-soc-ai-labs-vortex/sim/simx/operands.cpp:14:
+/mnt/d/open-soc-ai-labs-vortex/sim/simx/types.h:442:12: warning: ISO C++ prohibits anonymous structs [-Wpedantic]
+  442 |     struct {
+      |            ^
+make[2]: Leaving directory '/mnt/d/open-soc-ai-labs-vortex/sim/simx'
+make[1]: Leaving directory '/mnt/d/open-soc-ai-labs-vortex/sw/runtime/simx'
+LD_LIBRARY_PATH=/mnt/d/open-soc-ai-labs-vortex/sw/runtime: VORTEX_DRIVER=simx ./vecadd -n64
+vecadd vortex2: n=64 buf=256B
+Floating point exception
+make: *** [../common.mk:228: run-simx] Error 136
+make: Leaving directory '/mnt/d/open-soc-ai-labs-vortex/tests/regression/vecadd'
+
+real	1m54.163s
+user	1m40.182s
+sys	0m12.837s
+DEMO_RC=2
+VORTEX_STAGE8_DONE

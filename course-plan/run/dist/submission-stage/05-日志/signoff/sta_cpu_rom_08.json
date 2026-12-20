@@ -1,0 +1,22 @@
+{
+ "name": "cpu_rom_08",
+ "rc": 0,
+ "seconds": 1.1,
+ "top": "student_mini_cpu_rom_bank_08",
+ "netlist": "/home/h18/course/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-08/6_final.v.gz",
+ "sdc": "/home/h18/course/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-08/6_final.sdc",
+ "spef": "/home/h18/course/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-08/6_final.spef.gz",
+ "n_libs": 1,
+ "log": "/mnt/c/1/course-plan/run/logs/signoff/sta_cpu_rom_08.log",
+ "tcl": "/mnt/c/1/course-plan/run/logs/signoff/sta_cpu_rom_08.tcl",
+ "wns_setup": 1.9980897502098045,
+ "tns_setup": 0.0,
+ "wns_hold": 3.3724406444223116,
+ "tns_hold": 0.0,
+ "clocks": 1.0,
+ "registers": 30.0,
+ "instances": 2174.0,
+ "power_total_w": "4.70e-09",
+ "errors": [],
+ "warnings_n": 617
+}

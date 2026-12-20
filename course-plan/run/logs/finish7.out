@@ -1,0 +1,5 @@
+[16:40:05] BEGIN lyt :: make do-klayout
+[16:40:05] END lyt rc=0 missing=0
+[16:40:05] BEGIN gds :: make force-gds
+[17:10:02] END gds rc=0 missing=0
+[17:10:02] BEGIN drc :: make force-drc

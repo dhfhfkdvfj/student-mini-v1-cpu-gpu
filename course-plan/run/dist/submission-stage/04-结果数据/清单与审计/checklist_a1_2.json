@@ -1,0 +1,59 @@
+{
+ "spec_splits": [
+  1,
+  2,
+  4
+ ],
+ "spec_topk_capacity": 4,
+ "splits_all": {
+  "1": 690,
+  "2": 270,
+  "3": 10,
+  "4": 30
+ },
+ "splits_1_2_4_all_present": true,
+ "illegal_split_3_tested": true,
+ "topk_values": {
+  "1": 30,
+  "2": 280,
+  "4": 20
+ },
+ "topk_max": 4,
+ "hidden_values": {
+  "0": 10,
+  "16": 320
+ },
+ "length_min": 0,
+ "length_max": 8,
+ "boundary_scenarios": {
+  "topk-exceeds-length": 10,
+  "bad-length": 20,
+  "int8-min": 30,
+  "int8-max": 30,
+  "scale-min": 30,
+  "scale-max": 30,
+  "rne-positive-even": 30,
+  "rne-positive-odd": 30,
+  "rne-negative-even": 30,
+  "rne-negative-odd": 30,
+  "saturate-min": 30,
+  "saturate-max": 30,
+  "scale-zero": 30,
+  "two-splits": 10,
+  "unequal-splits": 10,
+  "four-splits": 10,
+  "bad-split": 10
+ },
+ "cpu_numeric_matches": 1000,
+ "cpu_records": 1000,
+ "gpu_counts": {
+  "PASS": 1000,
+  "FAIL": 0
+ },
+ "gpu_records": 1000,
+ "saturate_scenarios": 60,
+ "rne_scenarios": 120,
+ "scale_scenarios": 210,
+ "int8_boundary_scenarios": 60,
+ "bad_input_scenarios": 50
+}

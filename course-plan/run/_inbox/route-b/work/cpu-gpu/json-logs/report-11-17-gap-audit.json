@@ -1,0 +1,153 @@
+{
+  "status": "REPORT_11_17_AUDITED",
+  "checked_at": "2026-12-07T07:03:53.2788829Z",
+  "report_sha256": "d1fe153321bdfc297a0e03f588d846e23420f237134b9abd8e179e3ec50e09c0",
+  "route": "B",
+  "sections": {
+    "11": {
+      "status": "PARTIAL",
+      "cpu": "有独立旧版 Q511-only / RQ8-only RTL 试验；正式 compact 仅改 RQ8，应以正式候选做同条件对照",
+      "gpu": "已验证同一门级硬件和两项软件优化合并；缺 Q511-only、RQ8-only 及各项贡献分析"
+    },
+    "12": {
+      "status": "PARTIAL",
+      "cpu": "最终零违规及 100 MHz 时序通过；缺同口径面积汇总和前后统一翻转率功耗",
+      "gpu": "原顶层和四象限不变；已有老师基线功耗，缺同版候选的 30 个 SAIF 工作负载及功耗能耗对照",
+      "traffic": "CPU 已有指令和总线计数；GPU 算子已有指令计数，缺同版数据缓存请求前后汇总"
+    },
+    "13": {
+      "status": "PROMOTION_PENDING",
+      "cpu_rom_binding_sha256": "94e1bd7f2f60014a6fa49fc89d247e5f9f81c11bb806621714e76dc0ea2d0004",
+      "cpu_no_gt_5pct_regression": true,
+      "gpu_no_gt_5pct_regression": true,
+      "missing": [
+        "候选绑定的完整功耗证明",
+        "直接父版本与统一 PROMOTE/HOLD 判定"
+      ]
+    },
+    "14": {
+      "status": "RECALCULATION_REQUIRED",
+      "dimensions": [
+        {
+          "id": "report",
+          "points": 20
+        },
+        {
+          "id": "correctness",
+          "points": 40
+        },
+        {
+          "id": "understanding",
+          "points": 20
+        },
+        {
+          "id": "optimization",
+          "points": 20
+        }
+      ],
+      "missing": [
+        "按冻结性能权重重算自评",
+        "Nano 端到端主指标、TTFT、TPOT",
+        "资源与副作用证据"
+      ],
+      "old_self_check": "json-logs/report-14-rubric-check.json"
+    },
+    "15": {
+      "status": "PARTIAL",
+      "frozen_prompt_reference_count": 13,
+      "open_question_answer": "我无法获知实时天气。",
+      "note": "输出一致与回答合理性分开；CPU 同版全套 Nano 缺，GPU 正在跑 12 条设备端测量。",
+      "gpu_nano_progress": 2,
+      "gpu_nano_target": 12,
+      "gpu_nano_receipt_sha256": "9231e7e656a79d91e85b693c94e53ded6983dbb2986d7ed37658b779930e9a26",
+      "gpu_nano_measured_scope": "device_generation"
+    },
+    "16": {
+      "status": "PARTIAL",
+      "existing": [
+        "REPRODUCTION.md",
+        "工具版本、冻结输入、运行 JSON 和局部 SHA 清单"
+      ],
+      "missing": [
+        "自己的最终技术报告、自评、可复现总入口/候选清单",
+        "交付文件总 SHA 和干净环境解包复现、包体积检查"
+      ],
+      "package_spec": {
+        "compressed_limit_bytes": 1073741824,
+        "expanded_limit_bytes": 3221225472,
+        "include_software_installers": false,
+        "include_report_template": false,
+        "include_docx_rubric": false,
+        "require_complete_first_package": true
+      }
+    },
+    "17": {
+      "status": "DOCUMENT_LIMITATIONS",
+      "items": [
+        "零延迟门级仿真，时序由静态时序检查",
+        "无需照抄老师 GDS/SDF 扩展，算子功耗仍需补",
+        "GPU 每 token 能耗未测；设备生成时间应与交互端到端及仿真墙钟分开",
+        "√5 读先写后 SRAM 约定和本机现有优化版门级证据范围",
+        "报告中的老师示例与本机工作不能混用"
+      ]
+    }
+  },
+  "matrix": {
+    "cpu_preopt_rtl": {
+      "unique_case_seed": 1000,
+      "passed": 1000,
+      "expected": 1000,
+      "keys_from_frozen_ordinal": false
+    },
+    "gpu_preopt_rtl": {
+      "unique_case_seed": 1000,
+      "passed": 1000,
+      "expected": 1000,
+      "keys_from_frozen_ordinal": false
+    },
+    "cpu_postopt_rtl": {
+      "unique_case_seed": 1000,
+      "passed": 1000,
+      "expected": 1000,
+      "keys_from_frozen_ordinal": true
+    },
+    "gpu_postopt_rtl": {
+      "unique_case_seed": 1000,
+      "passed": 1000,
+      "expected": 1000,
+      "keys_from_frozen_ordinal": true
+    },
+    "cpu_preopt_gate": {
+      "unique_case_seed": 1000,
+      "passed": 1000,
+      "expected": 1000,
+      "keys_from_frozen_ordinal": false
+    },
+    "cpu_postopt_gate": {
+      "unique_case_seed": 1000,
+      "passed": 1000,
+      "expected": 1000,
+      "keys_from_frozen_ordinal": false
+    },
+    "gpu_preopt_gate": {
+      "unique_case_seed": 1000,
+      "passed": 1000,
+      "expected": 1000,
+      "keys_from_frozen_ordinal": false
+    },
+    "gpu_postopt_gate": {
+      "unique_case_seed": 1000,
+      "passed": 1000,
+      "expected": 1000,
+      "keys_from_frozen_ordinal": false
+    }
+  },
+  "passed_total": 8000.0,
+  "sources": {
+    "cpu_postopt_gate": "json-logs/teacher-cpu-postopt-gate-p3eco-r5.json",
+    "cpu_postopt_rtl": "json-logs/p3-rq8-fixed-rom-compact.json",
+    "gpu_postopt": "json-logs/p3-gpu-software-operator-verified.json",
+    "gpu_nano": "json-logs/p3-gpu-nano-fast-rounding-r2.json",
+    "frozen_rubric": "student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/sources/grading/student-mini/rubric.json"
+  }
+}

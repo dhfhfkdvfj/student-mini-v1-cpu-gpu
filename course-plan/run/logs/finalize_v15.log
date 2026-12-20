@@ -1,0 +1,119 @@
+{"status": "PASS", "tests": 1000, "counts": {"PASS": 1000, "FAIL": 0, "total": 1000}, "sum_cycles": 146119916, "sum_rtl_cycles": 134027053, "gate_vs_rtl_cycle_geomean": 1.085555, "status_hist": {"OK": 770, "BAD_LENGTH": 20, "NUMERIC_ERROR": 150, "BUS_ERROR": 30, "BAD_DESCRIPTOR": 30}, "device_fault_tests": 30, "instructions_equal_to_rtl": 1000, "bits_equal_to_rtl": 1000, "selected_equal_to_rtl": 1000, "gate_model": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gate-rtl-w1nt", "host_binary": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/00372bfe366e21855ecf50acfbc3c218676b46b648cacd20e217c95710252351/student_mini", "backend": "gate-rtl-w1nt-verilator-routed-netlist", "case": "optimized kernel (gpu-platform-rtl/00372bfe) on gate-level platform model", "implication": "清单 D.2 有效晋升（GPU）2 分：RTL 优化前后各 1000/1000（已有）+ 布线后网表优化后 1000/1000（本次），条件相同（同一 1000 冻结题、10 ns 时钟、同输入镜像），硬件网表未改（优化只改 kernel 软件）→ 无需重签核。A2 系数仍 0.7（缺 GPU 优化前网表与 CPU 前后网表）。"}
+by_class: {"A2.1": {"cases": 36, "pass": 36, "rate": 1.0}, "A2.2": {"cases": 36, "pass": 36, "rate": 1.0}, "A2.3": {"cases": 18, "pass": 18, "rate": 1.0}, "A2.4": {"cases": 10, "pass": 10, "rate": 1.0}}
+COLLECT_GATE_GPU_OK
+{"status": "PASS", "tests": 1000, "counts": {"PASS": 1000, "FAIL": 0, "total": 1000}, "sum_cycles": 146119916, "sum_rtl_cycles": 134027053, "gate_vs_rtl_cycle_geomean": 1.085555, "status_hist": {"OK": 770, "BAD_LENGTH": 20, "NUMERIC_ERROR": 150, "BUS_ERROR": 30, "BAD_DESCRIPTOR": 30}, "device_fault_tests": 30, "instructions_equal_to_rtl": 1000, "bits_equal_to_rtl": 1000, "selected_equal_to_rtl": 1000, "gate_model": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gate-rtl-w1nt", "host_binary": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/00372bfe366e21855ecf50acfbc3c218676b46b648cacd20e217c95710252351/student_mini", "backend": "gate-rtl-w1nt-verilator-routed-netlist", "case": "optimized kernel (gpu-platform-rtl/00372bfe) on gate-level platform model", "implication": "清单 D.2 有效晋升（GPU）2 分：RTL 优化前后各 1000/1000（已有）+ 布线后网表优化后 1000/1000（本次），条件相同（同一 1000 冻结题、10 ns 时钟、同输入镜像），硬件网表未改（优化只改 kernel 软件）→ 无需重签核。A2 系数仍 0.7（缺 GPU 优化前网表与 CPU 前后网表）。"}
+by_class: {"A2.1": {"cases": 36, "pass": 36, "rate": 1.0}, "A2.2": {"cases": 36, "pass": 36, "rate": 1.0}, "A2.3": {"cases": 18, "pass": 18, "rate": 1.0}, "A2.4": {"cases": 10, "pass": 10, "rate": 1.0}}
+wrote run/清单个人-自评-v8.md 18243
+DOC_D2_GPU_OK
+PACK_GPU_GATE_OK
+total 552
+drwxrwxrwx 1 h18 h18   4096 Dec 18 04:48 .
+drwxrwxrwx 1 h18 h18   4096 Dec 18 04:48 ..
+-rwxrwxrwx 1 h18 h18   1034 Dec 18 04:48 README.md
+-rwxrwxrwx 1 h18 h18    584 Dec 18 04:48 SHA256SUMS
+-rwxrwxrwx 1 h18 h18    193 Dec 18 04:48 collect_gate_gpu.sh
+-rwxrwxrwx 1 h18 h18   1999 Dec 18 04:48 d2_gpu_gate.json
+-rwxrwxrwx 1 h18 h18   4622 Dec 18 04:48 d2_gpu_gate.py
+-rwxrwxrwx 1 h18 h18 473404 Dec 18 04:48 gate-gpu-opt-results.json
+-rwxrwxrwx 1 h18 h18  61568 Dec 18 04:48 gpu_gate_1000.log
+-rwxrwxrwx 1 h18 h18   8067 Dec 18 04:48 gpu_gate_run.py
+{
+ "source": "run/logs/cpuonly-os.log vs cpuonly-o2b.log (1000 ordinals each)",
+ "operator_geomean": 1.391551,
+ "by_operator": {
+  "p1": 1.255335,
+  "p2": 1.628857,
+  "p3": 1.311544
+ },
+ "slower_count": 0,
+ "worst_slowdown_pct": -7.466,
+ "total_before": 42654314,
+ "total_after": 32691143,
+ "arms_geomean_vs_os": {
+  "o2": {
+   "n": 1000,
+   "geomean": 1.201352648218411,
+   "speedup_pct": 20.13526482184109,
+   "slower_count": 84,
+   "worst_slowdown_pct": 11.311983471074383,
+   "worst_ordinal": 78,
+   "min_ratio": 0.8868801652892562,
+   "max_ratio": 2.0836892782161733
+  },
+  "o2b": {
+   "n": 1000,
+   "geomean": 1.3915510713842147,
+   "speedup_pct": 39.15510713842147,
+   "slower_count": 0,
+   "worst_slowdown_pct": 0.0,
+   "worst_ordinal": -1,
+   "min_ratio": 1.0746602288984264,
+   "max_ratio": 2.3535857388175647
+  }
+ }
+}
+{
+ "source": "run/gpu-fault-base-results.json vs run/gpu-fault-opt-results.json (both 1000 PASS)",
+ "operator_geomean": 1.237307,
+ "by_operator": {
+  "p1": 1.081597,
+  "p2": 1.1997,
+  "p3": 1.461168
+ },
+ "slower_count": 0,
+ "worst_slowdown_pct": -2.203,
+ "total_before": 187088542,
+ "total_after": 134027053,
+ "bit_exact": 1000,
+ "n": 1000
+}
+A2 score 11.2 raw 16.0 coef 0.7
+A2_calc {'A2.1': 1.0, 'A2.2': 1.0, 'A2.3': 1.0, 'A2.4': 1.0}
+wrote run/dist/checklist_metrics.json
+/mnt/c/1/course-plan/run/py/build_report.py:4: SyntaxWarning: "\c" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\c"? A raw string is also an option.
+  输出：C:\1\course-plan\run\report\report.html
+wrote /mnt/c/1/course-plan/run/report/report.html 82766 bytes
+evidence-index.html 38715 packs 23 files 250
+negative-results.html 5639
+1692602 bytes written to file C:\1\course-plan\run\dist\report.pdf
+753386 bytes written to file C:\1\course-plan\run\dist\evidence-index.pdf
+799325 bytes written to file C:\1\course-plan\run\dist\negative-results.pdf
+report.pdf 1692602 bytes  %PDF-
+evidence-index.pdf 753386 bytes  %PDF-
+negative-results.pdf 799325 bytes  %PDF-
+zip         /mnt/c/1/course-plan/run/dist/submission-final.zip
+zip bytes   13541972
+zip sha256  a8b4542d6a03cca6bbd8447e71b067dd31cb7f16e111ed03e36d74695bf4de70
+files       3122 uncompressed 136512711
+skipped     24
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/README.md
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/cpu_final.sdc
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/cpu_final.spef
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/cpu_final.v
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/cpu_sta.tcl
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/gpu_final.sdc
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/gpu_final.spef
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/gpu_final.v
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/gpu_sta.tcl
+   skip missing /mnt/c/1/course-plan/run/wp2-cpu-baseline.json
+   skip duplicate content /mnt/c/1/course-plan/run/gate-gpu-opt-results.json
+   skip duplicate content /mnt/c/1/course-plan/run/gpu-results-r2.json
+frozen 413 files -> manifest-20261217T205159Z.json fingerprint=78f2abee80c09dd0… ext=577f7fb816f1598a…
+PASS G01  交付文件齐备  —  20/20 个必需文件存在且非空
+PASS G02  冻结清单 verify  —  OK: 413 files match
+PASS G03  报告章闭合与锚点  —  29 章 / 29 闭合 / 82766 字符 / 关键锚点 5/5
+PASS G04  自评可复算且三处一致  —  score_project TOTAL=93.7；report.html 含该值=True；执行报告含该值=True
+PASS G05  关键数字跨文档一致  —  5/5 个关键数字同时出现在 report.html 与执行报告
+PASS G06  证据包 SHA256SUMS 自检  —  9/9 个证据包通过（143 个文件）
+PASS G07  提交包 sha256 与文件清单  —  sha256 匹配=True；清单 3122 项全部在包内=True；包内多出 8 项（校验和文件）=True
+PASS G08  物理签核包结构与自检  —  28 门（cpu 14 / gpu 14）；json 可解析=True；SHA256SUMS=OK
+PASS G09  独立复算项全部通过  —  复算项 62 / PASS 62 / FAIL 0；表内 C/D 行 62
+PASS G10  失败与负结果登记  —  11 条负结果
+
+10/10 PASS  release_decision=PASS
+-> /mnt/c/1/course-plan/run/dist/release.json  (2380 B)
+OK: 413 files match manifest-20261217T205159Z.json (fingerprint 78f2abee80c09dd0…)
+DELIVERY_SHA_OK
+== files: 52  bytes: 78870062
+76M	.
+FINAL_V15_OK

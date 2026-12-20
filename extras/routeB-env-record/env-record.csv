@@ -1,0 +1,49 @@
+component,expected,actual,path,sha256,exit_code,log
+verify_release.py,exit 0 & problem_count 0,PARTIAL_NOT_RELEASED; cpu PASS 1000; gpu PASS 1000; problem_count=0,/home/h18/course/student-mini-v1-cpu-gpu/verify_release.py,,0,logs/verify-release.json
+python3,3.12,3.14.4,/usr/bin/python3.14,52e0a13e,0,logs/versions.log
+pip/setuptools/wheel,26.2/80.9.0/0.45.1,26.2/80.9.0/0.45.1,sources/.venv,,0,logs/01-venv.sh
+numpy,2.3.5 (lock) / 2.5.3 (web mini),2.3.5,sources/.venv,,0,logs/env-inventory.json
+ml-dtypes,0.5.4,0.5.4,sources/.venv,,0,logs/env-inventory.json
+pytest,9.0.3,9.0.3,sources/.venv,,0,logs/env-inventory.json
+cocotb,2.1.0,2.1.0,sources/.venv,,0,logs/env-inventory.json
+cocotb-test,0.2.6,0.2.6,sources/.venv,,0,logs/env-inventory.json
+gcc,x86-64 C/C++,15.2.0,/usr/bin/x86_64-linux-gnu-gcc-15,b5f1b773,0,logs/versions.log
+cmake,>=3.20,4.2.3,/usr/bin/cmake,6e1dccda,0,logs/versions.log
+ninja,any,1.13.2,/usr/bin/ninja,91e95488,0,logs/versions.log
+verilator (CPU),5.040,5.040 2025-08-30,/home/h18/course/tools/verilator-5.040/bin/verilator,491c95e1a949a3df1f370c9d39318e159d08b246edf4363fb42d05ea88f74dbe,0,logs/versions.log
+verilator_bin (CPU),5.040,5.040,/home/h18/course/tools/verilator-5.040/bin/verilator_bin,0849ce5581a3633582f15b7a987cde617da2d675a8a423a79331dc25a11c55a6,0,logs/versions.log
+verilator source,v5.040 52cdf52d,51cdf52d0f3a3e59b51fd87762646a851e9f4aff,/home/h18/course/tools-src/verilator,,0,logs/02-build-verilator-5.040.sh
+riscv64-unknown-elf-gcc,RV32IM support,14.2.0 (rv32im/ilp32 multilib),/usr/bin/riscv64-unknown-elf-gcc,4310e649,0,logs/versions.log
+yosys,executable,0.52 (git fee39a32),/usr/bin/yosys,30aa795b,0,logs/versions.log
+litex,2026.04,2026.4 @8ae30928574e9b28e630473651d6b0e2b1cdcc77,sources/.venv,,0,logs/env-inventory.json
+migen,locked,0.9.2 @e19524c963a8342952840983047557707fbe0b6a,sources/.venv,,0,logs/env-inventory.json
+litedram,2026.04,2026.4,sources/.venv,,0,logs/env-inventory.json
+liteeth,litex_sim dependency,2026.4 @14ac00c8b8f370b98c71bb63328dba0a662f338e,sources/.venv,,0,logs/raw/litex_install.log
+pythondata-cpu-vexriscv,provides VexRiscv_Full_4k,1.0.1.post407 (tag 2026.04 @056d57f5),sources/.venv,,0,logs/env-inventory.json
+VexRiscv_Full_4k.v,sha 1ee38dc4...,1ee38dc4b0f3a2ce08de9df1f8e2bb8fceb628a89adb7f624f38ae44cebe9fcc,sources/build/vexriscv-profiles/VexRiscv_Full_4k.v,1ee38dc4b0f3a2ce08de9df1f8e2bb8fceb628a89adb7f624f38ae44cebe9fcc,0,logs/versions.log
+pythondata-software-picolibc,provides libc,1.7.9.post181 (data from submodule f7edb086),sources/.venv,,0,logs/raw/litex_install.log
+CPU RTL smoke,BIOS boots,LiteX 2026.04; VexRiscv_Full @1MHz; ROM 128KiB; SRAM 8KiB; litex> prompt,/home/h18/course/student-mini-v1-cpu-gpu,,124 (interactive timeout; boot OK),logs/litex-cpu-boot.log
+vortex source,commit b8c5a243...,b8c5a24336026d9d029a67197160eee6b017f262,/mnt/d/open-soc-ai-labs-vortex,,0,logs/raw/vortex_build.log
+vortex-toolchain-prebuilt,commit d0e3fed1...,d0e3fed1dbc4bbc882ea7d453d339b8dde874c13,/mnt/d/open-soc-ai-labs-vortex-tools,,0,logs/toolchain-install.log
+verilator (GPU),5.050,5.050 2026-07-01,./verilator/bin/verilator (tools),40a25f2221a514b53ccf4f1ca459f3b9f3060cb0bafd1d8b8f41016664c90586 (verilator_bin),0,logs/toolchain-install.log
+clang (LLVM-Vortex),20.1.8,20.1.8 (llvm 4c836512a60c0b965bb298104e084cd0f07ca962),./llvm-vortex/bin/clang (tools),a953f76b8aaa0f80dd12b0fff30f455684d64f489f9917e8135072220ba1cf3a,0,logs/toolchain-install.log
+riscv32-unknown-elf-gcc,12.2.0,12.2.0 (g2ee5e430018-dirty),./riscv32-gnu-toolchain/bin/riscv32-unknown-elf-gcc (tools),df71089f9367540f66e491cdd1028528f5cc36dd3eff2a06c74dbf6aa66f21da,0,logs/toolchain-install.log
+libc32/libcrt32,linkable,Scrt1.o crt1.o crti.o crtn.o libc.a present,./libc32 ./libcrt32 (tools),,0,logs/toolchain-install.log
+libsimx.so,buildable,built (runtime SIGFPE - upstream bug),build/sw/runtime/libsimx.so,65a7c0ca214ef9b9c09bcbe425c6351bd04fb4b49531fdd064447b74c39f2f2a,0,logs/raw/vortex_stage7.log
+libvortex.so,buildable,built,build/sw/runtime/libvortex.so,7fd5defd0ef6a7deba91591f5d0c1e7b921da98117d118af095619a1f3f226a7,0,logs/raw/vortex_stage7.log
+librtlsim.so,buildable,built,build/sw/runtime/librtlsim.so,40bb9f0b5e64df7691357538329db8da6c09dbd43cc7786a6994f1978302e09f,0,logs/rtlsim_build_full.log
+rtlsim,buildable,built,build/sim/rtlsim/rtlsim,159a815b585075e880ab9ffe21735880f8d50f63adb60a71d71efbf5055ffbf3,0,logs/rtlsim_build_full.log
+GPU RTL smoke,vecadd PASSED,PASSED! instrs=416 cycles=699 IPC=0.595 (50.8s),/mnt/d/open-soc-ai-labs-vortex,,0,logs/vortex-rtlsim-vecadd.log
+openroad/sky130hd,step5,NOT INSTALLED (user skipped step 5),n/a,,n/a,n/a
+python3.12,3.12,NOT PRESENT (3.14.4 only),n/a,,n/a,n/a
+CPU 入口脚本（第3步真跑）,run_student_mini_combined_cpu_v2.py 跑 1000 条 baseline + native Nano,STUDENT_CPU_COMPLETE count=1000; STUDENT_NATIVE_CPU_COMPLETE count=11; same_rom_baseline_and_nano=true; elapsed=87.6s,sources/scripts/run_student_mini_combined_cpu_v2.py,,0,logs/08-cpu-combined-console.log
+CPU 数值联合（与 golden 逐条）,numeric_matches=1000/1000,numeric_matches=1000; records=1000; status=HOLD; formal_baseline=false,sources/scripts/assemble_student_mini_combined_cpu_results.py,,0,logs/09-cpu-results-joined.json.gz
+exp_q15_q6.mem（D12 重建）,rtl_oracle.exp_q15_lut() 1025 项,重建 5125 B 16 位 hex 表,sources/shared/rtl/exp_q15_q6.mem,8b43a5814a61a8840bcac746f22bc5d31ec7b6f10b5b3137bc13c1bdfc807c57,0,logs/10-run-cpu-combined.sh
+silu_q11_q6.mem（D12 重建）,rtl_oracle.silu_q11_lut() 2049 项,重建 10245 B 16 位 hex 表,sources/shared/rtl/silu_q11_q6.mem,0287ffa7853a00e10354783c1eaa25bcaaff77428f57fcb926eab14bc8d83346,0,logs/10-run-cpu-combined.sh
+baseline inputs.bin（D16 生成）,1000 x 1936 B,1936000 B records=1000,sources/build/student-mini/input-images/8527e6cb5b1650c9424e281b77ed60a66d039e7e3b92eb6b86cba62cf8c11238/inputs.bin,baafeaeb6b75e03a6df72a6841d043140154d74bfcbede6011eaf69948c83bf6,0,logs/08-cpu-combined-inputs.json
+native 镜像（D13 重绑 manifest）,selected-native-image 之一,image.bin 1066432 B；manifest 仅保留 7 个可校验绑定,sources/build/student-mini/native-image-local/image.bin,2b9df4e33f76f4b72ebf4898ed5fab4bb4f126daa804f4c3ef1a18218100cae4,0,logs/08-cpu-combined-inputs.json
+第3步一键复现脚本,可复跑的 4 条命令（生成 inputs → 跑入口 → 联合）,"logs/10-run-cpu-combined.sh（2,226 B）",logs/10-run-cpu-combined.sh,445401406c086a1e5b7e9ad7908f915b0d6ef6bd2b339f3514fc05cfd06fe54d,0,logs/08-cpu-combined-console.log
+Vortex RTLSIM + PERF_ENABLE（dcache 计数）,第4步需要 dcache 计数器行,"PERF: core0: dcache: reqs=97, miss_r=49 (hit=40%), miss_w=16 (hit=0%), evicts=0, bank_st=5 (utility=95%)",/mnt/d/open-soc-ai-labs-vortex/tests/regression/vecadd/vecadd,1571ebfbfc3890df25584475ce55cc31e31b84b172fda18773f854c244ecf1d8,0,logs/11-vortex-rtlsim-perf4-perf7.log
+Vortex RTLSIM + PERF_ENABLE（memory 计数）,第4步需要 memory 计数器行,"PERF: memory: reqs=50 (r=18, w=32), lat=22.2 cyc, bank_st=0 (utility=100%)",/mnt/d/open-soc-ai-labs-vortex/sw/runtime/librtlsim.so,1571ebfbfc3890df25584475ce55cc31e31b84b172fda18773f854c244ecf1d8,0,logs/11-vortex-rtlsim-perf4-perf7.log
+Vortex RTLSIM 硬件周期,cycles/instrs/IPC 来自 RTL 而非 SimX,"PERF: instrs=416, cycles=699, IPC=0.595；vecadd PASSED!",/mnt/d/open-soc-ai-labs-vortex/tests/regression/vecadd/vecadd,1571ebfbfc3890df25584475ce55cc31e31b84b172fda18773f854c244ecf1d8,0,logs/11-vortex-rtlsim-perf4-perf7.log
+第4步等价验收说明（D9 缺口）,入口需 scripts/assemble_student_mini_gpu_counters.py（未发布）,用 -DPERF_ENABLE 让 RTL 打印 PERF/DCACHE/MEMORY 三类行替代，映射表见 §0.7,环境记录.md §0.7,-,0,logs/11-vortex-rtlsim-perf4-perf7.log

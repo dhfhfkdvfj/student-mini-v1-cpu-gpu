@@ -1,0 +1,62 @@
+PACK_OK
+total 932
+drwxrwxrwx 1 h18 h18   4096 Dec 17 19:50 .
+drwxrwxrwx 1 h18 h18   4096 Dec 17 19:50 ..
+-rwxrwxrwx 1 h18 h18    801 Dec 17 19:50 README.md
+-rwxrwxrwx 1 h18 h18    877 Dec 17 19:50 SHA256SUMS
+-rwxrwxrwx 1 h18 h18   4687 Dec 17 19:50 build_power_recheck.py
+-rwxrwxrwx 1 h18 h18   1514 Dec 17 19:50 make_clean_power_lib.py
+-rwxrwxrwx 1 h18 h18   2616 Dec 17 19:50 power_vectorless_recheck.json
+-rwxrwxrwx 1 h18 h18 824135 Dec 17 19:50 signoff_close.json
+-rwxrwxrwx 1 h18 h18  58409 Dec 17 19:50 signoff_power_check.json
+-rwxrwxrwx 1 h18 h18  25465 Dec 17 19:50 signoff_struct.json
+-rwxrwxrwx 1 h18 h18   1123 Dec 17 19:50 sta_cpu_top_power.tcl
+-rwxrwxrwx 1 h18 h18   1219 Dec 17 19:50 sta_fullchip_power.tcl
+-rwxrwxrwx 1 h18 h18    619 Dec 17 19:50 sta_power_recheck.sh
+/mnt/c/1/course-plan/run/py/build_report.py:4: SyntaxWarning: "\c" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\c"? A raw string is also an option.
+  输出：C:\1\course-plan\run\report\report.html
+wrote /mnt/c/1/course-plan/run/report/report.html 82427 bytes
+evidence-index.html 37334 packs 22 files 241
+negative-results.html 5639
+1686986 bytes written to file C:\1\course-plan\run\dist\report.pdf
+732287 bytes written to file C:\1\course-plan\run\dist\evidence-index.pdf
+799325 bytes written to file C:\1\course-plan\run\dist\negative-results.pdf
+report.pdf 1686986 bytes  %PDF-
+evidence-index.pdf 732287 bytes  %PDF-
+negative-results.pdf 799325 bytes  %PDF-
+zip         /mnt/c/1/course-plan/run/dist/submission-final.zip
+zip bytes   13266656
+zip sha256  bccfd40580d72d484a2ba74272f5a85bd4f84609e0b04594a1132f110e50a71e
+files       3013 uncompressed 135191961
+skipped     23
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/README.md
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/cpu_final.sdc
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/cpu_final.spef
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/cpu_final.v
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/cpu_sta.tcl
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/gpu_final.sdc
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/gpu_final.spef
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/gpu_final.v
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/gpu_sta.tcl
+   skip missing /mnt/c/1/course-plan/run/wp2-cpu-baseline.json
+   skip duplicate content /mnt/c/1/course-plan/run/gpu-results-r2.json
+   skip duplicate content /mnt/c/1/course-plan/run/wp1-env.json
+frozen 402 files -> manifest-20261217T115411Z.json fingerprint=b1c094ab65d51e42… ext=0dbb55e5633d28d8…
+PASS G01  交付文件齐备  —  20/20 个必需文件存在且非空
+PASS G02  冻结清单 verify  —  OK: 402 files match
+PASS G03  报告章闭合与锚点  —  29 章 / 29 闭合 / 82427 字符 / 关键锚点 5/5
+PASS G04  自评可复算且三处一致  —  score_project TOTAL=93.7；report.html 含该值=True；执行报告含该值=True
+PASS G05  关键数字跨文档一致  —  5/5 个关键数字同时出现在 report.html 与执行报告
+PASS G06  证据包 SHA256SUMS 自检  —  8/8 个证据包通过（135 个文件）
+PASS G07  提交包 sha256 与文件清单  —  sha256 匹配=True；清单 3013 项全部在包内=True；包内多出 8 项（校验和文件）=True
+PASS G08  物理签核包结构与自检  —  28 门（cpu 14 / gpu 14）；json 可解析=True；SHA256SUMS=OK
+PASS G09  独立复算项全部通过  —  复算项 62 / PASS 62 / FAIL 0；表内 C/D 行 62
+PASS G10  失败与负结果登记  —  11 条负结果
+
+10/10 PASS  release_decision=PASS
+-> /mnt/c/1/course-plan/run/dist/release.json  (2380 B)
+OK: 402 files match manifest-20261217T115411Z.json (fingerprint b1c094ab65d51e42…)
+DELIVERY_SHA_OK
+== files: 48  bytes: 78035005
+75M	.
+FINAL_V13_OK

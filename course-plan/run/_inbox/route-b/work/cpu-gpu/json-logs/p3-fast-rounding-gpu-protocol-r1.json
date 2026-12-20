@@ -1,0 +1,3638 @@
+{
+  "work": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1",
+  "protocol_rtlsim": "9a55437cacc1e60a231dac5da1b9d07a455ba00797f1dd375f372e38642c5b35",
+  "candidate_executable": "81cc6941d3b10f9e16d6207e9c8e8e856d9a9f4106e4d69bf7fa3ba21b046315",
+  "status": "PASS",
+  "records": [
+    {
+      "ordinal": 300,
+      "case_id": "P1-MINI-31",
+      "seed": 1,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0300-c0/port-trace.txt",
+      "trace_sha256": "7cb6e32a645a3b8992c4534d3ba5e347c373e9158fb9e131a863e8de0f849b31",
+      "exact_trace_match": null,
+      "observed_cycles": 123375,
+      "baseline_cycles": 126857,
+      "protocol_setting": "128,1,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 1,
+        "hold": 0,
+        "stalled_req_cycles": 276,
+        "stalled_rsp_cycles": 207,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "ee5fee52016e698ae7b9c4ad2b9b1a27ed50023e48bf53a527a724c5996fcd90"
+    },
+    {
+      "ordinal": 301,
+      "case_id": "P1-MINI-31",
+      "seed": 2,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0301-c0/port-trace.txt",
+      "trace_sha256": "4d29c0ad8ebd91e8173f5fda264895e67a5c250392554afc24c58a110565b527",
+      "exact_trace_match": null,
+      "observed_cycles": 122061,
+      "baseline_cycles": 125503,
+      "protocol_setting": "128,2,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 2,
+        "hold": 0,
+        "stalled_req_cycles": 249,
+        "stalled_rsp_cycles": 243,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "a88804b39cc24f8c0fe6a6988417ee02f34ab21dfe9311eafeef8587ce823327"
+    },
+    {
+      "ordinal": 302,
+      "case_id": "P1-MINI-31",
+      "seed": 3,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0302-c0/port-trace.txt",
+      "trace_sha256": "daa6f54aa56a1c04fabcf952c6d3c19668779afe3e9402f0392d5a142b72368b",
+      "exact_trace_match": null,
+      "observed_cycles": 122988,
+      "baseline_cycles": 126543,
+      "protocol_setting": "128,3,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 3,
+        "hold": 0,
+        "stalled_req_cycles": 228,
+        "stalled_rsp_cycles": 207,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "9e3cbad71756a9f7ddc526deb953b1aef97a3f87eb863554b8a4a0221c791998"
+    },
+    {
+      "ordinal": 303,
+      "case_id": "P1-MINI-31",
+      "seed": 4,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0303-c0/port-trace.txt",
+      "trace_sha256": "7d6e6a3b4599f7c721c5cd66dc0fb440d33b982044fac86824c26aa1c1b7fe4b",
+      "exact_trace_match": null,
+      "observed_cycles": 122965,
+      "baseline_cycles": 126483,
+      "protocol_setting": "128,4,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 4,
+        "hold": 0,
+        "stalled_req_cycles": 262,
+        "stalled_rsp_cycles": 221,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "e3a26fdd57b9d1a2e6f17f8ac2be514be368987a588cd5df0054c168add0476a"
+    },
+    {
+      "ordinal": 304,
+      "case_id": "P1-MINI-31",
+      "seed": 5,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0304-c0/port-trace.txt",
+      "trace_sha256": "aa850911bea20f55456ebf9fcf51d3ec5f3658992963cdc17dea029bee2cda7d",
+      "exact_trace_match": null,
+      "observed_cycles": 117939,
+      "baseline_cycles": 121322,
+      "protocol_setting": "128,5,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 5,
+        "hold": 0,
+        "stalled_req_cycles": 270,
+        "stalled_rsp_cycles": 251,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "47fb9e3e13a1ec9f9a13b756436b30e31906396337a16154c9e2542863446108"
+    },
+    {
+      "ordinal": 305,
+      "case_id": "P1-MINI-31",
+      "seed": 6,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0305-c0/port-trace.txt",
+      "trace_sha256": "17e5994a74f4cb5c54c00e9dab787fdae088d6bbfd79940835f37a8667643695",
+      "exact_trace_match": null,
+      "observed_cycles": 122398,
+      "baseline_cycles": 125857,
+      "protocol_setting": "128,6,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 6,
+        "hold": 0,
+        "stalled_req_cycles": 327,
+        "stalled_rsp_cycles": 235,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "ff111d0517b7550a6dbdc496b395e69229d67e232eb9e3a2612cb7acc0548ef8"
+    },
+    {
+      "ordinal": 306,
+      "case_id": "P1-MINI-31",
+      "seed": 7,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0306-c0/port-trace.txt",
+      "trace_sha256": "f926633d47809c3a02d83a1004745750a748ceafe6c49e90f32cd05dc4265822",
+      "exact_trace_match": null,
+      "observed_cycles": 122064,
+      "baseline_cycles": 125523,
+      "protocol_setting": "128,7,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 7,
+        "hold": 0,
+        "stalled_req_cycles": 250,
+        "stalled_rsp_cycles": 214,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "776aed06ea7b388f21137237753eb1a0dcbbeff53330b9877e742b90e0c0a7d1"
+    },
+    {
+      "ordinal": 307,
+      "case_id": "P1-MINI-31",
+      "seed": 8,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0307-c0/port-trace.txt",
+      "trace_sha256": "8df3426806f97ad2def910dc574058a2cc66a4608f80f36844bb452e965a5bc0",
+      "exact_trace_match": null,
+      "observed_cycles": 121435,
+      "baseline_cycles": 124860,
+      "protocol_setting": "128,8,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 8,
+        "hold": 0,
+        "stalled_req_cycles": 288,
+        "stalled_rsp_cycles": 219,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "33e34d53d292cccd5485320d84a6c487674321e16d9703e0b942cf24c320a978"
+    },
+    {
+      "ordinal": 308,
+      "case_id": "P1-MINI-31",
+      "seed": 9,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0308-c0/port-trace.txt",
+      "trace_sha256": "4d2553c4846ef47584864beecce0ade8c3b89861352461d1294c65bb0d99a7a6",
+      "exact_trace_match": null,
+      "observed_cycles": 121054,
+      "baseline_cycles": 124470,
+      "protocol_setting": "128,9,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 9,
+        "hold": 0,
+        "stalled_req_cycles": 278,
+        "stalled_rsp_cycles": 237,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "990c71430b05471da31db04a4df349a72f02345eb80aab3742e9154dd3f1ffb0"
+    },
+    {
+      "ordinal": 309,
+      "case_id": "P1-MINI-31",
+      "seed": 10,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0309-c0/port-trace.txt",
+      "trace_sha256": "3c69d589996085265f308cd58c17131fe6911cc62dd3e8900a558c39905e38ea",
+      "exact_trace_match": null,
+      "observed_cycles": 122388,
+      "baseline_cycles": 125844,
+      "protocol_setting": "128,10,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 10,
+        "hold": 0,
+        "stalled_req_cycles": 284,
+        "stalled_rsp_cycles": 232,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "8beab636fd414aa492b4490a5bd7ba8f8aa157e279ca3d2c60c96a574ac97128"
+    },
+    {
+      "ordinal": 310,
+      "case_id": "P1-MINI-32",
+      "seed": 1,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0310-c0/port-trace.txt",
+      "trace_sha256": "ef9eadb21328a56b125e1a203e82d8f48262c4bd92cc6484e2869fbe2d142844",
+      "exact_trace_match": null,
+      "observed_cycles": 122784,
+      "baseline_cycles": 126230,
+      "protocol_setting": "0,1,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 1,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "b0610a29f31fdba169285208af5d6384fa0e379c8bc153f958570a9c241bd3a1"
+    },
+    {
+      "ordinal": 311,
+      "case_id": "P1-MINI-32",
+      "seed": 2,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0311-c0/port-trace.txt",
+      "trace_sha256": "bbc64fa542dbcc4e98e71d9add49b64862ba47c8494a9d260dd33c1cbfb79bfb",
+      "exact_trace_match": null,
+      "observed_cycles": 121444,
+      "baseline_cycles": 124892,
+      "protocol_setting": "0,2,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 2,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "8044556e085c229333c737081b25e0532c470dd602eccd24f07da26f9de4e1e1"
+    },
+    {
+      "ordinal": 312,
+      "case_id": "P1-MINI-32",
+      "seed": 3,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0312-c0/port-trace.txt",
+      "trace_sha256": "4d1d09e63d789392b6bf4b0a29f21cb4abf00ea12fc9a773a17027f7929ce449",
+      "exact_trace_match": null,
+      "observed_cycles": 122412,
+      "baseline_cycles": 125860,
+      "protocol_setting": "0,3,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 3,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "9d0dff3afbbfb9704f1e62890ad962370e7b47dd419011e64084cdda47cf4450"
+    },
+    {
+      "ordinal": 313,
+      "case_id": "P1-MINI-32",
+      "seed": 4,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0313-c0/port-trace.txt",
+      "trace_sha256": "4262fdbf78b2624e0669c7b3047db262ddd6d824adc2b0910a62177ee242ba77",
+      "exact_trace_match": null,
+      "observed_cycles": 122362,
+      "baseline_cycles": 125808,
+      "protocol_setting": "0,4,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 4,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "5f0c9cc69141d38cf4b87cba2a30667ef1844404c21b7913329c3b81e3226eb8"
+    },
+    {
+      "ordinal": 314,
+      "case_id": "P1-MINI-32",
+      "seed": 5,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0314-c0/port-trace.txt",
+      "trace_sha256": "7c7fa98185e9a4521e465d6fc08a4767b61485e691bcc42ecc8c2c54835eac91",
+      "exact_trace_match": null,
+      "observed_cycles": 117204,
+      "baseline_cycles": 120650,
+      "protocol_setting": "0,5,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 5,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "1bbdab97dbdd6e88c3ceeeabaf8c5dc49098107eca2912314370986cfa99c871"
+    },
+    {
+      "ordinal": 315,
+      "case_id": "P1-MINI-32",
+      "seed": 6,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0315-c0/port-trace.txt",
+      "trace_sha256": "8fc0acbfeb13df18bdd33dceedd5d0e730651774541fb3382ce2578be2caee2e",
+      "exact_trace_match": null,
+      "observed_cycles": 121762,
+      "baseline_cycles": 125208,
+      "protocol_setting": "0,6,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 6,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "69dc61b1872b05b82a24dcf0b83321e7dac61b0d2fe3b75b043f69e6ed04ebe3"
+    },
+    {
+      "ordinal": 316,
+      "case_id": "P1-MINI-32",
+      "seed": 7,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0316-c0/port-trace.txt",
+      "trace_sha256": "176e6514cdcf47133415ba3106058a191537b38018e66b5dc0b4d04699bfe41c",
+      "exact_trace_match": null,
+      "observed_cycles": 121470,
+      "baseline_cycles": 124918,
+      "protocol_setting": "0,7,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 7,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "cb03661c5fff247d1a73c35c17f7acd31633aac40d208d8b2f769d002997483a"
+    },
+    {
+      "ordinal": 317,
+      "case_id": "P1-MINI-32",
+      "seed": 8,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0317-c0/port-trace.txt",
+      "trace_sha256": "55933ebd84c07fb43b0cfc1ec9be21e5ede35d39e0e9075dfcc0a5a4dbc6a6d6",
+      "exact_trace_match": null,
+      "observed_cycles": 120792,
+      "baseline_cycles": 124238,
+      "protocol_setting": "0,8,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 8,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "17c617a5f3e35161b79f18b7a2ddfac975019ab7353421a41c8a117cd09f8418"
+    },
+    {
+      "ordinal": 318,
+      "case_id": "P1-MINI-32",
+      "seed": 9,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0318-c0/port-trace.txt",
+      "trace_sha256": "2155932c4870a46daa0b8c9ff988818c2a0ba0f9f50fb3ef6eeeebe370451e3f",
+      "exact_trace_match": null,
+      "observed_cycles": 120424,
+      "baseline_cycles": 123870,
+      "protocol_setting": "0,9,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 9,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "8d948f1cc597f817d5876ac65f3ff9102e37a6e2f4c05d3d479307b1fea2187a"
+    },
+    {
+      "ordinal": 319,
+      "case_id": "P1-MINI-32",
+      "seed": 10,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0319-c0/port-trace.txt",
+      "trace_sha256": "762a24bd9d6bfb69fb70da20bd59b2675362d68730767147949b7634312a9428",
+      "exact_trace_match": null,
+      "observed_cycles": 121756,
+      "baseline_cycles": 125202,
+      "protocol_setting": "0,10,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 10,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "61bb83da272666c21cf005e8d233c34a4bfb19ca28b95d9b7fb6aebbca640692"
+    },
+    {
+      "ordinal": 320,
+      "case_id": "P1-MINI-33",
+      "seed": 1,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0320-c0/port-trace.txt",
+      "trace_sha256": "619bce857b2dd60bc9f5a2dfbc437307382b5a9d3b23ac8e9fcb89e3e35918d2",
+      "exact_trace_match": null,
+      "observed_cycles": 122777,
+      "baseline_cycles": 126223,
+      "protocol_setting": "0,1,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 1,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "fd028f66f814ccb15c1273b991318a5fed6058a3e5db3e989c40d2c768d5d8aa"
+    },
+    {
+      "ordinal": 321,
+      "case_id": "P1-MINI-33",
+      "seed": 2,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0321-c0/port-trace.txt",
+      "trace_sha256": "e5214b0fe3dfc9b2b71e4b910c0e3e03d245eda374c619d47dfa9b2c0fd44f38",
+      "exact_trace_match": null,
+      "observed_cycles": 121437,
+      "baseline_cycles": 124885,
+      "protocol_setting": "0,2,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 2,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "b8e3fc85cac8da3fea678d4fb53a1ff5a7d7c007df1f21d4d44183508907aa32"
+    },
+    {
+      "ordinal": 322,
+      "case_id": "P1-MINI-33",
+      "seed": 3,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0322-c0/port-trace.txt",
+      "trace_sha256": "522458c43a195a643b5e5f5e7c2ce0cc628e939babf6a421ab0dd673773d5244",
+      "exact_trace_match": null,
+      "observed_cycles": 122405,
+      "baseline_cycles": 125853,
+      "protocol_setting": "0,3,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 3,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "f04f7db1a453d23e0acdf674ac443c780dd7d9778a31b0d6467394fbbc67d8c3"
+    },
+    {
+      "ordinal": 323,
+      "case_id": "P1-MINI-33",
+      "seed": 4,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0323-c0/port-trace.txt",
+      "trace_sha256": "6bbfd6a4b4674f5c664d7f42e8059012c55b4e5573e38d8bb5e9c1a88db99a60",
+      "exact_trace_match": null,
+      "observed_cycles": 122355,
+      "baseline_cycles": 125801,
+      "protocol_setting": "0,4,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 4,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "6a82ca40ffb78997be6fedea2484481e5dd3cc67a380f9ccb399e6e5f7ed8968"
+    },
+    {
+      "ordinal": 324,
+      "case_id": "P1-MINI-33",
+      "seed": 5,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0324-c0/port-trace.txt",
+      "trace_sha256": "bf93be3246b6537234bb205cbea0ae55be202fd210f3e5b94aa625ec0ec9a04a",
+      "exact_trace_match": null,
+      "observed_cycles": 117197,
+      "baseline_cycles": 120643,
+      "protocol_setting": "0,5,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 5,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "17363225a95d955efa73379965b2e0856fb58ba127c054089ea6abc6f55f16ab"
+    },
+    {
+      "ordinal": 325,
+      "case_id": "P1-MINI-33",
+      "seed": 6,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0325-c0/port-trace.txt",
+      "trace_sha256": "1c1f410bf1c36429201de042b00c2307bb9279e55cadfba86cf6da6a748f70e0",
+      "exact_trace_match": null,
+      "observed_cycles": 121755,
+      "baseline_cycles": 125201,
+      "protocol_setting": "0,6,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 6,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "fccf12df6d00a8f79006046cbae4dc63093c12386fff5f981fa27bb40980c103"
+    },
+    {
+      "ordinal": 326,
+      "case_id": "P1-MINI-33",
+      "seed": 7,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0326-c0/port-trace.txt",
+      "trace_sha256": "24b14babe3fc33353f6a24733514ac9c3b65b2d7c19ff200545521c198b9e1eb",
+      "exact_trace_match": null,
+      "observed_cycles": 121463,
+      "baseline_cycles": 124911,
+      "protocol_setting": "0,7,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 7,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "899906cab3d7b008a85d5b9f8586d63a2b77c16e7b863b806d3f6152a696eaeb"
+    },
+    {
+      "ordinal": 327,
+      "case_id": "P1-MINI-33",
+      "seed": 8,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0327-c0/port-trace.txt",
+      "trace_sha256": "b02f838167011d0b39851cffce089720512738de0192fa133f4de90b61851eef",
+      "exact_trace_match": null,
+      "observed_cycles": 120785,
+      "baseline_cycles": 124231,
+      "protocol_setting": "0,8,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 8,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "2fc774edc763adaa20e5115ae0e058761f7906b9832ca070f4356f9b5335bb9f"
+    },
+    {
+      "ordinal": 328,
+      "case_id": "P1-MINI-33",
+      "seed": 9,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0328-c0/port-trace.txt",
+      "trace_sha256": "1e68f6e74fc48a15656603a49ad162cfdd2b4612dc1f0d738ec61a2546e69950",
+      "exact_trace_match": null,
+      "observed_cycles": 120417,
+      "baseline_cycles": 123863,
+      "protocol_setting": "0,9,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 9,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "f8d372954f220d46a0e69a57f9163c4899c157dd7693d1c327bec78024f940e8"
+    },
+    {
+      "ordinal": 329,
+      "case_id": "P1-MINI-33",
+      "seed": 10,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0329-c0/port-trace.txt",
+      "trace_sha256": "dacd8628add32c979e24384d8174765d5ed9fab45cf856605c75539c19febc74",
+      "exact_trace_match": null,
+      "observed_cycles": 121749,
+      "baseline_cycles": 125195,
+      "protocol_setting": "0,10,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 10,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "f87b87c068161e8e21b51c0ce74eacc9078f49efc11f0a68c9d8a6b5dc9004fe"
+    },
+    {
+      "ordinal": 630,
+      "case_id": "P2-MINI-31",
+      "seed": 1,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0630-c0/port-trace.txt",
+      "trace_sha256": "3e6d478aae79c1df2c33c692bde9805a1d1d9bff0f8b8ffbc89084af8604cd77",
+      "exact_trace_match": null,
+      "observed_cycles": 142344,
+      "baseline_cycles": 151129,
+      "protocol_setting": "128,1,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 1,
+        "hold": 0,
+        "stalled_req_cycles": 276,
+        "stalled_rsp_cycles": 207,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "917a1f24c3eb9d5fbe4cb7ad4a5b2df194a0187e787a22af5d3b3f0924afe9f1"
+    },
+    {
+      "ordinal": 631,
+      "case_id": "P2-MINI-31",
+      "seed": 2,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0631-c0/port-trace.txt",
+      "trace_sha256": "98900a00b553fc9660a491ad4ba11283bcb8720c7ad67694ef45403759d70f50",
+      "exact_trace_match": null,
+      "observed_cycles": 147860,
+      "baseline_cycles": 156496,
+      "protocol_setting": "128,2,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 2,
+        "hold": 0,
+        "stalled_req_cycles": 249,
+        "stalled_rsp_cycles": 243,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "f3effe96a45dfdab2fa05d91e99fcfb49f0c430a81d9d1552dd07e45d67be2d8"
+    },
+    {
+      "ordinal": 632,
+      "case_id": "P2-MINI-31",
+      "seed": 3,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0632-c0/port-trace.txt",
+      "trace_sha256": "aaa3adfd9fdb2b64feed5075a32a0458a007402019a9d67cd0ca88081710828c",
+      "exact_trace_match": null,
+      "observed_cycles": 146549,
+      "baseline_cycles": 155364,
+      "protocol_setting": "128,3,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 3,
+        "hold": 0,
+        "stalled_req_cycles": 228,
+        "stalled_rsp_cycles": 207,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "64324237383a3cf0d78846f3b7284635cc44cf18c4397b7cd99d3ad7734b5d07"
+    },
+    {
+      "ordinal": 633,
+      "case_id": "P2-MINI-31",
+      "seed": 4,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0633-c0/port-trace.txt",
+      "trace_sha256": "bf08e16f5df2b58174e3ce57ce541af5c2e1739c78d5cb6d1266641699107615",
+      "exact_trace_match": null,
+      "observed_cycles": 146311,
+      "baseline_cycles": 155085,
+      "protocol_setting": "128,4,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 4,
+        "hold": 0,
+        "stalled_req_cycles": 262,
+        "stalled_rsp_cycles": 221,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "0585afebb8da4af72b57ec8d01f78654c3e30154a5896a5a0f0010eb243a19a2"
+    },
+    {
+      "ordinal": 634,
+      "case_id": "P2-MINI-31",
+      "seed": 5,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0634-c0/port-trace.txt",
+      "trace_sha256": "9e29fd1044084ac7795ce666789202d0cdca0dcb773a918093931d29688475da",
+      "exact_trace_match": null,
+      "observed_cycles": 142755,
+      "baseline_cycles": 151442,
+      "protocol_setting": "128,5,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 5,
+        "hold": 0,
+        "stalled_req_cycles": 270,
+        "stalled_rsp_cycles": 251,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "bef60148097fd5eca1636357525d46ef796d6cac502e1066ea8f694ee3e83d00"
+    },
+    {
+      "ordinal": 635,
+      "case_id": "P2-MINI-31",
+      "seed": 6,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0635-c0/port-trace.txt",
+      "trace_sha256": "f7420eeb86421c1db0d3e3c1cdce416e3ccfa06447f1d8c8ae60f03f79444815",
+      "exact_trace_match": null,
+      "observed_cycles": 147284,
+      "baseline_cycles": 155941,
+      "protocol_setting": "128,6,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 6,
+        "hold": 0,
+        "stalled_req_cycles": 327,
+        "stalled_rsp_cycles": 235,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "0428f22c0d52fba7fd5b90b04d22bf6fbcd796cdc626649fa11cb0c2843a43f5"
+    },
+    {
+      "ordinal": 636,
+      "case_id": "P2-MINI-31",
+      "seed": 7,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0636-c0/port-trace.txt",
+      "trace_sha256": "ac6c0c994d0e108b793587ae97834841294d9826f5ed818f9b50de0b7d3b49aa",
+      "exact_trace_match": null,
+      "observed_cycles": 147013,
+      "baseline_cycles": 155729,
+      "protocol_setting": "128,7,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 7,
+        "hold": 0,
+        "stalled_req_cycles": 250,
+        "stalled_rsp_cycles": 214,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "74a1848f7124eb1d83de3a7d4d371d4e279d960a1856f7cefda5244e6020dcd1"
+    },
+    {
+      "ordinal": 637,
+      "case_id": "P2-MINI-31",
+      "seed": 8,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0637-c0/port-trace.txt",
+      "trace_sha256": "0918112bf25a19275276b33e55193901c9927b2e15cf64872c0e3a19e6f7c635",
+      "exact_trace_match": null,
+      "observed_cycles": 146840,
+      "baseline_cycles": 155554,
+      "protocol_setting": "128,8,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 8,
+        "hold": 0,
+        "stalled_req_cycles": 288,
+        "stalled_rsp_cycles": 219,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "be37321f263e932fc59cea66a42616691e97fa1f84bcaf1f6486728514f7a92c"
+    },
+    {
+      "ordinal": 638,
+      "case_id": "P2-MINI-31",
+      "seed": 9,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0638-c0/port-trace.txt",
+      "trace_sha256": "b3d4c55970b0a2b95011249e0fe754cea629bc289cd5aa18cba06f1bf42e4235",
+      "exact_trace_match": null,
+      "observed_cycles": 144652,
+      "baseline_cycles": 153315,
+      "protocol_setting": "128,9,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 9,
+        "hold": 0,
+        "stalled_req_cycles": 278,
+        "stalled_rsp_cycles": 237,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "5d17f1e9c5b6a50d6987847409a64aec399b2b4215dd0da3d47e3ca36e5c9249"
+    },
+    {
+      "ordinal": 639,
+      "case_id": "P2-MINI-31",
+      "seed": 10,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0639-c0/port-trace.txt",
+      "trace_sha256": "952e4481ae317c3ff0e40d606d4262fa3e1b63ce84cedbe6e5fcfbeda9be10d0",
+      "exact_trace_match": null,
+      "observed_cycles": 144135,
+      "baseline_cycles": 152782,
+      "protocol_setting": "128,10,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 10,
+        "hold": 0,
+        "stalled_req_cycles": 284,
+        "stalled_rsp_cycles": 232,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "d16f2051e7d49d03069ee569f8e3d6828bfd94caef8b26f3dd6b7ae3feee8d4e"
+    },
+    {
+      "ordinal": 640,
+      "case_id": "P2-MINI-32",
+      "seed": 1,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0640-c0/port-trace.txt",
+      "trace_sha256": "43d9dcaa95f2a47a9b77464f9d37db7f61c6d4621c3368c9c55f0b2347025689",
+      "exact_trace_match": null,
+      "observed_cycles": 141754,
+      "baseline_cycles": 150451,
+      "protocol_setting": "0,1,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 1,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "04a728de15bc8729333e62ece81b4c3bfd567feb03c484ed75e1b8a87e6e5dfe"
+    },
+    {
+      "ordinal": 641,
+      "case_id": "P2-MINI-32",
+      "seed": 2,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0641-c0/port-trace.txt",
+      "trace_sha256": "50704012052a274c6735a8d2275a09fe8db9e9b73530839ec455a46df34b3abf",
+      "exact_trace_match": null,
+      "observed_cycles": 147216,
+      "baseline_cycles": 155823,
+      "protocol_setting": "0,2,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 2,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "0190560f0d7b70b458bacd05e1e310e5e704bcc34ae7a293f51f62cf6a8f7251"
+    },
+    {
+      "ordinal": 642,
+      "case_id": "P2-MINI-32",
+      "seed": 3,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0642-c0/port-trace.txt",
+      "trace_sha256": "cd891413838b1d3fb52b0044a5ae147a95a8be14212877312e01851abbc689fa",
+      "exact_trace_match": null,
+      "observed_cycles": 145968,
+      "baseline_cycles": 154665,
+      "protocol_setting": "0,3,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 3,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "f5e6ce76be35320a9b3f6bd3796c58d2c04cba54231f0d731dd024c5999f7178"
+    },
+    {
+      "ordinal": 643,
+      "case_id": "P2-MINI-32",
+      "seed": 4,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0643-c0/port-trace.txt",
+      "trace_sha256": "ce5a1b1eaf9dc161a0e7a227a7089989612fbe5f841db7173cf8da260d9fc1ec",
+      "exact_trace_match": null,
+      "observed_cycles": 145640,
+      "baseline_cycles": 154335,
+      "protocol_setting": "0,4,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 4,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "ccb8aefdc619390d1b164c37e2a4ca9e90e8b1f7f72883f6c208b10180d7ee1f"
+    },
+    {
+      "ordinal": 644,
+      "case_id": "P2-MINI-32",
+      "seed": 5,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0644-c0/port-trace.txt",
+      "trace_sha256": "08388f7a9fbc8cc9cb3f1a7af2c1f7eecb78d2d4c8c4a419c6ac1b8d6df67cf9",
+      "exact_trace_match": null,
+      "observed_cycles": 142014,
+      "baseline_cycles": 150711,
+      "protocol_setting": "0,5,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 5,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "beb52669a1ad98bec22cc9b99820b3c0c50918736fe22481409a8f3d7e97df72"
+    },
+    {
+      "ordinal": 645,
+      "case_id": "P2-MINI-32",
+      "seed": 6,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0645-c0/port-trace.txt",
+      "trace_sha256": "67a5c7135054835992dd5551a705e8e9505fcec7556dc043f15c9d17d035e720",
+      "exact_trace_match": null,
+      "observed_cycles": 146606,
+      "baseline_cycles": 155301,
+      "protocol_setting": "0,6,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 6,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "bd1030468f99cb475f9fba536e32f0fe7d6ff3b0e8709babcde00565d63b63c7"
+    },
+    {
+      "ordinal": 646,
+      "case_id": "P2-MINI-32",
+      "seed": 7,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0646-c0/port-trace.txt",
+      "trace_sha256": "bf3e37c198c2a215fed560b4fcbbd617ee9d0144594a2f53f1f3ad2e604fbdbb",
+      "exact_trace_match": null,
+      "observed_cycles": 146384,
+      "baseline_cycles": 155079,
+      "protocol_setting": "0,7,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 7,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "9d421de8549f5dc7cd40a64625b06ea078afd5823094fcc3b169f507bd563a30"
+    },
+    {
+      "ordinal": 647,
+      "case_id": "P2-MINI-32",
+      "seed": 8,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0647-c0/port-trace.txt",
+      "trace_sha256": "f1c79da7dace65cb78b9b4ba36fbabd9c867621df6b321fcdba7a5c45cf67ed9",
+      "exact_trace_match": null,
+      "observed_cycles": 146204,
+      "baseline_cycles": 154899,
+      "protocol_setting": "0,8,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 8,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "3923d20c0d2345119098256909637ea6d4ca232f4dbe53ad4d8035efd4f85a4f"
+    },
+    {
+      "ordinal": 648,
+      "case_id": "P2-MINI-32",
+      "seed": 9,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0648-c0/port-trace.txt",
+      "trace_sha256": "d79a68c6af187f56d96aa0c410fca25225baa5fbc575bb15a2333ab2e1aee54c",
+      "exact_trace_match": null,
+      "observed_cycles": 143994,
+      "baseline_cycles": 152689,
+      "protocol_setting": "0,9,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 9,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "08809941f45c689e03e9bcf2fd04b9109036f5c5d16746388dff8ec14dcba30d"
+    },
+    {
+      "ordinal": 649,
+      "case_id": "P2-MINI-32",
+      "seed": 10,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0649-c0/port-trace.txt",
+      "trace_sha256": "cfb032f9d1abb02846dc0352775bd5b999f3f40ff4422df09e19e236c7364151",
+      "exact_trace_match": null,
+      "observed_cycles": 143418,
+      "baseline_cycles": 152113,
+      "protocol_setting": "0,10,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 10,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "3581c8a710541e442860a2ba1df41d8cc97b05f18f3c820645422f826390d479"
+    },
+    {
+      "ordinal": 650,
+      "case_id": "P2-MINI-33",
+      "seed": 1,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0650-c0/port-trace.txt",
+      "trace_sha256": "4400acdcb03f8845bc7666d3935b134d00b85cceccacc6b964d0f301a93095c7",
+      "exact_trace_match": null,
+      "observed_cycles": 141747,
+      "baseline_cycles": 150444,
+      "protocol_setting": "0,1,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 1,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "ef22ff08f937e6af33bb374250bbe84fed0184f4a1a62faf21a6dddae912ec9e"
+    },
+    {
+      "ordinal": 651,
+      "case_id": "P2-MINI-33",
+      "seed": 2,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0651-c0/port-trace.txt",
+      "trace_sha256": "a90c25d12a14ebc3c5058fc4654af224c77c0e7d73e35a2d4d91458af3bdc625",
+      "exact_trace_match": null,
+      "observed_cycles": 147209,
+      "baseline_cycles": 155816,
+      "protocol_setting": "0,2,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 2,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "6922d828724a4dfbf37d805d8d63995da1d5832777313d6b8daa6788560ad4fc"
+    },
+    {
+      "ordinal": 652,
+      "case_id": "P2-MINI-33",
+      "seed": 3,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0652-c0/port-trace.txt",
+      "trace_sha256": "9be6530f5263855baaa6914c03efefe53b8d91faa4a7f6690144a27785461ff2",
+      "exact_trace_match": null,
+      "observed_cycles": 145961,
+      "baseline_cycles": 154658,
+      "protocol_setting": "0,3,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 3,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "1a1b6290f915f3502b5a42224a8818dc78a512c2a1f600874665cff2bcb13952"
+    },
+    {
+      "ordinal": 653,
+      "case_id": "P2-MINI-33",
+      "seed": 4,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0653-c0/port-trace.txt",
+      "trace_sha256": "c96a568e065536d3c700be2ef1c1235416e1877c33adff38f7d6dc227e5adecf",
+      "exact_trace_match": null,
+      "observed_cycles": 145633,
+      "baseline_cycles": 154328,
+      "protocol_setting": "0,4,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 4,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "71301c1a8be0064042f66112237bcaf03b9e92dc063bb05b1bd0b3c3a113e2d7"
+    },
+    {
+      "ordinal": 654,
+      "case_id": "P2-MINI-33",
+      "seed": 5,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0654-c0/port-trace.txt",
+      "trace_sha256": "a9c3524400b505012272115ab5b01f6eb4dbdef7b6131e15af6a061ea0c575a4",
+      "exact_trace_match": null,
+      "observed_cycles": 142007,
+      "baseline_cycles": 150704,
+      "protocol_setting": "0,5,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 5,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "eb3b60b21ea0d42d82b36607aeb33758019aa1190229d28bb53c5e9fdc35e3bd"
+    },
+    {
+      "ordinal": 655,
+      "case_id": "P2-MINI-33",
+      "seed": 6,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0655-c0/port-trace.txt",
+      "trace_sha256": "b11c6d3a75152f6da4c300561509a38fd08d80dfcdbebbfdb6829d0d2ebb8267",
+      "exact_trace_match": null,
+      "observed_cycles": 146599,
+      "baseline_cycles": 155294,
+      "protocol_setting": "0,6,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 6,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "3be00842347a471e097b0fff7e07759d67a89d588f8acd324d7a04de36199112"
+    },
+    {
+      "ordinal": 656,
+      "case_id": "P2-MINI-33",
+      "seed": 7,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0656-c0/port-trace.txt",
+      "trace_sha256": "f9cb3c74a089fd9058b3ba29929c9853f23388db4c278f2d508dbd51d9f1f512",
+      "exact_trace_match": null,
+      "observed_cycles": 146377,
+      "baseline_cycles": 155072,
+      "protocol_setting": "0,7,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 7,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "be9cdec0ae6f11d5c4abc6133d2d7323d4a8d286e30fc6c6358d2ad5f7f8d779"
+    },
+    {
+      "ordinal": 657,
+      "case_id": "P2-MINI-33",
+      "seed": 8,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0657-c0/port-trace.txt",
+      "trace_sha256": "af72acd3167cd4051c05ce5e0c52d946261b9ff7887ad1e5c943fadf20747e93",
+      "exact_trace_match": null,
+      "observed_cycles": 146197,
+      "baseline_cycles": 154892,
+      "protocol_setting": "0,8,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 8,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "aa0725dadcccd05e7feb5f12f774833b767bcd9fc5aa58779ae0ab77552a7085"
+    },
+    {
+      "ordinal": 658,
+      "case_id": "P2-MINI-33",
+      "seed": 9,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0658-c0/port-trace.txt",
+      "trace_sha256": "df91fdea13907416a917c239d108a5c790cdcb4cc33aec7eb0afc21c11c9349a",
+      "exact_trace_match": null,
+      "observed_cycles": 143987,
+      "baseline_cycles": 152682,
+      "protocol_setting": "0,9,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 9,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "34d90b74dd8bece4c5ab4755f0eec9f37ec93d77586c80eff8ba2a362de6b49a"
+    },
+    {
+      "ordinal": 659,
+      "case_id": "P2-MINI-33",
+      "seed": 10,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0659-c0/port-trace.txt",
+      "trace_sha256": "ffc757237afcab9f6f26936a372f0ee57e1e0d3277986be0d0a82a4d04d27c47",
+      "exact_trace_match": null,
+      "observed_cycles": 143411,
+      "baseline_cycles": 152106,
+      "protocol_setting": "0,10,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 10,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "c76ed585b38f0029ea2c24c50ab1a35e86d5d622328e10f996606f3f123c099e"
+    },
+    {
+      "ordinal": 960,
+      "case_id": "P3-MINI-31",
+      "seed": 1,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0960-c0/port-trace.txt",
+      "trace_sha256": "7a27d79cee19c3e55f56f66f7bc8003bc11d289bcd650b677288c138d1983255",
+      "exact_trace_match": null,
+      "observed_cycles": 177742,
+      "baseline_cycles": 393572,
+      "protocol_setting": "128,1,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 1,
+        "hold": 0,
+        "stalled_req_cycles": 276,
+        "stalled_rsp_cycles": 207,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "0b9f537800b46ee1e59d002ff3d9c865c61bc207d4bc28fe3284a07e0444e2a7"
+    },
+    {
+      "ordinal": 961,
+      "case_id": "P3-MINI-31",
+      "seed": 2,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0961-c0/port-trace.txt",
+      "trace_sha256": "e003148458b93ef1920b0dd69c94eb6d448bae9bfa982d22d324b4338bf6c4d2",
+      "exact_trace_match": null,
+      "observed_cycles": 177956,
+      "baseline_cycles": 393505,
+      "protocol_setting": "128,2,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 2,
+        "hold": 0,
+        "stalled_req_cycles": 249,
+        "stalled_rsp_cycles": 243,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "aa8d4e6fc174d874e839425cd70f36207a396ff465e4a18087134d0afaa632a8"
+    },
+    {
+      "ordinal": 962,
+      "case_id": "P3-MINI-31",
+      "seed": 3,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0962-c0/port-trace.txt",
+      "trace_sha256": "a94ec23d881381ec46520f4b48cc96091bc34d0dac649e68b1b5dc27838ab44c",
+      "exact_trace_match": null,
+      "observed_cycles": 177615,
+      "baseline_cycles": 393306,
+      "protocol_setting": "128,3,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 3,
+        "hold": 0,
+        "stalled_req_cycles": 228,
+        "stalled_rsp_cycles": 207,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "f4436951f8a814c722073a32d6fc7ab159da97681199596f56cace7884d820a9"
+    },
+    {
+      "ordinal": 963,
+      "case_id": "P3-MINI-31",
+      "seed": 4,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0963-c0/port-trace.txt",
+      "trace_sha256": "f6ab40073c6de43c7c46b0028baa8bf8b35e962080418b84745e192e4a83d5df",
+      "exact_trace_match": null,
+      "observed_cycles": 178080,
+      "baseline_cycles": 393380,
+      "protocol_setting": "128,4,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 4,
+        "hold": 0,
+        "stalled_req_cycles": 262,
+        "stalled_rsp_cycles": 221,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "d01ab2feadfca113e5adc1f3e32ae5b77e90f92eea363e06f06380b29dc0db42"
+    },
+    {
+      "ordinal": 964,
+      "case_id": "P3-MINI-31",
+      "seed": 5,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0964-c0/port-trace.txt",
+      "trace_sha256": "af011e9795e441f7591a7c3e5dcca132c0c4d477a8727c7477e8fda9cc9474f1",
+      "exact_trace_match": null,
+      "observed_cycles": 177947,
+      "baseline_cycles": 393307,
+      "protocol_setting": "128,5,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 5,
+        "hold": 0,
+        "stalled_req_cycles": 270,
+        "stalled_rsp_cycles": 251,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "41e629e96d502fe23127ff7219a8b74f702da177433f84c510f2c13b0435ef19"
+    },
+    {
+      "ordinal": 965,
+      "case_id": "P3-MINI-31",
+      "seed": 6,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0965-c0/port-trace.txt",
+      "trace_sha256": "d94239633d1a24ac3a1d5291f1ff0be85e97f6384fc2b41cdf96292a8d545694",
+      "exact_trace_match": null,
+      "observed_cycles": 177512,
+      "baseline_cycles": 393389,
+      "protocol_setting": "128,6,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 6,
+        "hold": 0,
+        "stalled_req_cycles": 327,
+        "stalled_rsp_cycles": 235,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "a14278f060bd80554a3f7fcfa5c157ed9213e38a781ace171942cba1a46e6e3b"
+    },
+    {
+      "ordinal": 966,
+      "case_id": "P3-MINI-31",
+      "seed": 7,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0966-c0/port-trace.txt",
+      "trace_sha256": "7ad8a7102b95ee229ebcdfd003d1ee8510786d91bfa09308b13b6060f8684dab",
+      "exact_trace_match": null,
+      "observed_cycles": 177500,
+      "baseline_cycles": 393142,
+      "protocol_setting": "128,7,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 7,
+        "hold": 0,
+        "stalled_req_cycles": 250,
+        "stalled_rsp_cycles": 214,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "0f31d437a453877fec4deb629b91157e53e546a1d3fcabce48739c91d6ed066f"
+    },
+    {
+      "ordinal": 967,
+      "case_id": "P3-MINI-31",
+      "seed": 8,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0967-c0/port-trace.txt",
+      "trace_sha256": "cc853bb617e86843241c53deef2114f3d40aa0970e4ae84ed1ef34122103176c",
+      "exact_trace_match": null,
+      "observed_cycles": 177411,
+      "baseline_cycles": 393159,
+      "protocol_setting": "128,8,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 8,
+        "hold": 0,
+        "stalled_req_cycles": 288,
+        "stalled_rsp_cycles": 219,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "7cdb043254ae402bb905ebf8617673044133cd183b5749d979c810825142acbb"
+    },
+    {
+      "ordinal": 968,
+      "case_id": "P3-MINI-31",
+      "seed": 9,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0968-c0/port-trace.txt",
+      "trace_sha256": "4936ea092c0c01854a51384ce38c208928c1eca2ec3af6eb47408a7692a82521",
+      "exact_trace_match": null,
+      "observed_cycles": 177017,
+      "baseline_cycles": 393498,
+      "protocol_setting": "128,9,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 9,
+        "hold": 0,
+        "stalled_req_cycles": 278,
+        "stalled_rsp_cycles": 237,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "7e3a8ec8c87a4815431d0208bb7ad9fac9ab3e8146c8962498961e9920950900"
+    },
+    {
+      "ordinal": 969,
+      "case_id": "P3-MINI-31",
+      "seed": 10,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0969-c0/port-trace.txt",
+      "trace_sha256": "19837fde618b420088f0c762fb2210902a811234e7a190d4df83ae99eed6d184",
+      "exact_trace_match": null,
+      "observed_cycles": 177782,
+      "baseline_cycles": 393259,
+      "protocol_setting": "128,10,0,0",
+      "events": {
+        "bp_prob": 128,
+        "bp_seed": 10,
+        "hold": 0,
+        "stalled_req_cycles": 284,
+        "stalled_rsp_cycles": 232,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "633487b38c8fb64d1a745d0702de0ca5e8b2ef21b3aeea586b412fb9b3aadfcb"
+    },
+    {
+      "ordinal": 970,
+      "case_id": "P3-MINI-32",
+      "seed": 1,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0970-c0/port-trace.txt",
+      "trace_sha256": "d94de416dc527b083d98d94929b95b1905d9591a0121a37d2b35f993100ba659",
+      "exact_trace_match": null,
+      "observed_cycles": 177193,
+      "baseline_cycles": 392995,
+      "protocol_setting": "0,1,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 1,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "e343a4668cc3685382b7528f5f72e9d919cc9acb0b974262f920b3588aee0a41"
+    },
+    {
+      "ordinal": 971,
+      "case_id": "P3-MINI-32",
+      "seed": 2,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0971-c0/port-trace.txt",
+      "trace_sha256": "e9ea6919f9c857bef36527ef9fd09438983d55fec14fc5164ad41df3a29af12c",
+      "exact_trace_match": null,
+      "observed_cycles": 177438,
+      "baseline_cycles": 392943,
+      "protocol_setting": "0,2,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 2,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "5d6b54e4b49a53caa2f4374714621d2074f59b5a3e1318235fd5c837191b48b3"
+    },
+    {
+      "ordinal": 972,
+      "case_id": "P3-MINI-32",
+      "seed": 3,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0972-c0/port-trace.txt",
+      "trace_sha256": "3b4e225a5b64ba530ab87c47fe02421f67528db95e755d5d464fa340943cddcb",
+      "exact_trace_match": null,
+      "observed_cycles": 177129,
+      "baseline_cycles": 392675,
+      "protocol_setting": "0,3,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 3,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "83590e0b0a42d18cb619641d70a110e78b1d7002033e1f26b533a4fbcb1f7c01"
+    },
+    {
+      "ordinal": 973,
+      "case_id": "P3-MINI-32",
+      "seed": 4,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0973-c0/port-trace.txt",
+      "trace_sha256": "84d66fa01755c1455bed4f01ef204712653747432d41000e93f1aacd7cf11278",
+      "exact_trace_match": null,
+      "observed_cycles": 177534,
+      "baseline_cycles": 392731,
+      "protocol_setting": "0,4,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 4,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "ddedeedb246229211b8877fd0cebbd96d1eeaae05875cabe9cfaea4f9e149a26"
+    },
+    {
+      "ordinal": 974,
+      "case_id": "P3-MINI-32",
+      "seed": 5,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0974-c0/port-trace.txt",
+      "trace_sha256": "61716888753ac97f8eb0f38337b14db716cefaca4330723619b98241a276524d",
+      "exact_trace_match": null,
+      "observed_cycles": 177351,
+      "baseline_cycles": 392687,
+      "protocol_setting": "0,5,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 5,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "cc06d37c7eaf15f274f11c0b0ff4a18df70cfc8bf3baf3f435456a9378270fae"
+    },
+    {
+      "ordinal": 975,
+      "case_id": "P3-MINI-32",
+      "seed": 6,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0975-c0/port-trace.txt",
+      "trace_sha256": "128262a723ac4acf6e56e86ccf793657f2587cd514540c7aa94b10fc2ebfc816",
+      "exact_trace_match": null,
+      "observed_cycles": 176919,
+      "baseline_cycles": 392843,
+      "protocol_setting": "0,6,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 6,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "6efc7cf60aca0a8488d4e98c21b9dc5dcc90aec92b43ef899aebbad18c80e3b3"
+    },
+    {
+      "ordinal": 976,
+      "case_id": "P3-MINI-32",
+      "seed": 7,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0976-c0/port-trace.txt",
+      "trace_sha256": "66370c8e01cdc2a3082c5026e996bb84ab5cfedecfc3e4e019af0ba28b5efbd6",
+      "exact_trace_match": null,
+      "observed_cycles": 176968,
+      "baseline_cycles": 392563,
+      "protocol_setting": "0,7,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 7,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "9b71a15f28ff5a448fb4f48d94b68c15f53a1eed88f1b9f77fbadf5de9f124b0"
+    },
+    {
+      "ordinal": 977,
+      "case_id": "P3-MINI-32",
+      "seed": 8,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0977-c0/port-trace.txt",
+      "trace_sha256": "97c13a1a8219c93ed33db0d6ea763860ca902f78842b9c7f1deffc05ac6c9cbe",
+      "exact_trace_match": null,
+      "observed_cycles": 176875,
+      "baseline_cycles": 392619,
+      "protocol_setting": "0,8,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 8,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "5b2343fcd4637e7bf8644b360fe7e7a2b6685fde2fbd0ebe3d22efc9b83cc75d"
+    },
+    {
+      "ordinal": 978,
+      "case_id": "P3-MINI-32",
+      "seed": 9,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0978-c0/port-trace.txt",
+      "trace_sha256": "7330132f2d7c33d62d3f6e934ba6593b23a256e3438018da98c413d1262a9a64",
+      "exact_trace_match": null,
+      "observed_cycles": 176459,
+      "baseline_cycles": 392899,
+      "protocol_setting": "0,9,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 9,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "6f130f8a4d12353dce6b11422b0304856bf9f913028df26353142a52cc2cc30d"
+    },
+    {
+      "ordinal": 979,
+      "case_id": "P3-MINI-32",
+      "seed": 10,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0979-c0/port-trace.txt",
+      "trace_sha256": "47a8313c7630dea623375f8d754e4cecf5f5c4c64344fc9ca0c8ae5d572b03e5",
+      "exact_trace_match": null,
+      "observed_cycles": 177196,
+      "baseline_cycles": 392651,
+      "protocol_setting": "0,10,17,0",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 10,
+        "hold": 17,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 3876,
+        "stability_violations": 0,
+        "commands": 228,
+        "responses": 228,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [],
+        "reissues": []
+      },
+      "transcript_sha256": "d4c505d82608ae259e9ac6234f26dacf4cf19829a6e3d463b79cccfe99f38f61"
+    },
+    {
+      "ordinal": 980,
+      "case_id": "P3-MINI-33",
+      "seed": 1,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0980-c0/port-trace.txt",
+      "trace_sha256": "48159ef5a10ba6901dc64d9696e666917df36711815c002d60a61e0612a500d3",
+      "exact_trace_match": null,
+      "observed_cycles": 177186,
+      "baseline_cycles": 392988,
+      "protocol_setting": "0,1,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 1,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "4a4cb53128b3b13872afdb07d98ebd0e8eb2924bf3d69be765284186543a0116"
+    },
+    {
+      "ordinal": 981,
+      "case_id": "P3-MINI-33",
+      "seed": 2,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0981-c0/port-trace.txt",
+      "trace_sha256": "4d9ffba94bb9711cd0adc7f8350e45b64f279ce85af5c80b01fd0e046b56b9a3",
+      "exact_trace_match": null,
+      "observed_cycles": 177431,
+      "baseline_cycles": 392936,
+      "protocol_setting": "0,2,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 2,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "13784702998750886fb6f1118cb2088a3d44056da0a16c04c913c81b6bc84e76"
+    },
+    {
+      "ordinal": 982,
+      "case_id": "P3-MINI-33",
+      "seed": 3,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0982-c0/port-trace.txt",
+      "trace_sha256": "bda90ea168f103b424eb7e08c43cc9596108230b1ca963f7f688bb35808f998d",
+      "exact_trace_match": null,
+      "observed_cycles": 177122,
+      "baseline_cycles": 392668,
+      "protocol_setting": "0,3,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 3,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "a8fac5473ac173e04be3b97980bb104619934fb570368f909b60b2271fb09a8c"
+    },
+    {
+      "ordinal": 983,
+      "case_id": "P3-MINI-33",
+      "seed": 4,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0983-c0/port-trace.txt",
+      "trace_sha256": "cdc300f606654996b30bc20b77ad5b23894fc9aeb66464c9418a01d4ab9ca568",
+      "exact_trace_match": null,
+      "observed_cycles": 177527,
+      "baseline_cycles": 392724,
+      "protocol_setting": "0,4,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 4,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "004de679116fa623df999b9dc713c8604bd82786092f98321777fcf92379d48e"
+    },
+    {
+      "ordinal": 984,
+      "case_id": "P3-MINI-33",
+      "seed": 5,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0984-c0/port-trace.txt",
+      "trace_sha256": "1f6ec27b6343b922f36bc8c087283cef4dc85bd4a14e7c8fe223e88baf18b596",
+      "exact_trace_match": null,
+      "observed_cycles": 177344,
+      "baseline_cycles": 392680,
+      "protocol_setting": "0,5,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 5,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "ccca1f9565174b9d0be19d5c1d556e4e13a46d6d1c79c3a7350a63d68c9e440f"
+    },
+    {
+      "ordinal": 985,
+      "case_id": "P3-MINI-33",
+      "seed": 6,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0985-c0/port-trace.txt",
+      "trace_sha256": "55bc12e205dc5bc87abfc192f766bd62c7a83f2dc577672ad89aed95549997f3",
+      "exact_trace_match": null,
+      "observed_cycles": 176912,
+      "baseline_cycles": 392836,
+      "protocol_setting": "0,6,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 6,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "fe8defe7202fe05054d46c1619093041aedd3754182f94a5b57a64639b397c13"
+    },
+    {
+      "ordinal": 986,
+      "case_id": "P3-MINI-33",
+      "seed": 7,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0986-c0/port-trace.txt",
+      "trace_sha256": "8a0e5c796717a47f6efbfe84002a10e579721060ad6481bcb014cd47143d8f79",
+      "exact_trace_match": null,
+      "observed_cycles": 176961,
+      "baseline_cycles": 392556,
+      "protocol_setting": "0,7,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 7,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "d2f128c72b331e5d9fd4366ac7766fadbfe120dacf2de461af1c66a1f12e1f99"
+    },
+    {
+      "ordinal": 987,
+      "case_id": "P3-MINI-33",
+      "seed": 8,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0987-c0/port-trace.txt",
+      "trace_sha256": "4681dbf0cd69d866b1ce0376fb82338ea5f88a4c9953fc66f707fe1c9d17f1d1",
+      "exact_trace_match": null,
+      "observed_cycles": 176868,
+      "baseline_cycles": 392612,
+      "protocol_setting": "0,8,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 8,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "6193ce8f9d59661b4821fa65d346706295887d01a282e2eed6abb3e402c89ede"
+    },
+    {
+      "ordinal": 988,
+      "case_id": "P3-MINI-33",
+      "seed": 9,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0988-c0/port-trace.txt",
+      "trace_sha256": "ba761833bf8c135680bfd587d96d00cb25ba83c78e7689b38600b4be9aaa662d",
+      "exact_trace_match": null,
+      "observed_cycles": 176452,
+      "baseline_cycles": 392892,
+      "protocol_setting": "0,9,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 9,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "78ddaf18b48eb254142ba8827465a85fa0341a5c63c08cf82a6067b290817673"
+    },
+    {
+      "ordinal": 989,
+      "case_id": "P3-MINI-33",
+      "seed": 10,
+      "comparisons": {
+        "complete": true,
+        "output_matches": true,
+        "device_matches": true,
+        "protocol": true,
+        "response_hold": true,
+        "backpressure": true,
+        "trace_hash": true
+      },
+      "trace": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-protocol-r1/runs/0989-c0/port-trace.txt",
+      "trace_sha256": "4112131195445389ef768450e2d0d2a02c3d977c12265af842daacfbbe10ed71",
+      "exact_trace_match": null,
+      "observed_cycles": 177189,
+      "baseline_cycles": 392644,
+      "protocol_setting": "0,10,0,64",
+      "events": {
+        "bp_prob": 0,
+        "bp_seed": 10,
+        "hold": 0,
+        "stalled_req_cycles": 0,
+        "stalled_rsp_cycles": 0,
+        "held_rsp_cycles": 0,
+        "stability_violations": 0,
+        "commands": 249,
+        "responses": 249,
+        "fifo_peak": 1,
+        "frames": 10,
+        "complete": true,
+        "resets": [
+          {
+            "busy_cycles": 64,
+            "busy_at_reset": 1
+          }
+        ],
+        "reissues": [
+          {
+            "dcr_writes": 20,
+            "busy_after_start": 1
+          }
+        ]
+      },
+      "transcript_sha256": "052955aa4a66a69ae8e11de07cfcd4c17beac361332d4a1775bd5fe6dd47ec7c"
+    }
+  ]
+}

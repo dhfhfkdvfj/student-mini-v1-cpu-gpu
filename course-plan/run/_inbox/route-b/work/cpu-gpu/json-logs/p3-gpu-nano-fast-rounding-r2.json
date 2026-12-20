@@ -1,0 +1,278 @@
+{
+  "stage": "PASS",
+  "comparison_scope": "device_generation",
+  "primary_metric": "device_generation_cycles",
+  "count": 12,
+  "requested": 12,
+  "met_5pct_target": true,
+  "baseline_cycles": 132144691,
+  "candidate_cycles": 94899496,
+  "reduction": 0.28185161823867744,
+  "geometric_time_reduction": 0.2837282524971684,
+  "records": [
+    {
+      "question": "你叫什么",
+      "token_sha256": "deb046abde088111505ed9cdd899f02db625cc565f08ecd397a7c1a93afcc7ce",
+      "archived_control_sha256": "de5861867f147a7b43681db41a540b12a2cbbe24313f12c07d59f85299e87c4f",
+      "baseline_sha256": "5b19536d8febd5dfe0cc7125a9170a7bf3871a2df155c85a7d678c81fe026739",
+      "candidate_sha256": "5a158524b3da181808493e14c2daef878ee52eef6a35ab0e25cd5a71f06b5374",
+      "device_generation_cycles": {
+        "baseline": 10514303,
+        "candidate": 7604628,
+        "reduction": 0.27673493906348334
+      },
+      "first_token_cycles": {
+        "baseline": 4339863,
+        "candidate": 2886688,
+        "reduction": 0.33484351925394884
+      },
+      "mean_decode_token_cycles": {
+        "baseline": 1028983.5,
+        "candidate": 786252.0,
+        "reduction": 0.2358944531180529
+      }
+    },
+    {
+      "question": "今天会下雨吗？",
+      "token_sha256": "420033bddbc7de6532338a433a8bd07d50a683ba8c4322245012e254dbe60aac",
+      "archived_control_sha256": "a395d9c655b6aba303c54e90e8540ec9027d2c9b5d530025a67433d27e18dc94",
+      "baseline_sha256": "7049bf1107d8a0d661f3acceb73573d2af1e7cba5e447ea86e7a8f8c0120d3a4",
+      "candidate_sha256": "809696f86977bbed50dfde72a7f0242e36d5af14d53f244c4c38e9d00cabcf60",
+      "device_generation_cycles": {
+        "baseline": 17538819,
+        "candidate": 12731805,
+        "reduction": 0.27407854542543597
+      },
+      "first_token_cycles": {
+        "baseline": 6106524,
+        "candidate": 3983668,
+        "reduction": 0.3476373793012195
+      },
+      "mean_decode_token_cycles": {
+        "baseline": 1143171.0,
+        "candidate": 874770.6,
+        "reduction": 0.23478587192992129
+      }
+    },
+    {
+      "question": "一加一？",
+      "token_sha256": "102ce9a7f7a75934d867dec8d8a566f515b939ed3f13f7c198597f7a5a3a0195",
+      "archived_control_sha256": "031a9c26e922943ede32dd0a1439350fc91766f31988b0ed5e8ef5fd0235aa10",
+      "baseline_sha256": "268f636cda9a7c0d3647e95e68460a497a0e3c3e594d73235bf613017af40b33",
+      "candidate_sha256": "c498ed250d4314ffe94ddd9d5d2ec82565970fc7916f9963c8754c99dc717faa",
+      "device_generation_cycles": {
+        "baseline": 8348129,
+        "candidate": 5944254,
+        "reduction": 0.28795374388680384
+      },
+      "first_token_cycles": {
+        "baseline": 4331691,
+        "candidate": 2877828,
+        "reduction": 0.3356340514593492
+      },
+      "mean_decode_token_cycles": {
+        "baseline": 1003973.0,
+        "candidate": 766499.5,
+        "reduction": 0.23653375140566524
+      }
+    },
+    {
+      "question": "1+1是多少？",
+      "token_sha256": "102ce9a7f7a75934d867dec8d8a566f515b939ed3f13f7c198597f7a5a3a0195",
+      "archived_control_sha256": "d27675cc526a695e3a478db1aab67c6b37fb2fe548198fb03b118f0b0e325732",
+      "baseline_sha256": "fec72b9c6f4bcef97d11695c821fea9df9ad51bbff4680d6c10270fd9b78b1f6",
+      "candidate_sha256": "0865f206763ffe26001acb87b18720bc0347e9ec08d66c71adbfc9876557170f",
+      "device_generation_cycles": {
+        "baseline": 10444678,
+        "candidate": 7299897,
+        "reduction": 0.3010893203217945
+      },
+      "first_token_cycles": {
+        "baseline": 6137938,
+        "candidate": 4008130,
+        "reduction": 0.3469907972351627
+      },
+      "mean_decode_token_cycles": {
+        "baseline": 1076538.5,
+        "candidate": 822832.25,
+        "reduction": 0.2356685339168083
+      }
+    },
+    {
+      "question": "今天天气怎么样？",
+      "token_sha256": "420033bddbc7de6532338a433a8bd07d50a683ba8c4322245012e254dbe60aac",
+      "archived_control_sha256": "5776d7143934a1f003a8f3796e5fe036da69d33054d672ef43dae6bd1fb9afcb",
+      "baseline_sha256": "896dac7689e9fcdc86229fc31025c175737a47a83f2d3e5b92ca99d10f54d986",
+      "candidate_sha256": "717d06b0f0fceda1eb67ae2f17902d8623db9e70c510e87d53d3441839086796",
+      "device_generation_cycles": {
+        "baseline": 18432245,
+        "candidate": 13325438,
+        "reduction": 0.27705832903154226
+      },
+      "first_token_cycles": {
+        "baseline": 6724130,
+        "candidate": 4370614,
+        "reduction": 0.3500104846277511
+      },
+      "mean_decode_token_cycles": {
+        "baseline": 1170760.0,
+        "candidate": 895439.6,
+        "reduction": 0.23516382520755752
+      }
+    },
+    {
+      "question": "介绍自己",
+      "token_sha256": "deb046abde088111505ed9cdd899f02db625cc565f08ecd397a7c1a93afcc7ce",
+      "archived_control_sha256": "a34821f600dd3a46131f3479b94f82feaaa600f82609fccd428ff6e43e254419",
+      "baseline_sha256": "286fda774635c5a36e109253189adb4a59532bda9330537bade3089722330c51",
+      "candidate_sha256": "a610c5576f9a6d9ef9c3270c9fdcfc3940fbe5f46d0598c372d2166797a33891",
+      "device_generation_cycles": {
+        "baseline": 10510711,
+        "candidate": 7602720,
+        "reduction": 0.27666929477939217
+      },
+      "first_token_cycles": {
+        "baseline": 4329937,
+        "candidate": 2878216,
+        "reduction": 0.33527531693879153
+      },
+      "mean_decode_token_cycles": {
+        "baseline": 1030039.1666666666,
+        "candidate": 787346.0,
+        "reduction": 0.23561547416886253
+      }
+    },
+    {
+      "question": "早上好",
+      "token_sha256": "f8b585f700fd9a17e7e8953c879d745c6aab60df3ef69c2a3f5cbf36362efbd7",
+      "archived_control_sha256": "0bfa21cfab90a54cc0aea3f883cef680933fbfe11e883ad91c5f538ae30304aa",
+      "baseline_sha256": "a1f9f79abbef5a6054f45bd24735023df0fae4a99f2fd90e39db591ed735917d",
+      "candidate_sha256": "aaacc062d04cab4bb9c717250fe9a1052598acdd77ea53c5b3efe54b083957f2",
+      "device_generation_cycles": {
+        "baseline": 6670108,
+        "candidate": 4711184,
+        "reduction": 0.2936869987712343
+      },
+      "first_token_cycles": {
+        "baseline": 3748085,
+        "candidate": 2490177,
+        "reduction": 0.3356135199708651
+      },
+      "mean_decode_token_cycles": {
+        "baseline": 973812.3333333334,
+        "candidate": 740192.0,
+        "reduction": 0.2399028286422059
+      }
+    },
+    {
+      "question": "一加一等于几？",
+      "token_sha256": "102ce9a7f7a75934d867dec8d8a566f515b939ed3f13f7c198597f7a5a3a0195",
+      "archived_control_sha256": "fd695f8ba2df71282e1c73c76f86dc8969d9fa6ccf4fcd0b03b4f82c8229626f",
+      "baseline_sha256": "552621c0fcc77f96c10ef976cb433c0e90f47177139bfb784f11c55410bb0815",
+      "candidate_sha256": "95cd39b86f99e09fbefaa4b7cb71e2e22ae40894e3e8f8eb1ef0ef006f0fd792",
+      "device_generation_cycles": {
+        "baseline": 10424243,
+        "candidate": 7282419,
+        "reduction": 0.3013958903298781
+      },
+      "first_token_cycles": {
+        "baseline": 6123815,
+        "candidate": 3997242,
+        "reduction": 0.3472627765535047
+      },
+      "mean_decode_token_cycles": {
+        "baseline": 1074960.5,
+        "candidate": 821184.75,
+        "reduction": 0.23607913965210814
+      }
+    },
+    {
+      "question": "你是谁呀",
+      "token_sha256": "deb046abde088111505ed9cdd899f02db625cc565f08ecd397a7c1a93afcc7ce",
+      "archived_control_sha256": "b4866ee984b75eee6758175da65b1a2c65591f9db065772f059a309bb9638601",
+      "baseline_sha256": "c8651c288c7b92ce2ed668b56ba3a2bd80abbf4545b59a2744007334ec400bce",
+      "candidate_sha256": "81abe9c338e9395586eff2871f19f2e6d0d299494f776e3cd9005be9390f21d8",
+      "device_generation_cycles": {
+        "baseline": 10506646,
+        "candidate": 7599340,
+        "reduction": 0.276711140738919
+      },
+      "first_token_cycles": {
+        "baseline": 4330543,
+        "candidate": 2878664,
+        "reduction": 0.3352648847962022
+      },
+      "mean_decode_token_cycles": {
+        "baseline": 1029260.6666666666,
+        "candidate": 786708.0,
+        "reduction": 0.23565718046157402
+      }
+    },
+    {
+      "question": "嗨",
+      "token_sha256": "f8b585f700fd9a17e7e8953c879d745c6aab60df3ef69c2a3f5cbf36362efbd7",
+      "archived_control_sha256": "dc991c822e34c07c6cc255f777037c13ed8b72b83b756147c58f77efafbd7dd7",
+      "baseline_sha256": "0ad0f0655127266351eb00878d939263f6e608142f710b34e433f878ec78257e",
+      "candidate_sha256": "05861ff71ce6b4844217fe8511d58c5661bdecade881ad03f7dbbd2aa92efbba",
+      "device_generation_cycles": {
+        "baseline": 5332906,
+        "candidate": 3868839,
+        "reduction": 0.27453455958158646
+      },
+      "first_token_cycles": {
+        "baseline": 2569886,
+        "candidate": 1762525,
+        "reduction": 0.31416218462608847
+      },
+      "mean_decode_token_cycles": {
+        "baseline": 920811.3333333334,
+        "candidate": 701961.0,
+        "reduction": 0.23767119866031194
+      }
+    },
+    {
+      "question": "现在冷不冷？",
+      "token_sha256": "420033bddbc7de6532338a433a8bd07d50a683ba8c4322245012e254dbe60aac",
+      "archived_control_sha256": "0aa57967b74271b9c36885a13f385f264b29e8b4b152dbb107349c1c33497a9b",
+      "baseline_sha256": "139de7e8f348c64ca1faecfc83ccfc2fcc2885689f65437e48773aa5b36c9fc9",
+      "candidate_sha256": "8e66f0f888fee02861d1a776a5606bfeafcc42f7218df3fc1eaec7c09d39b9be",
+      "device_generation_cycles": {
+        "baseline": 16740003,
+        "candidate": 12204463,
+        "reduction": 0.2709402142878947
+      },
+      "first_token_cycles": {
+        "baseline": 5517080,
+        "candidate": 3617766,
+        "reduction": 0.3442607321264147
+      },
+      "mean_decode_token_cycles": {
+        "baseline": 1122238.4,
+        "candidate": 858626.6,
+        "reduction": 0.23489821770490116
+      }
+    },
+    {
+      "question": "你好呀",
+      "token_sha256": "f8b585f700fd9a17e7e8953c879d745c6aab60df3ef69c2a3f5cbf36362efbd7",
+      "archived_control_sha256": "b87831e20cf8ca2a7db9ae8e09bd27ac5c58ff88580e9b06d1611db8d67bc3bb",
+      "baseline_sha256": "efc8edd237c5d21847830f1944f9874ed9d5dc5d6eb211922860b77f1a50302a",
+      "candidate_sha256": "f460f06e7461da95bf59ab3a998d49d16273ad5094bd985bd2afbc764e045be0",
+      "device_generation_cycles": {
+        "baseline": 6681900,
+        "candidate": 4724509,
+        "reduction": 0.2929392837366618
+      },
+      "first_token_cycles": {
+        "baseline": 3756956,
+        "candidate": 2501581,
+        "reduction": 0.33414684654278626
+      },
+      "mean_decode_token_cycles": {
+        "baseline": 974786.0,
+        "candidate": 740832.3333333334,
+        "reduction": 0.24000515668738232
+      }
+    }
+  ]
+}

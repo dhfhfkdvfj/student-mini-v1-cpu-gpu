@@ -1,0 +1,7 @@
+[17:46:28] BEGIN force-drc
+/usr/bin/python3 /home/h18/orfs/flow/scripts/run_command.py --log /home/h18/orfs/flow/logs/sky130hd/sim/base/6_drc.log --tee -- /usr/bin/python3 /home/h18/orfs/flow/util/klayout_drc.py --deck=/home/h18/orfs/flow/platforms/sky130hd/drc/sky130hd_drc.py --in-gds=/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.gds --report-file=/home/h18/orfs/flow/reports/sky130hd/sim/base/6_drc.lyrdb
+Reading /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.gds ..
+   17.9s DRC section
+   17.9s BEOL section
+make: *** [Makefile:947: force-drc] Killed
+[17:47:20] END force-drc rc=0

@@ -1,0 +1,18 @@
++ cd /home/h18/course/vxdl
++ VPY=/home/h18/course/student-mini-v1-cpu-gpu/sources/.venv/bin/python
++ /home/h18/course/student-mini-v1-cpu-gpu/sources/.venv/bin/python -m pip index versions pythondata-cpu-vexriscv
++ head -5
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectTimeoutError(<HTTPSConnection(host='pypi.org', port=443) at 0x70d7e9fde510>, 'Connection to pypi.org timed out. (connect timeout=15)')': /simple/pythondata-cpu-vexriscv/
+pythondata-cpu-vexriscv (1.0.1.post407)
+Available versions: 1.0.1.post407, 1.0.1.post405, 1.0.1.post403, 1.0.1.post401, 1.0.1.post399, 1.0.1.post396, 1.0.1.post393, 1.0.1.post391, 1.0.1.post389, 1.0.1.post387, 1.0.1.post386, 1.0.1.post385, 1.0.1.post383, 1.0.1.post382, 1.0.1.post378, 1.0.1.post377, 1.0.1.post373, 1.0.1.post370, 1.0.1.post360, 1.0.1.post359, 1.0.1.post357, 1.0.1.post356, 1.0.1.post355, 1.0.1.post354, 1.0.1.post353, 1.0.1.post351, 1.0.1.post350, 1.0.1.post338, 1.0.1.post337, 1.0.1.post331, 1.0.1.post325, 1.0.1.post323, 1.0.1.post321
+
+[notice] A new release of pip is available: 26.2 -> 26.3
++ /home/h18/course/student-mini-v1-cpu-gpu/sources/.venv/bin/python -m pip download --no-deps -d /home/h18/course/vxdl pythondata-cpu-vexriscv==2026.04
++ tail -5
+ERROR: Could not find a version that satisfies the requirement pythondata-cpu-vexriscv==2026.04 (from versions: 1.0.1.post321, 1.0.1.post323, 1.0.1.post325, 1.0.1.post331, 1.0.1.post337, 1.0.1.post338, 1.0.1.post350, 1.0.1.post351, 1.0.1.post353, 1.0.1.post354, 1.0.1.post355, 1.0.1.post356, 1.0.1.post357, 1.0.1.post359, 1.0.1.post360, 1.0.1.post370, 1.0.1.post373, 1.0.1.post377, 1.0.1.post378, 1.0.1.post382, 1.0.1.post383, 1.0.1.post385, 1.0.1.post386, 1.0.1.post387, 1.0.1.post389, 1.0.1.post391, 1.0.1.post393, 1.0.1.post396, 1.0.1.post399, 1.0.1.post401, 1.0.1.post403, 1.0.1.post405, 1.0.1.post407)
+
+[notice] A new release of pip is available: 26.2 -> 26.3
+[notice] To update, run: /home/h18/course/student-mini-v1-cpu-gpu/sources/.venv/bin/python -m pip install --upgrade pip
+ERROR: No matching distribution found for pythondata-cpu-vexriscv==2026.04
++ ls -l '/home/h18/course/vxdl/*.whl'
++ set +x

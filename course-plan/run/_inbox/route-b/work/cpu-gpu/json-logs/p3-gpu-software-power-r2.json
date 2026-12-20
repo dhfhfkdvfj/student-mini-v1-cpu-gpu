@@ -1,0 +1,3410 @@
+{
+  "status": "GPU_WORKLOAD_POWER_PASS",
+  "clock_period_ns": 10,
+  "voltage_v": 1.8,
+  "temperature_c": 25,
+  "physical_scope": "same teacher routed top and four quadrants",
+  "method": "gate replay SAIF, routed SPEF, OpenSTA report_power",
+  "macro_access_energy_excluded": true,
+  "sram_internal_power_groups_removed": {
+    "vortex_sp_32x1024_w4_TT_1p8V_25C.lib": 4,
+    "vortex_sp_64x128_w8_TT_1p8V_25C.lib": 4,
+    "vortex_sp_32x256_w1_TT_1p8V_25C.lib": 4,
+    "vortex_dp_80x64_w4_TT_1p8V_25C.lib": 4
+  },
+  "records": [
+    {
+      "workload": "p3-seed01",
+      "baseline": {
+        "total_mw": 1263.8024473042071,
+        "components": {
+          "top": {
+            "total_mw": 0.8129328405097613,
+            "dynamic_mw": 0.8129320049192756,
+            "leakage_mw": 8.355904856927054e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "8b8ca81dd498ab65ba1e482bc66b2fcae7769649f91fcb4ffc5d278b55a3796b",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.31675655156135,
+            "dynamic_mw": 409.23945605754847,
+            "leakage_mw": 0.07730049401288852,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "52a233baed9cff0d1f3006d5a298ea2898ef7963b80e391142ba88ef761acb98",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.0566431459156,
+            "dynamic_mw": 256.9796182215214,
+            "leakage_mw": 0.07702492439420894,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "7f341117153721fbae94ad66cc228c2cd4c81e1a91c3086f2894bcca4502fb1b",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.85908254596865,
+            "dynamic_mw": 413.70060294866556,
+            "leakage_mw": 0.158479597303085,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "9fab75abc5b88a0983b580bafc668e66a511467399958e6c144338f421bd5c57",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.75703222025183,
+            "dynamic_mw": 182.61599168181417,
+            "leakage_mw": 0.1410405384376645,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "caaf31a67ba67743c190214911e1ad96e967296b27720004ceac1a9baf04bb4d",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.873945447837,
+      "relative_baseline_error": 5.657062865127571e-05,
+      "candidate": {
+        "total_mw": 1265.3116889330179,
+        "components": {
+          "top": {
+            "total_mw": 0.812945238742202,
+            "dynamic_mw": 0.8129444031510502,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "bb5f0ea2af870f016201da0f27dc038c779ef2f2d63d9562e9a343a8688908ee",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 410.14636022737255,
+            "dynamic_mw": 410.06904840469366,
+            "leakage_mw": 0.0773118226788938,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "fe93fbb81a3c75e54a6edd82ebcef26e6e0e8a068ec9baf32e6d93f250ac3f39",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.39171754685225,
+            "dynamic_mw": 257.3146820068359,
+            "leakage_mw": 0.07703554001636803,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "95b19eadaa77d26c8ea677de73f331579e280b901c21452246753bf7dd67d726",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 414.15171801054385,
+            "dynamic_mw": 413.993239402771,
+            "leakage_mw": 0.1584786077728495,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "efd8be956eb8111aef8f49c744e5b32b00dea6f393e2a4dcd46c7facad42b47e",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.80894790950694,
+            "dynamic_mw": 182.66790732741353,
+            "leakage_mw": 0.1410405820934102,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "cfd177a4a02ffcca4e39d2c9095e54457c0875dae7cbb2857cff76cde0d2379c",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0027183253219310918,
+      "candidate_energy_j": 0.0013529345233916292,
+      "energy_reduction": 0.5022911671107461,
+      "candidate_activity_sha256": "df49b05ffb0494052389d5f58f960b697041ec9077345c3640a5bbc3e352b7e5"
+    },
+    {
+      "workload": "p1-seed01",
+      "baseline": {
+        "total_mw": 1263.561111633628,
+        "components": {
+          "top": {
+            "total_mw": 0.8129450059115584,
+            "dynamic_mw": 0.8129441703204066,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "e8710696768eeb1ef9ec55871faf15c1e286f8fe4c6285c66e0f58075982816b",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.54008931294084,
+            "dynamic_mw": 409.4627723097801,
+            "leakage_mw": 0.0773170031607151,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "6a19adc762b913f0d00a725de1f1227083a975bfd6322de69802a91066a9cffe",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.000988611253,
+            "dynamic_mw": 256.92397728562355,
+            "leakage_mw": 0.07701132562942803,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "6c77a8ffbe891d8b68b576cfd8f964317e466b60983ed3daa0e828f3249dbabd",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.47370110452175,
+            "dynamic_mw": 413.31522166728973,
+            "leakage_mw": 0.1584794372320175,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "88f7f82c5c227503b0ca521ee52754acf7466d25cfc94a868a77198bfcb32dc1",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73338759900076,
+            "dynamic_mw": 182.5923472642899,
+            "leakage_mw": 0.1410403347108513,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "3a941e1a4d88a59e17094e4c762ca3af3151e02acfe26b391893a2225339becc",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.6343011099848,
+      "relative_baseline_error": 5.7919824028696e-05,
+      "candidate": {
+        "total_mw": 1263.4335049794956,
+        "components": {
+          "top": {
+            "total_mw": 0.8129453842613543,
+            "dynamic_mw": 0.8129445486702025,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "f2db9d5ee62caa4a47b3d48824b307c473207413ca59a21a8bfb3443c1ad489e",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.55209508683765,
+            "dynamic_mw": 409.47476029396057,
+            "leakage_mw": 0.07733479287708178,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "0eea8305b2b0fa405929345b625406113a4b7235108dc8e5358a786ced98b487",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.00890093867207,
+            "dynamic_mw": 256.93187117576605,
+            "leakage_mw": 0.07702976290602237,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "2a744fe8b73e02f814e1465d98ad9004cdb2acb9e61e14ec97c0e223849398f4",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.32581461756484,
+            "dynamic_mw": 413.16733509302134,
+            "leakage_mw": 0.1584795245435089,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "407ccd76245ad6d23eabb6cf98a1159cf25b13a405fb1187703fef73d8c8aaf0",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73374895215966,
+            "dynamic_mw": 182.5927086174488,
+            "leakage_mw": 0.1410403347108513,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "2b001d7e15fc7f8ce654d90d9d4f6bd568f31056314f09c04429c14f2c38097a",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0013646839073976672,
+      "candidate_energy_j": 0.0013424360020458633,
+      "energy_reduction": 0.01630260694890784,
+      "candidate_activity_sha256": "02812a3f2b7ac1c414ee3df61f4961176297c9fd0192a3a1e724a3544137a0e1"
+    },
+    {
+      "workload": "p2-seed01",
+      "baseline": {
+        "total_mw": 1263.7838754296736,
+        "components": {
+          "top": {
+            "total_mw": 0.8129432451297602,
+            "dynamic_mw": 0.8129424095386639,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "7e61210eb54d8a9286858afe9f4e93a587f23c5e38d723c03ba1dbbbe38f2165",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.5568219345296,
+            "dynamic_mw": 409.4795063138008,
+            "leakage_mw": 0.07731562072876841,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "bc7fae70d39f626e6becb4b58942e834f45ebfd7551e79212a0a0dc43f39e179",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.9780138364876,
+            "dynamic_mw": 256.9010071456432,
+            "leakage_mw": 0.0770066908444278,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "ccf2bf9c9eaa9f7ed7b902f5f28f21e23b41f069a74939c05e2a151d5af720b8",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.7034911982482,
+            "dynamic_mw": 413.54501247406,
+            "leakage_mw": 0.1584787241881713,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "c578237a2e6943541685a0693444a4369bba184f844a36e495dda7ffd3921787",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.7326052152785,
+            "dynamic_mw": 182.59156495332724,
+            "leakage_mw": 0.1410402619512752,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "21784210ed634c76b8e5e9c4e72340cc63498c86b6971d392a6edb008cee90e5",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.8644969329357,
+      "relative_baseline_error": 6.378967322662188e-05,
+      "candidate": {
+        "total_mw": 1263.6470907443638,
+        "components": {
+          "top": {
+            "total_mw": 0.812943739894878,
+            "dynamic_mw": 0.8129429043037817,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "dc639028cf5e0c6618cc42dbc2454f4037d668c058e4be53120ffa3bdf275d28",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.5723741920665,
+            "dynamic_mw": 409.4950407743454,
+            "leakage_mw": 0.0773334177210927,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "eec56ce5cf6d32c675a0fe58afa9201c86cf08f23303c9b9b23fd5d39fef7fa1",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.9879237780697,
+            "dynamic_mw": 256.9108940660954,
+            "leakage_mw": 0.07702971197431907,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "a2881bfcdbe57140870b85d55f07ed650fcb3f4698c88373fb309d6bba3dde41",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.5407781723189,
+            "dynamic_mw": 413.3822992444039,
+            "leakage_mw": 0.1584789279149845,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "1f05fef0bfbaa8c2d8b567ba963c83cc765d5074932cedfb562bf12d424b22ed",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.7330708620138,
+            "dynamic_mw": 182.59203061461443,
+            "leakage_mw": 0.14104024739935989,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "df4d6755bd829a7d42b82e1cb48ba4fbfc95074f1fd569557f266ffd465efbdc",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0014658629171108782,
+      "candidate_energy_j": 0.0014438558023554175,
+      "energy_reduction": 0.015013078302598237,
+      "candidate_activity_sha256": "e767748bacdce0261592fa327ed10eba443f3c1db109fc4d3b17599d85112c2d"
+    },
+    {
+      "workload": "p3-seed02",
+      "baseline": {
+        "total_mw": 1263.8601389833107,
+        "components": {
+          "top": {
+            "total_mw": 0.8129328405097613,
+            "dynamic_mw": 0.8129320049192756,
+            "leakage_mw": 8.355904856927054e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "33a7867d711caced31204aa4e3920b63c4222f19c5af813c32cecb016720fc68",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.3410199639038,
+            "dynamic_mw": 409.2637225985527,
+            "leakage_mw": 0.07729736535111442,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "9ba3d1d0625f69772b29f19ab42a47de5190e619537337c4376fea9a83a80b36",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.0575200006715,
+            "dynamic_mw": 256.9804936647415,
+            "leakage_mw": 0.07702633592998609,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "6b6ed87d3c0a2d605bd5bcdaf10c88e82b252ea234253a0f0e9c3b09492288a5",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.8915296498453,
+            "dynamic_mw": 413.7330502271652,
+            "leakage_mw": 0.1584794226801023,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "4328cd6d2fc467eb8f8ceb02a797057cd8f3defa05f5a4cd38a70ea118b98dca",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.7571365283802,
+            "dynamic_mw": 182.61609598994252,
+            "leakage_mw": 0.1410405384376645,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "a67440041f5a6c1ea4de6a2cb89fce37805c8646ea6253e91f3e82742be5b4fe",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.9374299751823,
+      "relative_baseline_error": 6.115096367798056e-05,
+      "candidate": {
+        "total_mw": 1265.402449948617,
+        "components": {
+          "top": {
+            "total_mw": 0.812945238742202,
+            "dynamic_mw": 0.8129444031510502,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "1918275ad2d6ca64b4d56b133d1979d8ecbce567aba9e32feb81cf3b1aace681",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 410.1888341101585,
+            "dynamic_mw": 410.11152416467667,
+            "leakage_mw": 0.07730994548182935,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "7360e4f63681d7bb6df5040a9d9ce23a07f9dbc57eadf15ffa64d2a187ae33f7",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.3942173839896,
+            "dynamic_mw": 257.3171816766262,
+            "leakage_mw": 0.07703570736339316,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "a1ed56c99ab4c3fae59904dbb51b30c17538ee3eef0c0e1cfd9707c83a808228",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 414.1975239326712,
+            "dynamic_mw": 414.0390455722809,
+            "leakage_mw": 0.1584783603902906,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "9e0d0dfb2682d26b513f557c03c4367b2da762bd4ee82d2b453fcdffd1a00602",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.80892928305545,
+            "dynamic_mw": 182.66788870096204,
+            "leakage_mw": 0.1410405820934102,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "852f5ee8d07480cde6801eae84883e14814d9d8568c26b18e7e88fe2a706edc1",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0027186010747572704,
+      "candidate_energy_j": 0.0013541830858370119,
+      "energy_reduction": 0.5018823841383496,
+      "candidate_activity_sha256": "68d05fa1f70579335ade5d6d86198e09575542ffb784c5fcb72001d7044aed61"
+    },
+    {
+      "workload": "p1-seed02",
+      "baseline": {
+        "total_mw": 1263.6630067124697,
+        "components": {
+          "top": {
+            "total_mw": 0.812943739894878,
+            "dynamic_mw": 0.8129429043037817,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "f3a35155a3807051031dd15bfdf91862e7c59973fc31e7540f12e63715e07fb6",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.5523757932824,
+            "dynamic_mw": 409.47505831718445,
+            "leakage_mw": 0.07731747609796003,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "88a1453430a0d26be1b3590612c9e532378fd89b6972a228e63e55ba606432a8",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.9837017945247,
+            "dynamic_mw": 256.9066919386387,
+            "leakage_mw": 0.07700985588598996,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "17b91f144879b9dd7a5253eacf94357be08d5457fe332eefe80d0a1eb4df6240",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.5811677988385,
+            "dynamic_mw": 413.4226888418197,
+            "leakage_mw": 0.158478957018815,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "c34472de0c31254c7302e30f66b209f9f20e6ea517a4e0fbc95e1a776ccc3b6f",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73281758592927,
+            "dynamic_mw": 182.59177729487416,
+            "leakage_mw": 0.1410402910551056,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "cdc830a1097d4d9323bcb3162c2cf11fbedc40daef9757641474643bfe17f3b1",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.7398058787107,
+      "relative_baseline_error": 6.0771343819210344e-05,
+      "candidate": {
+        "total_mw": 1263.5336146765824,
+        "components": {
+          "top": {
+            "total_mw": 0.8129440454850978,
+            "dynamic_mw": 0.8129432098940015,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "4a3d9d06162962e32ec5e13db7a8bdc7159b66ba8052a5e03528611a59180b0f",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.56725022988394,
+            "dynamic_mw": 409.4899147748947,
+            "leakage_mw": 0.07733545498922467,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "afb75fb41dbfbb1f7d7ea7a30c6b68f68adb04d22168ea45c8dbc80cda7c02b5",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.99293167417636,
+            "dynamic_mw": 256.9159008562565,
+            "leakage_mw": 0.07703081791987643,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "590a48baf9259e856620eb8ee7143e13e0c688ea4f61dd301d731e640bb70a04",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.42709743184975,
+            "dynamic_mw": 413.26861828565603,
+            "leakage_mw": 0.1584791461937129,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "89576001b05ed18b1e984029eb52b8846f2738cbbedf3f3e5d456326f8722efd",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.7333912951872,
+            "dynamic_mw": 182.59235098958018,
+            "leakage_mw": 0.1410403056070209,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "3d9acee98d87852de4437cefc2f3c3669a6860e6be349f2adf0bdbe77e22195e",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.001444796462094635,
+      "candidate_energy_j": 0.0014225366847474834,
+      "energy_reduction": 0.015406860364870933,
+      "candidate_activity_sha256": "7ecb7349fe38e3b69745b8e5b2828e0aca3b40b6b0890e01498e051cbf79f669"
+    },
+    {
+      "workload": "p2-seed02",
+      "baseline": {
+        "total_mw": 1263.7672674670666,
+        "components": {
+          "top": {
+            "total_mw": 0.812943419752743,
+            "dynamic_mw": 0.8129425841616467,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "5cdf1c9eee69c01c95a2b32da18e3208b3847282635d37493a30bac5e4dcbdc1",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.5536778841051,
+            "dynamic_mw": 409.4763621687889,
+            "leakage_mw": 0.07731571531621739,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "7ca9d7b5718482d6abe5489c3a6ed721ba0ffc083f9e61a083e5c2e4943faa04",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.98056100372924,
+            "dynamic_mw": 256.9035515189171,
+            "leakage_mw": 0.07700948481215164,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "a862b15e2183ba87f3457852e2678f1e466dac4f0b026d1f80cfa6b5fdfb12bc",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.6873681418365,
+            "dynamic_mw": 413.5288894176483,
+            "leakage_mw": 0.1584787241881713,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "99cd12618881107e5e5645df87d2a09008c0fe5d7dd45600bf5ebe8ac3d8c76d",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73271701764313,
+            "dynamic_mw": 182.5916767120361,
+            "leakage_mw": 0.1410403056070209,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "170af69f4c7b0cbc00554fced34e6b57851012a8ee81c5aac54f3ececa1d8e46",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.8502023028445,
+      "relative_baseline_error": 6.562077976235425e-05,
+      "candidate": {
+        "total_mw": 1263.6179581229428,
+        "components": {
+          "top": {
+            "total_mw": 0.8129438417582846,
+            "dynamic_mw": 0.8129430061671883,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "ad9f20a06a01d45ce6a049c43faf6986060edae72fc15202b3dc89261c9c2b0c",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.5655798591907,
+            "dynamic_mw": 409.48824584484106,
+            "leakage_mw": 0.07733401434961706,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "c46c0d0f59a78c3c71628ca509a55ab1f48f3e5381845fca220efef981f0b939",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.9885628618067,
+            "dynamic_mw": 256.9115310907364,
+            "leakage_mw": 0.07703177107032388,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "3a737c2d30dda9a4470e31318fbd9d71394f4599e815beb92ab27cc1e03aa6e5",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.51768144522794,
+            "dynamic_mw": 413.3592024445534,
+            "leakage_mw": 0.1584790006745607,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "e5b9ca622ce409659ea995c90bcf54eac686a52cfe9df0a6f2bae77da4fc4965",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73319011495914,
+            "dynamic_mw": 182.59214982390404,
+            "leakage_mw": 0.1410402910551056,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "e6ad9a7cb913e50b5eb2fdf9fe3e1b27da416fbe44ffd95147ffab3dfed51fde",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0014576038909511653,
+      "candidate_energy_j": 0.001435583726043894,
+      "energy_reduction": 0.015107098055907264,
+      "candidate_activity_sha256": "756ed6bc233de7c76c39fecfb62054952668e8137acfdc1917a2e02832063b9f"
+    },
+    {
+      "workload": "p3-seed03",
+      "baseline": {
+        "total_mw": 1263.833365773045,
+        "components": {
+          "top": {
+            "total_mw": 0.8129328405097613,
+            "dynamic_mw": 0.8129320049192756,
+            "leakage_mw": 8.355904856927054e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "c89706ddaa191ceff9b17c39dfbf02bbd14a4091e8789ead2fe8266baf2087b5",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.3350423645461,
+            "dynamic_mw": 409.25774723291397,
+            "leakage_mw": 0.07729513163212687,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "43d30462a4c0ec0c33524ce010f6d4d5d0ac108606d19d7a68c6b4466bf7ab56",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.05888222728385,
+            "dynamic_mw": 256.9818571209907,
+            "leakage_mw": 0.07702510629314929,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "e45d08883f3f7b334d341be10f0a179c1548e3032df053c20f12d9aafe38fe27",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.86929730651906,
+            "dynamic_mw": 413.71081769466406,
+            "leakage_mw": 0.1584796118550003,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "58e02597c4dc49418d4a468f499d0c05a5c7e1ef6d18f2731e115410910f0ba2",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.75721103418618,
+            "dynamic_mw": 182.61617049574852,
+            "leakage_mw": 0.1410405384376645,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "e709f29c3ead30c906cd6bd5954d4acdc3483da6cce3aabd8339f1a9f87ef8e5",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.908842599473,
+      "relative_baseline_error": 5.9716985817415136e-05,
+      "candidate": {
+        "total_mw": 1265.396472050945,
+        "components": {
+          "top": {
+            "total_mw": 0.812945238742202,
+            "dynamic_mw": 0.8129444031510502,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "767717e65a693f5190ed5bab88a12f58faa49e9122d93d5692a825566e402228",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 410.1806585676968,
+            "dynamic_mw": 410.10335087776184,
+            "leakage_mw": 0.07730768993496895,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "ee05cabe47db87ef9c26867f710572aecbbba87bee7c61f551259c9f0932e851",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.40196549304534,
+            "dynamic_mw": 257.32493028044706,
+            "leakage_mw": 0.0770352125982754,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "ff303b50706696500545308490d92ea0549a2538474183a8b17370c375600523",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 414.1914295760216,
+            "dynamic_mw": 414.0329509973526,
+            "leakage_mw": 0.158478578669019,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "4456674866d56a048e6160ded8e100cb58d90afa5249dd28d197609e0a764c80",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.80947317543905,
+            "dynamic_mw": 182.66843259334564,
+            "leakage_mw": 0.1410405820934102,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "057a734f1b61a5d9f93af7f965cd47f60de7a8c20c71d59e9901af23fd564407",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0027148530913507357,
+      "candidate_energy_j": 0.0013512283147501607,
+      "energy_reduction": 0.5022830815210422,
+      "candidate_activity_sha256": "68af93927496806db674011f5c253e8e608f43e21306c6be748ad21cdbe33a40"
+    },
+    {
+      "workload": "p1-seed03",
+      "baseline": {
+        "total_mw": 1263.6074305325947,
+        "components": {
+          "top": {
+            "total_mw": 0.812943739894878,
+            "dynamic_mw": 0.8129429043037817,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "f3a35155a3807051031dd15bfdf91862e7c59973fc31e7540f12e63715e07fb6",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.53290811012266,
+            "dynamic_mw": 409.4555899500847,
+            "leakage_mw": 0.07731816003797576,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "59fd821a954566fffd0c73cbf9423d29c1eb260aa4b4bc8c5d450bc15590a23d",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.97966032021213,
+            "dynamic_mw": 256.90264999866486,
+            "leakage_mw": 0.07701032154727727,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "bede6efc2eddb3641bb1f399493eb9b8cc4c7fbdd2cbc2e0aac7c76d8f1bf588",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.54919763398357,
+            "dynamic_mw": 413.39071840047836,
+            "leakage_mw": 0.1584792335052043,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "0455d7f0378c207224332368675a267e33881399af2100c751919436e567e89a",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.7327207283815,
+            "dynamic_mw": 182.5916804373264,
+            "leakage_mw": 0.1410402910551056,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "56a75fb9b0affe8cca047c3f2ba7c514452fa753bd4d8180775b7fc8b24c06f5",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.6808024026573,
+      "relative_baseline_error": 5.8062027945005035e-05,
+      "candidate": {
+        "total_mw": 1263.4679811151202,
+        "components": {
+          "top": {
+            "total_mw": 0.8129440454850978,
+            "dynamic_mw": 0.8129432098940015,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "4a3d9d06162962e32ec5e13db7a8bdc7159b66ba8052a5e03528611a59180b0f",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.54366250662133,
+            "dynamic_mw": 409.46632623672485,
+            "leakage_mw": 0.07733626989647746,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "766d2980f7d61c35442e6a281191d8c9adb7bc475debad4b360abe9cfe8460b6",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.9872741805739,
+            "dynamic_mw": 256.9102421402931,
+            "leakage_mw": 0.07703204028075561,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "f54cff3f0465aadc2d8a49004c00e89d7c97a80dab31a3e140d4ff3fa14053b7",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.39083574712276,
+            "dynamic_mw": 413.23235630989075,
+            "leakage_mw": 0.1584794372320175,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "e7c284d54597a08da4b50dca0f093f7686e94767e9aefd583fb846971940ec71",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73326463531706,
+            "dynamic_mw": 182.59222432971004,
+            "leakage_mw": 0.1410403056070209,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "b0a42d651eb481703d504fd2a472123a443f4abcfd24044f895136513e846cd8",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.001444732919625137,
+      "candidate_energy_j": 0.0014224627918586468,
+      "energy_reduction": 0.015414702235945765,
+      "candidate_activity_sha256": "c1a2f3c2532342354aa8a06b06354e2737d3dc64d3645eca16f33b68957df74a"
+    },
+    {
+      "workload": "p2-seed03",
+      "baseline": {
+        "total_mw": 1263.5843019586375,
+        "components": {
+          "top": {
+            "total_mw": 0.8129451805345411,
+            "dynamic_mw": 0.8129443449433893,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "6074fba183df6ebdf60ae79e501862b96f5af9bc6c0e57231d7bd08766210990",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.5299698456074,
+            "dynamic_mw": 409.4526544213295,
+            "leakage_mw": 0.07731542427791283,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "cd0041e71df238a0525ab22230207ba2b73038e6c8d2a2104ddaf2dfa51da013",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.0008115362725,
+            "dynamic_mw": 256.9238021969795,
+            "leakage_mw": 0.07700933929299936,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "bf7b23339134a682c19029262aa0d2ee6a080b867cbca447e7013e95aa953adb",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.5072064236737,
+            "dynamic_mw": 413.34872692823404,
+            "leakage_mw": 0.1584794954396784,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "6243a3409c62342cee7f135625452f39da79e628997ffa4d1300d5b6451e362b",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73336897254924,
+            "dynamic_mw": 182.5923286378384,
+            "leakage_mw": 0.1410403347108513,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "47c9b5eae7fb19bbcb7ac78cee09e7fdc39f1810562b9e046c6315966c69f9d8",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.656910253328,
+      "relative_baseline_error": 5.7458867277482284e-05,
+      "candidate": {
+        "total_mw": 1263.4505798694065,
+        "components": {
+          "top": {
+            "total_mw": 0.8129455879881675,
+            "dynamic_mw": 0.8129447523970157,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "9a8fad2f7a57a8d97171626f7d527bc8891aca509ccf6ecfa2a2ad3349bce7d0",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.5411266389419,
+            "dynamic_mw": 409.46379303932184,
+            "leakage_mw": 0.07733359962003306,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "c75d8539464d3334099aa65e2015f3f9b22ec33015adf97b9a89379d6811a5ae",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.00805054657394,
+            "dynamic_mw": 256.93102180957794,
+            "leakage_mw": 0.07702873699599877,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "c9cf506699cceddc8add8d10e11ad110de8d5657653cf70e364ad2a0dd47830f",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.354760297807,
+            "dynamic_mw": 413.1962805986405,
+            "leakage_mw": 0.1584796991664916,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "35ea9d55f148bc502141821263dbb0b4df2bf5ec9c274e780a98ba69e9d469df",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73369679809545,
+            "dynamic_mw": 182.5926564633846,
+            "leakage_mw": 0.1410403347108513,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "f75a5b12f37ce9eadc74a7eb0d1e5b1517f1173caddbe33fe61c7c0a314344cd",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.001356798915914126,
+      "candidate_energy_j": 0.0013348102686204307,
+      "energy_reduction": 0.016206268324500228,
+      "candidate_activity_sha256": "78614af4eb5c5b2744cbcfb2604540e19a9db6471d601ae1bb7db9db8066df5b"
+    },
+    {
+      "workload": "p3-seed04",
+      "baseline": {
+        "total_mw": 1263.861732607203,
+        "components": {
+          "top": {
+            "total_mw": 0.8129328405097613,
+            "dynamic_mw": 0.8129320049192756,
+            "leakage_mw": 8.355904856927054e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "a0d72f47b44f865fdbe75b6acb46c98febfdf8e3919536bf56a649bceb961d2d",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.34983063925756,
+            "dynamic_mw": 409.27253663539886,
+            "leakage_mw": 0.07729400385869667,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "7b8b6ce537785755124e1801bdf6601035d42f364ba1fc11f0895c98d1d9abe8",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.0585135035799,
+            "dynamic_mw": 256.9814883172512,
+            "leakage_mw": 0.07702518632868305,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "8b0490a346f998b97c95dd6e607ad3b39b844287f6a33fc359ef63a6b8dd2e3d",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.88328927860124,
+            "dynamic_mw": 413.72480988502497,
+            "leakage_mw": 0.1584793935762718,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "97a2f39927d9ca76e8ebbf78b50aed4e5b17b9c8b887f7db0255896b7fe2c146",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.75716634525452,
+            "dynamic_mw": 182.61612579226494,
+            "leakage_mw": 0.1410405529895797,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "7bc6588476b7913a27e561b6e331f7a23d017d32758cde5a00c6a79077dd7062",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.9389528840427,
+      "relative_baseline_error": 6.109494185890796e-05,
+      "candidate": {
+        "total_mw": 1265.433642837472,
+        "components": {
+          "top": {
+            "total_mw": 0.812945238742202,
+            "dynamic_mw": 0.8129444031510502,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "9820787eed0d91e4bea3b951503a0569bebeaa430b89159cae2033c55874aae5",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 410.20775595825404,
+            "dynamic_mw": 410.1304486393929,
+            "leakage_mw": 0.07730731886113063,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "8cbb29ef33946bdae51bc3985813e767b807b46d5cef89f06edd5e2b1cb0ace2",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.39479473850224,
+            "dynamic_mw": 257.31775909662247,
+            "leakage_mw": 0.07703564187977463,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "a7baa8a2fd8849f761da8478944f90382d189c06876dfffa27acc5e12e993f57",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 414.20916173956357,
+            "dynamic_mw": 414.0506833791733,
+            "leakage_mw": 0.1584783603902906,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "f72ffd135037cafefcaf98f6bd05ac53501c4150caf70e6a67196d9e082ce307",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.80898516240993,
+            "dynamic_mw": 182.66794458031652,
+            "leakage_mw": 0.1410405820934102,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "176160a4c61d1045cc047ae7e9d91744c437c3e8e3da6fded0a0041e70d5ba64",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0027155206800625106,
+      "candidate_energy_j": 0.0013542670845646623,
+      "energy_reduction": 0.5012864035587137,
+      "candidate_activity_sha256": "f8b08677e86ef7482a41cf601a71e6390b8b0c8754bf1a6e18a8493a35de6afc"
+    },
+    {
+      "workload": "p1-seed04",
+      "baseline": {
+        "total_mw": 1263.7170986406472,
+        "components": {
+          "top": {
+            "total_mw": 0.8129432451297602,
+            "dynamic_mw": 0.8129424095386639,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "537534a74332357e629fd555315cd1d288b16477c1b59c497addbb4034033dcf",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.55776993359905,
+            "dynamic_mw": 409.4804525375366,
+            "leakage_mw": 0.07731739606242627,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "bf627c50f28b315e991723191f9958de8b29a4e7862305123091c8609e6ced4c",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.97894990298664,
+            "dynamic_mw": 256.90194219350815,
+            "leakage_mw": 0.07700770947849378,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "4542923eee7728968673e87dc31889cc8075e970102b66fe5a627209d303c0be",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.63478191487957,
+            "dynamic_mw": 413.4763032197952,
+            "leakage_mw": 0.1584786950843409,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "115e5d7387919287894bc0716bb6d21dbcef9dd2ebef1290106fbd92c5231461",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.7326536440523,
+            "dynamic_mw": 182.59161338210103,
+            "leakage_mw": 0.1410402619512752,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "a6f1cd7bf977fe4656240644c8430b8de3d803478ab7bb708b89f706c4b3c6f8",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.795768084517,
+      "relative_baseline_error": 6.224854193725982e-05,
+      "candidate": {
+        "total_mw": 1263.5732748446953,
+        "components": {
+          "top": {
+            "total_mw": 0.812943739894878,
+            "dynamic_mw": 0.8129429043037817,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "3e6eec1c74649854bdf2e88345af1bcdb5d80027e6f5227864e5a60b6e718620",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.5712289417861,
+            "dynamic_mw": 409.4938933849335,
+            "leakage_mw": 0.07733555685263127,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "38ec75b86c34ba62e2dec1d70210a6720298b838460c138ff03d09e9a8564cc3",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.98609319078963,
+            "dynamic_mw": 256.90906122326845,
+            "leakage_mw": 0.07703196752117947,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "e0d70044ac685d9dfad59991786070a721bb48778c9db98a3ded4dbef65ed4af",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.4698859561468,
+            "dynamic_mw": 413.31140697002417,
+            "leakage_mw": 0.1584789861226454,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "95d895c75534d42ee65fc5c0b9a4c19d5bc776c1bee3c16e5b99747af9c6f88b",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.733123016078,
+            "dynamic_mw": 182.59208276867864,
+            "leakage_mw": 0.14104024739935989,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "63fbf1ea79b5aebc2ed59655d81935d1b2aeff8755ca8054a988e59529b840ce",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0014658107370552596,
+      "candidate_energy_j": 0.0014438346382340396,
+      "energy_reduction": 0.014992453163065855,
+      "candidate_activity_sha256": "d28cf9d8e671e419e488d17a3517c2703a34cce692b69a18e676720fdb039971"
+    },
+    {
+      "workload": "p2-seed04",
+      "baseline": {
+        "total_mw": 1263.6694595628271,
+        "components": {
+          "top": {
+            "total_mw": 0.8129449477038975,
+            "dynamic_mw": 0.8129441121127456,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "922ffc1ca8b39e56b116fb026f71bdd0495bba5783e4ac64d015163faa721e06",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.5455565184238,
+            "dynamic_mw": 409.4682410359382,
+            "leakage_mw": 0.07731548248557374,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "3cf5b84e12df0da2b75248c588a490e5f1177d8178544ec001ca1a1c1f3ff52f",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.9988203540561,
+            "dynamic_mw": 256.92181289196014,
+            "leakage_mw": 0.0770074620959349,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "2458c14bded9a9433bc2b6bbaf093cccd8963e6d72eab11b50ee4c01c513ba86",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.5787166451337,
+            "dynamic_mw": 413.4202376008034,
+            "leakage_mw": 0.1584790443303064,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "c179769afca162471294dd40d46d2f331480988c7f5bcc62b5b8a7d31ef0e547",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73342109750962,
+            "dynamic_mw": 182.5923807919026,
+            "leakage_mw": 0.1410403056070209,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "cc441f6042e5a277df6d67676a60eea3f811ef3e1df1e3728abcaacd88892c6c",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.7486094891096,
+      "relative_baseline_error": 6.263106893900083e-05,
+      "candidate": {
+        "total_mw": 1263.5120374532037,
+        "components": {
+          "top": {
+            "total_mw": 0.812945238742202,
+            "dynamic_mw": 0.8129444031510502,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "1ec4540a6d1f9c6b383eeffbea894fad0611b6a5e176d9f131afc4d929608cd6",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.5540464695659,
+            "dynamic_mw": 409.4767123460769,
+            "leakage_mw": 0.07733412348898128,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "509fc7ff093a48aed05a875460e3d22f41d10f157af2e7cbf4422b258e537d4e",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.0047999397502,
+            "dynamic_mw": 256.9277733564377,
+            "leakage_mw": 0.07702658331254497,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "6ae65d9e5d93c7c9c48b21e68094585cf6b8dc50486b6c5f732447101560c5c7",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.40656393731484,
+            "dynamic_mw": 413.2480844855309,
+            "leakage_mw": 0.1584794517839327,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "72f8517138cf9492e29cfb5e7fe8f913d1dd39b3b17c76fba7a7b087fe202e48",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73368186783046,
+            "dynamic_mw": 182.59264156222343,
+            "leakage_mw": 0.1410403056070209,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "46348104b308ee3b08637ae09aae83c2b3fe95524a615957db92955112f96e25",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.001369602870357979,
+      "candidate_energy_j": 0.0013478893713143286,
+      "energy_reduction": 0.015853865024373803,
+      "candidate_activity_sha256": "e1cf904135bcbf1f2449d6136ad54a22c4127934d5304d488ebad1db25a233ac"
+    },
+    {
+      "workload": "p3-seed05",
+      "baseline": {
+        "total_mw": 1263.8331109180776,
+        "components": {
+          "top": {
+            "total_mw": 0.8129328696135918,
+            "dynamic_mw": 0.8129320340231061,
+            "leakage_mw": 8.355904856927054e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "d87cc822ecd4aa23ea842624fa95b06e8015e4fba8754854ccf53b35df950618",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.3423805607017,
+            "dynamic_mw": 409.26508605480194,
+            "leakage_mw": 0.07729450589977205,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "b76a76ff62be0effedecda8eece6fb65f23c5071fa3b669318ffc1ba74b7bc3d",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.055338624923,
+            "dynamic_mw": 256.9783106446266,
+            "leakage_mw": 0.0770279802964069,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "a5c903f79c6327811a68f1725dfec1c454f6e06cab1d3d8fbb7e106570384ac7",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.86521428648854,
+            "dynamic_mw": 413.70673477649694,
+            "leakage_mw": 0.15847950999159371,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "8becc7b6a6fb925d60b9720b58043f72336093584dfeac7676942fae5c8f3bd3",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.7572445763508,
+            "dynamic_mw": 182.6162040233612,
+            "leakage_mw": 0.1410405529895797,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "08d0edc476069af01026518d922080b711c849b30f55e083028cf6369b95ab0e",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.9086287081473,
+      "relative_baseline_error": 5.9749406210451994e-05,
+      "candidate": {
+        "total_mw": 1265.368777260612,
+        "components": {
+          "top": {
+            "total_mw": 0.812945238742202,
+            "dynamic_mw": 0.8129444031510502,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "d8b67b4aa321ff24f0f7cb7d5272e77bfbb80b3f98ffe2d5942132b5c82fa9e9",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 410.19559091364493,
+            "dynamic_mw": 410.118281841278,
+            "leakage_mw": 0.07730907236691564,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "251c964511e975526a95a2884bd73e342f5df9b67262e88d71f025a0e5681aef",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.39276170497766,
+            "dynamic_mw": 257.31572508811956,
+            "leakage_mw": 0.07703661685809493,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "b55fc061d8acb66f57e540fbfc1e6975bf005fd03bfd7e5ca668018cc4359541",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 414.15802112896927,
+            "dynamic_mw": 413.999542593956,
+            "leakage_mw": 0.1584785350132734,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "15edcaf2ad84a1604dcc4366f856c2cd9cb6e059947de4e3683b9b60c526a655",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.80945827427786,
+            "dynamic_mw": 182.66841769218445,
+            "leakage_mw": 0.1410405820934102,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "8e5c6d8f9d7761a84bddd77ef00f17ba2bfd14f9a397b0f421c2fa426d53d41b",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.002712729304267889,
+      "candidate_energy_j": 0.0013510975119200182,
+      "energy_reduction": 0.5019416387052109,
+      "candidate_activity_sha256": "2bf0f16d73d283197c1b414bce35361559667d30ba54359c09f9116d75d487bc"
+    },
+    {
+      "workload": "p1-seed05",
+      "baseline": {
+        "total_mw": 1263.5654795874345,
+        "components": {
+          "top": {
+            "total_mw": 0.8129448021847452,
+            "dynamic_mw": 0.8129439665935934,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "cceaa4429b7bbc50d58de0080f1bf1c9c4f61275a5ebbdc1ed2a2af466a2cf3e",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.54294306720834,
+            "dynamic_mw": 409.4656258821487,
+            "leakage_mw": 0.07731718505965546,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "07f235fa2f343b6b8340b287c94ee717d2474498b26cefd1a8df3113514d4662",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.999325734796,
+            "dynamic_mw": 256.92231580615044,
+            "leakage_mw": 0.0770099286455661,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "45c554fb54a1bc472aa530a110a9069b507ca381c87c3990b9c8cdc4f6e19411",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.4768672229257,
+            "dynamic_mw": 413.3183881640435,
+            "leakage_mw": 0.1584790588822216,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "fe2201781b35ad67e9dd25626e130664c2d96cca5a763555f670449680822d5d",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73339876031974,
+            "dynamic_mw": 182.5923584401608,
+            "leakage_mw": 0.1410403201589361,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "4497f1f97706fb45f7516b1d245adac647cb187da43c1856b5f109adba62ec2a",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.6398388486007,
+      "relative_baseline_error": 5.8845296642351386e-05,
+      "candidate": {
+        "total_mw": 1263.4228499944056,
+        "components": {
+          "top": {
+            "total_mw": 0.812945238742202,
+            "dynamic_mw": 0.8129444031510502,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "7304e54210a0d575da6a91e9870fb6226ebad22c67b1fcd7548caf86f8bf9512",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.55203619523667,
+            "dynamic_mw": 409.47470068931574,
+            "leakage_mw": 0.07733550592092797,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "0f196320d65baa2f796a1e4e0c645fb16442ff95619e6bde4496f2b5df18abac",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.00610596686596,
+            "dynamic_mw": 256.9290772080421,
+            "leakage_mw": 0.07702875882387161,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "ece4e89b2e57880359bdb095fd26741c3861c4ebdf658759b0882f7782a03581",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.3180881617591,
+            "dynamic_mw": 413.1596088409424,
+            "leakage_mw": 0.1584793208166957,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "27fc9f978cbbc51e0db15ce716be8e79fa132c52e1094257748e9fe9454d46a8",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73367443180177,
+            "dynamic_mw": 182.59263411164284,
+            "leakage_mw": 0.1410403201589361,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "cb194d485df5f00d4a0458bac25ad96a1f2a6dbf78996decdf126a879deeba18",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0013732808701800113,
+      "candidate_energy_j": 0.0013513191776685163,
+      "energy_reduction": 0.015992134594153495,
+      "candidate_activity_sha256": "3bc53e43e4965c8fe444ad591ffd45f26b9981ffc8d34be3ad0de3fd7a988401"
+    },
+    {
+      "workload": "p2-seed05",
+      "baseline": {
+        "total_mw": 1263.578128992542,
+        "components": {
+          "top": {
+            "total_mw": 0.8129452096383716,
+            "dynamic_mw": 0.8129443740472198,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "6e3f778094f5d44df8fb200d9b02ab41117baaafdf31804db99e864304508649",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.526475777966,
+            "dynamic_mw": 409.4491600990296,
+            "leakage_mw": 0.07731567893642932,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "c20178f3c48baa7f663da157eaed6e601396ff991d3943f51c4fa3f52126333d",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.0008336333558,
+            "dynamic_mw": 256.923820823431,
+            "leakage_mw": 0.07701280992478132,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "94a0372dcad5bfa2bed97ab8320cae4be1104910ee2b246d802b2e57bf6aac7e",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.5045091097709,
+            "dynamic_mw": 413.346029818058,
+            "leakage_mw": 0.1584792917128652,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "09d1ff585570d01dfa4a058b271dd132eb28d80df4277f0aec22c5277097c08e",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73336526181083,
+            "dynamic_mw": 182.59232491254807,
+            "leakage_mw": 0.1410403492627665,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "3893b8ed3b874b3e1c95d897d98b519dccf2f93e15ec86940c8438b1d49d3665",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.6533263930937,
+      "relative_baseline_error": 5.950793542919275e-05,
+      "candidate": {
+        "total_mw": 1263.4227710429896,
+        "components": {
+          "top": {
+            "total_mw": 0.8129457044034893,
+            "dynamic_mw": 0.8129448688123375,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "09e8983d5380c11f9e552425e2713b7e4ce297a8049d21aa771c489adc4d4345",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.5342130749486,
+            "dynamic_mw": 409.4568789005279,
+            "leakage_mw": 0.07733417442068458,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "303477fab0206d6f26c299d3a732a5fbec0d807134695713a02a108032c277a7",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.00692158716265,
+            "dynamic_mw": 256.9298893213272,
+            "leakage_mw": 0.07703226583544165,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "a73dd3a1cccb7ca8a7b6c5bcb6639fb6ad2f60cedb78b97c3a724bee6988268b",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.33503111673053,
+            "dynamic_mw": 413.1765514612198,
+            "leakage_mw": 0.1584796555107459,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "9477446ad13a13b713dd7e783948db064c66db796453fd72cb74d77d11539215",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73365955974438,
+            "dynamic_mw": 182.59261921048162,
+            "leakage_mw": 0.1410403492627665,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "c921b06d5d3a67f55022e603ffd43e095071d2799fdb9312fb747276b3c47f21",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.001353026824743924,
+      "candidate_energy_j": 0.00133131911075884,
+      "energy_reduction": 0.016043816418194412,
+      "candidate_activity_sha256": "b9a971f706db0a1f0e064dacf17e14cc48dab40bf3d52107058da77ef00bdad1"
+    },
+    {
+      "workload": "p3-seed06",
+      "baseline": {
+        "total_mw": 1263.8187548570763,
+        "components": {
+          "top": {
+            "total_mw": 0.8129328405097613,
+            "dynamic_mw": 0.8129320049192756,
+            "leakage_mw": 8.355904856927054e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "c560d0ebead76374d836cdff9a5e3151a0268397cfbadce369f6b8adf95f9307",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.33435322222067,
+            "dynamic_mw": 409.25705432891846,
+            "leakage_mw": 0.0772988933022134,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "d2b6a9e676c5b283671f7c99cb42a3ae5e39e4ad7ed991fbccd38417f67c8557",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.058982460876,
+            "dynamic_mw": 256.9819577038288,
+            "leakage_mw": 0.07702475704718381,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "4a7a3d689199a4b5d1c6fb0aa4ee914f9016d2e273f0caaf0aee9bfe4368f7ca",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.855454113218,
+            "dynamic_mw": 413.6969745159149,
+            "leakage_mw": 0.158479597303085,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "9ca819fd0876fb44f006042d3da140c5dc890b58f0a14a9220d517fbbde2ab6f",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.75703222025183,
+            "dynamic_mw": 182.61599168181417,
+            "leakage_mw": 0.1410405384376645,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "83170ac89c2f1a3ba74b8d30c2248c4ad0eb0db817c5c12dc7c7984c61627529",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.891538240411,
+      "relative_baseline_error": 5.7586732035486143e-05,
+      "candidate": {
+        "total_mw": 1265.3801802359724,
+        "components": {
+          "top": {
+            "total_mw": 0.812945238742202,
+            "dynamic_mw": 0.8129444031510502,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "2f6db0b7ecb77cbdc4124232d1baa015ce42d340755ecfa325db104f1dd7c302",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 410.1874183979817,
+            "dynamic_mw": 410.11010855436325,
+            "leakage_mw": 0.07730984361842275,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "99f2d6b2c94097cd3140911aa559d8373e0a23822140757ff9aef447489fa045",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.39830767997773,
+            "dynamic_mw": 257.3212720453739,
+            "leakage_mw": 0.07703563460381702,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "204a116d5fd9d95fa9fc507907a3e1ae5fa7ba2b4980e52155e3d1fcc46b8204",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 414.172251810669,
+            "dynamic_mw": 414.0137732028962,
+            "leakage_mw": 0.1584786077728495,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "34a0da7b4bd22a1e146c131eb2a5b51e94bcd8e8746598121d1bb5786a9ba1c8",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.80925710860177,
+            "dynamic_mw": 182.66821652650836,
+            "leakage_mw": 0.1410405820934102,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "5be35693ea5e494ccfa022e22a87bc8a128b706670ed7b170f560538d9d7da23",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0027181076342586625,
+      "candidate_energy_j": 0.0013500973833027706,
+      "energy_reduction": 0.5032950990290727,
+      "candidate_activity_sha256": "dfe929efad6961cabd036555d402300f751f643f06d8332e6884e59d297db6b7"
+    },
+    {
+      "workload": "p1-seed06",
+      "baseline": {
+        "total_mw": 1263.5433233797287,
+        "components": {
+          "top": {
+            "total_mw": 0.8129450059115584,
+            "dynamic_mw": 0.8129441703204066,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "884286039480a189d187dc745c0f7c124493070fc350ba871b7bc8c7909c890d",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.53817462286685,
+            "dynamic_mw": 409.46085751056677,
+            "leakage_mw": 0.07731711230007932,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "421b05feccc6addef5b22ad16c558cc169bfa925f110a7560a254e7a3a17017b",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.00127180607524,
+            "dynamic_mw": 256.92426040768623,
+            "leakage_mw": 0.07701139838900417,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "27e808f4dca86d172ee75ee5ed520b52d26ebe5ad5020790daa2386c6634ae0e",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.45750335312914,
+            "dynamic_mw": 413.299024105072,
+            "leakage_mw": 0.1584792480571195,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "9a05aa74c0f1187702ab911df91b1cb42092a06c4c6551cd3f205513a1571e56",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73342859174596,
+            "dynamic_mw": 182.5923882424832,
+            "leakage_mw": 0.1410403492627665,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "d462142bf1c06672d1e406fe643d3febed3d2bb1e3f462a54bbdc365d461cba5",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.6179843457535,
+      "relative_baseline_error": 5.9085077095843985e-05,
+      "candidate": {
+        "total_mw": 1263.4046321170374,
+        "components": {
+          "top": {
+            "total_mw": 0.8129453842613543,
+            "dynamic_mw": 0.8129445486702025,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "006b6fcdeb864de19c30090cca281997482d9276ac15a861f3072042d1301834",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.54767783841817,
+            "dynamic_mw": 409.4703420996666,
+            "leakage_mw": 0.07733573875157163,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "b312076ada775cff43464f02eb0312ae1a1fa4cabfd6bef526da2b6f9e3396a6",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.00758304446936,
+            "dynamic_mw": 256.93055242300034,
+            "leakage_mw": 0.07703062146902084,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "67dbf97488629b96cfe2cc961fae0352dab1e1a832ad360a92f341c1813dec55",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.3026880590478,
+            "dynamic_mw": 413.14420849084854,
+            "leakage_mw": 0.1584795681992546,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "a50837ed745105bb4add4a5b9bc0894b9e6bc5b08250c3bd3e8efb9c74f874b1",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73373779084068,
+            "dynamic_mw": 182.5926974415779,
+            "leakage_mw": 0.1410403492627665,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "924b41f28872b0439bb4cd64803f2fdcb12b9f674687c85d530234dd30290c39",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0013650184876803546,
+      "candidate_energy_j": 0.0013430622941720167,
+      "energy_reduction": 0.016084905593952148,
+      "candidate_activity_sha256": "190596a7485026072f4949f16776dd0e7b652e02cd80254211fcb075881e658a"
+    },
+    {
+      "workload": "p2-seed06",
+      "baseline": {
+        "total_mw": 1263.7110012863034,
+        "components": {
+          "top": {
+            "total_mw": 0.8129435943757257,
+            "dynamic_mw": 0.8129427587846294,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "9fe2e6a457b36c7fb61e7f34f7f70a0671cbc791dba4d46f3465650c0cbb21d0",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.54180223343434,
+            "dynamic_mw": 409.46448594331747,
+            "leakage_mw": 0.07731629011686891,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "60226d85bc064acaf795376ccc69cd4ef49cf08371e356db899f1a53045a64a7",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.98025534074986,
+            "dynamic_mw": 256.9032423198223,
+            "leakage_mw": 0.07701302092755213,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "b3a3352348496704c83c71743f010b040d6adb9b9d9581ae1cfac7875de9d838",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.64318625710433,
+            "dynamic_mw": 413.4847074747085,
+            "leakage_mw": 0.1584787823958322,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "726eb53d3a276cdf8d5d33c574ddef762677bb3bab6b3112dcfb5c1afbce2526",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.732813860639,
+            "dynamic_mw": 182.5917735695839,
+            "leakage_mw": 0.1410402910551056,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "779f4632c68e33fb05ae7feaabd47c5b66b4ed6456ec1f76752275e2d8960a68",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.789082046994,
+      "relative_baseline_error": 6.178306317083937e-05,
+      "candidate": {
+        "total_mw": 1263.574077295509,
+        "components": {
+          "top": {
+            "total_mw": 0.8129439872774369,
+            "dynamic_mw": 0.8129431516863406,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "4b406e7f78781a2a442670fab1e579207b893eeb110a48ce307c72a2d179912d",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.55453082278837,
+            "dynamic_mw": 409.47719663381577,
+            "leakage_mw": 0.0773341889725998,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "e2916cf1af7201cec0ec6d4c917939cdf080c0ace82f57e19cbeabd33f84eae8",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.98817436204985,
+            "dynamic_mw": 256.911139935255,
+            "leakage_mw": 0.07703442679485306,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "150af53e5a64f1b06c9d0be46eec274257ec66cd78b5d97b11e536f8ef52bf80",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.4852193819825,
+            "dynamic_mw": 413.32674026489263,
+            "leakage_mw": 0.1584791170898825,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "a1f605a013c395690e421121527187aab8bb38bca2ef423e68852a2d6a786637",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73320874141064,
+            "dynamic_mw": 182.59216845035553,
+            "leakage_mw": 0.1410402910551056,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "6ec4f6133b3db0caccae3b9775b190309b2e8d2b17425d669dd0ea872358335d",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.00144965343801557,
+      "candidate_energy_j": 0.0014279524290108816,
+      "energy_reduction": 0.014969791010460254,
+      "candidate_activity_sha256": "7fbac4fce3dda7552ee21ac191e13efb7eb79559f325060be2793f36c59cbcae"
+    },
+    {
+      "workload": "p3-seed07",
+      "baseline": {
+        "total_mw": 1263.8140578335347,
+        "components": {
+          "top": {
+            "total_mw": 0.8129328405097613,
+            "dynamic_mw": 0.8129320049192756,
+            "leakage_mw": 8.355904856927054e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "b7388cbd2e9ba8c6d8dedd526d0e1ed01293d8b7fba0794aa898dc4e7d2d4f16",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.3314203855698,
+            "dynamic_mw": 409.25412625074387,
+            "leakage_mw": 0.07729413482593372,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "26bb9fc66c876ae523641a85008fae6b1aad1dd0f02b4049d18833927f314526",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.05992653092835,
+            "dynamic_mw": 256.9829002022743,
+            "leakage_mw": 0.07702632865402848,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "ffb4050ce67a55a48d9ec52430100a1b000b816325fddafe52dec9ec93bb0d6e",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.8525111484342,
+            "dynamic_mw": 413.6940315365792,
+            "leakage_mw": 0.1584796118550003,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "a6b53be4dde2d57750eb7517661d6c3cdaaf46bf533e2bd58adf0f99a819f85a",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.75726692809258,
+            "dynamic_mw": 182.616226375103,
+            "leakage_mw": 0.1410405529895797,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "76e8d711bcde80a0e1cbdca3211cce13c5c3b421bcff895283834645203e133f",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.885906241764,
+      "relative_baseline_error": 5.684722637888662e-05,
+      "candidate": {
+        "total_mw": 1265.330070817747,
+        "components": {
+          "top": {
+            "total_mw": 0.812945238742202,
+            "dynamic_mw": 0.8129444031510502,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "7d82da38e03423de30215a499da5dcf174946ecc12ca423b537e498f8cd376b7",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 410.16946815216215,
+            "dynamic_mw": 410.09216010570526,
+            "leakage_mw": 0.07730804645689204,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "f500c42df0f29767040051b041149b360d7288654aad34b5b7bc3d31253b4cfb",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.3924676544266,
+            "dynamic_mw": 257.3154307901859,
+            "leakage_mw": 0.07703686424065381,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "0b128ddb2fa81d4c56f8f94d39d7cfe96e76514b74b4d5a6b9569cfced4d6f6c",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 414.14577994146384,
+            "dynamic_mw": 413.98730129003525,
+            "leakage_mw": 0.1584786514285952,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "c2891fa80cf93c6a4f51c3439bc8721cf6f7e7334308d0955cf96cf66f24f341",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.80940983095203,
+            "dynamic_mw": 182.66836926341054,
+            "leakage_mw": 0.141040567541495,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "a12e16eb75558de60b340835c697ad2d3c2b37336a5feb772aef0d378d728452",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0027144071952742875,
+      "candidate_energy_j": 0.0013520178339694706,
+      "energy_reduction": 0.5019104590043459,
+      "candidate_activity_sha256": "c3cf71c8efecd7e3013807003e18f88b2d92be0e5ca87f17d2fc672d364120d4"
+    },
+    {
+      "workload": "p1-seed07",
+      "baseline": {
+        "total_mw": 1263.5913047404229,
+        "components": {
+          "top": {
+            "total_mw": 0.8129438417582846,
+            "dynamic_mw": 0.8129430061671883,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "f02265b7e5a0a1681b32ff4f761daeaf09c7ef9c6b6451feb4e781d90b8f4144",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.5310745105962,
+            "dynamic_mw": 409.45375710725784,
+            "leakage_mw": 0.07731740333838388,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "d8e2a047ce0d98afa5dc04c613ab88f764cf596d10417e2c89a683b3f2b0b653",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.9822696677875,
+            "dynamic_mw": 256.9052577018738,
+            "leakage_mw": 0.07701196591369808,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "5d463466487f8ae1dea2e251b3dccf5db171b91db92b72028074135affa20419",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.53218050790014,
+            "dynamic_mw": 413.37370127439493,
+            "leakage_mw": 0.1584792335052043,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "b50b24f75f72644ab91575fb0585e829caf5f286db969fe4a4ff13db6f04fdd7",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73283621238082,
+            "dynamic_mw": 182.5917959213257,
+            "leakage_mw": 0.1410402910551056,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "6a38cc5dbf303c7309eb28b955ee944b2982fb8214b8a2644043f70e1273b67a",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.6640583068834,
+      "relative_baseline_error": 5.7573503006835836e-05,
+      "candidate": {
+        "total_mw": 1263.4537275796374,
+        "components": {
+          "top": {
+            "total_mw": 0.8129441910042501,
+            "dynamic_mw": 0.8129433554131538,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "7b47ff44d8f4b7487dacb46e4452e4a18c526fb5dc84c9446622b97569d2ec86",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.5413150716922,
+            "dynamic_mw": 409.4639793038368,
+            "leakage_mw": 0.07733576785540208,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "b56d4c95fbee1d44725495995227fcf19e2e3e1415d92553c1dd92cb5aa2b4ea",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.99001580505865,
+            "dynamic_mw": 256.9129839539528,
+            "leakage_mw": 0.07703185110585764,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "148a8931282cfdfd231e9d17ee6008dfb14d05ef0eeb0dda868949c9dc9700c0",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.37616552482353,
+            "dynamic_mw": 413.21768611669535,
+            "leakage_mw": 0.1584794081281871,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "3a03b4313605127059127aa5c7a436b2dc39db12259d371489e7ae73f26c33e2",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73328698705885,
+            "dynamic_mw": 182.59224668145183,
+            "leakage_mw": 0.1410403056070209,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "6f4ae7a8e6f0472fe5f919eeab4cc43e27203d450a1ee36cb221550ca63506ce",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0014364758670550074,
+      "candidate_energy_j": 0.0014142090263544397,
+      "energy_reduction": 0.015501019690792317,
+      "candidate_activity_sha256": "f16a40366924cd99c7ff23fd7f74ea8817583a9f379f172b1ceb36f80d40d435"
+    },
+    {
+      "workload": "p2-seed07",
+      "baseline": {
+        "total_mw": 1263.699246212802,
+        "components": {
+          "top": {
+            "total_mw": 0.8129435652718953,
+            "dynamic_mw": 0.812942729680799,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "d3889436b171bf3d446e5c47511b78ada8e3c06de1d8b6924661a34642016c40",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.53358470142126,
+            "dynamic_mw": 409.45626795291906,
+            "leakage_mw": 0.0773167485021986,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "8cd4fd6dc5a94b3be40f9e172c6056256f1814176864b377e13b9cba1010d86d",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.97678830329096,
+            "dynamic_mw": 256.89977779984474,
+            "leakage_mw": 0.07701050344621763,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "b2877fb56d8a235f03752f2c07cf866f5ceab7b6c775948582d6c9fd5d000e33",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.64323873131065,
+            "dynamic_mw": 413.4847596287727,
+            "leakage_mw": 0.1584791025379673,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "11e55bc1b0ae25a702b559d5d39b2f4b669f5cdecb3200d67245ae0dedb6bcbb",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73269091150723,
+            "dynamic_mw": 182.59165063500404,
+            "leakage_mw": 0.1410402765031904,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "1a99728a166660deeeaacf067f8550d777a01b9bff08271b4349646318a26ac7",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.7735085218333,
+      "relative_baseline_error": 5.876235617408021e-05,
+      "candidate": {
+        "total_mw": 1263.5620368880539,
+        "components": {
+          "top": {
+            "total_mw": 0.8129439581736064,
+            "dynamic_mw": 0.8129431225825101,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "bee2857080cbf078138d0f491bc0c6d9018441903a3eb77277246d963d55e31e",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.54505406261893,
+            "dynamic_mw": 409.46771949529654,
+            "leakage_mw": 0.07733456732239574,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "69b541b77a4ee72809ebeec8dcf4b7709b1aee08dc173439858974e1cc9c37ad",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.98504802130634,
+            "dynamic_mw": 256.9080144166947,
+            "leakage_mw": 0.07703360461164266,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "604b1d008b9ab91a324ff829738e13d9e1e7abf5b44f199f33fb3d48a20f263c",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.48591251880856,
+            "dynamic_mw": 413.32743316888804,
+            "leakage_mw": 0.1584793499205261,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "3dd3b84f29e56c405576c7d6d52d16e95b525257bd9bbed12740eba92e85ef38",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73307832714633,
+            "dynamic_mw": 182.59203806519506,
+            "leakage_mw": 0.1410402619512752,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "9092af1add012dc0a5c44c07e0557377f27f524c01273ebc569184bc8df75189",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0014534057770542678,
+      "candidate_energy_j": 0.0014314009822478941,
+      "energy_reduction": 0.015140159172184142,
+      "candidate_activity_sha256": "a2e89af771d85d12672af9e37e9854aae1497ac273ad4666aece9543bc51015e"
+    },
+    {
+      "workload": "p3-seed08",
+      "baseline": {
+        "total_mw": 1263.8428194611529,
+        "components": {
+          "top": {
+            "total_mw": 0.8129328405097613,
+            "dynamic_mw": 0.8129320049192756,
+            "leakage_mw": 8.355904856927054e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "8f7f000baba4cbf2e6f7ee46ba5ca920fea6bfb89bc226e5a50d0fdfcb7f0bf0",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.33352940191975,
+            "dynamic_mw": 409.25623476505274,
+            "leakage_mw": 0.0772946368670091,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "f2407ede071efab0ad1a87da652a6b055597cdc1ec0d33a9117d6995469339f1",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.05816649860935,
+            "dynamic_mw": 256.98114186525345,
+            "leakage_mw": 0.07702463335590437,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "c858b2932de56e0485eeae6152752327b84d8d5ac634b867d14b887180fc2262",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.8810541917337,
+            "dynamic_mw": 413.72257471084595,
+            "leakage_mw": 0.1584794808877632,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "06b0b3d4d0a9a581e12b1611f093105acb8e7855a85dbc10ffe21cf208b90cbb",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.75713652838022,
+            "dynamic_mw": 182.61609598994255,
+            "leakage_mw": 0.1410405384376645,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "bd38119a38ad75028b89dca61e90196d6f0b9efdb315c6812816d82244a63b31",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.9190264663073,
+      "relative_baseline_error": 6.029421470732377e-05,
+      "candidate": {
+        "total_mw": 1265.428943805766,
+        "components": {
+          "top": {
+            "total_mw": 0.812945238742202,
+            "dynamic_mw": 0.8129444031510502,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "940149bf9cc1d042cf389c03f22b825937c2dd2cac37faba0b2e45fa5246c2ff",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 410.1899855013471,
+            "dynamic_mw": 410.1126790046692,
+            "leakage_mw": 0.07730649667792022,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "3f3780070b6221cfcc71269202a990f57e9354b749361302c2eb1490908b4a97",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.40387246332824,
+            "dynamic_mw": 257.32683762907976,
+            "leakage_mw": 0.07703483424847946,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "2adb78be78aac8acb73e6c85feefb5a065caf68e49264427f0ec68748e2e35e6",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 414.2129915271653,
+            "dynamic_mw": 414.0545129776001,
+            "leakage_mw": 0.1584785495651886,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "388621976a2b60c89f58270e4b1ba1cc5d8bcca9068eb24e2b3a3a7d50304ce7",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.80914907518311,
+            "dynamic_mw": 182.6681084930897,
+            "leakage_mw": 0.1410405820934102,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "5113fccfb09446e3b5c3118c72797697605a270246d792a761a0d627b7c92d4d",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0027145195229232475,
+      "candidate_energy_j": 0.0013529207009804966,
+      "energy_reduction": 0.5015984635382009,
+      "candidate_activity_sha256": "29268ff71b690be3786ed83b6523ba4a2a8fe0f4235343032ba56b5b42289def"
+    },
+    {
+      "workload": "p1-seed08",
+      "baseline": {
+        "total_mw": 1263.6465396124024,
+        "components": {
+          "top": {
+            "total_mw": 0.8129432451297602,
+            "dynamic_mw": 0.8129424095386639,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "128f7e518d190d927d3b6df62abf1840fd2984a5778fa1f5c8daa670c83c33b2",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.53530716069514,
+            "dynamic_mw": 409.45798903703695,
+            "leakage_mw": 0.07731812365818769,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "913ba594344cbd897850de73ba6b048ab45c35a3b95594e0b0225f68e09d797f",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.9742788473377,
+            "dynamic_mw": 256.8972706794739,
+            "leakage_mw": 0.07700816786382347,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "e5e5bc911468025c6391b05fbf81c886c7275a8ad5e6683e9c8115fb51e09768",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.5915019724053,
+            "dynamic_mw": 413.43302279710775,
+            "leakage_mw": 0.1584791752975434,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "a934ae184bc3ea6a5bf932f4c76760fa03f3a68c448f757fa58d3eff077888e9",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73250838683447,
+            "dynamic_mw": 182.59146809577936,
+            "leakage_mw": 0.1410402910551056,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "69ec42d18dd79f23c5dbe6e7e215fdb4353a270f6ab0d4936a405faaffa0ded5",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.7187866776253,
+      "relative_baseline_error": 5.7170207473755674e-05,
+      "candidate": {
+        "total_mw": 1263.5062413526086,
+        "components": {
+          "top": {
+            "total_mw": 0.8129437689987085,
+            "dynamic_mw": 0.8129429334076121,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "3c9fde35a298287b571c26bce6b74cb4d30d80944614f373eb0994e89916871a",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.5475217545755,
+            "dynamic_mw": 409.4701856374741,
+            "leakage_mw": 0.07733611710136756,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "9a634e170109a6a045428af25f373cf7114e1b13d86f252c70f6b47246663770",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.98185593500966,
+            "dynamic_mw": 256.90482556819916,
+            "leakage_mw": 0.07703036681050435,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "0d10aa04d7bc6e2ce0e9d7640a2f7fb11e26524d4527b2eae1e82f4b51e45d10",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.4309495857451,
+            "dynamic_mw": 413.2724702358246,
+            "leakage_mw": 0.1584793499205261,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "0424a3513655d1f604e540f6b0aba5ce74ed64b835c2555f75d023b4e1c166ff",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73297030827956,
+            "dynamic_mw": 182.59193003177637,
+            "leakage_mw": 0.1410402765031904,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "a18aee2a19c0b0a803b8eb3ae3bfa465f4f04692ded51234422d08e5c2b77c03",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0014653750731961263,
+      "candidate_energy_j": 0.0014431010184984684,
+      "energy_reduction": 0.015200241293224726,
+      "candidate_activity_sha256": "897e501f099c7792447b56703099f9d56ee06699f7e06e6f13e6ea62f15a57ae"
+    },
+    {
+      "workload": "p2-seed08",
+      "baseline": {
+        "total_mw": 1263.7394225009684,
+        "components": {
+          "top": {
+            "total_mw": 0.812943419752743,
+            "dynamic_mw": 0.8129425841616467,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "5cdf1c9eee69c01c95a2b32da18e3208b3847282635d37493a30bac5e4dcbdc1",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.54249523929315,
+            "dynamic_mw": 409.46517884731287,
+            "leakage_mw": 0.07731639198027551,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "e7aa60741921944bf59e82975eac9864081ed7ad992c1ce56f3881256682322b",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.97800619673217,
+            "dynamic_mw": 256.90099596977234,
+            "leakage_mw": 0.07701022695982829,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "6599fa36255e739aadf772dac81903d13f95501eb0e7c2fe93ec2ed94fdc2285",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.67336119583337,
+            "dynamic_mw": 413.51488232612604,
+            "leakage_mw": 0.1584788697073236,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "328ae8888db55f6e7bf1d62fe2755a01c5f5c0f38f654d6fbf05ce0edad120dc",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73261644935698,
+            "dynamic_mw": 182.59157612919805,
+            "leakage_mw": 0.1410403201589361,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "0782bc28c874ac8949bca3586273f4c100730f68bfdf69ff8c77419fd87b9a78",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.8187996772353,
+      "relative_baseline_error": 6.280740268083118e-05,
+      "candidate": {
+        "total_mw": 1263.5975494765644,
+        "components": {
+          "top": {
+            "total_mw": 0.8129438417582846,
+            "dynamic_mw": 0.8129430061671883,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "ad9f20a06a01d45ce6a049c43faf6986060edae72fc15202b3dc89261c9c2b0c",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.55628915980924,
+            "dynamic_mw": 409.47895497083664,
+            "leakage_mw": 0.0773341889725998,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "383f070e21d817889dfab8ca30a590ab141d9bc8ab27f53e856904b97f200cf7",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.98639662732603,
+            "dynamic_mw": 256.9093629717827,
+            "leakage_mw": 0.07703365554334596,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "7c6b0f30740a2fec64072c6817ee73254ac19d0d08f24bf6f174190a69386113",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.50886010332033,
+            "dynamic_mw": 413.3503809571266,
+            "leakage_mw": 0.1584791461937129,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "ff8313d96aafbfa0217a0efac8d48887e34686e745ead369d01fc8b3e29472dd",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73305974435058,
+            "dynamic_mw": 182.59201943874356,
+            "leakage_mw": 0.1410403056070209,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "75b19c389c86a4fc20a41379c2f9b8452d4503ac7017bb542416e23405779335",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.001457571775124167,
+      "candidate_energy_j": 0.0014355605399848299,
+      "energy_reduction": 0.015101304453746134,
+      "candidate_activity_sha256": "1209ca5a84c471f1bedca301dbdd18311e680100db47e3d61a1d9c62533d7601"
+    },
+    {
+      "workload": "p3-seed09",
+      "baseline": {
+        "total_mw": 1263.8609770863163,
+        "components": {
+          "top": {
+            "total_mw": 0.8129328405097613,
+            "dynamic_mw": 0.8129320049192756,
+            "leakage_mw": 8.355904856927054e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "b7388cbd2e9ba8c6d8dedd526d0e1ed01293d8b7fba0794aa898dc4e7d2d4f16",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.3441766599426,
+            "dynamic_mw": 409.2668816447258,
+            "leakage_mw": 0.07729501521680504,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "9f87a307bf9c15eda4fd463ff06f20b097a22d4eaea94fdf45a34f107faf043c",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.0569149975199,
+            "dynamic_mw": 256.97989016771317,
+            "leakage_mw": 0.07702482980675995,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "263dfb20a2e4975353c1e80b57ebcc87133c4565b4c3d29363abb841311f7c55",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.88970428670285,
+            "dynamic_mw": 413.7312248349189,
+            "leakage_mw": 0.1584794517839327,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "526ed21c86fe337d5ba24c368f19d00453aee18eea1b079c7742faf2ac18b8b1",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.75724830164108,
+            "dynamic_mw": 182.6162077486515,
+            "leakage_mw": 0.1410405529895797,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "639a304de3e1af33d5535d9dfa48c5194ee7724a27a5b843fc7451c2b434e514",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.938785959023,
+      "relative_baseline_error": 6.156063376738796e-05,
+      "candidate": {
+        "total_mw": 1265.4495500234973,
+        "components": {
+          "top": {
+            "total_mw": 0.812945238742202,
+            "dynamic_mw": 0.8129444031510502,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "7d82da38e03423de30215a499da5dcf174946ecc12ca423b537e498f8cd376b7",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 410.2033892049804,
+            "dynamic_mw": 410.1260825991631,
+            "leakage_mw": 0.07730660581728444,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "0b91d3e88045c88aa2a1c94adc2b98b69286da2815ebe43be3c5d2cf4b665980",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.39982860250166,
+            "dynamic_mw": 257.322795689106,
+            "leakage_mw": 0.07703291339566931,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "650909095749d9d885d12cbbb1bdb85892d8ee13e5d6ecd813a2d3be6cf456b1",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 414.22405536286533,
+            "dynamic_mw": 414.06557708978653,
+            "leakage_mw": 0.1584782730787992,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "62e136a64d0cdf50662ff9664bb2342c1c1450828d68b2ca2cb4f4347312d928",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.80933161440768,
+            "dynamic_mw": 182.66829103231427,
+            "leakage_mw": 0.1410405820934102,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "f64a62e8137f49794bbfb4f12357fb66899afa8156d6e6535d6af1f2eab5a6f5",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0027145079679762193,
+      "candidate_energy_j": 0.001352145498695607,
+      "energy_reduction": 0.5018819194317234,
+      "candidate_activity_sha256": "b0c9bf53213dab2a619f0f25eb2450a73469b33ad9e41572ba9d23051a894878"
+    },
+    {
+      "workload": "p1-seed09",
+      "baseline": {
+        "total_mw": 1263.7132998922807,
+        "components": {
+          "top": {
+            "total_mw": 0.8129433906489125,
+            "dynamic_mw": 0.8129425550578162,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "83c6f0d3be470daa416fb004d0115a07d31b6f5364a46e2e583de2d9421dff55",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.55989309441065,
+            "dynamic_mw": 409.48257595300674,
+            "leakage_mw": 0.07731714140390977,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "ddaf4caa74cb1ed7bef69e9139396984b3b218c3bc63c8f2d7628986ad9208ac",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.9822107470827,
+            "dynamic_mw": 256.9052018225193,
+            "leakage_mw": 0.07700892456341535,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "026cc51271b826aa28bb2037973242d2e71bc7d54dde2fba70f3591e96613c50",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.62547605240246,
+            "dynamic_mw": 413.4669974446296,
+            "leakage_mw": 0.1584786077728495,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "653b0eee608030eb6ee40fb856acd8178dbb59782b2ae9d3db24fa98db80d321",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73277660773599,
+            "dynamic_mw": 182.59173631668088,
+            "leakage_mw": 0.1410402910551056,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "5a5b3cc6088a902a66d746b063e7c33443edc443c3b015c7095cdd2847c3e19d",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.792572789523,
+      "relative_baseline_error": 6.272619332414742e-05,
+      "candidate": {
+        "total_mw": 1263.5725035422565,
+        "components": {
+          "top": {
+            "total_mw": 0.8129438417582846,
+            "dynamic_mw": 0.8129430061671883,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "e2b02fa086aa782dd9fedf97d0cd7119c102457389e47c15fe65193aff031fcc",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.57347122457577,
+            "dynamic_mw": 409.49613600969315,
+            "leakage_mw": 0.0773352148826234,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "40253e274576d2065891da0ad4aeab01521712f9f6ba4870cc57539208e090f2",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.9900272574159,
+            "dynamic_mw": 256.9129951298236,
+            "leakage_mw": 0.07703212759224698,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "68bf71eda0cd3e3feade883643917d71caeb6d12719dcbd948052ecaebb307ca",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.4628450410674,
+            "dynamic_mw": 413.3043661713601,
+            "leakage_mw": 0.1584788697073236,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "678e7443fcdf5604a83ee75553b76983b66b7f86c3cd2d6d5ed3b4ce0972a710",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.7332161774393,
+            "dynamic_mw": 182.5921759009361,
+            "leakage_mw": 0.1410402765031904,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "3c820b726794c4b465306e25bf7538ac417fe7322936de56adf02fae84b147b6",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0014616866254534052,
+      "candidate_energy_j": 0.0014397145105360472,
+      "energy_reduction": 0.01503202843533058,
+      "candidate_activity_sha256": "0658618b6e0069c14f7eccb51a127add3d59c9407988e903d38df024e13f83e9"
+    },
+    {
+      "workload": "p2-seed09",
+      "baseline": {
+        "total_mw": 1263.7585309046174,
+        "components": {
+          "top": {
+            "total_mw": 0.8129432160259298,
+            "dynamic_mw": 0.8129423804348335,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "480a52ac8791ce840a8c7709bbed7780e0fc1ca91476ce9ea727306c44b25cce",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.54489402065514,
+            "dynamic_mw": 409.4675779342651,
+            "leakage_mw": 0.07731608639005572,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "b386aca2b62143fd16a4367a81293b8ce2e1964fb68b3d9b7268da38a188f671",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.97468157159165,
+            "dynamic_mw": 256.8976730108261,
+            "leakage_mw": 0.07700856076553464,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "a3574496b36cb129aa70084715d29a6be9a800fa63e5ddb0c4763ea8041dcc4c",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.6936340946705,
+            "dynamic_mw": 413.5351553559304,
+            "leakage_mw": 0.1584787387400866,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "365894c17ba1815f523a44a8335803f363b832bc2574988b4b8c37b9aa6f0483",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73237800167408,
+            "dynamic_mw": 182.59133771061897,
+            "leakage_mw": 0.1410402910551056,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "131a2c2e732108b95be51a7b31f4d1a45617eb065219e9649e777eacf57e593d",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.8395323001782,
+      "relative_baseline_error": 6.409151912933897e-05,
+      "candidate": {
+        "total_mw": 1263.6141763493852,
+        "components": {
+          "top": {
+            "total_mw": 0.8129435652718953,
+            "dynamic_mw": 0.812942729680799,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "552a43cefdff9f6d26db1488c7d7724ef22d97f26c82fae5e226ed47b1e48ed6",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.5590383076341,
+            "dynamic_mw": 409.48170423507685,
+            "leakage_mw": 0.07733407255727798,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "aa01be04988b7386a0451323726cb55f45d591891619a03ab60baa63775b7d34",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.9822406439925,
+            "dynamic_mw": 256.90520927309984,
+            "leakage_mw": 0.0770313708926551,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "e5ca4d42f759d57eec0015b548c351280c16f020d0c49fdfe063ad496a4789c3",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.52717349946033,
+            "dynamic_mw": 413.36869448423386,
+            "leakage_mw": 0.1584790152264759,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "84ef24270986c0404c617eeec40cf5ced41f3a013dcc45a38831e56599d91681",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.7327803330263,
+            "dynamic_mw": 182.5917400419712,
+            "leakage_mw": 0.1410402910551056,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "12f2f6dae26ade223b04547bc8ce8eef87773afcb874bb78cc3f7318ed44f16e",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0014744270780064168,
+      "candidate_energy_j": 0.0014527140378400704,
+      "energy_reduction": 0.014726425260518705,
+      "candidate_activity_sha256": "a272e6a14ffcba5490e435ad4a2a044369c5a904bb8baa1bac985b967d4a7b29"
+    },
+    {
+      "workload": "p3-seed10",
+      "baseline": {
+        "total_mw": 1263.8243306707786,
+        "components": {
+          "top": {
+            "total_mw": 0.8129328405097613,
+            "dynamic_mw": 0.8129320049192756,
+            "leakage_mw": 8.355904856927054e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "3c386872e5c1d85d5fdd6d603f8800e11ab8e615e98e4608d305d0e82e4b7b97",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.33233849500544,
+            "dynamic_mw": 409.25504267215734,
+            "leakage_mw": 0.07729582284810022,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "f2db6e58aa990267f07a226c449a0e39d4f06a2c5aec46e228da77dd3eeb0ebf",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.0557845174335,
+            "dynamic_mw": 256.97875767946243,
+            "leakage_mw": 0.07702683797106147,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "512de6032e8df3418b6a112f6ab4aa9b1209923c177a166e02cfed7490804cc3",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.86615319061093,
+            "dynamic_mw": 413.7076735496521,
+            "leakage_mw": 0.1584796409588307,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "9b927d596ceec9b7cd6378a587fc1d8f330d9d6ffa731d804753e4bf4c82b641",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.75712162721902,
+            "dynamic_mw": 182.61608108878136,
+            "leakage_mw": 0.1410405384376645,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "6f533b4f3640542abab0f83d790a92d19ffd915933604e51aa259de49447a9a1",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.8979858156988,
+      "relative_baseline_error": 5.8276178731775374e-05,
+      "candidate": {
+        "total_mw": 1265.3277343622376,
+        "components": {
+          "top": {
+            "total_mw": 0.812945238742202,
+            "dynamic_mw": 0.8129444031510502,
+            "leakage_mw": 8.355911518265202e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "b81e88947dbdadfeb66af59ff509637f2cad5da559fea528521a7c67629d2784",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 410.1613730963436,
+            "dynamic_mw": 410.0840613245964,
+            "leakage_mw": 0.0773117717471905,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "fc9b405d00e7cc4db5942b73bd10452a327d55ffec53421db2741da99fbb9b9f",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.39063041692134,
+            "dynamic_mw": 257.3135942220688,
+            "leakage_mw": 0.07703619485255331,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "2f58895f9e3243f5f866b953da3b1452e1c3a9650770f771109c6e4b94ee1169",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 414.1539233824005,
+            "dynamic_mw": 413.99544477462763,
+            "leakage_mw": 0.1584786077728495,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "891c0016f081029ccaec27223b456a4ba8e54808610c87a5742cbc03872952ca",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.80886222783005,
+            "dynamic_mw": 182.66782164573664,
+            "leakage_mw": 0.1410405820934102,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "0cb171c641c308fb629d7e118205f9a9a8c5ecc08490d91634067c24807c427a",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.002716805248913052,
+      "candidate_energy_j": 0.0013545206863574315,
+      "energy_reduction": 0.5014288613807145,
+      "candidate_activity_sha256": "097cdcac303dd660c99e649e6408817242a646647f79c6f3ff3cf97f8ea0ee4b"
+    },
+    {
+      "workload": "p1-seed10",
+      "baseline": {
+        "total_mw": 1263.6477201365253,
+        "components": {
+          "top": {
+            "total_mw": 0.8129434488565734,
+            "dynamic_mw": 0.8129426132654771,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "39970a5130f86ed800ce582d8ecd250102fbefc422c824664e6c7827dc52bf7b",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.5431746682152,
+            "dynamic_mw": 409.46585685014725,
+            "leakage_mw": 0.07731781806796789,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "b42bad1308b38761c1e39cb06ab51eefe27196210ea6828bd5ff4965bcf54829",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.9792854628759,
+            "dynamic_mw": 256.90227374434477,
+            "leakage_mw": 0.0770117185311392,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "ee0d618af074d8acf13158df33a53a4cdb8a6df6b1cf8508cae49ec9484f4d0b",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.57966285431763,
+            "dynamic_mw": 413.42118382453924,
+            "leakage_mw": 0.1584790297783911,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "9db97ae9642e4647ae18efcf5172222ec3acccd3f953a2b820898a50223723da",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73265370225997,
+            "dynamic_mw": 182.59161338210103,
+            "leakage_mw": 0.1410403201589361,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "114bd815a41f7a983028df47bea1af2252e841fff234722ae64d696780860d1d",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.7236588552946,
+      "relative_baseline_error": 6.0091237698345346e-05,
+      "candidate": {
+        "total_mw": 1263.510837786036,
+        "components": {
+          "top": {
+            "total_mw": 0.8129438417582846,
+            "dynamic_mw": 0.8129430061671883,
+            "leakage_mw": 8.35591096315369e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "2e40575a845faec95551b066bd5579c238a0b7f9a4fe11fb63ca76e6d9b127d1",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.55602229951177,
+            "dynamic_mw": 409.4786867499351,
+            "leakage_mw": 0.07733554957667366,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "56778b8cafb88c5cca888a6c82d2085d9e7b7cbdcd38feb2f1a7dd704c338bc5",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 256.98783129337244,
+            "dynamic_mw": 256.9107972085476,
+            "leakage_mw": 0.0770340848248452,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "552b9ee972572e05bf5c9b04e5633ac638a293c7a2cc5db454bddd35b15f5866",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.4208912000758,
+            "dynamic_mw": 413.2624119520187,
+            "leakage_mw": 0.1584792480571195,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "1c9d1d177b39b81e941699f2cc03c25133f6709eb57af166b267810480599fec",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73314915131778,
+            "dynamic_mw": 182.59210884571075,
+            "leakage_mw": 0.1410403056070209,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "1792ae04809716026713a52526274af723bf5b2faae08c2d640daed6da296f04",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.00145713745904383,
+      "candidate_energy_j": 0.001434868177606578,
+      "energy_reduction": 0.015282896818715308,
+      "candidate_activity_sha256": "f4dd7af0815e118c8959de9b642036bb60986440906c888e3028e14710d9e782"
+    },
+    {
+      "workload": "p2-seed10",
+      "baseline": {
+        "total_mw": 1263.498311832102,
+        "components": {
+          "top": {
+            "total_mw": 0.8129465484146836,
+            "dynamic_mw": 0.8129457128234208,
+            "leakage_mw": 8.355912628488227e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "e28b01b37541d9bdf06a26e1d1e4baeaa696bdae64aa984eeb641784e326f52b",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.53025302587776,
+            "dynamic_mw": 409.4529375433922,
+            "leakage_mw": 0.07731548248557374,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "faf4e55f19976d5c30e12e8ac64db09f1053a2e6ab5cee13b938863228bee283",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.0171759434743,
+            "dynamic_mw": 256.94016739726067,
+            "leakage_mw": 0.07700854621361941,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "e193795a4401f6c2de69c721c379588452f37cb4be86c9af72b58feff6495021",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.4040532808286,
+            "dynamic_mw": 413.24557363986975,
+            "leakage_mw": 0.1584796409588307,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "9b7bf27e10f7095147b944506efdcb9f3b562249ddaa861079dd34eff6a0831b",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.73388303350663,
+            "dynamic_mw": 182.5928427278996,
+            "leakage_mw": 0.1410403056070209,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "351366a1e4ef2ecd608a55aca92f15353a51cfaa7e2ad3f1eb90bc7d85453c0d",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "teacher_power_mw": 1263.5599007544697,
+      "relative_baseline_error": 4.874238437846401e-05,
+      "candidate": {
+        "total_mw": 1263.370533276195,
+        "components": {
+          "top": {
+            "total_mw": 0.8129470722836318,
+            "dynamic_mw": 0.812946236692369,
+            "leakage_mw": 8.355912628488227e-07,
+            "annotated_pins": 18482,
+            "pins": 18490,
+            "power_sha256": "fdc42b380747a18d0f3415db72c4ef3fb9e4ef9a759bb268f15eb5c1be0e0318",
+            "annotation_sha256": "07ecdbd80297343ab050a08b2e8b4bca65fd1f37023a21f9da8b365701eb44c6"
+          },
+          "vortex_physical_top_q0": {
+            "total_mw": 409.54257714474807,
+            "dynamic_mw": 409.4652459025383,
+            "leakage_mw": 0.07733124220976606,
+            "annotated_pins": 518553,
+            "pins": 518553,
+            "power_sha256": "c25b4442e1ff8163879059442f17cac4a83f9b3580bd07ca4f7a0a2f1138304e",
+            "annotation_sha256": "e756a16934bc8b71a8d09e5248d3dc7ab91f21b690f37db6da930c8cefd2264f"
+          },
+          "vortex_physical_top_q1": {
+            "total_mw": 257.0249181953841,
+            "dynamic_mw": 256.9478899240494,
+            "leakage_mw": 0.07702827133471146,
+            "annotated_pins": 352713,
+            "pins": 352713,
+            "power_sha256": "0224e5a6faf0b0a9a47548bccacc29487aa5abfc820298f8a15774ea929f99f0",
+            "annotation_sha256": "0ca45860bfeadbd3d0e03017f1eaceed9b04edd90fae05a83a1803ebb257be25"
+          },
+          "vortex_physical_top_q2": {
+            "total_mw": 413.2558911805972,
+            "dynamic_mw": 413.0974113941192,
+            "leakage_mw": 0.158479786477983,
+            "annotated_pins": 353416,
+            "pins": 353416,
+            "power_sha256": "202423771427a416ee84953cec110c3e50ec08fe9bc3ed639f3a8667a716397e",
+            "annotation_sha256": "63826c7f019f4674e922b3391b7163e76fd5b7e5516e5fe858074f36d4ae1aba"
+          },
+          "vortex_physical_top_q3": {
+            "total_mw": 182.7341996831819,
+            "dynamic_mw": 182.5931593775749,
+            "leakage_mw": 0.1410403056070209,
+            "annotated_pins": 273695,
+            "pins": 273695,
+            "power_sha256": "6ffc0c25ce7b466fafe59f15e9beea071a946413b3cdb6293db75e7474399ecd",
+            "annotation_sha256": "80cf264ed2ddbb191881aad32681bc2293b4822456962e793459656e3c01ac95"
+          }
+        },
+        "annotation_percent": 99.99947259713608
+      },
+      "baseline_energy_j": 0.0012808335086704386,
+      "candidate_energy_j": 0.0012588603004723988,
+      "energy_reduction": 0.017155397676040574,
+      "candidate_activity_sha256": "aca2018213a833dd14b0a6f7a80aa6055f64a53e472c9cc536889575d2d42f84"
+    }
+  ],
+  "expected": 30,
+  "inputs": {
+    "/mnt/f/Deepseek/work/environment/measure-p3-gpu-saif-power.py": "8cd055d06ca4bfd6c0159a602fde64762e1cb1f7289a7f88783108f021b651d3",
+    "/home/soclab/tools/openroad-90e29809/bin/sta": "c3ae690a80820c99a1b7f41694eaf33e853d76d86c1f2693511a11c427a89740",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/fullchip-sta/completion.json": "2b52e31f9f1302f3023a38f675d86284c16387b03963b5db093d6450a0697e31",
+    "/mnt/f/Deepseek/work/cpu-gpu/json-logs/teacher-gpu-gate-p3-software-r1.json": "1516b6d379d025899a713d400826158c6dc07d9d6bbc07cbbc98e8cefa461492",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/completion.json": "676ca8e685a42ef76791228a3a8dbd40ddbad6435737104f056c29f1a31a5687",
+    "/home/soclab/vendor-archives/physical/orfs/OpenROAD-flow-scripts-aabf2a397059704f68ddafe7e2c8bd1a0e7c65f5/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9",
+    "/home/soclab/course/src/build/openram/recovered-baseline-r3/vortex_sp_32x1024_w4/vortex_sp_32x1024_w4_TT_1p8V_25C.lib": "05a9685f05b441f680ad062074d647241ca649a3c608e8951e9408a04e53519c",
+    "/home/soclab/course/src/build/openram/recovered-baseline-r3/vortex_sp_64x128_w8/vortex_sp_64x128_w8_TT_1p8V_25C.lib": "993bc3b30374cd2c5aa3cfa3a57ad6a891e9ea197bb3f461daf353278830f7eb",
+    "/home/soclab/course/src/build/openram/recovered-baseline-r3/vortex_sp_32x256_w1/vortex_sp_32x256_w1_TT_1p8V_25C.lib": "bec3c12fae51e95a0c0615e3afd6cc12255bfa9db94d02ed2149f88bfcc2bd16",
+    "/home/soclab/course/src/build/openram/recovered-spacing-trial-r1/vortex_dp_80x64_w4/vortex_dp_80x64_w4_TT_1p8V_25C.lib": "f4742fb2e9c42f374b530881b53e96ed7a0f75e9cf9f50ca78f69bd249965886",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/vortex_physical_top_q0/abstract/vortex_physical_top_q0_typ.lib.gz": "db67159e6f9ee12a8ebd600eec003bcc16450548e61181a4652871d038b7ed18",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/vortex_physical_top_q1/abstract/vortex_physical_top_q1_typ.lib.gz": "621b8c5b132795cba7a3abd8771385a11d48a9c5b37dc3c93a4a65397aea55fa",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/vortex_physical_top_q2/abstract/vortex_physical_top_q2_typ.lib.gz": "88a81e116204dd07444e965d92c27365295217f0864ae8f1aa108e2ecd628dd3",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/vortex_physical_top_q3/abstract/vortex_physical_top_q3_typ.lib.gz": "f3d4f53f837dbae1aafce09fd7dc29c2b128d2dec243adeaec51ac56b12b5bf5",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/top/6_final.v.gz": "33fe9108bc0d2c6a9df0aaa108d2a4f1db7aa676d2af5a49a54c9392d57166fe",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/top/6_final.sdc": "786307b748e83ada7928d8bfe38f19f483e70b868a798a2cd920d4b6a54496ec",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/top/6_final.spef.gz": "522a4a90ed55ae8ac83a5101c22dfbc4f93919e9c0f161566c6fcd0eeb667a9b",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/vortex_physical_top_q0/6_final.v.gz": "e31b557efde33b40dbdc0058175679d3a227104508158e04d176951303258c1e",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/vortex_physical_top_q0/6_final.sdc": "25b349b095085ebdaa6ed9c9fadcdee9013473b2943d0b8eef66da9b15b12c64",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/vortex_physical_top_q0/6_final.spef.gz": "7980ad95721eee973e53aced54e6eec2cf7e626e0637e49040446b9fe629506f",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/vortex_physical_top_q1/6_final.v.gz": "1da04f09671c924112518a0eab2da6a5f5ac040d822c89cf7e42fdbdac9cbcec",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/vortex_physical_top_q1/6_final.sdc": "be988a2212ccaed4af6701c2b201ecc942bfcab2be87bf91d0be89b718486ce1",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/vortex_physical_top_q1/6_final.spef.gz": "467feceea08fb60d37b8ea502f59662b52fb94894098cf5007ca1178a22a9336",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/vortex_physical_top_q2/6_final.v.gz": "4e7584be5cca6d398c6f225d1b72bc6902d522c377bf26b967df4a8cfaca17e2",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/vortex_physical_top_q2/6_final.sdc": "100ff44fc2ab28c8b49c682f760a91bf53d0de13575c97064665cfc3056c762b",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/vortex_physical_top_q2/6_final.spef.gz": "046d985d4442b44be3e09b100528b0be677a0925707c757107d8f43edc9abe15",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/vortex_physical_top_q3/6_final.v.gz": "39786eb451c865de1b5507b49075500048dfdc67238230e532cc5c8679f2ccf0",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/vortex_physical_top_q3/6_final.sdc": "e3cd35cb92acebe65399c9222b1df0425b145f95a5729e9b6083a3364e59e227",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/gpu/vortex_physical_top_q3/6_final.spef.gz": "cd7ed76c993d18abf9214e190a859028ee25f8c8e9bea66ea05fa2108ac14853",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p3-seed01/window.saif.gz": "0b028d86a069d5e8ffcbafe318ff0f1d1c19c7aa84313576648b35205e9c55fa",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p1-seed01/window.saif.gz": "1e94c12d2cf7ed96b0cde6f746938be66aae30009505e5fd2a06b78cf72817e2",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p2-seed01/window.saif.gz": "3fb1afadeaf4bc0158d0feb06b85e99281db3e301a4728310dcbaf82f2b6c319",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p3-seed02/window.saif.gz": "36310c2639b5b16e75bdfd7e222f405595c237985dd296ed94c451dc83eb2771",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p1-seed02/window.saif.gz": "d51ea662bc0ccde20c54ab89970a66fc1976f57e686be74a8a3f3363d55350f8",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p2-seed02/window.saif.gz": "e790f66f8ef009d8f9bbdd825d17ee5f4c9cd0bf6b81c6b6f2321648f5930156",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p3-seed03/window.saif.gz": "437c5fec7c8177a5db29e73e5bd6517f57fc9281a5214b48fd2840efec2a86ab",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p1-seed03/window.saif.gz": "03572babf181c0e28a436fe21773527d1e515750f9942bcf3420daaf49743cf2",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p2-seed03/window.saif.gz": "af3a08c8e593b3b73a84b533fcc9f62109bc8a460eacec7d4ad666c7d3fe3cb6",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p3-seed04/window.saif.gz": "a04bc49a5b4b350b376e88194de27b4eba3aacad3592e703f2fbc5ef47fdd378",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p1-seed04/window.saif.gz": "ea35fd2cf35a5ac1f7aa12e50e22be24d7179392c89736121839ddd5813a3158",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p2-seed04/window.saif.gz": "98186c9106d69db7345ffd23d908a8a5c3ab6c082bda133037ae5b54b36d485c",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p3-seed05/window.saif.gz": "88a66df81bf31b11505de9938ec6b85c581ae649f3a09a1fa309b1541869235e",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p1-seed05/window.saif.gz": "85560af902331a2be27114917e5a454cb576df1c4e96d79fd912c22e73116baa",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p2-seed05/window.saif.gz": "d141a225e7a5166df37422d13506a7448f729ebfbfbf86ca08240e9e4ec37c13",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p3-seed06/window.saif.gz": "f3459e82d6b5d1c8eed7dfc92ca45a33b2a9ea60830c2d472c2967c479cac4e1",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p1-seed06/window.saif.gz": "b964513b19f0239fd2e8f95d3de75446ffbc635a5b076087b4aa5ca70df2424c",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p2-seed06/window.saif.gz": "a40f921cebbad517176cd421c60082bcd3091d29450b5566cac64c85582ec2a4",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p3-seed07/window.saif.gz": "e4eb535ca6d5398657c8922ae00908d5edb53e2a3f85a5d9b0b73c00b3482450",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p1-seed07/window.saif.gz": "dc57d4c842c56cff69e20d7df61707f774dab7591aae8b9f2e2449e8ce9c043c",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p2-seed07/window.saif.gz": "c6bb316f33873541e9262a818ff86f31e3b1a05d0812e531db39ae9357e5bc67",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p3-seed08/window.saif.gz": "e80c92996f9ee1931c3533fb9cd5b09a3282b90cba9e6e59ffc9051e5ee6a161",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p1-seed08/window.saif.gz": "c83d90f0d82ad285b530f8bcb9852a224815b0c1c4f903b4858eac07d3d98948",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p2-seed08/window.saif.gz": "f59487c0243d51287a3f728343c51446ccfa96fdd73f03f847ac6263678ebc4f",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p3-seed09/window.saif.gz": "51f99c22297c565260e5a3ebd3f67230a134ecc0bbc53598a43723d942686e2c",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p1-seed09/window.saif.gz": "52e96ffc7afb5f2759b87bf22256e4c64ab98c52af2ece8235814f604755db17",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p2-seed09/window.saif.gz": "cc1ea70f7edced90cc04874ab99189628ba078e2e390f08a49086a53a6ad9d4e",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p3-seed10/window.saif.gz": "7092984dc59f13f9308f85c115f935cf9181c81bb062e2865f008d48cf77194c",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p1-seed10/window.saif.gz": "d2492ecfe9bee50d47bdc1daa627b1eb5232c0ef6881b7ab0a5f8541e75ee211",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/power/gpu/p2-seed10/window.saif.gz": "fd94eddcbb449f3511ded0e835f869deaa76e004c21a45c17a48c72950bb4b8e"
+  },
+  "checked_at": "2026-12-07T08:41:44.506230+00:00"
+}

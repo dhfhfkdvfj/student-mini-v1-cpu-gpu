@@ -1,0 +1,241 @@
+CHIP info [TID 901] [1797185308.692421983] : CHIP_PLATFORM=0
+CHIP info [TID 901] [1797185308.693114467] : CHIP_DEVICE_TYPE=gpu
+CHIP info [TID 901] [1797185308.693683216] : CHIP_DEVICE=0
+CHIP info [TID 901] [1797185308.694165863] : CHIP_BE=default
+CHIP info [TID 901] [1797185308.694605988] : CHIP_DUMP_SPIRV=off
+CHIP info [TID 901] [1797185308.695245840] : CHIP_RTC_SAVE_TEMPS=off
+CHIP info [TID 901] [1797185308.695700810] : CHIP_JIT_FLAGS_OVERRIDE=
+CHIP info [TID 901] [1797185308.696196015] : CHIP_L0_COLLECT_EVENTS_TIMEOUT=0
+CHIP info [TID 901] [1797185308.696678368] : CHIP_L0_EVENT_TIMEOUT=0
+CHIP info [TID 901] [1797185308.697172065] : CHIP_SKIP_UNINIT=off
+CHIP info [TID 901] [1797185308.697584955] : CHIP_LAZY_JIT=on
+CHIP info [TID 901] [1797185308.697986337] : CHIP_OCL_DISABLE_QUEUE_PROFILING=off
+CHIP info [TID 901] [1797185308.698582064] : CHIP_OCL_USE_ALLOC_STRATEGY=off
+CHIP info [TID 901] [1797185308.699222638] : CHIP_MODULE_CACHE_DIR=/home/h18/.cache/chipStar
+CHIP info [TID 901] [1797185308.699719138] : CHIP_DUMP_PROCESSED_SPIRV=off
+CHIP debug [TID 901] [1797185308.700312125] : CHIPDriver Initialize
+CHIP debug [TID 901] [1797185308.700774177] : CHIPBE=default... trying OpenCL Backend
+[2026-12-13 18:08:28.954680724] PoCL: in fn vortex_check_build_flags at line 540:  *** WARNING ***  |   WARNING |  Vortex: -march requests 'a' which the device lacks; kernels using it will fail to build.
+[2026-12-13 18:08:28.956203032] PoCL: in fn vortex_log_isa at line 465:  *** INFO ***  |   GENERAL |  Vortex device ISA: RV32 I M F LMEM (flags 0x3340901120)
+[2026-12-13 18:08:28.957652117] PoCL: in fn pocl_vortex_init at line 719:  *** WARNING ***  |   WARNING |  Vortex: device has no 'A' extension; OpenCL atomics are unavailable (rebuild the device with -DVX_CFG_EXT_A_ENABLE).
+[2026-12-13 18:08:28.959403225] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 102b for Vortex
+[2026-12-13 18:08:28.960472434] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 102b for Vortex
+[2026-12-13 18:08:28.961509627] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 105b for Vortex
+[2026-12-13 18:08:28.962934085] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 105b for Vortex
+[2026-12-13 18:08:28.964302216] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-13 18:08:28.965739933] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-13 18:08:28.966881925] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1053 for Vortex
+CHIP info [TID 901] [1797185308.968406464] : OpenCL Devices of type gpu with SPIR-V_1 support across all platforms:
+Platform 0: Vortex OpenGPU  is supported.
+
+[2026-12-13 18:08:28.968817087] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-13 18:08:28.969995854] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-13 18:08:28.972869041] PoCL: in fn POclCreateCommandQueue at line 113:  *** INFO ***  |   GENERAL |  Created Command Queue 3 (0x5e664356a0b0) on device 0
+[2026-12-13 18:08:28.974405972] PoCL: in fn pocl_llvm_create_context at line 625:  *** INFO ***  |      LLVM |  Created context 2 (0x5e664355a860)
+[2026-12-13 18:08:28.975742558] PoCL: in fn POclCreateContext at line 246:  *** INFO ***  |   GENERAL |  Created Context 2 (0x5e664355a860)
+[2026-12-13 18:08:28.977091173] PoCL: in fn POclRetainContext at line 32:  *** INFO ***  | REFCOUNTS |  Retain Context 2 (0x5e664355a860), Refcount: 2
+[2026-12-13 18:08:28.978330488] PoCL: in fn POclRetainContext at line 32:  *** INFO ***  | REFCOUNTS |  Retain Context 2 (0x5e664355a860), Refcount: 3
+[2026-12-13 18:08:28.979522866] PoCL: in fn POclReleaseContext at line 56:  *** INFO ***  | REFCOUNTS |  Release Context 2 (0x5e664355a860), Refcount: 2
+[2026-12-13 18:08:28.980737986] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-13 18:08:28.981916362] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-13 18:08:28.982996301] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-13 18:08:28.984718609] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-13 18:08:28.985811613] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-13 18:08:28.987027129] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-13 18:08:28.988507097] PoCL: in fn POclRetainContext at line 32:  *** INFO ***  | REFCOUNTS |  Retain Context 2 (0x5e664355a860), Refcount: 3
+[2026-12-13 18:08:28.989668411] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-13 18:08:28.990921008] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-13 18:08:28.992306648] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1053 for Vortex
+[2026-12-13 18:08:28.993743173] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 100d for Vortex
+[2026-12-13 18:08:28.995046476] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1010 for Vortex
+[2026-12-13 18:08:28.996473208] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 102b for Vortex
+[2026-12-13 18:08:28.997566062] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 102b for Vortex
+[2026-12-13 18:08:28.998740049] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 101f for Vortex
+[2026-12-13 18:08:29.000105580] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1023 for Vortex
+[2026-12-13 18:08:29.001260231] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1004 for Vortex
+[2026-12-13 18:08:29.002652798] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1005 for Vortex
+[2026-12-13 18:08:29.003809112] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1005 for Vortex
+[2026-12-13 18:08:29.004843450] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 100c for Vortex
+[2026-12-13 18:08:29.005987335] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1002 for Vortex
+[2026-12-13 18:08:29.007039196] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 101e for Vortex
+[2026-12-13 18:08:29.008227855] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1020 for Vortex
+[2026-12-13 18:08:29.009794599] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 4108 for Vortex
+CHIP warning [TID 901] [1797185309.011475874] : The device might not support subgroup size 32, warp-size sensitive kernels might not work correctly.
+[2026-12-13 18:08:29.012025508] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-13 18:08:29.013413115] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-13 18:08:29.014719204] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1053 for Vortex
+[2026-12-13 18:08:29.016573703] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1011 for Vortex
+[2026-12-13 18:08:29.018261245] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1012 for Vortex
+[2026-12-13 18:08:29.019650776] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1013 for Vortex
+[2026-12-13 18:08:29.020939125] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1014 for Vortex
+[2026-12-13 18:08:29.022268147] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1015 for Vortex
+[2026-12-13 18:08:29.023453061] PoCL: in fn POclRetainContext at line 32:  *** INFO ***  | REFCOUNTS |  Retain Context 2 (0x5e664355a860), Refcount: 4
+[2026-12-13 18:08:29.024883896] PoCL: in fn POclCreateCommandQueue at line 113:  *** INFO ***  |   GENERAL |  Created Command Queue 4 (0x5e664356c680) on device 0
+[2026-12-13 18:08:29.026355060] PoCL: in fn POclRetainContext at line 32:  *** INFO ***  | REFCOUNTS |  Retain Context 2 (0x5e664355a860), Refcount: 5
+[2026-12-13 18:08:29.027660865] PoCL: in fn POclCreateCommandQueue at line 113:  *** INFO ***  |   GENERAL |  Created Command Queue 5 (0x5e664356c780) on device 0
+[2026-12-13 18:08:29.029080453] PoCL: in fn POclReleaseContext at line 56:  *** INFO ***  | REFCOUNTS |  Release Context 2 (0x5e664355a860), Refcount: 4
+[2026-12-13 18:08:29.030406324] PoCL: in fn pocl_create_memobject at line 198:  *** INFO ***  |    MEMORY |  Trying driver allocation for cl_ext_buffer_device_address
+[2026-12-13 18:08:29.031976359] PoCL: in fn pocl_create_memobject at line 227:  *** INFO ***  |    MEMORY |  Registered a cl_ext_buffer_device_address allocation with address '0x10000'.
+[2026-12-13 18:08:29.033417342] PoCL: in fn POclRetainContext at line 32:  *** INFO ***  | REFCOUNTS |  Retain Context 2 (0x5e664355a860), Refcount: 5
+[2026-12-13 18:08:29.034805682] PoCL: in fn POclCreateBuffer at line 313:  *** INFO ***  |    MEMORY |  Created Buffer 6 (0x5e664356cca0), MEM_HOST_PTR: (nil), device_ptrs[0]: 0x10000, SIZE 2050, FLAGS 20481 
+[2026-12-13 18:08:29.036152848] PoCL: in fn POclRetainMemObject at line 32:  *** INFO ***  | REFCOUNTS |  Retain Memory Object 6 (0x5e664356cca0), Refcount: 2
+[2026-12-13 18:08:29.037493827] PoCL: in fn POclRetainMemObject at line 32:  *** INFO ***  | REFCOUNTS |  Retain Memory Object 6 (0x5e664356cca0), Refcount: 3
+[2026-12-13 18:08:29.038891407] PoCL: in fn POclReleaseMemObject at line 58:  *** INFO ***  | REFCOUNTS |  Release memory object 6 (0x5e664356cca0), Refcount: 2
+[2026-12-13 18:08:29.040221423] PoCL: in fn POclReleaseMemObject at line 58:  *** INFO ***  | REFCOUNTS |  Release memory object 6 (0x5e664356cca0), Refcount: 1
+[2026-12-13 18:08:29.041536533] PoCL: in fn POclRetainCommandQueue at line 35:  *** INFO ***  | REFCOUNTS |  Retain Command Queue 4 (0x5e664356c680), Refcount: 2
+[2026-12-13 18:08:29.042924376] PoCL: in fn pocl_create_event at line 308:  *** INFO ***  |    EVENTS |  Created event 1 (0x5e664356d4f0) for Command write_buffer
+[2026-12-13 18:08:29.044631956] PoCL: in fn pocl_create_command_struct at line 482:  *** INFO ***  |    EVENTS |  event pointer provided
+[2026-12-13 18:08:29.045823166] PoCL: in fn pocl_create_command_struct at line 502:  *** INFO ***  |    EVENTS |  Created immediate command struct: CMD 0x5e664356d3f0 (event 1 / 0x5e664356d4f0, type: write_buffer)
+[2026-12-13 18:08:29.047111155] PoCL: in fn pocl_create_command_full at line 585:  *** INFO ***  | REFCOUNTS |  Event 1 refcount now 3 due to 1 buffer(s) referring to it.
+[2026-12-13 18:08:29.048384646] PoCL: in fn pocl_create_migration_commands at line 625:  *** INFO ***  |    MEMORY |  Analyzing implicit migration of buf 6 (latest v0) to device 1 (has v0) host has v0.
+[2026-12-13 18:08:29.050196640] PoCL: in fn pocl_create_migration_commands at line 782:  *** INFO ***  |    MEMORY |  The device has a fresh(er) version of the buffer, skipping migration.
+[2026-12-13 18:08:29.051350544] PoCL: in fn pocl_command_enqueue at line 933:  *** INFO ***  |    EVENTS |  In-order Q; adding event syncs
+[2026-12-13 18:08:29.052688538] PoCL: in fn pocl_command_enqueue at line 966:  *** INFO ***  |    EVENTS |  Pushed Event 1 to CQ 4.
+[2026-12-13 18:08:29.053834523] PoCL: in fn pocl_update_event_queued at line 1731:  *** INFO ***  |    EVENTS |  Event queued: 1
+[2026-12-13 18:08:29.055037636] PoCL: in fn pocl_update_event_submitted at line 1751:  *** INFO ***  |    EVENTS |  Event submitted: 1
+[2026-12-13 18:08:29.056207034] PoCL: in fn pocl_update_event_running_unlocked at line 1770:  *** INFO ***  |    EVENTS |  Event running: 1
+[2026-12-13 18:08:29.057542448] PoCL: in fn pocl_update_event_finished at line 1924:  *** INFO ***  |    EVENTS |  Vortex: Command complete, event 1
+[2026-12-13 18:08:29.058594154] PoCL: in fn POclReleaseMemObject at line 58:  *** INFO ***  | REFCOUNTS |  Release memory object 6 (0x5e664356cca0), Refcount: 1
+[2026-12-13 18:08:29.059646100] PoCL: in fn pocl_exec_command at line 395:  *** INFO ***  |    TIMING |       >>>         1.335  ms    Event Write Buffer          
+[2026-12-13 18:08:29.060282768] PoCL: in fn POclReleaseEvent at line 37:  *** INFO ***  | REFCOUNTS |  Release Event 1 (0x5e664356d4f0), Refcount: 2
+[2026-12-13 18:08:29.061295304] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 4 (0x5e664356c680), Refcount: 2
+[2026-12-13 18:08:29.062842345] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 5 (0x5e664356c780), Refcount: 1
+[2026-12-13 18:08:29.064192657] PoCL: in fn POclReleaseEvent at line 37:  *** INFO ***  | REFCOUNTS |  Release Event 1 (0x5e664356d4f0), Refcount: 1
+[2026-12-13 18:08:29.065764559] PoCL: in fn pocl_create_memobject at line 198:  *** INFO ***  |    MEMORY |  Trying driver allocation for cl_ext_buffer_device_address
+[2026-12-13 18:08:29.066875477] PoCL: in fn pocl_create_memobject at line 227:  *** INFO ***  |    MEMORY |  Registered a cl_ext_buffer_device_address allocation with address '0x11000'.
+[2026-12-13 18:08:29.068033810] PoCL: in fn POclRetainContext at line 32:  *** INFO ***  | REFCOUNTS |  Retain Context 2 (0x5e664355a860), Refcount: 6
+[2026-12-13 18:08:29.069309666] PoCL: in fn POclCreateBuffer at line 313:  *** INFO ***  |    MEMORY |  Created Buffer 8 (0x5e664356d5d0), MEM_HOST_PTR: (nil), device_ptrs[0]: 0x11000, SIZE 4098, FLAGS 20481 
+[2026-12-13 18:08:29.070555249] PoCL: in fn POclRetainMemObject at line 32:  *** INFO ***  | REFCOUNTS |  Retain Memory Object 8 (0x5e664356d5d0), Refcount: 2
+[2026-12-13 18:08:29.071993979] PoCL: in fn POclRetainMemObject at line 32:  *** INFO ***  | REFCOUNTS |  Retain Memory Object 8 (0x5e664356d5d0), Refcount: 3
+[2026-12-13 18:08:29.073758692] PoCL: in fn POclReleaseMemObject at line 58:  *** INFO ***  | REFCOUNTS |  Release memory object 8 (0x5e664356d5d0), Refcount: 2
+[2026-12-13 18:08:29.075084954] PoCL: in fn POclReleaseMemObject at line 58:  *** INFO ***  | REFCOUNTS |  Release memory object 8 (0x5e664356d5d0), Refcount: 1
+[2026-12-13 18:08:29.076486684] PoCL: in fn POclRetainCommandQueue at line 35:  *** INFO ***  | REFCOUNTS |  Retain Command Queue 4 (0x5e664356c680), Refcount: 3
+[2026-12-13 18:08:29.077760461] PoCL: in fn pocl_create_event at line 308:  *** INFO ***  |    EVENTS |  Created event 2 (0x5e664356e450) for Command write_buffer
+[2026-12-13 18:08:29.079217601] PoCL: in fn pocl_create_command_struct at line 482:  *** INFO ***  |    EVENTS |  event pointer provided
+[2026-12-13 18:08:29.080779554] PoCL: in fn pocl_create_command_struct at line 502:  *** INFO ***  |    EVENTS |  Created immediate command struct: CMD 0x5e664356dbb0 (event 2 / 0x5e664356e450, type: write_buffer)
+[2026-12-13 18:08:29.082182682] PoCL: in fn pocl_create_command_full at line 585:  *** INFO ***  | REFCOUNTS |  Event 2 refcount now 3 due to 1 buffer(s) referring to it.
+[2026-12-13 18:08:29.083750747] PoCL: in fn pocl_create_migration_commands at line 625:  *** INFO ***  |    MEMORY |  Analyzing implicit migration of buf 8 (latest v0) to device 1 (has v0) host has v0.
+[2026-12-13 18:08:29.084951575] PoCL: in fn pocl_create_migration_commands at line 782:  *** INFO ***  |    MEMORY |  The device has a fresh(er) version of the buffer, skipping migration.
+[2026-12-13 18:08:29.086219296] PoCL: in fn pocl_command_enqueue at line 933:  *** INFO ***  |    EVENTS |  In-order Q; adding event syncs
+[2026-12-13 18:08:29.087447952] PoCL: in fn pocl_command_enqueue at line 966:  *** INFO ***  |    EVENTS |  Pushed Event 2 to CQ 4.
+[2026-12-13 18:08:29.088744457] PoCL: in fn pocl_update_event_queued at line 1731:  *** INFO ***  |    EVENTS |  Event queued: 2
+[2026-12-13 18:08:29.089843918] PoCL: in fn pocl_update_event_submitted at line 1751:  *** INFO ***  |    EVENTS |  Event submitted: 2
+[2026-12-13 18:08:29.091162025] PoCL: in fn pocl_update_event_running_unlocked at line 1770:  *** INFO ***  |    EVENTS |  Event running: 2
+[2026-12-13 18:08:29.092380702] PoCL: in fn pocl_update_event_finished at line 1924:  *** INFO ***  |    EVENTS |  Vortex: Command complete, event 2
+[2026-12-13 18:08:29.093726305] PoCL: in fn POclReleaseMemObject at line 58:  *** INFO ***  | REFCOUNTS |  Release memory object 8 (0x5e664356d5d0), Refcount: 1
+[2026-12-13 18:08:29.094937313] PoCL: in fn pocl_exec_command at line 395:  *** INFO ***  |    TIMING |       >>>         1.218  ms    Event Write Buffer          
+[2026-12-13 18:08:29.095710645] PoCL: in fn POclReleaseEvent at line 37:  *** INFO ***  | REFCOUNTS |  Release Event 2 (0x5e664356e450), Refcount: 2
+[2026-12-13 18:08:29.096775491] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 4 (0x5e664356c680), Refcount: 3
+[2026-12-13 18:08:29.098020954] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 5 (0x5e664356c780), Refcount: 1
+[2026-12-13 18:08:29.099583333] PoCL: in fn POclReleaseEvent at line 37:  *** INFO ***  | REFCOUNTS |  Release Event 2 (0x5e664356e450), Refcount: 1
+[2026-12-13 18:08:29.100748514] PoCL: in fn pocl_create_memobject at line 198:  *** INFO ***  |    MEMORY |  Trying driver allocation for cl_ext_buffer_device_address
+[2026-12-13 18:08:29.101897878] PoCL: in fn pocl_create_memobject at line 227:  *** INFO ***  |    MEMORY |  Registered a cl_ext_buffer_device_address allocation with address '0x10840'.
+[2026-12-13 18:08:29.102994200] PoCL: in fn POclRetainContext at line 32:  *** INFO ***  | REFCOUNTS |  Retain Context 2 (0x5e664355a860), Refcount: 7
+[2026-12-13 18:08:29.104291341] PoCL: in fn POclCreateBuffer at line 313:  *** INFO ***  |    MEMORY |  Created Buffer 10 (0x5e664356e530), MEM_HOST_PTR: (nil), device_ptrs[0]: 0x10840, SIZE 1936, FLAGS 20481 
+[2026-12-13 18:08:29.105374071] PoCL: in fn POclRetainMemObject at line 32:  *** INFO ***  | REFCOUNTS |  Retain Memory Object 10 (0x5e664356e530), Refcount: 2
+[2026-12-13 18:08:29.106418177] PoCL: in fn POclRetainMemObject at line 32:  *** INFO ***  | REFCOUNTS |  Retain Memory Object 10 (0x5e664356e530), Refcount: 3
+[2026-12-13 18:08:29.107455415] PoCL: in fn POclReleaseMemObject at line 58:  *** INFO ***  | REFCOUNTS |  Release memory object 10 (0x5e664356e530), Refcount: 2
+[2026-12-13 18:08:29.108574504] PoCL: in fn POclReleaseMemObject at line 58:  *** INFO ***  | REFCOUNTS |  Release memory object 10 (0x5e664356e530), Refcount: 1
+[2026-12-13 18:08:29.110348359] PoCL: in fn POclRetainCommandQueue at line 35:  *** INFO ***  | REFCOUNTS |  Retain Command Queue 4 (0x5e664356c680), Refcount: 4
+[2026-12-13 18:08:29.112113208] PoCL: in fn pocl_create_event at line 308:  *** INFO ***  |    EVENTS |  Created event 3 (0x5e664356ebf0) for Command write_buffer
+[2026-12-13 18:08:29.113636191] PoCL: in fn pocl_create_command_struct at line 482:  *** INFO ***  |    EVENTS |  event pointer provided
+[2026-12-13 18:08:29.114903353] PoCL: in fn pocl_create_command_struct at line 502:  *** INFO ***  |    EVENTS |  Created immediate command struct: CMD 0x5e664356eaf0 (event 3 / 0x5e664356ebf0, type: write_buffer)
+[2026-12-13 18:08:29.116324143] PoCL: in fn pocl_create_command_full at line 585:  *** INFO ***  | REFCOUNTS |  Event 3 refcount now 3 due to 1 buffer(s) referring to it.
+[2026-12-13 18:08:29.117403315] PoCL: in fn pocl_create_migration_commands at line 625:  *** INFO ***  |    MEMORY |  Analyzing implicit migration of buf 10 (latest v0) to device 1 (has v0) host has v0.
+[2026-12-13 18:08:29.118621941] PoCL: in fn pocl_create_migration_commands at line 782:  *** INFO ***  |    MEMORY |  The device has a fresh(er) version of the buffer, skipping migration.
+[2026-12-13 18:08:29.120185525] PoCL: in fn pocl_command_enqueue at line 933:  *** INFO ***  |    EVENTS |  In-order Q; adding event syncs
+[2026-12-13 18:08:29.121392294] PoCL: in fn pocl_command_enqueue at line 966:  *** INFO ***  |    EVENTS |  Pushed Event 3 to CQ 4.
+[2026-12-13 18:08:29.122641004] PoCL: in fn pocl_update_event_queued at line 1731:  *** INFO ***  |    EVENTS |  Event queued: 3
+[2026-12-13 18:08:29.123875682] PoCL: in fn pocl_update_event_submitted at line 1751:  *** INFO ***  |    EVENTS |  Event submitted: 3
+[2026-12-13 18:08:29.125502809] PoCL: in fn pocl_update_event_running_unlocked at line 1770:  *** INFO ***  |    EVENTS |  Event running: 3
+[2026-12-13 18:08:29.126836159] PoCL: in fn pocl_update_event_finished at line 1924:  *** INFO ***  |    EVENTS |  Vortex: Command complete, event 3
+[2026-12-13 18:08:29.127787063] PoCL: in fn POclReleaseMemObject at line 58:  *** INFO ***  | REFCOUNTS |  Release memory object 10 (0x5e664356e530), Refcount: 1
+[2026-12-13 18:08:29.129366095] PoCL: in fn pocl_exec_command at line 395:  *** INFO ***  |    TIMING |       >>>         1.333  ms    Event Write Buffer          
+[2026-12-13 18:08:29.130079709] PoCL: in fn POclReleaseEvent at line 37:  *** INFO ***  | REFCOUNTS |  Release Event 3 (0x5e664356ebf0), Refcount: 2
+[2026-12-13 18:08:29.131010375] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 4 (0x5e664356c680), Refcount: 4
+[2026-12-13 18:08:29.132369077] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 5 (0x5e664356c780), Refcount: 1
+[2026-12-13 18:08:29.133736342] PoCL: in fn POclReleaseEvent at line 37:  *** INFO ***  | REFCOUNTS |  Release Event 3 (0x5e664356ebf0), Refcount: 1
+[2026-12-13 18:08:29.135002625] PoCL: in fn pocl_create_memobject at line 198:  *** INFO ***  |    MEMORY |  Trying driver allocation for cl_ext_buffer_device_address
+[2026-12-13 18:08:29.136294361] PoCL: in fn pocl_create_memobject at line 227:  *** INFO ***  |    MEMORY |  Registered a cl_ext_buffer_device_address allocation with address '0x12040'.
+[2026-12-13 18:08:29.137709856] PoCL: in fn POclRetainContext at line 32:  *** INFO ***  | REFCOUNTS |  Retain Context 2 (0x5e664355a860), Refcount: 8
+[2026-12-13 18:08:29.138860289] PoCL: in fn POclCreateBuffer at line 313:  *** INFO ***  |    MEMORY |  Created Buffer 12 (0x5e664356ecd0), MEM_HOST_PTR: (nil), device_ptrs[0]: 0x12040, SIZE 88, FLAGS 20481 
+[2026-12-13 18:08:29.140076229] PoCL: in fn POclRetainMemObject at line 32:  *** INFO ***  | REFCOUNTS |  Retain Memory Object 12 (0x5e664356ecd0), Refcount: 2
+[2026-12-13 18:08:29.141752031] PoCL: in fn POclRetainMemObject at line 32:  *** INFO ***  | REFCOUNTS |  Retain Memory Object 12 (0x5e664356ecd0), Refcount: 3
+[2026-12-13 18:08:29.143151922] PoCL: in fn POclReleaseMemObject at line 58:  *** INFO ***  | REFCOUNTS |  Release memory object 12 (0x5e664356ecd0), Refcount: 2
+[2026-12-13 18:08:29.144678959] PoCL: in fn POclReleaseMemObject at line 58:  *** INFO ***  | REFCOUNTS |  Release memory object 12 (0x5e664356ecd0), Refcount: 1
+CHIP info [TID 901] [1797185309.146826144] : No rtdevlib imports, building directly
+[2026-12-13 18:08:29.147216244] PoCL: in fn POclRetainContext at line 32:  *** INFO ***  | REFCOUNTS |  Retain Context 2 (0x5e664355a860), Refcount: 9
+[2026-12-13 18:08:29.156265399] PoCL: in fn compile_and_link_program at line 732:  *** INFO ***  |      LLVM |  building program with options -cl-kernel-arg-info -cl-std=CL3.0
+[2026-12-13 18:08:29.157991194] PoCL: in fn compile_and_link_program at line 769:  *** INFO ***  |      LLVM |  building program for 1 devs with options -cl-kernel-arg-info -cl-std=CL3.0
+[2026-12-13 18:08:29.159924452] PoCL: in fn compile_and_link_program at line 773:  *** INFO ***  |      LLVM |     BUILDING for device: Vortex
+[2026-12-13 18:08:29.161544676] PoCL: in fn pocl_llvm_convert_and_link_ir at line 664:  *** INFO ***  |      LLVM |  Cached compiled SPIRV binary not found, generating SPIR IR to /home/h18/.cache/pocl/uncached/_UNCACHED_2Qb6cC/program.bc
+[2026-12-13 18:08:29.168731623] PoCL: in fn getKernelLibrary at line 1096:  *** INFO ***  |      LLVM |  Using /mnt/d/open-soc-ai-labs-vortex-tools/pocl/lib/../share/pocl/kernel-riscv32.bc as the built-in lib.
+[2026-12-13 18:08:29.417616763] PoCL: in fn appendToProgramBuildLog at line 121:  *** ERROR ***  |     ERROR |  Error(s) while linking: 
+Cannot find symbol _Z3absl in kernel library
+Cannot find symbol _Z3absi in kernel library
+[2026-12-13 18:08:29.428928241] PoCL: in fn pocl_llvm_convert_and_link_ir at line 723:  *** ERROR ***  |     ERROR | CL_LINK_PROGRAM_FAILURE Failed to link program.bc
+[2026-12-13 18:08:29.430707607] PoCL: in fn compile_and_link_program at line 918:  *** ERROR ***  |     ERROR |  Build log for device Vortex OpenGPU:
+Error(s) while linking: 
+Cannot find symbol _Z3absl in kernel library
+Cannot find symbol _Z3absi in kernel library
+
+[2026-12-13 18:08:29.432573257] PoCL: in fn compile_and_link_program at line 920:  *** ERROR ***  |     ERROR | CL_BUILD_PROGRAM_FAILURE Device Vortex OpenGPU failed to build the program
+[2026-12-13 18:08:29.433666637] PoCL: in fn POclRetainProgram at line 32:  *** INFO ***  | REFCOUNTS |  Retain Program 13 (0x5e664357f990), Refcount: 2
+CHIP info [TID 901] [1797185309.434759260] : Program LOG for device #0:Vortex OpenGPU:
+Error(s) while linking: 
+Cannot find symbol _Z3absl in kernel library
+Cannot find symbol _Z3absi in kernel library
+Device Vortex OpenGPU failed to build the program
+
+
+[2026-12-13 18:08:29.435175209] PoCL: in fn POclReleaseProgram at line 50:  *** INFO ***  | REFCOUNTS |  Release Program 13 (0x5e664357f990), Refcount: 1, Kernel #: 0 
+CHIP error [TID 901] [1797185309.437146004] : hipErrorNotInitialized (Program build failed.) in /home/blaisetine/dev/chipStar/src/backend/OpenCL/CHIPBackendOpenCL.cc:1283:compile
+
+[2026-12-13 18:08:29.437798076] PoCL: in fn POclReleaseProgram at line 50:  *** INFO ***  | REFCOUNTS |  Release Program 13 (0x5e664357f990), Refcount: 0, Kernel #: 0 
+[2026-12-13 18:08:29.439196339] PoCL: in fn POclReleaseProgram at line 62:  *** INFO ***  | REFCOUNTS |  Free Program 13 (0x5e664357f990)
+[2026-12-13 18:08:29.440626723] PoCL: in fn POclReleaseContext at line 56:  *** INFO ***  | REFCOUNTS |  Release Context 2 (0x5e664355a860), Refcount: 8
+CHIP error [TID 901] [1797185309.441837050] : Caught Error: hipErrorNotInitialized
+launch: hipErrorNotInitialized
+CHIP debug [TID 901] [1797185309.443014033] : Uninitializing CHIP...
+[2026-12-13 18:08:29.443489650] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 4 (0x5e664356c680), Refcount: 4
+[2026-12-13 18:08:29.444626658] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 5 (0x5e664356c780), Refcount: 1
+[2026-12-13 18:08:29.496026979] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 4 (0x5e664356c680), Refcount: 4
+[2026-12-13 18:08:29.497864395] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 5 (0x5e664356c780), Refcount: 1
+[2026-12-13 18:08:29.499174525] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 4 (0x5e664356c680), Refcount: 4
+[2026-12-13 18:08:29.500580789] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 5 (0x5e664356c780), Refcount: 1
+[2026-12-13 18:08:29.501698264] PoCL: in fn POclReleaseMemObject at line 58:  *** INFO ***  | REFCOUNTS |  Release memory object 12 (0x5e664356ecd0), Refcount: 0
+[2026-12-13 18:08:29.502867342] PoCL: in fn POclReleaseMemObject at line 115:  *** INFO ***  | REFCOUNTS |  Free Memory Object 12 (0x5e664356ecd0), Flags: 20481
+[2026-12-13 18:08:29.503941656] PoCL: in fn POclReleaseContext at line 56:  *** INFO ***  | REFCOUNTS |  Release Context 2 (0x5e664355a860), Refcount: 7
+[2026-12-13 18:08:29.505170247] PoCL: in fn POclReleaseMemObject at line 58:  *** INFO ***  | REFCOUNTS |  Release memory object 8 (0x5e664356d5d0), Refcount: 0
+[2026-12-13 18:08:29.506616125] PoCL: in fn POclReleaseMemObject at line 115:  *** INFO ***  | REFCOUNTS |  Free Memory Object 8 (0x5e664356d5d0), Flags: 20481
+[2026-12-13 18:08:29.507618121] PoCL: in fn POclReleaseContext at line 56:  *** INFO ***  | REFCOUNTS |  Release Context 2 (0x5e664355a860), Refcount: 6
+[2026-12-13 18:08:29.508748361] PoCL: in fn POclReleaseEvent at line 37:  *** INFO ***  | REFCOUNTS |  Release Event 2 (0x5e664356e450), Refcount: 0
+[2026-12-13 18:08:29.509918456] PoCL: in fn POclReleaseEvent at line 56:  *** INFO ***  | REFCOUNTS |  Free Event 2 (0x5e664356e450)
+[2026-12-13 18:08:29.511079635] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 4 (0x5e664356c680), Refcount: 3
+[2026-12-13 18:08:29.512326480] PoCL: in fn POclReleaseMemObject at line 58:  *** INFO ***  | REFCOUNTS |  Release memory object 10 (0x5e664356e530), Refcount: 0
+[2026-12-13 18:08:29.513578741] PoCL: in fn POclReleaseMemObject at line 115:  *** INFO ***  | REFCOUNTS |  Free Memory Object 10 (0x5e664356e530), Flags: 20481
+[2026-12-13 18:08:29.514784209] PoCL: in fn POclReleaseContext at line 56:  *** INFO ***  | REFCOUNTS |  Release Context 2 (0x5e664355a860), Refcount: 5
+[2026-12-13 18:08:29.516481590] PoCL: in fn POclReleaseEvent at line 37:  *** INFO ***  | REFCOUNTS |  Release Event 3 (0x5e664356ebf0), Refcount: 0
+[2026-12-13 18:08:29.517950106] PoCL: in fn POclReleaseEvent at line 56:  *** INFO ***  | REFCOUNTS |  Free Event 3 (0x5e664356ebf0)
+[2026-12-13 18:08:29.519231722] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 4 (0x5e664356c680), Refcount: 2
+[2026-12-13 18:08:29.520396748] PoCL: in fn POclReleaseMemObject at line 58:  *** INFO ***  | REFCOUNTS |  Release memory object 6 (0x5e664356cca0), Refcount: 0
+[2026-12-13 18:08:29.521712840] PoCL: in fn POclReleaseMemObject at line 115:  *** INFO ***  | REFCOUNTS |  Free Memory Object 6 (0x5e664356cca0), Flags: 20481
+[2026-12-13 18:08:29.523274959] PoCL: in fn POclReleaseContext at line 56:  *** INFO ***  | REFCOUNTS |  Release Context 2 (0x5e664355a860), Refcount: 4
+[2026-12-13 18:08:29.524460073] PoCL: in fn POclReleaseEvent at line 37:  *** INFO ***  | REFCOUNTS |  Release Event 1 (0x5e664356d4f0), Refcount: 0
+[2026-12-13 18:08:29.525783036] PoCL: in fn POclReleaseEvent at line 56:  *** INFO ***  | REFCOUNTS |  Free Event 1 (0x5e664356d4f0)
+[2026-12-13 18:08:29.527201680] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 4 (0x5e664356c680), Refcount: 1
+[2026-12-13 18:08:29.528582179] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 4 (0x5e664356c680), Refcount: 1
+[2026-12-13 18:08:29.529799900] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 5 (0x5e664356c780), Refcount: 1
+[2026-12-13 18:08:29.531272524] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 5 (0x5e664356c780), Refcount: 0
+[2026-12-13 18:08:29.532462111] PoCL: in fn POclReleaseContext at line 56:  *** INFO ***  | REFCOUNTS |  Release Context 2 (0x5e664355a860), Refcount: 3
+[2026-12-13 18:08:29.533715714] PoCL: in fn POclReleaseCommandQueue at line 66:  *** INFO ***  | REFCOUNTS |  Free Command Queue 5 (0x5e664356c780)
+[2026-12-13 18:08:29.534892958] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 4 (0x5e664356c680), Refcount: 0
+[2026-12-13 18:08:29.536054011] PoCL: in fn POclReleaseContext at line 56:  *** INFO ***  | REFCOUNTS |  Release Context 2 (0x5e664355a860), Refcount: 2
+[2026-12-13 18:08:29.537546008] PoCL: in fn POclReleaseCommandQueue at line 66:  *** INFO ***  | REFCOUNTS |  Free Command Queue 4 (0x5e664356c680)
+[2026-12-13 18:08:29.539333609] PoCL: in fn POclReleaseContext at line 56:  *** INFO ***  | REFCOUNTS |  Release Context 2 (0x5e664355a860), Refcount: 1
+[2026-12-13 18:08:29.540437444] PoCL: in fn POclReleaseContext at line 56:  *** INFO ***  | REFCOUNTS |  Release Context 2 (0x5e664355a860), Refcount: 0
+[2026-12-13 18:08:29.541877811] PoCL: in fn POclReleaseContext at line 73:  *** INFO ***  | REFCOUNTS |  Free Context 2 (0x5e664355a860)
+[2026-12-13 18:08:29.543310745] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 3 (0x5e664356a0b0), Refcount: 0
+[2026-12-13 18:08:29.544598389] PoCL: in fn POclReleaseCommandQueue at line 66:  *** INFO ***  | REFCOUNTS |  Free Command Queue 3 (0x5e664356a0b0)
+PERF: instrs=0, cycles=0, IPC=0.000
+[2026-12-13 18:08:29.549495120] PoCL: in fn pocl_llvm_release_context at line 630:  *** INFO ***  |      LLVM |  releasing LLVM context

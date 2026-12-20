@@ -1,0 +1,21 @@
+{"progress": 50, "total": 1000, "elapsed_seconds": 4.0}
+{"progress": 100, "total": 1000, "elapsed_seconds": 7.5}
+{"progress": 150, "total": 1000, "elapsed_seconds": 11.1}
+{"progress": 200, "total": 1000, "elapsed_seconds": 15.0}
+{"progress": 250, "total": 1000, "elapsed_seconds": 18.4}
+{"progress": 300, "total": 1000, "elapsed_seconds": 21.8}
+{"progress": 350, "total": 1000, "elapsed_seconds": 25.5}
+{"progress": 400, "total": 1000, "elapsed_seconds": 29.2}
+{"progress": 450, "total": 1000, "elapsed_seconds": 32.9}
+{"progress": 500, "total": 1000, "elapsed_seconds": 36.7}
+{"progress": 550, "total": 1000, "elapsed_seconds": 40.5}
+{"progress": 600, "total": 1000, "elapsed_seconds": 44.2}
+{"progress": 650, "total": 1000, "elapsed_seconds": 47.6}
+{"progress": 700, "total": 1000, "elapsed_seconds": 51.7}
+{"progress": 750, "total": 1000, "elapsed_seconds": 56.2}
+{"progress": 800, "total": 1000, "elapsed_seconds": 60.0}
+{"progress": 850, "total": 1000, "elapsed_seconds": 64.2}
+{"progress": 900, "total": 1000, "elapsed_seconds": 68.8}
+{"progress": 950, "total": 1000, "elapsed_seconds": 72.1}
+{"progress": 1000, "total": 1000, "elapsed_seconds": 76.4}
+{"output": "build/student-mini/gpu-functional/simx-functional.json", "records": 1000}

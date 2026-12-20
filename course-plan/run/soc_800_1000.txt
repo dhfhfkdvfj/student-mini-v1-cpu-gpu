@@ -1,0 +1,201 @@
+                        self.add_constant(
+                            f"COURSE_NANO_TOKEN_{constant_name}", token_value
+                        )
+                if nano_session:
+                    self.add_constant("COURSE_RUN_NANO_SESSION", 1)
+                    if execution == "scalar":
+                        self.add_constant("COURSE_NANO_CPU_SCALAR", 1)
+                for segment_name, segment in sorted(nano_report["segments"].items()):
+                    constant_name = re.sub(r"[^A-Za-z0-9]", "_", segment_name).upper()
+                    self.add_constant(
+                        f"COURSE_NANO_SEGMENT_{constant_name}_OFFSET", segment["offset"]
+                    )
+                    self.add_constant(
+                        f"COURSE_NANO_SEGMENT_{constant_name}_SIZE", segment["size"]
+                    )
+                for scale_name, scale_index in sorted(
+                    nano_report["scale_index"].items()
+                ):
+                    constant_name = re.sub(r"[^A-Za-z0-9]", "_", scale_name).upper()
+                    self.add_constant(
+                        f"COURSE_NANO_SCALE_{constant_name}_INDEX", scale_index
+                    )
+            if cpu_b0 and student_mini_image is None:
+                self.add_constant("COURSE_RUN_CPU_B0", 1)
+
+            dma_signals = None
+            if accelerator_hw:
+                wb = wishbone.Interface(data_width=32, address_width=30, addressing="word")
+                self.bus.add_slave(
+                    name="accelerator",
+                    slave=wb,
+                    # VexRiscv marks 0x8000_0000.. as uncached I/O.  Keep this
+                    # aperture away from LiteX's CSR window at 0xf000_0000.
+                    region=SoCRegion(origin=0xE000_0000, size=0x1000, cached=False),
+                )
+
+                csr_req_valid = Signal()
+                csr_req_ready = Signal()
+                csr_write = Signal()
+                csr_addr = Signal(8)
+                csr_wdata = Signal(32)
+                csr_rsp_valid = Signal()
+                csr_rsp_ready = Signal()
+                csr_rdata = Signal(32)
+                accel_cmd_valid = Signal()
+                accel_cmd_ready = Signal()
+                accel_cmd_opcode = Signal(3)
+                accel_cmd_desc_addr = Signal(32)
+                accel_rsp_valid = Signal()
+                accel_rsp_ready = Signal()
+                accel_rsp_status = Signal(8)
+                accel_rsp_cycles = Signal(64)
+                irq = Signal()
+
+                mem_req_valid = Signal()
+                mem_req_ready = Signal()
+                mem_req_write = Signal()
+                mem_req_addr = Signal(32)
+                mem_req_wdata = Signal(128)
+                mem_req_wstrb = Signal(16)
+                mem_rsp_valid = Signal()
+                mem_rsp_ready = Signal()
+                mem_rsp_data = Signal(128)
+                mem_rsp_error = Signal()
+                # LiteDRAM native writes use independent command and payload
+                # channels and have no explicit completion response.  The RTL
+                # bridge turns that protocol into the same one-outstanding
+                # request/response seam used by cocotb and the operator shells.
+                dma = self.sdram.crossbar.get_port(mode="both", data_width=128)
+                native_cmd_valid = Signal()
+                native_cmd_ready = Signal()
+                native_cmd_we = Signal()
+                native_cmd_addr = Signal(len(dma.cmd.addr))
+                native_wdata_valid = Signal()
+                native_wdata_ready = Signal()
+                native_wdata = Signal(128)
+                native_wstrb = Signal(16)
+                native_rdata_valid = Signal()
+                native_rdata_ready = Signal()
+                native_rdata = Signal(128)
+
+                self.specials += Instance(
+                    "litex_wishbone_csr_bridge",
+                    i_clk_i=self.crg.cd_sys.clk,
+                    i_rst_ni=~self.crg.cd_sys.rst,
+                    i_wb_cyc_i=wb.cyc,
+                    i_wb_stb_i=wb.stb,
+                    i_wb_we_i=wb.we,
+                    i_wb_adr_i=wb.adr,
+                    i_wb_dat_w_i=wb.dat_w,
+                    i_wb_sel_i=wb.sel,
+                    o_wb_dat_r_o=wb.dat_r,
+                    o_wb_ack_o=wb.ack,
+                    o_wb_err_o=wb.err,
+                    o_csr_req_valid_o=csr_req_valid,
+                    i_csr_req_ready_i=csr_req_ready,
+                    o_csr_write_o=csr_write,
+                    o_csr_addr_o=csr_addr,
+                    o_csr_wdata_o=csr_wdata,
+                    i_csr_rsp_valid_i=csr_rsp_valid,
+                    o_csr_rsp_ready_o=csr_rsp_ready,
+                    i_csr_rdata_i=csr_rdata,
+                )
+                self.specials += Instance(
+                    "accelerator_shell",
+                    i_clk_i=self.crg.cd_sys.clk,
+                    i_rst_ni=~self.crg.cd_sys.rst,
+                    i_csr_req_valid_i=csr_req_valid,
+                    o_csr_req_ready_o=csr_req_ready,
+                    i_csr_write_i=csr_write,
+                    i_csr_addr_i=csr_addr,
+                    i_csr_wdata_i=csr_wdata,
+                    o_csr_rsp_valid_o=csr_rsp_valid,
+                    i_csr_rsp_ready_i=csr_rsp_ready,
+                    o_csr_rdata_o=csr_rdata,
+                    o_accel_cmd_valid_o=accel_cmd_valid,
+                    i_accel_cmd_ready_i=accel_cmd_ready,
+                    o_accel_cmd_opcode_o=accel_cmd_opcode,
+                    o_accel_cmd_desc_addr_o=accel_cmd_desc_addr,
+                    i_accel_rsp_valid_i=accel_rsp_valid,
+                    o_accel_rsp_ready_o=accel_rsp_ready,
+                    i_accel_rsp_status_i=accel_rsp_status,
+                    i_accel_rsp_cycles_i=accel_rsp_cycles,
+                    o_irq_o=irq,
+                )
+                if numeric_accelerators:
+                    candidate_parameters = {
+                        "p1-b1-softmax-lut-pipeline": (1, 0, 0, 0, 0, 0),
+                        "p2-b1-merge-lut-pipeline": (0, 1, 0, 0, 0, 0),
+                        "p3-b1-synchronous-silu-pipeline": (0, 0, 1, 0, 0, 0),
+                        "p3-b1b-radix16-requant-pipeline": (0, 0, 1, 0, 0, 0),
+                        "p3-b1c-scale-quantize-pipeline": (0, 0, 1, 0, 1, 0),
+                        "p2-b1b-output-validation-cut": (0, 1, 0, 0, 0, 0),
+                        "p2-b1c-serial-bf16-output": (0, 1, 0, 0, 0, 0),
+                        "p2-b2-radix16-merge-rescale": (0, 1, 0, 0, 0, 1),
+                        "p1-b1b-product-pipeline": (1, 0, 0, 0, 0, 0),
+                        "p1-b1c-score-pipeline": (1, 0, 0, 1, 0, 0),
+                        "p1-b2-bf16-format-pipeline": (1, 0, 0, 1, 0, 0),
+                        "p2-b3-online-product-pipeline": (0, 1, 0, 0, 0, 1),
+                        "p2-b4-divider-finalize-cut": (0, 1, 0, 0, 0, 1),
+                        "p2-b5-exp-input-pipeline": (0, 1, 0, 0, 0, 1),
+                        "p2-b8-online-accumulate-cut": (0, 1, 0, 0, 0, 1),
+                        "p1-b7-page-validate-cut": (1, 0, 0, 1, 0, 0),
+                        "p1-b8-radix8-online-product": (1, 0, 0, 1, 0, 0),
+                        "p1-b15-radix4-online-product": (1, 0, 0, 1, 0, 0),
+                        "p1-b16-weighted-half-cut": (1, 0, 0, 1, 0, 0),
+                        "p1-b17-divider-step-cut": (1, 0, 0, 1, 0, 0),
+                        "p1-b21-vector-half-product": (1, 0, 0, 1, 0, 0),
+                        "p1-b23-grouped-topk": (1, 0, 0, 1, 0, 0),
+                        "p1-b24-grouped-topk-antenna10": (1, 0, 0, 1, 0, 0),
+                        "p1-b25-grouped-softmax16": (1, 0, 0, 1, 0, 0),
+                        "p3-b12-output-row-base": (0, 0, 1, 0, 1, 0),
+                        "p3-b13-weight-cache": (0, 0, 1, 0, 1, 0),
+                        "p3-actcache": (0, 0, 1, 0, 1, 0),
+                        "p3-b16-down-product-cut": (0, 0, 1, 0, 1, 0),
+                        "p3-b2-bf16-format-pipeline": (0, 0, 1, 0, 1, 0),
+                        "p3-b3-requant-finalize-cut": (0, 0, 1, 0, 1, 0),
+                        "accelerator-p1-a1-stream-topk-mla": (1, 0, 0, 1, 0, 0),
+                        "accelerator-p2-a1-radix16-canonical-merge": (0, 1, 0, 0, 0, 1),
+                        "accelerator-p3-a1-expert-group-empty-skip": (0, 0, 1, 0, 1, 0),
+                        "accelerator-p1-m1-shared-vector-softmax": (1, 0, 0, 1, 0, 0),
+                        "accelerator-p2-m1-dma-compute-overlap": (0, 1, 0, 0, 0, 1),
+                        "accelerator-p3-m1-weight-stationary": (0, 0, 1, 0, 1, 0),
+                        "accelerator-p1-p1-low-power-route": (1, 0, 0, 1, 0, 0),
+                        "accelerator-p2-p1-low-power-physical": (0, 1, 0, 0, 0, 1),
+                        "accelerator-p3-p1-low-power-physical": (0, 0, 1, 0, 1, 0),
+                    }.get(candidate, (0, 0, 0, 0, 0, 0))
+                    dispatcher_top = (
+                        "litex_p123_microarchitecture_top"
+                        if candidate in microarchitecture_candidates
+                        else
+                        "litex_p123_runtime_foundation_top"
+                        if candidate in runtime_foundation_candidates
+                        else
+                        "litex_p123_b25_p1_grouped_softmax16_top"
+                        if candidate == "p1-b25-grouped-softmax16"
+                        else
+                        "litex_p123_b24_p1_grouped_topk_antenna_top"
+                        if candidate == "p1-b24-grouped-topk-antenna10"
+                        else
+                        "litex_p123_b23_p1_grouped_topk_top"
+                        if candidate == "p1-b23-grouped-topk"
+                        else
+                        "litex_p123_b21_p1_vector_half_product_top"
+                        if candidate == "p1-b21-vector-half-product"
+                        else
+                        "litex_p123_b17_p1_divider_step_cut_top"
+                        if candidate == "p1-b17-divider-step-cut"
+                        else
+                        "litex_p123_b16_p1_weighted_half_cut_top"
+                        if candidate == "p1-b16-weighted-half-cut"
+                        else
+                        "litex_p123_b15_p1_radix4_online_product_top"
+                        if candidate == "p1-b15-radix4-online-product"
+                        else
+                        "litex_p123_b8_p1_radix8_top"
+                        if candidate == "p1-b8-radix8-online-product"
+                        else
+                        "litex_p123_b7_p1_page_validate_top"
+                        if candidate == "p1-b7-page-validate-cut"
+                        else

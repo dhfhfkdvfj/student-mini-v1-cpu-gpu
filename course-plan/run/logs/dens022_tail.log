@@ -1,0 +1,106 @@
+=== DENS022-TAIL start 20:25:29 ===
+--- do-5_3_fillcell 20:25:29
+/home/h18/orfs/flow/scripts/flow.sh 5_3_fillcell fillcell
+Running fillcell.tcl, stage 5_3_fillcell
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/5_2_route.odb
+read_sdc ./results/sky130hd/sim/base/5_2_route.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+filler_placement "sky130_fd_sc_hd__fill_1 sky130_fd_sc_hd__fill_2 sky130_fd_sc_hd__fill_4 sky130_fd_sc_hd__fill_8"
+[INFO DPL-0001] Placed 2210130 filler instances.
+Took 13 seconds: filler_placement "sky130_fd_sc_hd__fill_1 sky130_fd_sc_hd__fill_2 sky130_fd_sc_hd__fill_4 sky130_fd_sc_hd__fill_8"
+Design area 8442312 um^2 36% utilization.
+write_sdc -no_timestamp ./results/sky130hd/sim/base/5_3_fillcell.sdc
+write_db ./results/sky130hd/sim/base/5_3_fillcell.odb
+Elapsed time: 0:27.55[h:]min:sec. CPU time: user 20.96 sys 6.54 (99%). Peak memory: 5080144KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+5_3_fillcell           .odb         27       28     1.00     4961 a741792d52
+5_3_fillcell           .sdc                                       d9c1c79ffe
+--- do-5_route 20:25:58
+cp ./results/sky130hd/sim/base/5_3_fillcell.sdc ./results/sky130hd/sim/base/5_route.sdc
+cp ./results/sky130hd/sim/base/5_3_fillcell.odb ./results/sky130hd/sim/base/5_route.odb
+--- do-6_1_fill 20:25:59
+/home/h18/orfs/flow/scripts/flow.sh 6_1_fill density_fill
+Running density_fill.tcl, stage 6_1_fill
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/5_route.odb
+Took 5 seconds: read_db ./results/sky130hd/sim/base/5_route.odb
+read_sdc ./results/sky130hd/sim/base/5_route.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+exec cp ./results/sky130hd/sim/base/5_route.sdc ./results/sky130hd/sim/base/6_1_fill.sdc
+exec cp ./results/sky130hd/sim/base/5_route.odb ./results/sky130hd/sim/base/6_1_fill.odb
+Elapsed time: 0:10.03[h:]min:sec. CPU time: user 3.36 sys 6.64 (99%). Peak memory: 3081004KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+6_1_fill               .odb         10       10     1.00     3008 a741792d52
+6_1_fill               .sdc                                       d9c1c79ffe
+--- do-6_report 20:26:11
+/home/h18/orfs/flow/scripts/flow.sh 6_report final_report
+Running final_report.tcl, stage 6_report
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/6_1_fill.odb
+Took 6 seconds: read_db ./results/sky130hd/sim/base/6_1_fill.odb
+read_sdc ./results/sky130hd/sim/base/6_1_fill.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+write_sdc -no_timestamp ./results/sky130hd/sim/base/6_final.sdc
+write_db ./results/sky130hd/sim/base/6_final.odb
+Deleted 0 routing obstructions
+Warning: master sky130_ef_sc_hd__decap_12 has signal pins but no liberty cell
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file /home/h18/orfs/flow/platforms/sky130hd/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation sim (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 2368052 rc segments
+[INFO RCX-0439] Coupling Cap extraction sim ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 5% of 4972001 wires extracted
+[INFO RCX-0442] 10% of 4972001 wires extracted
+[INFO RCX-0442] 16% of 4972001 wires extracted
+[INFO RCX-0442] 22% of 4972001 wires extracted
+[INFO RCX-0442] 28% of 4972001 wires extracted
+[INFO RCX-0442] 34% of 4972001 wires extracted
+[INFO RCX-0442] 40% of 4972001 wires extracted
+[INFO RCX-0442] 46% of 4972001 wires extracted
+[INFO RCX-0442] 57% of 4972001 wires extracted
+[INFO RCX-0442] 64% of 4972001 wires extracted
+[INFO RCX-0442] 71% of 4972001 wires extracted
+[INFO RCX-0442] 78% of 4972001 wires extracted
+[INFO RCX-0442] 86% of 4972001 wires extracted
+[INFO RCX-0442] 95% of 4972001 wires extracted
+[INFO RCX-0442] 100% of 4972001 wires extracted
+[INFO RCX-0045] Extract 543645 nets, 2910940 rsegs, 2910940 caps, 4810240 ccs
+[INFO RCX-0042] 100000 nets finished
+[INFO RCX-0042] 200000 nets finished
+[INFO RCX-0042] 300000 nets finished
+[INFO RCX-0042] 400000 nets finished
+[INFO RCX-0042] 500000 nets finished
+[INFO RCX-0443] 543645 nets finished
+IR drop analysis for power nets is skipped because PWR_NETS_VOLTAGES is undefined
+IR drop analysis for ground nets is skipped because GND_NETS_VOLTAGES is undefined
+Cell type report:                         Count          Area
+  Fill cell                             2210130   15063732.31
+  Tap cell                               312760     391325.31
+  Clock buffer                            31966     800457.70
+  Timing Repair Buffer                    97858     849783.76
+  Inverter                                 7877      29707.24
+  Clock inverter                              1          8.76
+  Sequential cell                        133879    3929751.44
+  Multi-Input combinational cell         230281    2441277.63
+  Total                                 3024752   23506044.16
+Report metrics stage 6, finish...
+
+==========================================================================
+finish report_design_area
+--------------------------------------------------------------------------
+Design area 8442312 um^2 36% utilization.
+Elapsed time: 43:43.85[h:]min:sec. CPU time: user 4872.09 sys 37.03 (187%). Peak memory: 7166076KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+6_report                          2623     4909     1.87     6998 N/A
+=== DENS022-TAIL done 21:09:55 rc=0 ===
+tns max -84756.52
+wns max -25.31
+worst slack max -25.31
+Group                  Internal  Switching    Leakage      Total
+Total                  1.15e+00   3.36e-01   3.25e-06   1.49e+00 100.0%

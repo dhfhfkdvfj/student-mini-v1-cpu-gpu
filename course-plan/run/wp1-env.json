@@ -1,0 +1,274 @@
+{
+  "generated_at": "2026-12-08T21:34:54",
+  "host": {
+    "cpus": "32",
+    "memory": "7 GiB total",
+    "root": "/home/h18/course/student-mini-v1-cpu-gpu"
+  },
+  "verify_release": {
+    "exit_code": 0,
+    "release_status": "PARTIAL_NOT_RELEASED",
+    "problem_count": 0,
+    "records": {
+      "cpu": {
+        "PASS": 1000
+      },
+      "gpu": {
+        "PASS": 1000
+      }
+    },
+    "evidence_files": 2572,
+    "problems": []
+  },
+  "items": [
+    {
+      "component": "OS",
+      "expected": "Ubuntu 24.04.5 LTS",
+      "actual": "Ubuntu 26.04.1 LTS",
+      "exit_code": 0,
+      "path": "",
+      "sha256": null,
+      "match": false,
+      "note": ""
+    },
+    {
+      "component": "Kernel",
+      "expected": "6.x WSL2",
+      "actual": "6.18.58.1-microsoft-standard-WSL2",
+      "exit_code": 0,
+      "path": "",
+      "sha256": null,
+      "match": null,
+      "note": ""
+    },
+    {
+      "component": "Verilator",
+      "expected": "5.040 2025-08-30 rev v5.040",
+      "actual": "Verilator 5.040 2025-08-30 rev v5.040",
+      "exit_code": 0,
+      "path": "/home/h18/course/tools/verilator-5.040/bin/verilator",
+      "sha256": "491c95e1a949a3df1f370c9d39318e159d08b246edf4363fb42d05ea88f74dbe",
+      "match": true,
+      "note": ""
+    },
+    {
+      "component": "Verilator(bin)",
+      "expected": "5.040",
+      "actual": "Verilator 5.040 2025-08-30 rev v5.040",
+      "exit_code": 0,
+      "path": "/home/h18/course/tools/verilator-5.040/bin/verilator_bin",
+      "sha256": "0849ce5581a3633582f15b7a987cde617da2d675a8a423a79331dc25a11c55a6",
+      "match": true,
+      "note": ""
+    },
+    {
+      "component": "Yosys",
+      "expected": "0.69+208 (oss-cad-suite)",
+      "actual": "Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)",
+      "exit_code": 0,
+      "path": "/usr/bin/yosys",
+      "sha256": "30aa795bec7533dac08bad56309edb6ac70dd33f017c28082d3c1dae1012112f",
+      "match": false,
+      "note": ""
+    },
+    {
+      "component": "Icarus",
+      "expected": "14.0",
+      "actual": "bash: line 1: iverilog: command not found",
+      "exit_code": 0,
+      "path": "",
+      "sha256": null,
+      "match": false,
+      "note": ""
+    },
+    {
+      "component": "OpenROAD",
+      "expected": "26Q3-2130-g90e29809c3",
+      "actual": "bash: line 1: /opt/OpenROAD/bazel-bin/openroad/openroad: Permission denied",
+      "exit_code": 0,
+      "path": "/opt/OpenROAD/bazel-bin/openroad/openroad",
+      "sha256": null,
+      "match": false,
+      "note": ""
+    },
+    {
+      "component": "OpenSTA",
+      "expected": "3.1.0",
+      "actual": "2.3.1",
+      "exit_code": 0,
+      "path": "/opt/or/bin/sta",
+      "sha256": "017aa5eee7f700a4c473f286533271d2339eff295c5146335847cda6ee8fb6ff",
+      "match": false,
+      "note": ""
+    },
+    {
+      "component": "ORFS",
+      "expected": "aabf2a39",
+      "actual": "5d5989f6",
+      "exit_code": 0,
+      "path": "",
+      "sha256": null,
+      "match": null,
+      "note": ""
+    },
+    {
+      "component": "ORFS(aabf2a39)",
+      "expected": "commit 存在",
+      "actual": "commit",
+      "exit_code": 0,
+      "path": "",
+      "sha256": null,
+      "match": null,
+      "note": ""
+    },
+    {
+      "component": "SKY130HD lib",
+      "expected": "sky130_fd_sc_hd__tt_025C_1v80.lib",
+      "actual": "present",
+      "exit_code": 0,
+      "path": "",
+      "sha256": null,
+      "match": null,
+      "note": ""
+    },
+    {
+      "component": "Vortex",
+      "expected": "b8c5a24336026d9d029a67197160eee6b017f262",
+      "actual": "b8c5a24336026d9d029a67197160eee6b017f262",
+      "exit_code": 0,
+      "path": "",
+      "sha256": null,
+      "match": true,
+      "note": ""
+    },
+    {
+      "component": "LLVM-Vortex clang",
+      "expected": "20.1.8 (4c83651)",
+      "actual": "clang version 20.1.8 (https://github.com/vortexgpgpu/llvm.git 4c836512a60c0b965bb298104e084cd0f07ca962)",
+      "exit_code": 0,
+      "path": "/mnt/d/open-soc-ai-labs-vortex-tools/llvm-vortex/bin/clang",
+      "sha256": "a953f76b8aaa0f80dd12b0fff30f455684d64f489f9917e8135072220ba1cf3a",
+      "match": true,
+      "note": ""
+    },
+    {
+      "component": "riscv64-gcc",
+      "expected": "13.2.0 (RV32IM)",
+      "actual": "riscv64-unknown-elf-gcc (14.2.0+19) 14.2.0",
+      "exit_code": 0,
+      "path": "/usr/bin/riscv64-unknown-elf-gcc",
+      "sha256": "4310e64944572c23d75e4d49e828eeb073894a9ad8746bac30636085c32cd126",
+      "match": false,
+      "note": ""
+    },
+    {
+      "component": "riscv32-gcc",
+      "expected": "12.2.0",
+      "actual": "riscv32-unknown-elf-gcc (g2ee5e430018-dirty) 12.2.0",
+      "exit_code": 0,
+      "path": "/mnt/d/open-soc-ai-labs-vortex-tools/riscv32-gnu-toolchain/bin/riscv32-unknown-elf-gcc",
+      "sha256": "df71089f9367540f66e491cdd1028528f5cc36dd3eff2a06c74dbf6aa66f21da",
+      "match": true,
+      "note": ""
+    },
+    {
+      "component": "Vortex Verilator",
+      "expected": "5.050",
+      "actual": "Verilator 5.050 2026-07-01 rev v5.050",
+      "exit_code": 0,
+      "path": "/mnt/d/open-soc-ai-labs-vortex-tools/verilator/bin/verilator",
+      "sha256": "fb2cc573b1055cf096c90e1efc9966fe56bdb4b265c83590cf2a49f7a0defcdf",
+      "match": true,
+      "note": ""
+    },
+    {
+      "component": "Python",
+      "expected": "3.12.3",
+      "actual": "Python 3.14.4",
+      "exit_code": 0,
+      "path": "",
+      "sha256": null,
+      "match": false,
+      "note": ""
+    },
+    {
+      "component": "LiteX",
+      "expected": "7208fea (报告)",
+      "actual": "<missing: Traceback (most recent call last):>",
+      "exit_code": 1,
+      "path": "",
+      "sha256": null,
+      "match": null,
+      "note": ""
+    },
+    {
+      "component": "LiteX commit",
+      "expected": "实际安装 tag",
+      "actual": "8ae3092",
+      "exit_code": 0,
+      "path": "",
+      "sha256": null,
+      "match": null,
+      "note": ""
+    },
+    {
+      "component": "VexRiscv_Full_4k.v",
+      "expected": "1ee38dc4b0f3a2ce08de9df1f8e2bb8fceb628a89adb7f624f38ae44cebe9fcc",
+      "actual": "",
+      "exit_code": 0,
+      "path": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/vexriscv-profiles/VexRiscv_Full_4k.v",
+      "sha256": "1ee38dc4b0f3a2ce08de9df1f8e2bb8fceb628a89adb7f624f38ae44cebe9fcc",
+      "match": true,
+      "note": ""
+    },
+    {
+      "component": "cocotb",
+      "expected": "2.1.0",
+      "actual": "2.1.0",
+      "exit_code": 0,
+      "path": "",
+      "sha256": null,
+      "match": true,
+      "note": ""
+    },
+    {
+      "component": "NumPy",
+      "expected": "2.3.5 (锁)",
+      "actual": "2.3.5",
+      "exit_code": 0,
+      "path": "",
+      "sha256": null,
+      "match": true,
+      "note": ""
+    },
+    {
+      "component": "pytest",
+      "expected": "9.0.3 (锁)",
+      "actual": "9.0.3",
+      "exit_code": 0,
+      "path": "",
+      "sha256": null,
+      "match": null,
+      "note": ""
+    }
+  ],
+  "match_count": 9,
+  "mismatch": [
+    "OS",
+    "Yosys",
+    "Icarus",
+    "OpenROAD",
+    "OpenSTA",
+    "riscv64-gcc",
+    "Python"
+  ],
+  "unknown": [
+    "Kernel",
+    "ORFS",
+    "ORFS(aabf2a39)",
+    "SKY130HD lib",
+    "LiteX",
+    "LiteX commit",
+    "pytest"
+  ]
+}

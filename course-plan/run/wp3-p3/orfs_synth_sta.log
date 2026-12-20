@@ -1,0 +1,12 @@
+OpenSTA 2.3.1 4f13a213e1 Copyright (c) 2021, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Error: cannot read file /home/h18/orfs/flow/results/sky130hd/p3_actcache/base/1_synth.v.
+Error: p3_dma_operator_actcache is not a verilog module.
+Error: no network has been linked.
+Error: no network has been linked.
+Error: no network has been linked.
+invalid command name "report_design_area"

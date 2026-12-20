@@ -1,0 +1,9 @@
+{
+  "design": "p3_dma_operator_actcache_pow2",
+  "rtl_file": "accel-p3-pow2.json",
+  "gate_file": "accel-p3-gate.json",
+  "cases": 330,
+  "identical": 300,
+  "different": 30,
+  "note": "gate netlist 6_final.v + liberty-derived zero-delay cell models vs the same design at RTL; per case actual output words + status compared"
+}

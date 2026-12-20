@@ -1,0 +1,14 @@
+[17:48:00] BEGIN regenerate gds
+/usr/bin/python3 /home/h18/orfs/flow/util/generate_klayout_tech.py \
+	--template /home/h18/orfs/flow/platforms/sky130hd/sky130hd.lyt \
+	--output ./objects/sky130hd/sim/base/klayout.lyt \
+	--lef-files ./objects/sky130hd/sim/base/klayout_tech.lef /home/h18/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef   \
+	--map-files  \
+	
+/usr/bin/python3 /home/h18/orfs/flow/scripts/run_command.py --log /home/h18/orfs/flow/logs/sky130hd/sim/base/6_gds.log --tee -- /usr/bin/python3 /home/h18/orfs/flow/util/def2stream.py --design-name=sim --in-def=./results/sky130hd/sim/base/6_final.def --in-files="/home/h18/orfs/flow/platforms/sky130hd/gds/sky130_fd_sc_hd.gds " --out-file=/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.gds --tech-file=/home/h18/orfs/flow/objects/sky130hd/sim/base/klayout.lyt --layer-map=
+[INFO] Reporting cells prior to loading DEF ...
+	/home/h18/orfs/flow/platforms/sky130hd/gds/sky130_fd_sc_hd.gds
+[INFO] All LEF cells have matching GDS/OAS cells
+[INFO] No orphan cells in the final layout
+Elapsed time: 0:30.07[h:]min:sec. CPU time: user 25.44 sys 4.59 (99%). Peak memory: 3942184KB.
+[17:48:31] END force-gds rc=0

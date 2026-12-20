@@ -1,0 +1,109 @@
+{
+ "rows": 12,
+ "bit_exact": 12,
+ "total_base": 149724489,
+ "total_arm": 139788110,
+ "speedup": 1.0710817178943188,
+ "saving_pct": 6.63644208530243,
+ "geo": 1.069914312464884,
+ "worst": 1.0560810994430725,
+ "best": 1.0776887741002605,
+ "per_question": [
+  {
+   "index": 0,
+   "question": "你好呀",
+   "base": 7607336,
+   "arm": 7138214,
+   "ratio": 1.0657198004991164,
+   "bits_same": true
+  },
+  {
+   "index": 1,
+   "question": "早上好",
+   "base": 7595844,
+   "arm": 7126682,
+   "ratio": 1.0658317573311114,
+   "bits_same": true
+  },
+  {
+   "index": 2,
+   "question": "嗨",
+   "base": 6023480,
+   "arm": 5703615,
+   "ratio": 1.0560810994430725,
+   "bits_same": true
+  },
+  {
+   "index": 3,
+   "question": "你叫什么",
+   "base": 11952749,
+   "arm": 11091934,
+   "ratio": 1.0776072955356568,
+   "bits_same": true
+  },
+  {
+   "index": 4,
+   "question": "你是谁呀",
+   "base": 11945047,
+   "arm": 11084345,
+   "ratio": 1.0776502355348918,
+   "bits_same": true
+  },
+  {
+   "index": 5,
+   "question": "介绍自己",
+   "base": 11948801,
+   "arm": 11087432,
+   "ratio": 1.0776887741002605,
+   "bits_same": true
+  },
+  {
+   "index": 6,
+   "question": "今天天气怎么样？",
+   "base": 20777195,
+   "arm": 19289605,
+   "ratio": 1.0771187383049057,
+   "bits_same": true
+  },
+  {
+   "index": 7,
+   "question": "今天会下雨吗？",
+   "base": 19721863,
+   "arm": 18495813,
+   "ratio": 1.0662879755542511,
+   "bits_same": true
+  },
+  {
+   "index": 8,
+   "question": "现在冷不冷？",
+   "base": 18885632,
+   "arm": 17561275,
+   "ratio": 1.0754134879158832,
+   "bits_same": true
+  },
+  {
+   "index": 9,
+   "question": "一加一等于几？",
+   "base": 11854464,
+   "arm": 11163082,
+   "ratio": 1.061934687929373,
+   "bits_same": true
+  },
+  {
+   "index": 10,
+   "question": "1+1是多少？",
+   "base": 11875867,
+   "arm": 11184902,
+   "ratio": 1.0617765806083952,
+   "bits_same": true
+  },
+  {
+   "index": 11,
+   "question": "一加一？",
+   "base": 9536211,
+   "arm": 8861211,
+   "ratio": 1.0761746898928375,
+   "bits_same": true
+  }
+ ]
+}

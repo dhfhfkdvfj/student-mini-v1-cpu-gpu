@@ -1,0 +1,27 @@
+todo [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+{"bank": 3, "rc": 0, "elapsed": 2091.6, "files": {"6_final.v": 270847, "student_mini_cpu_rom_bank_03.lef": 7676, "student_mini_cpu_rom_bank_03_typ.lib": 40634}}
+{"bank": 2, "rc": 0, "elapsed": 2976.2, "files": {"6_final.v": 260926, "student_mini_cpu_rom_bank_02.lef": 7683, "student_mini_cpu_rom_bank_02_typ.lib": 40634}}
+{"bank": 0, "rc": 0, "elapsed": 3311.0, "files": {"6_final.v": 255486, "student_mini_cpu_rom_bank_00.lef": 7680, "student_mini_cpu_rom_bank_00_typ.lib": 40634}}
+{"bank": 6, "rc": 0, "elapsed": 3434.1, "files": {"6_final.v": 263042, "student_mini_cpu_rom_bank_06.lef": 7668, "student_mini_cpu_rom_bank_06_typ.lib": 40634}}
+{"bank": 1, "rc": 0, "elapsed": 3566.7, "files": {"6_final.v": 259023, "student_mini_cpu_rom_bank_01.lef": 7673, "student_mini_cpu_rom_bank_01_typ.lib": 40634}}
+{"bank": 7, "rc": 0, "elapsed": 1951.3, "files": {"6_final.v": 242248, "student_mini_cpu_rom_bank_07.lef": 7675, "student_mini_cpu_rom_bank_07_typ.lib": 40634}}
+{"bank": 5, "rc": 0, "elapsed": 4549.7, "files": {"6_final.v": 264485, "student_mini_cpu_rom_bank_05.lef": 7681, "student_mini_cpu_rom_bank_05_typ.lib": 40634}}
+{"bank": 4, "rc": 0, "elapsed": 5436.3, "files": {"6_final.v": 295112, "student_mini_cpu_rom_bank_04.lef": 7675, "student_mini_cpu_rom_bank_04_typ.lib": 40634}}
+{"bank": 8, "rc": 0, "elapsed": 2720.0, "files": {"6_final.v": 254904, "student_mini_cpu_rom_bank_08.lef": 7680, "student_mini_cpu_rom_bank_08_typ.lib": 40634}}
+{"bank": 12, "rc": 0, "elapsed": 2140.1, "files": {"6_final.v": 259906, "student_mini_cpu_rom_bank_12.lef": 7686, "student_mini_cpu_rom_bank_12_typ.lib": 40634}}
+{"bank": 10, "rc": 0, "elapsed": 3404.4, "files": {"6_final.v": 252487, "student_mini_cpu_rom_bank_10.lef": 7666, "student_mini_cpu_rom_bank_10_typ.lib": 40634}}
+{"bank": 9, "rc": 0, "elapsed": 3541.3, "files": {"6_final.v": 245130, "student_mini_cpu_rom_bank_09.lef": 7684, "student_mini_cpu_rom_bank_09_typ.lib": 40634}}
+{"bank": 11, "rc": 0, "elapsed": 3421.1, "files": {"6_final.v": 259544, "student_mini_cpu_rom_bank_11.lef": 7691, "student_mini_cpu_rom_bank_11_typ.lib": 40634}}
+{"bank": 15, "rc": 0, "elapsed": 2632.1, "files": {"6_final.v": 249011, "student_mini_cpu_rom_bank_15.lef": 7687, "student_mini_cpu_rom_bank_15_typ.lib": 40634}}
+{"bank": 20, "rc": 0, "elapsed": 282.9, "files": {"6_final.v": 75111, "student_mini_cpu_rom_bank_20.lef": 7673, "student_mini_cpu_rom_bank_20_typ.lib": 42471}}
+{"bank": 13, "rc": 0, "elapsed": 4156.3, "files": {"6_final.v": 272582, "student_mini_cpu_rom_bank_13.lef": 7662, "student_mini_cpu_rom_bank_13_typ.lib": 40634}}
+{"bank": 16, "rc": 0, "elapsed": 2634.3, "files": {"6_final.v": 264219, "student_mini_cpu_rom_bank_16.lef": 7671, "student_mini_cpu_rom_bank_16_typ.lib": 40634}}
+{"bank": 23, "rc": 0, "elapsed": 296.1, "files": {"6_final.v": 75939, "student_mini_cpu_rom_bank_23.lef": 7670, "student_mini_cpu_rom_bank_23_typ.lib": 42471}}
+{"bank": 22, "rc": 0, "elapsed": 414.8, "files": {"6_final.v": 95553, "student_mini_cpu_rom_bank_22.lef": 7690, "student_mini_cpu_rom_bank_22_typ.lib": 40633}}
+{"bank": 14, "rc": 0, "elapsed": 3737.8, "files": {"6_final.v": 275137, "student_mini_cpu_rom_bank_14.lef": 7679, "student_mini_cpu_rom_bank_14_typ.lib": 40634}}
+{"bank": 24, "rc": 0, "elapsed": 440.1, "files": {"6_final.v": 68749, "student_mini_cpu_rom_bank_24.lef": 7680, "student_mini_cpu_rom_bank_24_typ.lib": 42471}}
+{"bank": 21, "rc": 0, "elapsed": 1336.7, "files": {"6_final.v": 118016, "student_mini_cpu_rom_bank_21.lef": 7675, "student_mini_cpu_rom_bank_21_typ.lib": 42471}}
+{"bank": 17, "rc": 0, "elapsed": 3535.2, "files": {"6_final.v": 271850, "student_mini_cpu_rom_bank_17.lef": 7678, "student_mini_cpu_rom_bank_17_typ.lib": 42472}}
+{"bank": 18, "rc": 0, "elapsed": 3862.3, "files": {"6_final.v": 267770, "student_mini_cpu_rom_bank_18.lef": 7674, "student_mini_cpu_rom_bank_18_typ.lib": 38796}}
+{"bank": 19, "rc": 0, "elapsed": 3769.0, "files": {"6_final.v": 279339, "student_mini_cpu_rom_bank_19.lef": 7677, "student_mini_cpu_rom_bank_19_typ.lib": 39715}}
+BANK_BATCH_DONE rc=0

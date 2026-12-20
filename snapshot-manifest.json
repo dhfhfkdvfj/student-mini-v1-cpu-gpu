@@ -32,5 +32,16 @@
     "bytes": 109465637
   },
   "self_score": 100.0,
-  "self_score_note": "v9（2026-12-20）：A2 四格×两平台 1000/1000 系数 1.0、A3.5 CPU 网表 11 token=RTL、D.2 CPU 网表 1000/1000"
+  "self_score_note": "v9（2026-12-20）：A2 四格×两平台 1000/1000 系数 1.0、A3.5 CPU 网表 11 token=RTL、D.2 CPU 网表 1000/1000",
+  "full_snapshot": {
+    "date": "2026-12-20",
+    "directories": {
+      "course-plan": "完整项目工作区（run/、backup/、证据包/、最终交付/、计划书等，10,846 文件）",
+      "course-package": "课程包基线（sources/、data/、physical/、power/、assets/ 等，3,392 文件）",
+      "extras/routeB-env-record": "route B 环境记录"
+    },
+    "files": 14280,
+    "large_files_note": "原始 >80MB 的文件存为 .gz（7 个），原始 sha256 见 LARGE-FILES.sha256；运行 bash restore-large-files.sh 还原并校验",
+    "gitattributes_note": "course-plan/**、course-package/**、extras/** 设为 -text，逐字节保存（不归一化换行）"
+  }
 }

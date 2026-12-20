@@ -1,0 +1,10 @@
+import struct
+m = open('/mnt/c/1/course-plan/run/wp3-p3/case0/mem.bin','rb').read()
+print('mem len', len(m))
+print('scales', struct.unpack('<4f', m[0x1000:0x1010]))
+print('down', struct.unpack('<f', m[0x1010:0x1014]))
+print('tile0', struct.unpack('<4I', m[0x1100:0x1110]))
+print('route', struct.unpack('<f', m[0x1200:0x1204]))
+print('x0', m[0x2000:0x2010].hex())
+print('w0', m[0x4000:0x4010].hex())
+print('desc', struct.unpack('<16I', open('/mnt/c/1/course-plan/run/wp3-p3/case0/desc.bin','rb').read()))

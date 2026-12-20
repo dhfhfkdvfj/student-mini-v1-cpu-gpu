@@ -1,0 +1,93 @@
+{
+ "accelerator": [
+  {
+   "arm": "baseline",
+   "desc": "results.json (reference build)",
+   "p1": 5972483,
+   "p2": 7569397,
+   "p3": 24370681,
+   "total": 37912561,
+   "vs_base_pct": 0.0,
+   "p3_x": 1.0,
+   "p1_x": 1.0,
+   "p2_x": 1.0
+  },
+  {
+   "arm": "pow2",
+   "desc": "pow2 流水算子, -Os",
+   "p1": 6901246,
+   "p2": 11538122,
+   "p3": 5844451,
+   "total": 24283819,
+   "vs_base_pct": 56.12,
+   "p3_x": 4.1699,
+   "p1_x": 0.8654,
+   "p2_x": 0.656
+  },
+  {
+   "arm": "actcache",
+   "desc": "actcache 算子, -Os",
+   "p1": 6901246,
+   "p2": 11538147,
+   "p3": 5662514,
+   "total": 24101907,
+   "vs_base_pct": 57.3,
+   "p3_x": 4.3039,
+   "p1_x": 0.8654,
+   "p2_x": 0.656
+  },
+  {
+   "arm": "actcache+O2",
+   "desc": "actcache, -O2 BIOS",
+   "p1": 6220684,
+   "p2": 7687920,
+   "p3": 4748520,
+   "total": 18657124,
+   "vs_base_pct": 103.21,
+   "p3_x": 5.1323,
+   "p1_x": 0.9601,
+   "p2_x": 0.9846
+  },
+  {
+   "arm": "actcache+O3",
+   "desc": "actcache, -O3 BIOS（交付）",
+   "p1": 5910997,
+   "p2": 7101310,
+   "p3": 4929104,
+   "total": 17941411,
+   "vs_base_pct": 111.31,
+   "p3_x": 4.9442,
+   "p1_x": 1.0104,
+   "p2_x": 1.0659
+  }
+ ],
+ "cpu": [
+  {
+   "arm": "os",
+   "desc": "-Os (common.mak)",
+   "p1": 6651920,
+   "p2": 11282879,
+   "p3": 24719515,
+   "total": 42654314,
+   "vs_os_pct": 0.0
+  },
+  {
+   "arm": "o2",
+   "desc": "-O2 -finline-functions",
+   "p1": 6255850,
+   "p2": 7507711,
+   "p3": 22879390,
+   "total": 36642951,
+   "vs_os_pct": 16.41
+  },
+  {
+   "arm": "o2b",
+   "desc": "-O2 -finline-functions -funroll-loops -fpeel-loops -flto",
+   "p1": 5614459,
+   "p2": 6759312,
+   "p3": 20317372,
+   "total": 32691143,
+   "vs_os_pct": 30.48
+  }
+ ]
+}

@@ -1,0 +1,2528 @@
+=== N4e block unbounded start 15:07:33 ===
+--- synth 15:07:33
+/home/h18/orfs/flow/scripts/synth.sh /home/h18/orfs/flow/scripts/synth_canonicalize.tcl ./logs/sky130hd/p3_actcache_cur_unb/base/1_1_yosys_canonicalize.log
+Using ABC speed script.
+1. Executing Liberty frontend: /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+2. Executing Liberty frontend: /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+3. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_dma_operator_actcache.sv
+4. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_expert_row_b0.sv
+5. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/silu_q11.sv
+6. Executing Verilog-2005 frontend: /home/h18/orfs/flow/platforms/sky130hd/cells_clkgate_hd.v
+7. Executing HIERARCHY pass (managing design hierarchy).
+8. Executing AST frontend in derive mode using pre-parsed AST for module `\p3_dma_operator_actcache'.
+8.1. Analyzing design hierarchy..
+8.2. Executing AST frontend in derive mode using pre-parsed AST for module `\p3_expert_row_b0'.
+Warning: Replacing memory \intermediate_mem with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_expert_row_b0.sv:179
+8.3. Analyzing design hierarchy..
+8.4. Executing AST frontend in derive mode using pre-parsed AST for module `\int32_times_fp32_to_bf16_pow2_pipe'.
+8.5. Executing AST frontend in derive mode using pre-parsed AST for module `\fp32_pow2_times_fp32'.
+8.6. Executing AST frontend in derive mode using pre-parsed AST for module `\fp32_pow2_mul'.
+8.7. Executing AST frontend in derive mode using pre-parsed AST for module `\q22_requantize_int8_pow2_pipe'.
+8.8. Executing AST frontend in derive mode using pre-parsed AST for module `\silu_q11'.
+8.9. Executing AST frontend in derive mode using pre-parsed AST for module `\int32_scale_to_q5_11_pow2_pipe'.
+8.10. Analyzing design hierarchy..
+8.11. Analyzing design hierarchy..
+9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Warning: Ignoring module fp32_pow2_mul because it contains processes (run 'proc' command first).
+Warning: Ignoring module fp32_pow2_times_fp32 because it contains processes (run 'proc' command first).
+Warning: Ignoring module int32_times_fp32_to_bf16_pow2_pipe because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod$4d49768c62eaee0e6e52c83dee375a359433e0db\p3_expert_row_b0 because it contains processes (run 'proc' command first).
+Warning: Ignoring module p3_dma_operator_actcache because it contains processes (run 'proc' command first).
+Warning: Ignoring module int32_scale_to_q5_11_pow2_pipe because it contains processes (run 'proc' command first).
+Warning: Ignoring module silu_q11 because it contains processes (run 'proc' command first).
+Warning: Ignoring module q22_requantize_int8_pow2_pipe because it contains processes (run 'proc' command first).
+10. Executing RTLIL backend.
+Warnings: 9 unique messages, 9 total
+End of script. Logfile hash: 18614769f9, CPU: user 0.14s system 0.04s, MEM: 46.23 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 59% 4x read_liberty (0 sec), 19% 1x hierarchy (0 sec), ...
+Elapsed time: 0:00.26[h:]min:sec. CPU time: user 0.19 sys 0.06 (97%). Peak memory: 51996KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+1_1_yosys_canonicalize .rtlil        0        0     0.96       50 90c373e31e
+/home/h18/orfs/flow/scripts/synth.sh /home/h18/orfs/flow/scripts/synth.tcl ./logs/sky130hd/p3_actcache_cur_unb/base/1_2_yosys.log
+Using ABC speed script.
+1. Executing RTLIL frontend.
+2. Executing HIERARCHY pass (managing design hierarchy).
+2.1. Analyzing design hierarchy..
+2.2. Analyzing design hierarchy..
+3. Executing SYNTH pass.
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+3.1.1. Analyzing design hierarchy..
+3.1.2. Analyzing design hierarchy..
+3.2. Executing PROC pass (convert processes to netlists).
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+3.3. Executing FLATTEN pass (flatten design).
+3.4. Executing OPT_EXPR pass (perform const folding).
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.6. Executing CHECK pass (checking for obvious problems).
+3.7. Executing OPT pass (performing simple optimizations).
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+3.7.16. Rerunning OPT passes. (Maybe there is more to do..)
+3.7.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.7.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.7.19. Executing OPT_MERGE pass (detect identical cells).
+3.7.20. Executing OPT_DFF pass (perform DFF optimizations).
+3.7.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.7.22. Executing OPT_EXPR pass (perform const folding).
+3.7.23. Finished OPT passes. (There is nothing left to do.)
+3.8. Executing FSM pass (extract and optimize FSM).
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+3.9. Executing OPT pass (performing simple optimizations).
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+3.9.16. Rerunning OPT passes. (Maybe there is more to do..)
+3.9.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.9.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.9.19. Executing OPT_MERGE pass (detect identical cells).
+3.9.20. Executing OPT_DFF pass (perform DFF optimizations).
+3.9.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.9.22. Executing OPT_EXPR pass (perform const folding).
+3.9.23. Finished OPT passes. (There is nothing left to do.)
+3.10. Executing WREDUCE pass (reducing word size of cells).
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+3.14. Executing SHARE pass (SAT-based resource sharing).
+3.15. Executing OPT pass (performing simple optimizations).
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+3.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+3.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.15.12. Executing OPT_MERGE pass (detect identical cells).
+3.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+3.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.15.15. Executing OPT_EXPR pass (perform const folding).
+3.15.16. Finished OPT passes. (There is nothing left to do.)
+3.16. Executing MEMORY pass.
+3.16.1. Executing OPT_MEM pass (optimize memories).
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+4. Executing MEMORY_COLLECT pass (generating $mem cells).
+Memory p3_dma_operator_actcache/u_core.u_silu.rom has dimensions 2049 x 16 = 32784, a ROM
+5. Executing JSON backend.
+6. Executing SYNTH pass.
+6.1. Executing OPT pass (performing simple optimizations).
+6.1.1. Executing OPT_EXPR pass (perform const folding).
+6.1.2. Executing OPT_MERGE pass (detect identical cells).
+6.1.3. Executing OPT_DFF pass (perform DFF optimizations).
+6.1.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.1.5. Finished fast OPT passes.
+6.2. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+6.3. Executing OPT pass (performing simple optimizations).
+6.3.1. Executing OPT_EXPR pass (perform const folding).
+6.3.2. Executing OPT_MERGE pass (detect identical cells).
+6.3.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+6.3.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+6.3.5. Executing OPT_MERGE pass (detect identical cells).
+6.3.6. Executing OPT_SHARE pass.
+6.3.7. Executing OPT_DFF pass (perform DFF optimizations).
+6.3.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.3.9. Executing OPT_EXPR pass (perform const folding).
+6.3.10. Rerunning OPT passes. (Maybe there is more to do..)
+6.3.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+6.3.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+6.3.13. Executing OPT_MERGE pass (detect identical cells).
+6.3.14. Executing OPT_SHARE pass.
+6.3.15. Executing OPT_DFF pass (perform DFF optimizations).
+6.3.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.3.17. Executing OPT_EXPR pass (perform const folding).
+6.3.18. Rerunning OPT passes. (Maybe there is more to do..)
+6.3.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+6.3.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+6.3.21. Executing OPT_MERGE pass (detect identical cells).
+6.3.22. Executing OPT_SHARE pass.
+6.3.23. Executing OPT_DFF pass (perform DFF optimizations).
+6.3.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.3.25. Executing OPT_EXPR pass (perform const folding).
+6.3.26. Rerunning OPT passes. (Maybe there is more to do..)
+6.3.27. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+6.3.28. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+6.3.29. Executing OPT_MERGE pass (detect identical cells).
+6.3.30. Executing OPT_SHARE pass.
+6.3.31. Executing OPT_DFF pass (perform DFF optimizations).
+6.3.32. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.3.33. Executing OPT_EXPR pass (perform const folding).
+6.3.34. Rerunning OPT passes. (Maybe there is more to do..)
+6.3.35. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+6.3.36. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+6.3.37. Executing OPT_MERGE pass (detect identical cells).
+6.3.38. Executing OPT_SHARE pass.
+6.3.39. Executing OPT_DFF pass (perform DFF optimizations).
+6.3.40. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.3.41. Executing OPT_EXPR pass (perform const folding).
+6.3.42. Finished OPT passes. (There is nothing left to do.)
+6.4. Executing TECHMAP pass (map to technology primitives).
+6.4.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+6.4.2. Executing Verilog-2005 frontend: /home/h18/orfs/flow/platforms/common/lcu_kogge_stone.v
+6.4.3. Continuing TECHMAP pass.
+6.5. Executing OPT pass (performing simple optimizations).
+6.5.1. Executing OPT_EXPR pass (perform const folding).
+6.5.2. Executing OPT_MERGE pass (detect identical cells).
+6.5.3. Executing OPT_DFF pass (perform DFF optimizations).
+6.5.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.5.5. Finished fast OPT passes.
+6.6. Executing HIERARCHY pass (managing design hierarchy).
+6.6.1. Analyzing design hierarchy..
+6.6.2. Analyzing design hierarchy..
+6.7. Printing statistics.
+6.8. Executing CHECK pass (checking for obvious problems).
+7. Executing OPT pass (performing simple optimizations).
+7.1. Executing OPT_EXPR pass (perform const folding).
+7.2. Executing OPT_MERGE pass (detect identical cells).
+7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+7.5. Executing OPT_MERGE pass (detect identical cells).
+7.6. Executing OPT_DFF pass (perform DFF optimizations).
+7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+7.8. Executing OPT_EXPR pass (perform const folding).
+7.9. Rerunning OPT passes. (Maybe there is more to do..)
+7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+7.12. Executing OPT_MERGE pass (detect identical cells).
+7.13. Executing OPT_DFF pass (perform DFF optimizations).
+7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+7.15. Executing OPT_EXPR pass (perform const folding).
+7.16. Finished OPT passes. (There is nothing left to do.)
+8. Executing EXTRACT_FA pass (find and extract full/half adders).
+9. Executing TECHMAP pass (map to technology primitives).
+9.1. Executing Verilog-2005 frontend: /home/h18/orfs/flow/platforms/sky130hd/cells_adders_hd.v
+9.2. Continuing TECHMAP pass.
+10. Executing TECHMAP pass (map to technology primitives).
+10.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+10.2. Continuing TECHMAP pass.
+11. Executing OPT pass (performing simple optimizations).
+11.1. Executing OPT_EXPR pass (perform const folding).
+11.2. Executing OPT_MERGE pass (detect identical cells).
+11.3. Executing OPT_DFF pass (perform DFF optimizations).
+11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+11.5. Finished fast OPT passes.
+12. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+13. Executing TECHMAP pass (map to technology primitives).
+13.1. Executing Verilog-2005 frontend: /home/h18/orfs/flow/platforms/sky130hd/cells_latch_hd.v
+13.2. Continuing TECHMAP pass.
+14. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+14.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+15. Executing OPT pass (performing simple optimizations).
+15.1. Executing OPT_EXPR pass (perform const folding).
+15.2. Executing OPT_MERGE pass (detect identical cells).
+15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+15.5. Executing OPT_MERGE pass (detect identical cells).
+15.6. Executing OPT_DFF pass (perform DFF optimizations).
+15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+15.8. Executing OPT_EXPR pass (perform const folding).
+15.9. Finished OPT passes. (There is nothing left to do.)
+16. Executing SETUNDEF pass (replace undef values with defined constants).
+abc -script /home/h18/orfs/flow/scripts/abc_speed.script -liberty /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib -dont_use sky130_fd_sc_hd__probe_p_8 -dont_use sky130_fd_sc_hd__probec_p_8 -dont_use sky130_fd_sc_hd__lpflow_bleeder_1 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_1 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_16 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_2 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_1 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_16 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_2 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_12 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_3 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_6 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_inputiso0n_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso0p_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso1n_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso1p_1 -dont_use sky130_fd_sc_hd__lpflow_inputisolatch_1 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_1 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_16 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_2 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_4 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_8 -dont_use sky130_fd_sc_hd__lpflow_isobufsrckapwr_16 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4 -constr ./objects/sky130hd/p3_actcache_cur_unb/base/abc.constr
+17. Executing ABC pass (technology mapping using ABC).
+17.1. Extracting gate netlist of module `\p3_dma_operator_actcache' to `<abc-temp-dir>/input.blif'..
+17.1.1. Executing ABC.
+17.1.2. Re-integrating ABC results.
+Took 12 seconds: abc -script /home/h18/orfs/flow/scripts/abc_speed.script -liberty /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib -dont_use sky130_fd_sc_hd__probe_p_8 -dont_use sky130_fd_sc_hd__probec_p_8 -dont_use sky130_fd_sc_hd__lpflow_bleeder_1 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_1 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_16 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_2 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_1 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_16 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_2 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_12 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_3 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_6 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_inputiso0n_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso0p_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso1n_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso1p_1 -dont_use sky130_fd_sc_hd__lpflow_inputisolatch_1 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_1 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_16 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_2 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_4 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_8 -dont_use sky130_fd_sc_hd__lpflow_isobufsrckapwr_16 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4 -constr ./objects/sky130hd/p3_actcache_cur_unb/base/abc.constr
+18. Executing SPLITNETS pass (splitting up multi-bit signals).
+19. Executing OPT_CLEAN pass (remove unused cells and wires).
+20. Executing HILOMAP pass (mapping to constant drivers).
+21. Executing INSBUF pass (insert buffer cells for connected wires).
+22. Executing CHECK pass (checking for obvious problems).
+23. Printing statistics.
+24. Executing CHECK pass (checking for obvious problems).
+25. Executing Verilog backend.
+25.1. Executing BMUXMAP pass.
+25.2. Executing DEMUXMAP pass.
+End of script. Logfile hash: 08f2326de6, CPU: user 47.15s system 0.43s, MEM: 286.07 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 53% 1x extract_fa (31 sec), 21% 1x abc (12 sec), ...
+Elapsed time: 1:00.08[h:]min:sec. CPU time: user 59.51 sys 0.52 (99%). Peak memory: 292940KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+1_2_yosys              .v           60       60     1.00      286 55ab5d3936
+cp /home/h18/orfs/flow/designs/sky130hd/p3_actcache_cur_unb/constraint.sdc results/sky130hd/p3_actcache_cur_unb/base/1_2_yosys.sdc
+touch -r /home/h18/orfs/flow/designs/sky130hd/p3_actcache_cur_unb/constraint.sdc results/sky130hd/p3_actcache_cur_unb/base/1_2_yosys.sdc
+OpenROAD bazel-nostamp 
+Features included (+) or not (-): -GPU -GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 8 thread(s).
+mkdir -p ./objects/sky130hd/p3_actcache_cur_unb/base
+/home/h18/orfs/flow/scripts/flow.sh 1_synth synth_odb
+Running synth_odb.tcl, stage 1_synth
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+[INFO ODB-0227] LEF file: /home/h18/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /home/h18/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+link_design p3_dma_operator_actcache
+read_sdc ./results/sky130hd/p3_actcache_cur_unb/base/1_2_yosys.sdc
+[WARNING STA-0441] set_input_delay relative to a clock defined on the same port/pin not allowed.
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+eliminate_dead_logic
+Removed 0 unused instances and 0 unused nets.
+Design area 251591 um^2 100% utilization.
+write_sdc -no_timestamp ./results/sky130hd/p3_actcache_cur_unb/base/1_synth.sdc
+write_db ./results/sky130hd/p3_actcache_cur_unb/base/1_synth.odb
+Elapsed time: 0:00.65[h:]min:sec. CPU time: user 0.53 sys 0.10 (96%). Peak memory: 177440KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+1_synth                .odb          0        1     0.97      173 cea8fb7c68
+1_synth                .sdc                                       6b14a2ed25
+--- do-2_1_floorplan do-2_2_floorplan_macro do-2_3_floorplan_tapcell do-2_4_floorplan_pdn do-2_floorplan 15:08:35
+/home/h18/orfs/flow/scripts/flow.sh 2_1_floorplan floorplan
+Running floorplan.tcl, stage 2_1_floorplan
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/p3_actcache_cur_unb/base/1_synth.odb
+read_sdc ./results/sky130hd/p3_actcache_cur_unb/base/1_synth.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+source /home/h18/orfs/flow/platforms/sky130hd/global_connect.tcl
+global_connect
+Master sky130_ef_sc_hd__decap_12 is loaded but not used in the design
+
+==========================================================================
+Floorplan check_setup
+--------------------------------------------------------------------------
+number instances in verilog is 23542
+[WARNING IFP-0028] Core area lower left (20.000, 20.000) snapped to (20.240, 21.760).
+[INFO IFP-0001] Added 352 rows of 2086 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 1000.000 1000.000 ) um
+[INFO IFP-0101] Core BBox: ( 20.240 21.760 ) ( 979.800 979.200 ) um
+[INFO IFP-0102] Core area:                       918721.126 um^2
+[INFO IFP-0103] Total instances area:            251591.296 um^2
+[INFO IFP-0104] Effective utilization:                0.274
+[INFO IFP-0105] Number of instances:                  23542
+source /home/h18/orfs/flow/platforms/sky130hd/make_tracks.tcl
+source /home/h18/orfs/flow/platforms/sky130hd/fastroute.tcl
+set_dont_use "sky130_fd_sc_hd__probe_p_8 sky130_fd_sc_hd__probec_p_8 sky130_fd_sc_hd__lpflow_bleeder_1 sky130_fd_sc_hd__lpflow_clkbufkapwr_1 sky130_fd_sc_hd__lpflow_clkbufkapwr_16 sky130_fd_sc_hd__lpflow_clkbufkapwr_2 sky130_fd_sc_hd__lpflow_clkbufkapwr_4 sky130_fd_sc_hd__lpflow_clkbufkapwr_8 sky130_fd_sc_hd__lpflow_clkinvkapwr_1 sky130_fd_sc_hd__lpflow_clkinvkapwr_16 sky130_fd_sc_hd__lpflow_clkinvkapwr_2 sky130_fd_sc_hd__lpflow_clkinvkapwr_4 sky130_fd_sc_hd__lpflow_clkinvkapwr_8 sky130_fd_sc_hd__lpflow_decapkapwr_12 sky130_fd_sc_hd__lpflow_decapkapwr_3 sky130_fd_sc_hd__lpflow_decapkapwr_4 sky130_fd_sc_hd__lpflow_decapkapwr_6 sky130_fd_sc_hd__lpflow_decapkapwr_8 sky130_fd_sc_hd__lpflow_inputiso0n_1 sky130_fd_sc_hd__lpflow_inputiso0p_1 sky130_fd_sc_hd__lpflow_inputiso1n_1 sky130_fd_sc_hd__lpflow_inputiso1p_1 sky130_fd_sc_hd__lpflow_inputisolatch_1 sky130_fd_sc_hd__lpflow_isobufsrc_1 sky130_fd_sc_hd__lpflow_isobufsrc_16 sky130_fd_sc_hd__lpflow_isobufsrc_2 sky130_fd_sc_hd__lpflow_isobufsrc_4 sky130_fd_sc_hd__lpflow_isobufsrc_8 sky130_fd_sc_hd__lpflow_isobufsrckapwr_16 sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1 sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2 sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4 sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4 sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1 sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2 sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4"
+repair_tie_fanout -separation 0 sky130_fd_sc_hd__tt_025C_1v80/sky130_fd_sc_hd__conb_1/LO
+[INFO RSZ-0042] Inserted 6 tie sky130_fd_sc_hd__conb_1 instances.
+repair_tie_fanout -separation 0 sky130_fd_sc_hd__tt_025C_1v80/sky130_fd_sc_hd__conb_1/HI
+Default units for flow
+ time 1ns
+ capacitance 1pF
+ resistance 1kohm
+ voltage 1v
+ current 1mA
+ power 1nW
+ distance 1um
+   Layer   | Unit Resistance | Unit Capacitance 
+           |       (kohm/um) |          (pF/um)
+------------------------------------------------
+       li1 |        7.18e-02 |         1.50e-04
+      met1 |        1.21e-03 |         1.72e-04
+      met2 |        1.22e-03 |         1.36e-04
+      met3 |        1.66e-04 |         2.15e-04
+      met4 |        1.68e-04 |         1.48e-04
+      met5 |        1.84e-05 |         1.54e-04
+------------------------------------------------
+
+   Layer   | Via Resistance 
+           |         (kohm) 
+----------------------------
+      mcon |       9.25e-03 
+       via |       4.50e-03 
+      via2 |       3.37e-03 
+      via3 |       3.77e-04 
+      via4 |       5.80e-06 
+----------------------------
+write_sdc -no_timestamp ./results/sky130hd/p3_actcache_cur_unb/base/2_1_floorplan.sdc
+write_db ./results/sky130hd/p3_actcache_cur_unb/base/2_1_floorplan.odb
+Elapsed time: 0:01.03[h:]min:sec. CPU time: user 1.30 sys 0.55 (179%). Peak memory: 197544KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+2_1_floorplan          .odb          1        2     1.80      192 784a73a078
+2_1_floorplan          .sdc                                       6b14a2ed25
+/home/h18/orfs/flow/scripts/flow.sh 2_2_floorplan_macro macro_place
+Running macro_place.tcl, stage 2_2_floorplan_macro
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/p3_actcache_cur_unb/base/2_1_floorplan.odb
+read_sdc ./results/sky130hd/p3_actcache_cur_unb/base/2_1_floorplan.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+No macros found: Skipping macro_placement
+Design area 251610 um^2 27% utilization.
+write_sdc -no_timestamp ./results/sky130hd/p3_actcache_cur_unb/base/2_2_floorplan_macro.sdc
+write_db ./results/sky130hd/p3_actcache_cur_unb/base/2_2_floorplan_macro.odb
+Elapsed time: 0:00.27[h:]min:sec. CPU time: user 0.19 sys 0.08 (96%). Peak memory: 140456KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+2_2_floorplan_macro    .odb          0        0     1.00      137 784a73a078
+2_2_floorplan_macro    .sdc                                       6b14a2ed25
+/home/h18/orfs/flow/scripts/flow.sh 2_3_floorplan_tapcell tapcell
+Running tapcell.tcl, stage 2_3_floorplan_tapcell
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/p3_actcache_cur_unb/base/2_2_floorplan_macro.odb
+read_sdc ./results/sky130hd/p3_actcache_cur_unb/base/2_2_floorplan_macro.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+[INFO TAP-0005] Inserted 12213 tapcells.
+Design area 266891 um^2 29% utilization.
+write_sdc -no_timestamp ./results/sky130hd/p3_actcache_cur_unb/base/2_3_floorplan_tapcell.sdc
+write_db ./results/sky130hd/p3_actcache_cur_unb/base/2_3_floorplan_tapcell.odb
+Elapsed time: 0:00.31[h:]min:sec. CPU time: user 0.19 sys 0.12 (98%). Peak memory: 143884KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+2_3_floorplan_tapcell  .odb          0        0     1.00      140 7975ae00fe
+2_3_floorplan_tapcell  .sdc                                       6b14a2ed25
+/home/h18/orfs/flow/scripts/flow.sh 2_4_floorplan_pdn pdn
+Running pdn.tcl, stage 2_4_floorplan_pdn
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/p3_actcache_cur_unb/base/2_3_floorplan_tapcell.odb
+read_sdc ./results/sky130hd/p3_actcache_cur_unb/base/2_3_floorplan_tapcell.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+[WARNING PDN-1051] No instances found for grid (CORE_macro_grid_1).
+[WARNING PDN-1051] No instances found for grid (CORE_macro_grid_2).
+[INFO PDN-0001] Inserting grid: grid
+[INFO PDN-0500] Runtime: 0.17s
+check_placement -fixed -verbose
+Design area 266891 um^2 29% utilization.
+write_sdc -no_timestamp ./results/sky130hd/p3_actcache_cur_unb/base/2_4_floorplan_pdn.sdc
+write_db ./results/sky130hd/p3_actcache_cur_unb/base/2_4_floorplan_pdn.odb
+Elapsed time: 0:00.61[h:]min:sec. CPU time: user 0.49 sys 0.12 (98%). Peak memory: 202264KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+2_4_floorplan_pdn      .odb          0        1     1.00      197 50a1e60715
+2_4_floorplan_pdn      .sdc                                       6b14a2ed25
+cp ./results/sky130hd/p3_actcache_cur_unb/base/2_4_floorplan_pdn.sdc ./results/sky130hd/p3_actcache_cur_unb/base/2_floorplan.sdc
+cp ./results/sky130hd/p3_actcache_cur_unb/base/2_4_floorplan_pdn.odb ./results/sky130hd/p3_actcache_cur_unb/base/2_floorplan.odb
+--- do-3_1_place_gp_skip_io do-3_2_place_iop do-3_3_place_gp do-3_4_place_resized do-3_5_place_dp do-3_place 15:08:38
+/home/h18/orfs/flow/scripts/flow.sh 3_1_place_gp_skip_io global_place_skip_io
+Running global_place_skip_io.tcl, stage 3_1_place_gp_skip_io
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/p3_actcache_cur_unb/base/2_floorplan.odb
+read_sdc ./results/sky130hd/p3_actcache_cur_unb/base/2_floorplan.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+global_placement -skip_io -density 0.3 -pad_left 0 -pad_right 0 -routability_driven
+[INFO GPL-0190] Using 4 of 8 threads for placement: one per core, SMT siblings idle.
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 20.240 21.760 ) ( 979.800 979.200 ) um
+[INFO GPL-0016] Core area:                  918721.126 um^2
+[INFO GPL-0036] Movable instances area:     251610.064 um^2
+[INFO GPL-0037] Total instances area:       266890.970 um^2
+[INFO GPL-0035] Pin density area adjust:     11532.402 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:             35760
+[INFO GPL-0007] Movable instances:               23547
+[INFO GPL-0008] Fixed instances:                 12213
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                  28793
+[INFO GPL-0011] Number of pins:                  89010
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 1000.000 1000.000 ) um
+[INFO GPL-0013] Placement BBox: ( 20.240 21.760 ) ( 979.800 979.200 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                918721.126 um^2
+[INFO GPL-0017] Fixed instances area:        15280.906 um^2
+[INFO GPL-0018] Movable instances area:     263142.466 um^2
+[INFO GPL-0019] Utilization:                    29.127 %
+[INFO GPL-0020] Standard cells area:        263142.466 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 23547	Region center = 0
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.3000
+[INFO GPL-0024] Movable insts average area:     11.175 um^2
+[INFO GPL-0025] Ideal bin area:                 37.251 um^2
+[INFO GPL-0026] Ideal bin count:                 24663
+[INFO GPL-0027] Total bin area:             918721.126 um^2
+[INFO GPL-0028] Bin count (X, Y):         128 ,    128
+[INFO GPL-0029] Bin size (W * H):       7.497 *  7.480 um
+[INFO GPL-0030] Number of bins:                  16384
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9996 |  6.637213e+04 |   +0.00% |  8.91e-16 |      
+       10 |   0.9993 |  5.261413e+04 |  -20.73% |  1.45e-15 |      
+       20 |   0.9993 |  5.235151e+04 |   -0.50% |  2.36e-15 |      
+       30 |   0.9993 |  5.237167e+04 |   +0.04% |  3.85e-15 |      
+       40 |   0.9993 |  5.238025e+04 |   +0.02% |  6.27e-15 |      
+       50 |   0.9993 |  5.238679e+04 |   +0.01% |  1.02e-14 |      
+       60 |   0.9993 |  5.243333e+04 |   +0.09% |  1.66e-14 |      
+       70 |   0.9992 |  5.258662e+04 |   +0.29% |  2.71e-14 |      
+       80 |   0.9991 |  5.306564e+04 |   +0.91% |  4.41e-14 |      
+       90 |   0.9990 |  5.449656e+04 |   +2.70% |  7.19e-14 |      
+      100 |   0.9988 |  5.815845e+04 |   +6.72% |  1.17e-13 |      
+      110 |   0.9978 |  6.501262e+04 |  +11.79% |  1.91e-13 |      
+      120 |   0.9966 |  7.739631e+04 |  +19.05% |  3.10e-13 |      
+      130 |   0.9937 |  9.621820e+04 |  +24.32% |  5.04e-13 |      
+      140 |   0.9890 |  1.188575e+05 |  +23.53% |  8.19e-13 |      
+      150 |   0.9821 |  1.442903e+05 |  +21.40% |  1.33e-12 |      
+      160 |   0.9737 |  1.736092e+05 |  +20.32% |  2.16e-12 |      
+      170 |   0.9634 |  2.074638e+05 |  +19.50% |  3.51e-12 |      
+      180 |   0.9501 |  2.475606e+05 |  +19.33% |  5.69e-12 |      
+      190 |   0.9312 |  2.949679e+05 |  +19.15% |  9.21e-12 |      
+      200 |   0.9113 |  3.472797e+05 |  +17.73% |  1.49e-11 |      
+      210 |   0.8871 |  4.066432e+05 |  +17.09% |  2.42e-11 |      
+      220 |   0.8584 |  4.691992e+05 |  +15.38% |  3.91e-11 |      
+      230 |   0.8267 |  5.295100e+05 |  +12.85% |  6.32e-11 |      
+      240 |   0.7966 |  5.840312e+05 |  +10.30% |  1.02e-10 |      
+      250 |   0.7642 |  6.324864e+05 |   +8.30% |  1.66e-10 |      
+      260 |   0.7294 |  6.769323e+05 |   +7.03% |  2.69e-10 |      
+      270 |   0.6923 |  7.182962e+05 |   +6.11% |  4.36e-10 |      
+      280 |   0.6535 |  7.549864e+05 |   +5.11% |  7.07e-10 |      
+      290 |   0.6165 |  7.933213e+05 |   +5.08% |  1.15e-09 |      
+      300 |   0.5738 |  8.230215e+05 |   +3.74% |  1.86e-09 |      
+      310 |   0.5297 |  8.435249e+05 |   +2.49% |  3.03e-09 |      
+      320 |   0.4881 |  8.645532e+05 |   +2.49% |  4.92e-09 |      
+      330 |   0.4384 |  8.826694e+05 |   +2.10% |  8.00e-09 |      
+      340 |   0.3935 |  9.031648e+05 |   +2.32% |  1.30e-08 |      
+      350 |   0.3483 |  9.200183e+05 |   +1.87% |  2.11e-08 |      
+      360 |   0.3138 |  9.327714e+05 |   +1.39% |  3.14e-08 |      
+      370 |   0.2775 |  9.430503e+05 |   +1.10% |  4.62e-08 |      
+      380 |   0.2444 |  9.508080e+05 |   +0.82% |  6.80e-08 |      
+      390 |   0.2168 |  9.568933e+05 |   +0.64% |  1.00e-07 |      
+      400 |   0.1901 |  9.621253e+05 |   +0.55% |  1.48e-07 |      
+      410 |   0.1663 |  9.659149e+05 |   +0.39% |  2.17e-07 |      
+      420 |   0.1459 |  9.693695e+05 |   +0.36% |  3.20e-07 |      
+      430 |   0.1263 |  9.724051e+05 |   +0.31% |  4.71e-07 |      
+      440 |   0.1101 |  9.754131e+05 |   +0.31% |  6.94e-07 |      
+      447 |   0.0998 |  9.775288e+05 |          |  9.46e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 447
+[INFO GPL-1002] Placed Cell Area            263142.4663
+[INFO GPL-1003] Available Free Area         903440.2208
+[INFO GPL-1004] Minimum Feasible Density        0.3000 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.3236
+[INFO GPL-1008]     - For 80% usage of free space: 0.3641
+[INFO GPL-1009]     - For 50% usage of free space: 0.5825
+[INFO GPL-1014] Final placement area: 263142.47 (+0.00%)
+[INFO GPL-1018] Final HPWL (um): 978002.88
+Design area 266891 um^2 29% utilization.
+write_sdc -no_timestamp ./results/sky130hd/p3_actcache_cur_unb/base/3_1_place_gp_skip_io.sdc
+write_db ./results/sky130hd/p3_actcache_cur_unb/base/3_1_place_gp_skip_io.odb
+Elapsed time: 0:02.74[h:]min:sec. CPU time: user 4.83 sys 0.65 (200%). Peak memory: 199112KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_1_place_gp_skip_io   .odb          2        5     2.00      194 4b6d5ed82a
+3_1_place_gp_skip_io   .sdc                                       6b14a2ed25
+/home/h18/orfs/flow/scripts/flow.sh 3_2_place_iop io_placement
+Running io_placement.tcl, stage 3_2_place_iop
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/p3_actcache_cur_unb/base/3_1_place_gp_skip_io.odb
+read_sdc ./results/sky130hd/p3_actcache_cur_unb/base/3_1_place_gp_skip_io.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+place_pins -hor_layers met3 -ver_layers met2
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 3632
+[INFO PPL-0002] Number of I/O             902
+[INFO PPL-0003] Number of I/O w/sink      704
+[INFO PPL-0004] Number of I/O w/o sink    198
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 238746.05 um.
+Design area 266891 um^2 29% utilization.
+write_sdc -no_timestamp ./results/sky130hd/p3_actcache_cur_unb/base/3_2_place_iop.sdc
+write_db ./results/sky130hd/p3_actcache_cur_unb/base/3_2_place_iop.odb
+Elapsed time: 0:00.31[h:]min:sec. CPU time: user 0.22 sys 0.07 (96%). Peak memory: 155388KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_2_place_iop          .odb          0        0     0.94      151 ef54daf581
+3_2_place_iop          .sdc                                       6b14a2ed25
+/home/h18/orfs/flow/scripts/flow.sh 3_3_place_gp global_place
+Running global_place.tcl, stage 3_3_place_gp
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/p3_actcache_cur_unb/base/3_2_place_iop.odb
+read_sdc ./results/sky130hd/p3_actcache_cur_unb/base/3_2_place_iop.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+[INFO RSZ-0026] Removed 1401 buffers.
+Perform port buffering...
+[INFO RSZ-0027] Inserted 448 sky130_fd_sc_hd__buf_1 input buffers.
+[INFO RSZ-0028] Inserted 249 sky130_fd_sc_hd__buf_1 output buffers.
+global_placement -density 0.3 -pad_left 0 -pad_right 0 -routability_driven -timing_driven -force_center_initial_place -min_phi_coef 0.95 -max_phi_coef 1.05 -routability_driven
+[INFO GPL-0190] Using 4 of 8 threads for placement: one per core, SMT siblings idle.
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 20.240 21.760 ) ( 979.800 979.200 ) um
+[INFO GPL-0016] Core area:                  918721.126 um^2
+[INFO GPL-0036] Movable instances area:     248837.405 um^2
+[INFO GPL-0037] Total instances area:       264118.310 um^2
+[INFO GPL-0035] Pin density area adjust:     11879.812 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:             35056
+[INFO GPL-0007] Movable instances:               22843
+[INFO GPL-0008] Fixed instances:                 12213
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                  28089
+[INFO GPL-0011] Number of pins:                  88504
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 1000.000 1000.000 ) um
+[INFO GPL-0013] Placement BBox: ( 20.240 21.760 ) ( 979.800 979.200 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                918721.126 um^2
+[INFO GPL-0017] Fixed instances area:        15280.906 um^2
+[INFO GPL-0018] Movable instances area:     260717.217 um^2
+[INFO GPL-0019] Utilization:                    28.858 %
+[INFO GPL-0020] Standard cells area:        260717.217 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 22843	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.01552847 HPWL: 1221131896
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00237998 HPWL: 656068308
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00274098 HPWL: 638690691
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00115645 HPWL: 607644937
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00132932 HPWL: 584482062
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.00124741 HPWL: 578756147
+[InitialPlace]  Iter: 7 conjugate gradient residual: 0.00133012 HPWL: 574592801
+[InitialPlace]  Iter: 8 conjugate gradient residual: 0.00072779 HPWL: 571057481
+[InitialPlace]  Iter: 9 conjugate gradient residual: 0.00055725 HPWL: 567425018
+[InitialPlace]  Iter: 10 conjugate gradient residual: 0.00043118 HPWL: 564068245
+[InitialPlace]  Iter: 11 conjugate gradient residual: 0.00037798 HPWL: 561006365
+[InitialPlace]  Iter: 12 conjugate gradient residual: 0.00027955 HPWL: 558061288
+[InitialPlace]  Iter: 13 conjugate gradient residual: 0.00022799 HPWL: 554792633
+[InitialPlace]  Iter: 14 conjugate gradient residual: 0.00025284 HPWL: 552370975
+[InitialPlace]  Iter: 15 conjugate gradient residual: 0.00025407 HPWL: 549839123
+[InitialPlace]  Iter: 16 conjugate gradient residual: 0.00029751 HPWL: 548355239
+[InitialPlace]  Iter: 17 conjugate gradient residual: 0.00025179 HPWL: 547244232
+[InitialPlace]  Iter: 18 conjugate gradient residual: 0.00019512 HPWL: 546545520
+[InitialPlace]  Iter: 19 conjugate gradient residual: 0.00012457 HPWL: 546021345
+[InitialPlace]  Iter: 20 conjugate gradient residual: 0.00014396 HPWL: 545874088
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.3000
+[INFO GPL-0024] Movable insts average area:     11.413 um^2
+[INFO GPL-0025] Ideal bin area:                 38.045 um^2
+[INFO GPL-0026] Ideal bin count:                 24148
+[INFO GPL-0027] Total bin area:             918721.126 um^2
+[INFO GPL-0028] Bin count (X, Y):         128 ,    128
+[INFO GPL-0029] Bin size (W * H):       7.497 *  7.480 um
+[INFO GPL-0030] Number of bins:                  16384
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9617 |  3.827302e+05 |   +0.00% |  1.36e-15 |      
+       10 |   0.9066 |  4.753336e+05 |  +24.20% |  2.19e-15 |      
+       20 |   0.8812 |  4.875354e+05 |   +2.57% |  3.56e-15 |      
+       30 |   0.8688 |  4.924243e+05 |   +1.00% |  5.79e-15 |      
+       40 |   0.8636 |  4.918107e+05 |   -0.12% |  9.42e-15 |      
+       50 |   0.8616 |  4.899373e+05 |   -0.38% |  1.54e-14 |      
+       60 |   0.8598 |  4.892506e+05 |   -0.14% |  2.50e-14 |      
+       70 |   0.8576 |  4.890094e+05 |   -0.05% |  4.07e-14 |      
+       80 |   0.8555 |  4.884810e+05 |   -0.11% |  6.63e-14 |      
+       90 |   0.8554 |  4.875025e+05 |   -0.20% |  1.08e-13 |      
+      100 |   0.8558 |  4.864787e+05 |   -0.21% |  1.76e-13 |      
+      110 |   0.8565 |  4.857800e+05 |   -0.14% |  2.87e-13 |      
+      120 |   0.8570 |  4.854546e+05 |   -0.07% |  4.67e-13 |      
+      130 |   0.8567 |  4.854952e+05 |   +0.01% |  7.60e-13 |      
+      140 |   0.8557 |  4.861305e+05 |   +0.13% |  1.24e-12 |      
+      150 |   0.8541 |  4.879494e+05 |   +0.37% |  2.02e-12 |      
+      160 |   0.8522 |  4.919738e+05 |   +0.82% |  3.28e-12 |      
+      170 |   0.8485 |  4.998642e+05 |   +1.60% |  5.34e-12 |      
+      180 |   0.8430 |  5.147517e+05 |   +2.98% |  8.69e-12 |      
+      190 |   0.8335 |  5.379035e+05 |   +4.50% |  1.41e-11 |      
+      200 |   0.8196 |  5.676421e+05 |   +5.53% |  2.29e-11 |      
+      210 |   0.8012 |  6.071717e+05 |   +6.96% |  3.72e-11 |      
+      220 |   0.7780 |  6.534358e+05 |   +7.62% |  6.03e-11 |      
+      230 |   0.7521 |  7.014325e+05 |   +7.35% |  9.77e-11 |      
+      240 |   0.7224 |  7.389320e+05 |   +5.35% |  1.58e-10 |      
+      250 |   0.6909 |  7.585665e+05 |   +2.66% |  2.57e-10 |      
+      260 |   0.6525 |  7.602300e+05 |   +0.22% |  4.19e-10 |      
+[INFO GPL-0100] Timing-driven iteration 1/2, virtual: false.
+[INFO GPL-0101]    Iter: 268, overflow: 0.632, keep resizer changes at: 1, HPWL: 768516194
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     28095
+    final |     +7.8% |     450 |    1932 |           695 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 582 slew violations.
+[INFO RSZ-0035] Found 421 fanout violations.
+[INFO RSZ-0036] Found 7 capacitance violations.
+[INFO RSZ-0039] Resized 450 instances.
+[INFO RSZ-0038] Inserted 1932 buffers in 695 nets.
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |     27436
+     2700 |     +0.0% |      39 |       56 |     24736
+     5400 |     -0.1% |     196 |      208 |     22036
+     8100 |     -0.2% |     323 |      341 |     19336
+    10800 |     -0.0% |     514 |      537 |     16636
+    13500 |     -0.0% |     550 |      585 |     13936
+    16200 |     -0.0% |     588 |      621 |     11236
+    18900 |     -0.1% |     922 |      989 |      8536
+    21600 |     -0.3% |    1134 |     1189 |      5836
+    24300 |     -0.2% |    1166 |     1289 |      3136
+    27000 |     -0.9% |    1891 |     1900 |       436
+    final |     -1.2% |    2153 |     2210 |         0
+-------------------------------------------------------
+[INFO GPL-0106] Timing-driven: worst slack 5.714896e-09
+[INFO GPL-0107] Timing-driven: repair_design delta area: 16803.164 um^2 (+6.44%)
+[INFO GPL-0108] Timing-driven: repair_design, gpl delta gcells: 1989 (+8.71%)
+[INFO GPL-0109] Timing-driven: repair_design, gcells created: 4142, deleted: 2153
+[INFO GPL-0110] Timing-driven: new target density: 0.31859908
+[INFO GPL-0111] Timing-driven: restarting Nesterov momentum.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      270 |   0.6231 |  8.433644e+05 |   +0.00% |  6.82e-10 |      
+      280 |   0.6172 |  8.521230e+05 |   +1.04% |  1.11e-09 |      
+[INFO GPL-0038] Routability snapshot saved at iter = 288
+      287 |   0.5986 |  8.700454e+05 |          |           |      
+      290 |   0.5872 |  8.792421e+05 |   +3.18% |  1.80e-09 |      
+      300 |   0.5372 |  9.088381e+05 |   +3.37% |  2.93e-09 |      
+      310 |   0.4885 |  9.340460e+05 |   +2.77% |  4.76e-09 |      
+      320 |   0.4430 |  9.600800e+05 |   +2.79% |  7.72e-09 |      
+      330 |   0.4008 |  9.826866e+05 |   +2.35% |  1.25e-08 |      
+      340 |   0.3577 |  1.001592e+06 |   +1.92% |  2.04e-08 |      
+      350 |   0.3174 |  1.013246e+06 |   +1.16% |  3.09e-08 |      
+[WARNING GRT-0281] Net clk_i has a large fanout of 2693 terminals.
+[INFO GPL-0040] Routability pass 1: weighted congestion 1.3026 (target 1.0100), 150 of 10782 actionable tiles overflowed (1.4%).
+[INFO GPL-0048] Congestion improved on previous minimum (1e+30); updating minimum.
+[INFO GPL-0086] Inflation +3891.882 um^2 (+1.40% of movable), 1.49% of the 30.00% budget spent; target density 0.3186.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      360 |   0.5875 |  8.849904e+05 |   +0.00% |  1.84e-09 |      
+      370 |   0.5392 |  9.168925e+05 |   +3.60% |  2.70e-09 |      
+      380 |   0.5026 |  9.353109e+05 |   +2.01% |  3.97e-09 |      
+      390 |   0.4675 |  9.562517e+05 |   +2.24% |  5.84e-09 |      
+      400 |   0.4334 |  9.758056e+05 |   +2.04% |  8.58e-09 |      
+      410 |   0.4000 |  9.933906e+05 |   +1.80% |  1.26e-08 |      
+      420 |   0.3631 |  1.007105e+06 |   +1.38% |  1.86e-08 |      
+      430 |   0.3273 |  1.018362e+06 |   +1.12% |  2.73e-08 |      
+[INFO GPL-0040] Routability pass 2: weighted congestion 1.0989 (target 1.0100), 90 of 10975 actionable tiles overflowed (0.8%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.303); updating minimum.
+[INFO GPL-0086] Inflation +1073.899 um^2 (+0.38% of movable), 1.90% of the 30.00% budget spent; target density 0.3186.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      440 |   0.6020 |  8.729889e+05 |   +0.00% |  1.64e-09 |      
+      450 |   0.5528 |  9.130593e+05 |   +4.59% |  2.40e-09 |      
+      460 |   0.5130 |  9.329988e+05 |   +2.18% |  3.53e-09 |      
+      470 |   0.4783 |  9.534176e+05 |   +2.19% |  5.20e-09 |      
+      480 |   0.4439 |  9.743503e+05 |   +2.20% |  7.64e-09 |      
+      490 |   0.4100 |  9.932280e+05 |   +1.94% |  1.12e-08 |      
+      500 |   0.3748 |  1.008461e+06 |   +1.53% |  1.65e-08 |      
+      510 |   0.3384 |  1.020124e+06 |   +1.16% |  2.43e-08 |      
+      520 |   0.3034 |  1.032015e+06 |   +1.17% |  3.58e-08 |      
+[INFO GPL-0040] Routability pass 3: weighted congestion 1.0775 (target 1.0100), 65 of 11064 actionable tiles overflowed (0.6%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.099); updating minimum.
+[INFO GPL-0086] Inflation +777.796 um^2 (+0.28% of movable), 2.20% of the 30.00% budget spent; target density 0.3186.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      530 |   0.5684 |  9.051519e+05 |   +0.00% |  2.14e-09 |      
+      540 |   0.5235 |  9.300171e+05 |   +2.75% |  3.15e-09 |      
+      550 |   0.4902 |  9.492457e+05 |   +2.07% |  4.63e-09 |      
+      560 |   0.4539 |  9.715687e+05 |   +2.35% |  6.80e-09 |      
+      570 |   0.4205 |  9.911532e+05 |   +2.02% |  1.00e-08 |      
+      580 |   0.3855 |  1.007909e+06 |   +1.69% |  1.47e-08 |      
+      590 |   0.3495 |  1.020212e+06 |   +1.22% |  2.17e-08 |      
+      600 |   0.3128 |  1.031971e+06 |   +1.15% |  3.19e-08 |      
+[INFO GPL-0040] Routability pass 4: weighted congestion 1.0363 (target 1.0100), 50 of 11030 actionable tiles overflowed (0.5%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.078); updating minimum.
+[INFO GPL-0086] Inflation +498.088 um^2 (+0.18% of movable), 2.39% of the 30.00% budget spent; target density 0.3186.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      610 |   0.5846 |  8.924930e+05 |   +0.00% |  1.91e-09 |      
+      620 |   0.5348 |  9.258070e+05 |   +3.73% |  2.80e-09 |      
+      630 |   0.4997 |  9.445178e+05 |   +2.02% |  4.12e-09 |      
+      640 |   0.4640 |  9.669246e+05 |   +2.37% |  6.06e-09 |      
+      650 |   0.4301 |  9.877271e+05 |   +2.15% |  8.91e-09 |      
+      660 |   0.3962 |  1.005712e+06 |   +1.82% |  1.31e-08 |      
+      670 |   0.3604 |  1.019343e+06 |   +1.36% |  1.93e-08 |      
+      680 |   0.3237 |  1.030764e+06 |   +1.12% |  2.84e-08 |      
+[INFO GPL-0040] Routability pass 5: weighted congestion 1.0162 (target 1.0100), 41 of 11006 actionable tiles overflowed (0.4%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.036); updating minimum.
+[INFO GPL-0086] Inflation +425.891 um^2 (+0.15% of movable), 2.56% of the 30.00% budget spent; target density 0.3186.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      690 |   0.6002 |  8.768990e+05 |   +0.00% |  1.70e-09 |      
+      700 |   0.5484 |  9.203742e+05 |   +4.96% |  2.50e-09 |      
+      710 |   0.5096 |  9.400747e+05 |   +2.14% |  3.67e-09 |      
+      720 |   0.4750 |  9.617399e+05 |   +2.30% |  5.40e-09 |      
+      730 |   0.4407 |  9.835435e+05 |   +2.27% |  7.94e-09 |      
+      740 |   0.4070 |  1.002431e+06 |   +1.92% |  1.17e-08 |      
+      750 |   0.3713 |  1.017658e+06 |   +1.52% |  1.72e-08 |      
+      760 |   0.3347 |  1.029195e+06 |   +1.13% |  2.53e-08 |      
+      770 |   0.3010 |  1.041073e+06 |   +1.15% |  3.72e-08 |      
+[INFO GPL-0040] Routability pass 6: weighted congestion 1.0122 (target 1.0100), 39 of 10999 actionable tiles overflowed (0.4%).
+[INFO GPL-0049] No improvement on minimum (1.0162); consecutive non-improvement count: 1.
+[INFO GPL-0086] Inflation +359.612 um^2 (+0.13% of movable), 2.70% of the 30.00% budget spent; target density 0.3186.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      780 |   0.5632 |  9.120328e+05 |   +0.00% |  2.22e-09 |      
+      790 |   0.5205 |  9.354893e+05 |   +2.57% |  3.27e-09 |      
+      800 |   0.4867 |  9.558253e+05 |   +2.17% |  4.81e-09 |      
+      810 |   0.4514 |  9.786509e+05 |   +2.39% |  7.07e-09 |      
+      820 |   0.4172 |  9.987245e+05 |   +2.05% |  1.04e-08 |      
+      830 |   0.3824 |  1.015146e+06 |   +1.64% |  1.53e-08 |      
+      840 |   0.3452 |  1.027172e+06 |   +1.18% |  2.25e-08 |      
+      850 |   0.3097 |  1.038894e+06 |   +1.14% |  3.31e-08 |      
+[INFO GPL-0040] Routability pass 7: weighted congestion 0.9974 (target 1.0100), 28 of 11015 actionable tiles overflowed (0.3%).
+[INFO GPL-0050] Weighted routing congestion is lower than target routing congestion(1.0100), end routability optimization.
+[INFO GPL-0090] Routability finished. Target routing congestion achieved succesfully.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      860 |   0.2788 |  1.050156e+06 |   +1.08% |  4.87e-08 |      
+      870 |   0.2492 |  1.057168e+06 |   +0.67% |  7.17e-08 |      
+      880 |   0.2222 |  1.062712e+06 |   +0.52% |  1.06e-07 |      
+      890 |   0.1957 |  1.068225e+06 |   +0.52% |  1.56e-07 |      
+[INFO GPL-0100] Timing-driven iteration 2/2, virtual: false.
+[INFO GPL-0101]    Iter: 892, overflow: 0.193, keep resizer changes at: 1, HPWL: 1068721474
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     30084
+    final |     +0.9% |     221 |     135 |           223 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 225 slew violations.
+[INFO RSZ-0039] Resized 221 instances.
+[INFO RSZ-0038] Inserted 135 buffers in 223 nets.
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |     27436
+     2700 |     +0.0% |      94 |      106 |     24736
+     5400 |     +0.1% |     276 |      328 |     22036
+     8100 |     +0.1% |     421 |      499 |     19336
+    10800 |     +0.2% |     491 |      576 |     16636
+    13500 |     +0.2% |     545 |      647 |     13936
+    16200 |     +0.2% |     582 |      701 |     11236
+    18900 |     +0.3% |     966 |     1125 |      8536
+    21600 |     +0.3% |    1169 |     1335 |      5836
+    24300 |     +0.3% |    1206 |     1374 |      3136
+    27000 |     +0.6% |    1821 |     2085 |       436
+    final |     +0.8% |    2131 |     2461 |         0
+-------------------------------------------------------
+[INFO GPL-0106] Timing-driven: worst slack 6.879782e-09
+[INFO GPL-0107] Timing-driven: repair_design delta area: 3990.854 um^2 (+1.40%)
+[INFO GPL-0108] Timing-driven: repair_design, gpl delta gcells: 465 (+1.87%)
+[INFO GPL-0109] Timing-driven: repair_design, gcells created: 2596, deleted: 2131
+[INFO GPL-0110] Timing-driven: new target density: 0.32303885
+[INFO GPL-0111] Timing-driven: restarting Nesterov momentum.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      900 |   0.1822 |  1.107806e+06 |   +0.00% |  2.29e-07 |      
+      910 |   0.1558 |  1.101545e+06 |   -0.57% |  3.38e-07 |      
+      920 |   0.1338 |  1.097727e+06 |   -0.35% |  4.97e-07 |      
+      930 |   0.1141 |  1.096418e+06 |   -0.12% |  7.32e-07 |      
+      939 |   0.0989 |  1.096214e+06 |          |  1.08e-06 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 939
+[INFO GPL-1017] Routability mode iteration count: 567
+[INFO GPL-1005] Routability final weighted congestion: 0.8500
+[INFO GPL-1002] Placed Cell Area            288550.2025
+[INFO GPL-1003] Available Free Area         903440.2208
+[INFO GPL-1004] Minimum Feasible Density        0.2900 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.3549
+[INFO GPL-1008]     - For 80% usage of free space: 0.3992
+[INFO GPL-1009]     - For 50% usage of free space: 0.6388
+[INFO GPL-1011] Original area (um^2): 260717.22
+[INFO GPL-1012] Total routability artificial inflation: 7027.17 (+2.70%)
+[INFO GPL-1013] Total timing-driven delta area: 20794.02 (+7.98%)
+[INFO GPL-1014] Final placement area: 288550.20 (+10.68%)
+[INFO GPL-1018] Final HPWL (um): 1097408.26
+Took 19 seconds: global_placement -density 0.3 -pad_left 0 -pad_right 0 -routability_driven -timing_driven -force_center_initial_place -min_phi_coef 0.95 -max_phi_coef 1.05 -routability_driven
+estimate_parasitics
+write_sdc -no_timestamp ./results/sky130hd/p3_actcache_cur_unb/base/3_3_place_gp.sdc
+write_db ./results/sky130hd/p3_actcache_cur_unb/base/3_3_place_gp.odb
+Elapsed time: 0:20.33[h:]min:sec. CPU time: user 32.02 sys 8.65 (200%). Peak memory: 485540KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_3_place_gp           .odb         20       41     2.00      474 f0541280d8
+3_3_place_gp           .sdc                                       6b14a2ed25
+/home/h18/orfs/flow/scripts/flow.sh 3_4_place_resized resize
+Running resize.tcl, stage 3_4_place_resized
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/p3_actcache_cur_unb/base/3_3_place_gp.odb
+read_sdc ./results/sky130hd/p3_actcache_cur_unb/base/3_3_place_gp.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+estimate_parasitics
+Perform buffer insertion and gate resizing...
+repair_design -verbose -match_cell_footprint
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     30549
+     1000 |     +0.0% |       0 |       0 |             0 |     29549
+     2000 |     +0.0% |       0 |       0 |             0 |     28549
+     3000 |     +0.0% |       0 |       0 |             0 |     27549
+     4000 |     +0.0% |       0 |       0 |             0 |     26549
+     5000 |     +0.0% |       0 |       0 |             0 |     25549
+     6000 |     +0.0% |       0 |       0 |             0 |     24549
+     7000 |     +0.0% |       0 |       0 |             0 |     23549
+     8000 |     +0.0% |       0 |       0 |             0 |     22549
+     9000 |     +0.0% |       0 |       0 |             0 |     21549
+    10000 |     +0.0% |       0 |       0 |             0 |     20549
+    11000 |     +0.0% |       0 |       0 |             0 |     19549
+    12000 |     +0.0% |       0 |       0 |             0 |     18549
+    13000 |     +0.0% |       0 |       0 |             0 |     17549
+    14000 |     +0.0% |       0 |       0 |             0 |     16549
+    15000 |     +0.0% |       0 |       0 |             0 |     15549
+    16000 |     +0.0% |       0 |       0 |             0 |     14549
+    17000 |     +0.0% |       0 |       0 |             0 |     13549
+    18000 |     +0.0% |       0 |       0 |             0 |     12549
+    19000 |     +0.0% |       0 |       0 |             0 |     11549
+    20000 |     +0.0% |       0 |       0 |             0 |     10549
+    21000 |     +0.0% |       0 |       0 |             0 |      9549
+    22000 |     +0.0% |       0 |       0 |             0 |      8549
+    23000 |     +0.0% |       0 |       0 |             0 |      7549
+    24000 |     +0.0% |       0 |       0 |             0 |      6549
+    25000 |     +0.0% |       0 |       0 |             0 |      5549
+    26000 |     +0.0% |       0 |       0 |             0 |      4549
+    27000 |     +0.0% |       0 |       0 |             0 |      3549
+    28000 |     +0.0% |       0 |       0 |             0 |      2549
+    29000 |     +0.0% |       0 |       0 |             0 |      1549
+    30000 |     +0.0% |       0 |       0 |             0 |       549
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0504] Runtime: 1.60s
+Floating nets: 
+Instance count before 37510, after 37510
+Pin count before 92516, after 92516
+write_sdc -no_timestamp ./results/sky130hd/p3_actcache_cur_unb/base/3_4_place_resized.sdc
+write_db ./results/sky130hd/p3_actcache_cur_unb/base/3_4_place_resized.odb
+Elapsed time: 0:02.71[h:]min:sec. CPU time: user 3.67 sys 0.71 (161%). Peak memory: 352708KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_4_place_resized      .odb          2        4     1.62      344 f0541280d8
+3_4_place_resized      .sdc                                       6b14a2ed25
+/home/h18/orfs/flow/scripts/flow.sh 3_5_place_dp detail_place
+Running detail_place.tcl, stage 3_5_place_dp
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/p3_actcache_cur_unb/base/3_4_place_resized.odb
+read_sdc ./results/sky130hd/p3_actcache_cur_unb/base/3_4_place_resized.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+detailed_placement
+[INFO DPL-0006] Core area: 918721.13 um^2
+[INFO DPL-0007] Movable instances area: 270730.90 um^2
+[INFO DPL-0008] Fixed instances area within core: 15280.91 um^2
+[INFO DPL-0009] Utilization: 31.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 37510 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |       1364 |       404 |       960
+        1 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 1.
+[INFO DPL-0500] Runtime: 0.42s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves               25477
+total displacement      63131.6 u
+average displacement        1.7 u
+max displacement           10.3 u
+original HPWL         1097408.3 u
+legalized HPWL        1125775.2 u
+delta HPWL                    3 %
+
+improve_placement -max_displacement "5 1"
+Detailed placement improvement.
+[INFO DPL-0401] Setting random seed to 1.
+[INFO DPL-0402] Setting maximum displacement 5 1 to 13600 2720 units.
+[INFO DPL-0320] Collected 13115 fixed cells.
+[INFO DPL-0318] Collected 25297 single height cells.
+[INFO DPL-0321] Collected 0 wide cells.
+[INFO DPL-0322] Image (20240, 21760) - (979800, 979200)
+[INFO DPL-0310] Assigned 25297 cells into segments.  Movement in X-direction is 0.000000, movement in Y-direction is 0.000000.
+[INFO DPL-0313] Found 0 cells in wrong regions.
+[INFO DPL-0315] Found 0 row alignment problems.
+[INFO DPL-0314] Found 0 site alignment problems.
+[INFO DPL-0311] Found 0 overlaps between adjacent cells.
+[INFO DPL-0312] Found 0 edge spacing violations and 0 padding violations.
+[INFO DPL-0303] Running algorithm for independent set matching.
+[INFO DPL-0300] Set matching objective is wirelength.
+[INFO DPL-0301] Pass   1 of matching; objective is 1.125742e+09.
+[INFO DPL-0302] End of matching; objective is 1.125543e+09, improvement is 0.02 percent.
+[INFO DPL-0303] Running algorithm for global swaps.
+[INFO DPL-0306] Pass   1 of global swaps; hpwl is 1.114948e+09.
+[INFO DPL-0307] End of global swaps; objective is 1.114948e+09, improvement is 0.94 percent.
+[INFO DPL-0303] Running algorithm for vertical swaps.
+[INFO DPL-0308] Pass   1 of vertical swaps; hpwl is 1.111124e+09.
+[INFO DPL-0309] End of vertical swaps; objective is 1.111124e+09, improvement is 0.34 percent.
+[INFO DPL-0303] Running algorithm for reordering.
+[INFO DPL-0304] Pass   1 of reordering; objective is 1.110909e+09.
+[INFO DPL-0305] End of reordering; objective is 1.110909e+09, improvement is 0.02 percent.
+[INFO DPL-0303] Running algorithm for random improvement.
+[INFO DPL-0324] Random improver is using random generator.
+[INFO DPL-0325] Random improver is using hpwl objective.
+[INFO DPL-0326] Random improver cost string is (a).
+[INFO DPL-0332] End of pass, Generator random called 505940 times.
+[INFO DPL-0335] Generator random, Cumulative attempts 505940, swaps 37681, moves 204106 since last reset.
+[INFO DPL-0333] End of pass, Objective hpwl, Initial cost 1.108990e+09, Scratch cost 1.097761e+09, Incremental cost 1.097761e+09, Mismatch? N
+[INFO DPL-0338] End of pass, Total cost is 1.097761e+09.
+[INFO DPL-0327] Pass   1 of random improver; improvement in cost is 1.01 percent.
+[INFO DPL-0332] End of pass, Generator random called 505940 times.
+[INFO DPL-0335] Generator random, Cumulative attempts 1011880, swaps 74017, moves 405296 since last reset.
+[INFO DPL-0333] End of pass, Objective hpwl, Initial cost 1.097761e+09, Scratch cost 1.093479e+09, Incremental cost 1.093479e+09, Mismatch? N
+[INFO DPL-0338] End of pass, Total cost is 1.093479e+09.
+[INFO DPL-0327] Pass   2 of random improver; improvement in cost is 0.39 percent.
+[INFO DPL-0328] End of random improver; improvement is 1.398651 percent.
+[INFO DPL-0380] Cell flipping.
+[INFO DPL-0382] Changed 0 cell orientations for row compatibility.
+[INFO DPL-0383] Performed 7567 cell flips.
+[INFO DPL-0384] End of flipping; objective is 1.080900e+09, improvement is 1.32 percent.
+[INFO DPL-0313] Found 0 cells in wrong regions.
+[INFO DPL-0315] Found 0 row alignment problems.
+[INFO DPL-0314] Found 0 site alignment problems.
+[INFO DPL-0311] Found 0 overlaps between adjacent cells.
+[INFO DPL-0312] Found 0 edge spacing violations and 0 padding violations.
+Place Optimization Analysis
+---------------------------------
+total attempts          1517820
+relocated cells           15394
+total displacement      81711.2 u
+average displacement        5.3 u
+max displacement           16.1 u
+original HPWL         1125775.2 u
+improved HPWL         1080649.5 u
+delta HPWL                   -4 %
+
+Took 7 seconds: improve_placement -max_displacement "5 1"
+optimize_mirroring
+[INFO DPL-0020] Mirrored 1513 instances
+[INFO DPL-0021] HPWL before          1080649.5 u
+[INFO DPL-0022] HPWL after           1080141.4 u
+[INFO DPL-0023] HPWL delta               -0.0 %
+[INFO FLW-0012] Placement violations .
+estimate_parasitics
+write_sdc -no_timestamp ./results/sky130hd/p3_actcache_cur_unb/base/3_5_place_dp.sdc
+write_db ./results/sky130hd/p3_actcache_cur_unb/base/3_5_place_dp.odb
+Elapsed time: 0:08.63[h:]min:sec. CPU time: user 8.78 sys 0.22 (104%). Peak memory: 375516KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_5_place_dp           .odb          8        9     1.04      366 9f885a2c6e
+3_5_place_dp           .sdc                                       6b14a2ed25
+cp ./results/sky130hd/p3_actcache_cur_unb/base/3_5_place_dp.sdc ./results/sky130hd/p3_actcache_cur_unb/base/3_place.sdc
+cp ./results/sky130hd/p3_actcache_cur_unb/base/3_5_place_dp.odb ./results/sky130hd/p3_actcache_cur_unb/base/3_place.odb
+--- do-4_1_cts do-4_cts 15:09:14
+/home/h18/orfs/flow/scripts/flow.sh 4_1_cts cts
+Running cts.tcl, stage 4_1_cts
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/p3_actcache_cur_unb/base/3_place.odb
+read_sdc ./results/sky130hd/p3_actcache_cur_unb/base/3_place.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+clock_tree_synthesis -sink_clustering_enable -repair_clock_nets
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_16
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0007] Net "clk_i" found for clock "clk".
+[INFO CTS-0010]  Clock net "clk_i" has 2692 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk_i.
+[INFO CTS-0028]  Total number of sinks: 2692.
+[INFO CTS-0060]  Register sinks will be clustered in groups of up to 12 and based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from clustering size of 12 and max clustering diameter of 231.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 328.
+[INFO CTS-0024]  Normalized sink region: [(2.02578, 2.06667), (71.196, 71.2261)].
+[INFO CTS-0025]     Width:  69.1702.
+[INFO CTS-0026]     Height: 69.1594.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 164
+    Sub-region size: 34.5851 X 69.1594
+[INFO CTS-0034]     Segment length (rounded): 18.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 82
+    Sub-region size: 34.5851 X 34.5797
+[INFO CTS-0034]     Segment length (rounded): 18.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 41
+    Sub-region size: 17.2925 X 34.5797
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 21
+    Sub-region size: 17.2925 X 17.2899
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 5
+    Direction: Horizontal
+    Sinks per sub-region: 11
+    Sub-region size: 8.6463 X 17.2899
+[INFO CTS-0034]     Segment length (rounded): 4.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (1911.535 um) and max number of sinks is 12.
+[INFO CTS-0035]  Number of sinks covered: 328.
+[INFO CTS-0018]     Created 381 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 5.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 5.
+[INFO CTS-0015]     Created 381 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:2, 3:2, 4:7, 5:13, 6:22, 7:42, 8:85, 9:87, 10:74, 11:24, 12:2..
+[INFO CTS-0017]     Max level of the clock tree: 5.
+[INFO CTS-0098] Clock net "clk_i"
+[INFO CTS-0099]  Sinks 2983
+[INFO CTS-0100]  Leaf buffers 328
+[INFO CTS-0101]  Average sink wire length 1757.69 um
+[INFO CTS-0102]  Path depth 4 - 5
+[INFO CTS-0207]  Dummy loads inserted 291
+[INFO CTS-0500] Runtime: 1.35s
+detailed_placement -quiet
+[INFO DPL-0009] Utilization: 32.5%
+[INFO DPL-0501] Legalized with 8186 moves: displacement total 31188.4 u, max 15.1 u; HPWL 1117224.6 -> 1133963.4 u (+1.5 %).
+[INFO DPL-0500] Runtime: 0.32s
+estimate_parasitics
+write_sdc -no_timestamp ./results/sky130hd/p3_actcache_cur_unb/base/4_1_cts.sdc
+write_db ./results/sky130hd/p3_actcache_cur_unb/base/4_1_cts.odb
+Elapsed time: 0:02.29[h:]min:sec. CPU time: user 3.43 sys 0.39 (166%). Peak memory: 388928KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+4_1_cts                .odb          2        4     1.67      379 d1709261f1
+4_1_cts                .sdc                                       ac21f63fe9
+cp ./results/sky130hd/p3_actcache_cur_unb/base/4_1_cts.sdc ./results/sky130hd/p3_actcache_cur_unb/base/4_cts.sdc
+cp ./results/sky130hd/p3_actcache_cur_unb/base/4_1_cts.odb ./results/sky130hd/p3_actcache_cur_unb/base/4_cts.odb
+--- do-5_1_grt 15:09:17
+/home/h18/orfs/flow/scripts/flow.sh 5_1_grt global_route
+Running global_route.tcl, stage 5_1_grt
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/p3_actcache_cur_unb/base/4_cts.odb
+read_sdc ./results/sky130hd/p3_actcache_cur_unb/base/4_cts.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+pin_access
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     441
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   p3_dma_operator_actcache
+Die area:                 ( 0 0 ) ( 1000000 1000000 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     38182
+Number of terminals:      904
+Number of snets:          2
+Number of nets:           30924
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 273.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 923605.
+[INFO DRT-0033] mcon shape region query size = 530079.
+[INFO DRT-0033] met1 shape region query size = 185787.
+[INFO DRT-0033] via shape region query size = 61775.
+[INFO DRT-0033] met2 shape region query size = 37673.
+[INFO DRT-0033] via2 shape region query size = 49420.
+[INFO DRT-0033] met3 shape region query size = 37359.
+[INFO DRT-0033] via3 shape region query size = 49420.
+[INFO DRT-0033] met4 shape region query size = 14875.
+[INFO DRT-0033] via4 shape region query size = 2450.
+[INFO DRT-0033] met5 shape region query size = 2590.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0076]   Complete 2000 pins.
+[INFO DRT-0078]   Complete 2263 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0079]   Complete 200 unique inst patterns.
+[INFO DRT-0081]   Complete 273 unique inst patterns.
+[INFO DRT-0082]   Complete 10000 groups.
+[INFO DRT-0084]   Complete 19497 groups.
+#scanned instances     = 38182
+#unique  instances     = 273
+#stdCellGenAp          = 10222
+#stdCellValidPlanarAp  = 128
+#stdCellValidViaAp     = 6772
+#stdCellPinNoAp        = 10
+#stdCellPinCnt         = 93563
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:01:18, elapsed time = 00:00:10, memory = 323.04 (MB), peak = 330.90 (MB)
+Took 12 seconds: pin_access
+set_global_routing_layer_adjustment met1 0.10000000149011612
+set_global_routing_layer_adjustment met2 0.10000000149011612
+set_global_routing_layer_adjustment met3 0.10000000149011612
+set_global_routing_layer_adjustment met4 0.10000000149011612
+set_global_routing_layer_adjustment met5 0.10000000149011612
+global_route -congestion_report_file ./reports/sky130hd/p3_actcache_cur_unb/base/congestion.rpt -congestion_iterations 10 -congestion_report_iter_step 5 -verbose -use_cugr
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 62348
+[INFO GRT-0019] Found 382 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 13
+Design statistics
+Nets:                30652
+Special nets:        2
+Routing layers:      6
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal     304610        274149          10.00%
+met2       Vertical       293983        264585          10.00%
+met3       Horizontal     198554        178699          10.00%
+met4       Vertical       128715        115844          10.00%
+met5       Horizontal      22442         21178          5.63%
+---------------------------------------------------------------
+
+Stage 1: Pattern routing.
+Stage 3: Pattern routing with detours.
+Stage 4: Maze routing on sparsified graph.
+Routing statistics
+Wire length:           3738207
+Total via count:       146466
+Total congestion:      0.00
+Min resource:          0.00
+Bottleneck:            (5, 2, 18)
+[INFO GRT-0130] CUGR congestion report:
+Layer   Dir     Resource     Wire Dmd      Via Dmd    Total Dmd  Usage (%)
+--------------------------------------------------------------------------
+li1       V         0.00         0.00         0.00         0.00       0.00
+met1      H    274148.81     76293.00      8406.15     84699.15      30.90
+met2      V    264584.71     87178.00      5913.28     93091.28      35.18
+met3      H    178698.81     14586.15       619.26     15205.41       8.51
+met4      V    115843.71      6283.35       199.94      6483.29       5.60
+met5      H     21177.80         0.00         0.00         0.00       0.00
+--------------------------------------------------------------------------
+Total          854453.85    184340.49     15138.63    199479.13      23.35
+[INFO GRT-0018] Total wirelength: 1755387 um
+[INFO GRT-0014] Routed nets: 30652
+[INFO GRT-0303] Global routing runtime = 00:00:04
+estimate_parasitics
+[INFO FLW-0007] clock clk period 25.000000
+[INFO FLW-0008] Clock clk period 17.435
+[INFO FLW-0009] Clock clk slack 6.647
+write_sdc -no_timestamp ./results/sky130hd/p3_actcache_cur_unb/base/updated_clks.sdc
+[INFO FLW-0011] Path endpoint path count 5888
+write_sdc -no_timestamp ./results/sky130hd/p3_actcache_cur_unb/base/5_1_grt.sdc
+write_db ./results/sky130hd/p3_actcache_cur_unb/base/5_1_grt.odb
+Elapsed time: 0:16.72[h:]min:sec. CPU time: user 87.87 sys 2.38 (539%). Peak memory: 563660KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+5_1_grt                .odb         16       90     5.40      550 7e58c9d61f
+5_1_grt                .sdc                                       ac21f63fe9
+--- do-5_2_route 15:09:34
+/home/h18/orfs/flow/scripts/flow.sh 5_2_route detail_route
+Running detail_route.tcl, stage 5_2_route
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/p3_actcache_cur_unb/base/5_1_grt.odb
+read_sdc ./results/sky130hd/p3_actcache_cur_unb/base/5_1_grt.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+detailed_route -output_drc ./reports/sky130hd/p3_actcache_cur_unb/base/5_route_drc.rpt -output_maze ./results/sky130hd/p3_actcache_cur_unb/base/maze.log -droute_end_iter 64 -verbose 1 -drc_report_iter_step 5
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     441
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   p3_dma_operator_actcache
+Die area:                 ( 0 0 ) ( 1000000 1000000 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     38182
+Number of terminals:      904
+Number of snets:          2
+Number of nets:           30924
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 273.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 923605.
+[INFO DRT-0033] mcon shape region query size = 530079.
+[INFO DRT-0033] met1 shape region query size = 185787.
+[INFO DRT-0033] via shape region query size = 61775.
+[INFO DRT-0033] met2 shape region query size = 37673.
+[INFO DRT-0033] via2 shape region query size = 49420.
+[INFO DRT-0033] met3 shape region query size = 37359.
+[INFO DRT-0033] via3 shape region query size = 49420.
+[INFO DRT-0033] met4 shape region query size = 14875.
+[INFO DRT-0033] via4 shape region query size = 2450.
+[INFO DRT-0033] met5 shape region query size = 2590.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0076]   Complete 2000 pins.
+[INFO DRT-0078]   Complete 2263 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0079]   Complete 200 unique inst patterns.
+[INFO DRT-0081]   Complete 273 unique inst patterns.
+[INFO DRT-0082]   Complete 10000 groups.
+[INFO DRT-0084]   Complete 19497 groups.
+#scanned instances     = 38182
+#unique  instances     = 273
+#stdCellGenAp          = 10222
+#stdCellValidPlanarAp  = 128
+#stdCellValidViaAp     = 6772
+#stdCellPinNoAp        = 10
+#stdCellPinCnt         = 93563
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:01:19, elapsed time = 00:00:11, memory = 338.71 (MB), peak = 346.85 (MB)
+[INFO DRT-0156] guideIn read 100000 guides.
+[INFO DRT-0156] guideIn read 200000 guides.
+
+[INFO DRT-0157] Number of guides:     227813
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 144 STEP 6900 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 144 STEP 6900 ;
+[INFO DRT-0026]   Complete 100000 origin guides.
+[INFO DRT-0026]   Complete 200000 origin guides.
+[INFO DRT-0028]   Complete FR_MASTERSLICE.
+[INFO DRT-0028]   Complete Fr_VIA.
+[INFO DRT-0028]   Complete li1.
+[INFO DRT-0028]   Complete mcon.
+[INFO DRT-0028]   Complete met1.
+[INFO DRT-0028]   Complete via.
+[INFO DRT-0028]   Complete met2.
+[INFO DRT-0028]   Complete via2.
+[INFO DRT-0028]   Complete met3.
+[INFO DRT-0028]   Complete via3.
+[INFO DRT-0028]   Complete met4.
+[INFO DRT-0028]   Complete via4.
+[INFO DRT-0028]   Complete met5.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).
+[INFO DRT-0035]   Complete Fr_VIA (guide).
+[INFO DRT-0035]   Complete li1 (guide).
+[INFO DRT-0035]   Complete mcon (guide).
+[INFO DRT-0035]   Complete met1 (guide).
+[INFO DRT-0035]   Complete via (guide).
+[INFO DRT-0035]   Complete met2 (guide).
+[INFO DRT-0035]   Complete via2 (guide).
+[INFO DRT-0035]   Complete met3 (guide).
+[INFO DRT-0035]   Complete via3 (guide).
+[INFO DRT-0035]   Complete met4 (guide).
+[INFO DRT-0035]   Complete via4 (guide).
+[INFO DRT-0035]   Complete met5 (guide).
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] FR_VIA guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 73897.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 68478.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 35082.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 3581.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 929.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 0.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 411.80 (MB), peak = 411.19 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 109908 vertical wires in 3 frboxes and 72059 horizontal wires in 3 frboxes.
+[INFO DRT-0186] Done with 11855 vertical wires in 3 frboxes and 19040 horizontal wires in 3 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:00:13, elapsed time = 00:00:05, memory = 705.30 (MB), peak = 704.87 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 706.88 (MB), peak = 706.49 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:02, memory = 969.99 (MB).
+    Completing 20% with 0 violations.
+    elapsed time = 00:00:06, memory = 1354.00 (MB).
+    Completing 30% with 2578 violations.
+    elapsed time = 00:00:13, memory = 1599.47 (MB).
+    Completing 40% with 2578 violations.
+    elapsed time = 00:00:16, memory = 1638.68 (MB).
+    Completing 50% with 2578 violations.
+    elapsed time = 00:00:21, memory = 1671.90 (MB).
+    Completing 60% with 5319 violations.
+    elapsed time = 00:00:29, memory = 1712.35 (MB).
+    Completing 70% with 5319 violations.
+    elapsed time = 00:00:34, memory = 1710.50 (MB).
+    Completing 80% with 7898 violations.
+    elapsed time = 00:00:39, memory = 1780.70 (MB).
+    Completing 90% with 7898 violations.
+    elapsed time = 00:00:44, memory = 1808.52 (MB).
+    Completing 100% with 10654 violations.
+    elapsed time = 00:00:49, memory = 1679.90 (MB).
+[INFO DRT-0199]   Number of violations = 12431.
+Viol/Layer         li1   mcon   met1    via   met2   met3   met4
+Cut Spacing          0      9      0      0      0      0      0
+Metal Spacing        0      0   1914      0    562     28      7
+Min Hole             0      0     10      0      1      0      0
+Recheck              9      0   1088      0    621     31     28
+Short                0      0   6686     14   1401     22      0
+[INFO DRT-0267] cpu time = 00:05:11, elapsed time = 00:00:49, memory = 1673.93 (MB), peak = 1822.10 (MB)
+Total wire length = 1297864 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 550900 um.
+Total wire length on LAYER met2 = 609957 um.
+Total wire length on LAYER met3 = 98917 um.
+Total wire length on LAYER met4 = 38089 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 194091.
+Up-via summary (total 194091):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     86495
+           met1    100711
+           met2      5362
+           met3      1523
+           met4         0
+-------------------------
+               194091
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+    Completing 10% with 12431 violations.
+    elapsed time = 00:00:02, memory = 1806.02 (MB).
+    Completing 20% with 12431 violations.
+    elapsed time = 00:00:05, memory = 1792.69 (MB).
+    Completing 30% with 10775 violations.
+    elapsed time = 00:00:10, memory = 1758.79 (MB).
+    Completing 40% with 10775 violations.
+    elapsed time = 00:00:12, memory = 1827.68 (MB).
+    Completing 50% with 10775 violations.
+    elapsed time = 00:00:17, memory = 1882.01 (MB).
+    Completing 60% with 9021 violations.
+    elapsed time = 00:00:22, memory = 1863.02 (MB).
+    Completing 70% with 9021 violations.
+    elapsed time = 00:00:25, memory = 1819.73 (MB).
+    Completing 80% with 7363 violations.
+    elapsed time = 00:00:30, memory = 1810.95 (MB).
+    Completing 90% with 7363 violations.
+    elapsed time = 00:00:33, memory = 1856.32 (MB).
+    Completing 100% with 5483 violations.
+    elapsed time = 00:00:38, memory = 1856.31 (MB).
+[INFO DRT-0199]   Number of violations = 5483.
+Viol/Layer        mcon   met1   met2   met3
+Cut Spacing         11      0      0      0
+Metal Spacing        0    915    194      8
+Min Hole             0      1      0      0
+Short                0   4019    335      0
+[INFO DRT-0267] cpu time = 00:04:25, elapsed time = 00:00:38, memory = 1856.31 (MB), peak = 1918.93 (MB)
+Total wire length = 1289405 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 547356 um.
+Total wire length on LAYER met2 = 606300 um.
+Total wire length on LAYER met3 = 98331 um.
+Total wire length on LAYER met4 = 37416 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 191959.
+Up-via summary (total 191959):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     86516
+           met1     98801
+           met2      5215
+           met3      1427
+           met4         0
+-------------------------
+               191959
+
+
+[INFO DRT-0195] Start 2nd optimization iteration.
+    Completing 10% with 5483 violations.
+    elapsed time = 00:00:02, memory = 1856.32 (MB).
+    Completing 20% with 5483 violations.
+    elapsed time = 00:00:04, memory = 1856.32 (MB).
+    Completing 30% with 5316 violations.
+    elapsed time = 00:00:10, memory = 1858.60 (MB).
+    Completing 40% with 5316 violations.
+    elapsed time = 00:00:13, memory = 1858.60 (MB).
+    Completing 50% with 5316 violations.
+    elapsed time = 00:00:18, memory = 1855.43 (MB).
+    Completing 60% with 5293 violations.
+    elapsed time = 00:00:20, memory = 1858.16 (MB).
+    Completing 70% with 5293 violations.
+    elapsed time = 00:00:24, memory = 1860.64 (MB).
+    Completing 80% with 5157 violations.
+    elapsed time = 00:00:31, memory = 1845.87 (MB).
+    Completing 90% with 5157 violations.
+    elapsed time = 00:00:33, memory = 1846.08 (MB).
+    Completing 100% with 4975 violations.
+    elapsed time = 00:00:38, memory = 1836.64 (MB).
+[INFO DRT-0199]   Number of violations = 4981.
+Viol/Layer        mcon   met1    via   met2   met3   met4
+Cut Spacing         12      0      0      0      0      0
+Metal Spacing        0    857      0    162     11      1
+Min Hole             0      1      0      0      0      0
+Recheck              0      3      0      3      0      0
+Short                0   3678      1    249      3      0
+[INFO DRT-0267] cpu time = 00:04:05, elapsed time = 00:00:39, memory = 1832.64 (MB), peak = 1918.93 (MB)
+Total wire length = 1287076 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 546587 um.
+Total wire length on LAYER met2 = 604904 um.
+Total wire length on LAYER met3 = 98105 um.
+Total wire length on LAYER met4 = 37478 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 191126.
+Up-via summary (total 191126):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     86493
+           met1     97997
+           met2      5224
+           met3      1412
+           met4         0
+-------------------------
+               191126
+
+
+[INFO DRT-0195] Start 3rd optimization iteration.
+    Completing 10% with 4981 violations.
+    elapsed time = 00:00:00, memory = 1838.08 (MB).
+    Completing 20% with 4981 violations.
+    elapsed time = 00:00:02, memory = 1870.57 (MB).
+    Completing 30% with 3711 violations.
+    elapsed time = 00:00:09, memory = 1854.59 (MB).
+    Completing 40% with 3711 violations.
+    elapsed time = 00:00:10, memory = 1907.39 (MB).
+    Completing 50% with 3711 violations.
+    elapsed time = 00:00:13, memory = 1901.71 (MB).
+    Completing 60% with 2473 violations.
+    elapsed time = 00:00:18, memory = 1872.98 (MB).
+    Completing 70% with 2473 violations.
+    elapsed time = 00:00:20, memory = 1894.30 (MB).
+    Completing 80% with 1435 violations.
+    elapsed time = 00:00:24, memory = 1887.54 (MB).
+    Completing 90% with 1435 violations.
+    elapsed time = 00:00:26, memory = 1876.07 (MB).
+    Completing 100% with 510 violations.
+    elapsed time = 00:00:32, memory = 1858.90 (MB).
+[INFO DRT-0199]   Number of violations = 510.
+Viol/Layer        met1   met2
+Metal Spacing      157     35
+Short              283     35
+[INFO DRT-0267] cpu time = 00:03:11, elapsed time = 00:00:32, memory = 1858.90 (MB), peak = 1918.93 (MB)
+Total wire length = 1287278 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 535542 um.
+Total wire length on LAYER met2 = 605062 um.
+Total wire length on LAYER met3 = 108497 um.
+Total wire length on LAYER met4 = 38176 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 194318.
+Up-via summary (total 194318):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     86495
+           met1     99528
+           met2      6809
+           met3      1486
+           met4         0
+-------------------------
+               194318
+
+
+[INFO DRT-0195] Start 4th optimization iteration.
+    Completing 10% with 510 violations.
+    elapsed time = 00:00:00, memory = 1858.90 (MB).
+    Completing 20% with 510 violations.
+    elapsed time = 00:00:00, memory = 1858.90 (MB).
+    Completing 30% with 346 violations.
+    elapsed time = 00:00:01, memory = 1861.98 (MB).
+    Completing 40% with 346 violations.
+    elapsed time = 00:00:01, memory = 1861.98 (MB).
+    Completing 50% with 346 violations.
+    elapsed time = 00:00:01, memory = 1861.98 (MB).
+    Completing 60% with 192 violations.
+    elapsed time = 00:00:03, memory = 1857.98 (MB).
+    Completing 70% with 192 violations.
+    elapsed time = 00:00:03, memory = 1857.98 (MB).
+    Completing 80% with 93 violations.
+    elapsed time = 00:00:04, memory = 1857.98 (MB).
+    Completing 90% with 93 violations.
+    elapsed time = 00:00:04, memory = 1858.73 (MB).
+    Completing 100% with 3 violations.
+    elapsed time = 00:00:05, memory = 1860.30 (MB).
+[INFO DRT-0199]   Number of violations = 3.
+Viol/Layer        met1
+Metal Spacing        2
+Short                1
+[INFO DRT-0267] cpu time = 00:00:15, elapsed time = 00:00:05, memory = 1860.30 (MB), peak = 1918.93 (MB)
+Total wire length = 1287252 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 535057 um.
+Total wire length on LAYER met2 = 605118 um.
+Total wire length on LAYER met3 = 108937 um.
+Total wire length on LAYER met4 = 38138 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 194386.
+Up-via summary (total 194386):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     86497
+           met1     99555
+           met2      6856
+           met3      1478
+           met4         0
+-------------------------
+               194386
+
+
+[INFO DRT-0195] Start 5th guides tiles iteration.
+    Completing 30% with 3 violations.
+    elapsed time = 00:00:00, memory = 1860.30 (MB).
+    Completing 60% with 3 violations.
+    elapsed time = 00:00:00, memory = 1860.30 (MB).
+    Completing 100% with 0 violations.
+    elapsed time = 00:00:00, memory = 1860.30 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1860.37 (MB), peak = 1918.93 (MB)
+Total wire length = 1287251 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 535055 um.
+Total wire length on LAYER met2 = 605119 um.
+Total wire length on LAYER met3 = 108937 um.
+Total wire length on LAYER met4 = 38138 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 194388.
+Up-via summary (total 194388):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     86497
+           met1     99557
+           met2      6856
+           met3      1478
+           met4         0
+-------------------------
+               194388
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 1287251 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 535055 um.
+Total wire length on LAYER met2 = 605119 um.
+Total wire length on LAYER met3 = 108937 um.
+Total wire length on LAYER met4 = 38138 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 194388.
+Up-via summary (total 194388):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     86497
+           met1     99557
+           met2      6856
+           met3      1478
+           met4         0
+-------------------------
+               194388
+
+
+[INFO DRT-0267] cpu time = 00:17:11, elapsed time = 00:02:46, memory = 1860.37 (MB), peak = 1918.93 (MB)
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0501] Runtime: 184.71s
+Took 184 seconds: detailed_route -output_drc ./reports/sky130hd/p3_actcache_cur_unb/base/5_route_drc.rpt -output_maze ./results/sky130hd/p3_actcache_cur_unb/base/maze.log -droute_end_iter 64 -verbose 1 -drc_report_iter_step 5
+[INFO GRT-0012] Found 104 antenna violations.
+[WARNING GRT-0243] Unable to repair antennas on net with diodes.
+[INFO DPL-0009] Utilization: 32.5%
+[INFO DPL-0501] Legalized with 0 moves: displacement total 0.0 u, max 0.0 u; HPWL 1134091.9 -> 1134091.9 u (+0.0 %).
+[INFO DPL-0500] Runtime: 0.20s
+[INFO GRT-0015] Inserted 121 diodes.
+[WARNING GRT-0128] Incremental global routing finished with congestion. Check the congestion regions in the DRC Viewer.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0076]   Complete 2000 pins.
+[INFO DRT-0078]   Complete 2273 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0079]   Complete 200 unique inst patterns.
+[INFO DRT-0081]   Complete 275 unique inst patterns.
+[INFO DRT-0082]   Complete 10000 groups.
+[INFO DRT-0084]   Complete 19543 groups.
+#scanned instances     = 38303
+#unique  instances     = 275
+#stdCellGenAp          = 10246
+#stdCellValidPlanarAp  = 128
+#stdCellValidViaAp     = 6796
+#stdCellPinNoAp        = 10
+#stdCellPinCnt         = 93563
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:01:20, elapsed time = 00:00:10, memory = 1856.91 (MB), peak = 1918.93 (MB)
+[INFO DRT-0156] guideIn read 100000 guides.
+[INFO DRT-0156] guideIn read 200000 guides.
+
+[INFO DRT-0157] Number of guides:     228153
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 144 STEP 6900 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 144 STEP 6900 ;
+[INFO DRT-0026]   Complete 100000 origin guides.
+[INFO DRT-0026]   Complete 200000 origin guides.
+[INFO DRT-0028]   Complete FR_MASTERSLICE.
+[INFO DRT-0028]   Complete Fr_VIA.
+[INFO DRT-0028]   Complete li1.
+[INFO DRT-0028]   Complete mcon.
+[INFO DRT-0028]   Complete met1.
+[INFO DRT-0028]   Complete via.
+[INFO DRT-0028]   Complete met2.
+[INFO DRT-0028]   Complete via2.
+[INFO DRT-0028]   Complete met3.
+[INFO DRT-0028]   Complete via3.
+[INFO DRT-0028]   Complete met4.
+[INFO DRT-0028]   Complete via4.
+[INFO DRT-0028]   Complete met5.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).
+[INFO DRT-0035]   Complete Fr_VIA (guide).
+[INFO DRT-0035]   Complete li1 (guide).
+[INFO DRT-0035]   Complete mcon (guide).
+[INFO DRT-0035]   Complete met1 (guide).
+[INFO DRT-0035]   Complete via (guide).
+[INFO DRT-0035]   Complete met2 (guide).
+[INFO DRT-0035]   Complete via2 (guide).
+[INFO DRT-0035]   Complete met3 (guide).
+[INFO DRT-0035]   Complete via3 (guide).
+[INFO DRT-0035]   Complete met4 (guide).
+[INFO DRT-0035]   Complete via4 (guide).
+[INFO DRT-0035]   Complete met5 (guide).
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] FR_VIA guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 73933.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 68524.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 35151.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 3606.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 934.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 0.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1834.91 (MB), peak = 1918.93 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 110018 vertical wires in 3 frboxes and 72130 horizontal wires in 3 frboxes.
+[INFO DRT-0186] Done with 11749 vertical wires in 3 frboxes and 19012 horizontal wires in 3 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:00:09, elapsed time = 00:00:03, memory = 2021.00 (MB), peak = 2020.55 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2021.00 (MB), peak = 2020.55 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:00, memory = 2021.02 (MB).
+    Completing 20% with 0 violations.
+    elapsed time = 00:00:01, memory = 2021.02 (MB).
+    Completing 30% with 445 violations.
+    elapsed time = 00:00:04, memory = 2067.31 (MB).
+    Completing 40% with 445 violations.
+    elapsed time = 00:00:05, memory = 2067.32 (MB).
+    Completing 50% with 445 violations.
+    elapsed time = 00:00:06, memory = 2068.00 (MB).
+    Completing 60% with 750 violations.
+    elapsed time = 00:00:09, memory = 2087.79 (MB).
+    Completing 70% with 750 violations.
+    elapsed time = 00:00:10, memory = 2115.80 (MB).
+    Completing 80% with 1025 violations.
+    elapsed time = 00:00:12, memory = 2116.02 (MB).
+    Completing 90% with 1025 violations.
+    elapsed time = 00:00:13, memory = 2116.02 (MB).
+    Completing 100% with 1211 violations.
+    elapsed time = 00:00:15, memory = 2116.72 (MB).
+[INFO DRT-0199]   Number of violations = 1472.
+Viol/Layer        met1    via   met2   met3   met4
+Metal Spacing      119      0     54      4      1
+Recheck            137      0    110     10      4
+Short              668      2    339     19      5
+[INFO DRT-0267] cpu time = 00:01:30, elapsed time = 00:00:15, memory = 2116.72 (MB), peak = 2116.43 (MB)
+Total wire length = 1288641 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 535812 um.
+Total wire length on LAYER met2 = 604586 um.
+Total wire length on LAYER met3 = 109317 um.
+Total wire length on LAYER met4 = 38923 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 194774.
+Up-via summary (total 194774):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     86680
+           met1     99827
+           met2      6793
+           met3      1474
+           met4         0
+-------------------------
+               194774
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+    Completing 10% with 1472 violations.
+    elapsed time = 00:00:00, memory = 2116.81 (MB).
+    Completing 20% with 1472 violations.
+    elapsed time = 00:00:01, memory = 2116.81 (MB).
+    Completing 30% with 1178 violations.
+    elapsed time = 00:00:03, memory = 2117.17 (MB).
+    Completing 40% with 1178 violations.
+    elapsed time = 00:00:03, memory = 2117.17 (MB).
+    Completing 50% with 1178 violations.
+    elapsed time = 00:00:04, memory = 2117.17 (MB).
+    Completing 60% with 785 violations.
+    elapsed time = 00:00:05, memory = 2117.17 (MB).
+    Completing 70% with 785 violations.
+    elapsed time = 00:00:06, memory = 2117.17 (MB).
+    Completing 80% with 510 violations.
+    elapsed time = 00:00:07, memory = 2117.17 (MB).
+    Completing 90% with 510 violations.
+    elapsed time = 00:00:08, memory = 2117.17 (MB).
+    Completing 100% with 209 violations.
+    elapsed time = 00:00:10, memory = 2117.17 (MB).
+[INFO DRT-0199]   Number of violations = 209.
+Viol/Layer        mcon   met1   met2
+Cut Spacing          1      0      0
+Metal Spacing        0     16      7
+Short                0    145     40
+[INFO DRT-0267] cpu time = 00:01:05, elapsed time = 00:00:10, memory = 2117.17 (MB), peak = 2116.80 (MB)
+Total wire length = 1288195 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 535518 um.
+Total wire length on LAYER met2 = 604438 um.
+Total wire length on LAYER met3 = 109330 um.
+Total wire length on LAYER met4 = 38907 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 194701.
+Up-via summary (total 194701):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     86683
+           met1     99754
+           met2      6792
+           met3      1472
+           met4         0
+-------------------------
+               194701
+
+
+[INFO DRT-0195] Start 2nd optimization iteration.
+    Completing 10% with 209 violations.
+    elapsed time = 00:00:00, memory = 2117.17 (MB).
+    Completing 20% with 209 violations.
+    elapsed time = 00:00:00, memory = 2117.17 (MB).
+    Completing 30% with 194 violations.
+    elapsed time = 00:00:00, memory = 2111.17 (MB).
+    Completing 40% with 194 violations.
+    elapsed time = 00:00:00, memory = 2111.17 (MB).
+    Completing 50% with 194 violations.
+    elapsed time = 00:00:01, memory = 2111.17 (MB).
+    Completing 60% with 199 violations.
+    elapsed time = 00:00:01, memory = 2111.17 (MB).
+    Completing 70% with 199 violations.
+    elapsed time = 00:00:01, memory = 2087.17 (MB).
+    Completing 80% with 196 violations.
+    elapsed time = 00:00:02, memory = 2087.17 (MB).
+    Completing 90% with 196 violations.
+    elapsed time = 00:00:02, memory = 2087.17 (MB).
+    Completing 100% with 168 violations.
+    elapsed time = 00:00:03, memory = 2073.17 (MB).
+[INFO DRT-0199]   Number of violations = 168.
+Viol/Layer        met1   met2
+Metal Spacing       24      9
+Short              112     23
+[INFO DRT-0267] cpu time = 00:00:19, elapsed time = 00:00:03, memory = 2073.17 (MB), peak = 2116.80 (MB)
+Total wire length = 1288101 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 535442 um.
+Total wire length on LAYER met2 = 604403 um.
+Total wire length on LAYER met3 = 109355 um.
+Total wire length on LAYER met4 = 38899 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 194635.
+Up-via summary (total 194635):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     86682
+           met1     99697
+           met2      6785
+           met3      1471
+           met4         0
+-------------------------
+               194635
+
+
+[INFO DRT-0195] Start 3rd optimization iteration.
+    Completing 10% with 168 violations.
+    elapsed time = 00:00:00, memory = 2073.17 (MB).
+    Completing 20% with 168 violations.
+    elapsed time = 00:00:00, memory = 2073.17 (MB).
+    Completing 30% with 90 violations.
+    elapsed time = 00:00:01, memory = 2073.17 (MB).
+    Completing 40% with 90 violations.
+    elapsed time = 00:00:01, memory = 2073.17 (MB).
+    Completing 50% with 90 violations.
+    elapsed time = 00:00:01, memory = 2073.17 (MB).
+    Completing 60% with 59 violations.
+    elapsed time = 00:00:01, memory = 2069.17 (MB).
+    Completing 70% with 59 violations.
+    elapsed time = 00:00:01, memory = 2069.17 (MB).
+    Completing 80% with 21 violations.
+    elapsed time = 00:00:02, memory = 2069.17 (MB).
+    Completing 90% with 21 violations.
+    elapsed time = 00:00:02, memory = 2069.17 (MB).
+    Completing 100% with 0 violations.
+    elapsed time = 00:00:02, memory = 2069.17 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:11, elapsed time = 00:00:02, memory = 2067.17 (MB), peak = 2116.80 (MB)
+Total wire length = 1288121 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 534864 um.
+Total wire length on LAYER met2 = 604385 um.
+Total wire length on LAYER met3 = 109905 um.
+Total wire length on LAYER met4 = 38965 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 194730.
+Up-via summary (total 194730):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     86682
+           met1     99723
+           met2      6850
+           met3      1475
+           met4         0
+-------------------------
+               194730
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 1288121 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 534864 um.
+Total wire length on LAYER met2 = 604385 um.
+Total wire length on LAYER met3 = 109905 um.
+Total wire length on LAYER met4 = 38965 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 194730.
+Up-via summary (total 194730):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     86682
+           met1     99723
+           met2      6850
+           met3      1475
+           met4         0
+-------------------------
+               194730
+
+
+[INFO DRT-0267] cpu time = 00:03:08, elapsed time = 00:00:33, memory = 2067.17 (MB), peak = 2116.80 (MB)
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0501] Runtime: 50.23s
+[INFO ANT-0002] Found 4 net violations.
+[INFO ANT-0001] Found 5 pin violations.
+[INFO GRT-0012] Found 4 antenna violations.
+[INFO DPL-0009] Utilization: 32.5%
+[INFO DPL-0501] Legalized with 0 moves: displacement total 0.0 u, max 0.0 u; HPWL 1134110.9 -> 1134110.9 u (+0.0 %).
+[INFO DPL-0500] Runtime: 0.48s
+[INFO GRT-0015] Inserted 9 diodes.
+[WARNING GRT-0128] Incremental global routing finished with congestion. Check the congestion regions in the DRC Viewer.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0076]   Complete 2000 pins.
+[INFO DRT-0078]   Complete 2273 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0079]   Complete 200 unique inst patterns.
+[INFO DRT-0081]   Complete 275 unique inst patterns.
+[INFO DRT-0082]   Complete 10000 groups.
+[INFO DRT-0084]   Complete 19549 groups.
+#scanned instances     = 38312
+#unique  instances     = 275
+#stdCellGenAp          = 10246
+#stdCellValidPlanarAp  = 128
+#stdCellValidViaAp     = 6796
+#stdCellPinNoAp        = 10
+#stdCellPinCnt         = 93563
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:02:03, elapsed time = 00:00:16, memory = 2051.34 (MB), peak = 2116.80 (MB)
+[INFO DRT-0156] guideIn read 100000 guides.
+[INFO DRT-0156] guideIn read 200000 guides.
+
+[INFO DRT-0157] Number of guides:     228167
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 144 STEP 6900 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 144 STEP 6900 ;
+[INFO DRT-0026]   Complete 100000 origin guides.
+[INFO DRT-0026]   Complete 200000 origin guides.
+[INFO DRT-0028]   Complete FR_MASTERSLICE.
+[INFO DRT-0028]   Complete Fr_VIA.
+[INFO DRT-0028]   Complete li1.
+[INFO DRT-0028]   Complete mcon.
+[INFO DRT-0028]   Complete met1.
+[INFO DRT-0028]   Complete via.
+[INFO DRT-0028]   Complete met2.
+[INFO DRT-0028]   Complete via2.
+[INFO DRT-0028]   Complete met3.
+[INFO DRT-0028]   Complete via3.
+[INFO DRT-0028]   Complete met4.
+[INFO DRT-0028]   Complete via4.
+[INFO DRT-0028]   Complete met5.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).
+[INFO DRT-0035]   Complete Fr_VIA (guide).
+[INFO DRT-0035]   Complete li1 (guide).
+[INFO DRT-0035]   Complete mcon (guide).
+[INFO DRT-0035]   Complete met1 (guide).
+[INFO DRT-0035]   Complete via (guide).
+[INFO DRT-0035]   Complete met2 (guide).
+[INFO DRT-0035]   Complete via2 (guide).
+[INFO DRT-0035]   Complete met3 (guide).
+[INFO DRT-0035]   Complete via3 (guide).
+[INFO DRT-0035]   Complete met4 (guide).
+[INFO DRT-0035]   Complete via4 (guide).
+[INFO DRT-0035]   Complete met5 (guide).
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] FR_VIA guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 73937.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 68527.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 35153.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 3604.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 933.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 0.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2051.34 (MB), peak = 2116.80 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 110023 vertical wires in 3 frboxes and 72131 horizontal wires in 3 frboxes.
+[INFO DRT-0186] Done with 11773 vertical wires in 3 frboxes and 18977 horizontal wires in 3 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:00:11, elapsed time = 00:00:04, memory = 2206.44 (MB), peak = 2206.19 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2206.44 (MB), peak = 2206.19 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:00, memory = 2206.44 (MB).
+    Completing 20% with 0 violations.
+    elapsed time = 00:00:02, memory = 2206.44 (MB).
+    Completing 30% with 15 violations.
+    elapsed time = 00:00:05, memory = 2115.19 (MB).
+    Completing 40% with 15 violations.
+    elapsed time = 00:00:05, memory = 2115.19 (MB).
+    Completing 50% with 15 violations.
+    elapsed time = 00:00:07, memory = 2115.20 (MB).
+    Completing 60% with 18 violations.
+    elapsed time = 00:00:08, memory = 2115.20 (MB).
+    Completing 70% with 18 violations.
+    elapsed time = 00:00:10, memory = 2103.20 (MB).
+    Completing 80% with 60 violations.
+    elapsed time = 00:00:11, memory = 2093.21 (MB).
+    Completing 90% with 60 violations.
+    elapsed time = 00:00:12, memory = 2093.21 (MB).
+    Completing 100% with 65 violations.
+    elapsed time = 00:00:14, memory = 2093.21 (MB).
+[INFO DRT-0199]   Number of violations = 80.
+Viol/Layer        met1   met2
+Metal Spacing        4      6
+Recheck              4     11
+Short               28     27
+[INFO DRT-0267] cpu time = 00:01:20, elapsed time = 00:00:14, memory = 2093.21 (MB), peak = 2206.19 (MB)
+Total wire length = 1288219 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 534961 um.
+Total wire length on LAYER met2 = 605051 um.
+Total wire length on LAYER met3 = 109853 um.
+Total wire length on LAYER met4 = 38353 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 194751.
+Up-via summary (total 194751):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     86696
+           met1     99736
+           met2      6846
+           met3      1473
+           met4         0
+-------------------------
+               194751
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+    Completing 10% with 80 violations.
+    elapsed time = 00:00:00, memory = 2093.21 (MB).
+    Completing 20% with 80 violations.
+    elapsed time = 00:00:01, memory = 2093.21 (MB).
+    Completing 30% with 75 violations.
+    elapsed time = 00:00:03, memory = 2093.61 (MB).
+    Completing 40% with 75 violations.
+    elapsed time = 00:00:04, memory = 2093.61 (MB).
+    Completing 50% with 75 violations.
+    elapsed time = 00:00:05, memory = 2099.33 (MB).
+    Completing 60% with 60 violations.
+    elapsed time = 00:00:06, memory = 2099.33 (MB).
+    Completing 70% with 60 violations.
+    elapsed time = 00:00:07, memory = 2099.33 (MB).
+    Completing 80% with 43 violations.
+    elapsed time = 00:00:09, memory = 2099.33 (MB).
+    Completing 90% with 43 violations.
+    elapsed time = 00:00:10, memory = 2099.33 (MB).
+    Completing 100% with 11 violations.
+    elapsed time = 00:00:11, memory = 2097.33 (MB).
+[INFO DRT-0199]   Number of violations = 11.
+Viol/Layer        met1   met2
+Metal Spacing        0      1
+Short                4      6
+[INFO DRT-0267] cpu time = 00:01:10, elapsed time = 00:00:11, memory = 2097.33 (MB), peak = 2206.19 (MB)
+Total wire length = 1288207 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 534947 um.
+Total wire length on LAYER met2 = 605045 um.
+Total wire length on LAYER met3 = 109861 um.
+Total wire length on LAYER met4 = 38353 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 194761.
+Up-via summary (total 194761):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     86693
+           met1     99745
+           met2      6850
+           met3      1473
+           met4         0
+-------------------------
+               194761
+
+
+[INFO DRT-0195] Start 2nd optimization iteration.
+    Completing 10% with 11 violations.
+    elapsed time = 00:00:00, memory = 2097.33 (MB).
+    Completing 20% with 11 violations.
+    elapsed time = 00:00:00, memory = 2097.33 (MB).
+    Completing 30% with 12 violations.
+    elapsed time = 00:00:00, memory = 2097.33 (MB).
+    Completing 40% with 12 violations.
+    elapsed time = 00:00:00, memory = 2097.33 (MB).
+    Completing 50% with 12 violations.
+    elapsed time = 00:00:00, memory = 2097.33 (MB).
+    Completing 60% with 11 violations.
+    elapsed time = 00:00:00, memory = 2097.33 (MB).
+    Completing 70% with 11 violations.
+    elapsed time = 00:00:00, memory = 2097.33 (MB).
+    Completing 80% with 10 violations.
+    elapsed time = 00:00:00, memory = 2097.33 (MB).
+    Completing 90% with 10 violations.
+    elapsed time = 00:00:00, memory = 2097.33 (MB).
+    Completing 100% with 10 violations.
+    elapsed time = 00:00:01, memory = 2097.33 (MB).
+[INFO DRT-0199]   Number of violations = 10.
+Viol/Layer        met1   met2
+Metal Spacing        0      4
+Short                2      4
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 2097.33 (MB), peak = 2206.19 (MB)
+Total wire length = 1288187 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 534948 um.
+Total wire length on LAYER met2 = 605029 um.
+Total wire length on LAYER met3 = 109856 um.
+Total wire length on LAYER met4 = 38353 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 194754.
+Up-via summary (total 194754):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     86693
+           met1     99740
+           met2      6848
+           met3      1473
+           met4         0
+-------------------------
+               194754
+
+
+[INFO DRT-0195] Start 3rd guides tiles iteration.
+    Completing 10% with 10 violations.
+    elapsed time = 00:00:00, memory = 2097.33 (MB).
+    Completing 30% with 10 violations.
+    elapsed time = 00:00:00, memory = 2097.33 (MB).
+    Completing 50% with 10 violations.
+    elapsed time = 00:00:00, memory = 2097.33 (MB).
+    Completing 60% with 10 violations.
+    elapsed time = 00:00:00, memory = 2097.33 (MB).
+    Completing 80% with 10 violations.
+    elapsed time = 00:00:00, memory = 2094.34 (MB).
+    Completing 100% with 0 violations.
+    elapsed time = 00:00:00, memory = 2094.34 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2094.34 (MB), peak = 2206.19 (MB)
+Total wire length = 1288180 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 534472 um.
+Total wire length on LAYER met2 = 605019 um.
+Total wire length on LAYER met3 = 110336 um.
+Total wire length on LAYER met4 = 38353 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 194758.
+Up-via summary (total 194758):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     86693
+           met1     99736
+           met2      6856
+           met3      1473
+           met4         0
+-------------------------
+               194758
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 1288180 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 534472 um.
+Total wire length on LAYER met2 = 605019 um.
+Total wire length on LAYER met3 = 110336 um.
+Total wire length on LAYER met4 = 38353 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 194758.
+Up-via summary (total 194758):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     86693
+           met1     99736
+           met2      6856
+           met3      1473
+           met4         0
+-------------------------
+               194758
+
+
+[INFO DRT-0267] cpu time = 00:02:33, elapsed time = 00:00:28, memory = 2094.34 (MB), peak = 2206.19 (MB)
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0501] Runtime: 52.67s
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Design area 298629 um^2 33% utilization.
+write_sdc -no_timestamp ./results/sky130hd/p3_actcache_cur_unb/base/5_2_route.sdc
+write_db ./results/sky130hd/p3_actcache_cur_unb/base/5_2_route.odb
+Elapsed time: 5:05.79[h:]min:sec. CPU time: user 1770.36 sys 18.17 (584%). Peak memory: 2259136KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+5_2_route              .odb        305     1789     5.85     2206 0e2b76d3d9
+5_2_route              .sdc                                       ac21f63fe9
+violations = 11
+violations = 10
+violations = 0
+--- do-5_3_fillcell do-5_route 15:14:41
+/home/h18/orfs/flow/scripts/flow.sh 5_3_fillcell fillcell
+Running fillcell.tcl, stage 5_3_fillcell
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/p3_actcache_cur_unb/base/5_2_route.odb
+read_sdc ./results/sky130hd/p3_actcache_cur_unb/base/5_2_route.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+filler_placement "sky130_fd_sc_hd__fill_1 sky130_fd_sc_hd__fill_2 sky130_fd_sc_hd__fill_4 sky130_fd_sc_hd__fill_8"
+[INFO DPL-0001] Placed 93365 filler instances.
+Design area 298629 um^2 33% utilization.
+write_sdc -no_timestamp ./results/sky130hd/p3_actcache_cur_unb/base/5_3_fillcell.sdc
+write_db ./results/sky130hd/p3_actcache_cur_unb/base/5_3_fillcell.odb
+Elapsed time: 0:02.09[h:]min:sec. CPU time: user 1.21 sys 0.86 (99%). Peak memory: 331856KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+5_3_fillcell           .odb          2        2     0.99      324 9fbdf2e705
+5_3_fillcell           .sdc                                       ac21f63fe9
+cp ./results/sky130hd/p3_actcache_cur_unb/base/5_3_fillcell.sdc ./results/sky130hd/p3_actcache_cur_unb/base/5_route.sdc
+cp ./results/sky130hd/p3_actcache_cur_unb/base/5_3_fillcell.odb ./results/sky130hd/p3_actcache_cur_unb/base/5_route.odb
+--- do-6_1_fill do-6_report 15:14:43
+/home/h18/orfs/flow/scripts/flow.sh 6_1_fill density_fill
+Running density_fill.tcl, stage 6_1_fill
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/p3_actcache_cur_unb/base/5_route.odb
+read_sdc ./results/sky130hd/p3_actcache_cur_unb/base/5_route.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+exec cp ./results/sky130hd/p3_actcache_cur_unb/base/5_route.sdc ./results/sky130hd/p3_actcache_cur_unb/base/6_1_fill.sdc
+exec cp ./results/sky130hd/p3_actcache_cur_unb/base/5_route.odb ./results/sky130hd/p3_actcache_cur_unb/base/6_1_fill.odb
+Elapsed time: 0:00.66[h:]min:sec. CPU time: user 0.36 sys 0.29 (98%). Peak memory: 242364KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+6_1_fill               .odb          0        1     0.98      236 9fbdf2e705
+6_1_fill               .sdc                                       ac21f63fe9
+/home/h18/orfs/flow/scripts/flow.sh 6_report final_report
+Running final_report.tcl, stage 6_report
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/p3_actcache_cur_unb/base/6_1_fill.odb
+read_sdc ./results/sky130hd/p3_actcache_cur_unb/base/6_1_fill.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+write_sdc -no_timestamp ./results/sky130hd/p3_actcache_cur_unb/base/6_final.sdc
+write_db ./results/sky130hd/p3_actcache_cur_unb/base/6_final.odb
+Deleted 0 routing obstructions
+Warning: master sky130_ef_sc_hd__decap_12 has signal pins but no liberty cell
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file /home/h18/orfs/flow/platforms/sky130hd/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation p3_dma_operator_actcache (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 111843 rc segments
+[INFO RCX-0439] Coupling Cap extraction p3_dma_operator_actcache ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 24% of 220752 wires extracted
+[INFO RCX-0442] 56% of 220752 wires extracted
+[INFO RCX-0442] 75% of 220752 wires extracted
+[INFO RCX-0442] 100% of 220752 wires extracted
+[INFO RCX-0045] Extract 30924 nets, 142492 rsegs, 142492 caps, 232193 ccs
+[INFO RCX-0443] 30924 nets finished
+IR drop analysis for power nets is skipped because PWR_NETS_VOLTAGES is undefined
+IR drop analysis for ground nets is skipped because GND_NETS_VOLTAGES is undefined
+Cell type report:                        Count        Area
+  Fill cell                              93365   620092.22
+  Tap cell                               12213    15280.91
+  Antenna cell                             130      325.31
+  Clock buffer                             549    11068.12
+  Timing Repair Buffer                    3151    22059.91
+  Inverter                                 498     1869.29
+  Clock inverter                           123     1223.67
+  Sequential cell                         2692    69953.34
+  Multi-Input combinational cell         18956   176848.36
+  Total                                 131677   918721.13
+Elapsed time: 0:08.97[h:]min:sec. CPU time: user 8.07 sys 0.88 (99%). Peak memory: 368788KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+6_report                             8        9     1.00      360 N/A
+--- force-cdl 15:14:54
+/usr/bin/python3 /home/h18/orfs/flow/scripts/run_command.py --log /home/h18/orfs/flow/logs/sky130hd/p3_actcache_cur_unb/base/6_cdl.log --tee -- /opt/ord/bin/openroad -exit -no_init -threads 8  /home/h18/orfs/flow/scripts/cdl.tcl
+OpenROAD bazel-nostamp 
+Features included (+) or not (-): -GPU -GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 8 thread(s).
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/p3_actcache_cur_unb/base/6_final.odb
+read_sdc ./results/sky130hd/p3_actcache_cur_unb/base/6_final.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+Elapsed time: 0:00.74[h:]min:sec. CPU time: user 0.44 sys 0.29 (99%). Peak memory: 246396KB.
+--- force-concat 15:14:55
+cat ./results/sky130hd/p3_actcache_cur_unb/base/6_final.cdl /home/h18/orfs/flow/platforms/sky130hd/cdl/sky130hd.cdl > ./objects/sky130hd/p3_actcache_cur_unb/base/6_final_concat.cdl
+--- do-klayout_tech do-klayout 15:14:55
+cp /home/h18/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef ./objects/sky130hd/p3_actcache_cur_unb/base/klayout_tech.lef
+/usr/bin/python3 /home/h18/orfs/flow/util/generate_klayout_tech.py \
+	--template /home/h18/orfs/flow/platforms/sky130hd/sky130hd.lyt \
+	--output ./objects/sky130hd/p3_actcache_cur_unb/base/klayout.lyt \
+	--lef-files ./objects/sky130hd/p3_actcache_cur_unb/base/klayout_tech.lef /home/h18/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef   \
+	--map-files  \
+	
+--- force-gds 15:14:55
+/usr/bin/python3 /home/h18/orfs/flow/scripts/run_command.py --log /home/h18/orfs/flow/logs/sky130hd/p3_actcache_cur_unb/base/6_gds.log --tee -- /usr/bin/python3 /home/h18/orfs/flow/util/def2stream.py --design-name=p3_dma_operator_actcache --in-def=./results/sky130hd/p3_actcache_cur_unb/base/6_final.def --in-files="/home/h18/orfs/flow/platforms/sky130hd/gds/sky130_fd_sc_hd.gds " --out-file=/home/h18/orfs/flow/results/sky130hd/p3_actcache_cur_unb/base/6_final.gds --tech-file=/home/h18/orfs/flow/objects/sky130hd/p3_actcache_cur_unb/base/klayout.lyt --layer-map=
+[INFO] Reporting cells prior to loading DEF ...
+	/home/h18/orfs/flow/platforms/sky130hd/gds/sky130_fd_sc_hd.gds
+[INFO] All LEF cells have matching GDS/OAS cells
+[INFO] No orphan cells in the final layout
+Elapsed time: 0:02.27[h:]min:sec. CPU time: user 1.69 sys 0.50 (96%). Peak memory: 276848KB.
+--- force-drc 15:14:58
+/usr/bin/python3 /home/h18/orfs/flow/scripts/run_command.py --log /home/h18/orfs/flow/logs/sky130hd/p3_actcache_cur_unb/base/6_drc.log --tee -- /usr/bin/python3 /home/h18/orfs/flow/util/klayout_drc.py --deck=/home/h18/orfs/flow/platforms/sky130hd/drc/sky130hd_drc.py --in-gds=/home/h18/orfs/flow/results/sky130hd/p3_actcache_cur_unb/base/6_final.gds --report-file=/home/h18/orfs/flow/reports/sky130hd/p3_actcache_cur_unb/base/6_drc.lyrdb
+Reading /home/h18/orfs/flow/results/sky130hd/p3_actcache_cur_unb/base/6_final.gds ..
+    1.5s DRC section
+    1.5s BEOL section
+  474.9s OFFGRID-ANGLES section
+  486.7s Writing report database: /home/h18/orfs/flow/reports/sky130hd/p3_actcache_cur_unb/base/6_drc.lyrdb ..
+  486.7s Total violations: 0
+Elapsed time: 8:09.60[h:]min:sec. CPU time: user 565.17 sys 31.02 (121%). Peak memory: 4962528KB.
+grep -c "<value>" ./reports/sky130hd/p3_actcache_cur_unb/base/6_drc.lyrdb > ./reports/sky130hd/p3_actcache_cur_unb/base/6_drc_count.rpt || true
+=== N4e done 15:23:08 ===
+TOTAL_VIOLATIONS 0

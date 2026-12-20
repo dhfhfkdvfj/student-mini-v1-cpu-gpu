@@ -1,0 +1,53 @@
+{
+  "updated_at": "2026-12-07T06:47:27.6091730Z",
+  "status": "CPU_PHYSICAL_AND_POSTOPT_GATE_PASS",
+  "teacher_routes_fixed": 1340,
+  "checked_rom_addresses": 512,
+  "candidate_sha256": "d7eac8aee05203bf2c14080f51c6cbb62ad4a6da629df4cfd4b4bfa62740b88f",
+  "macro_routing_drc": 0,
+  "macro_independent_drc": 0,
+  "antenna": 0,
+  "top_setup_wns_ns": 0.107238,
+  "top_hold_wns_ns": 0.218928,
+  "top_boundary_drc": 0,
+  "cpu_gate_status": "CPU_POSTOPT_GATE_PASS",
+  "backup": "/mnt/f/Deepseek/work/cpu-gpu/backups/p3-cpu-rom11-zero-drc-20261206/verified-final-macro",
+  "candidate_receipt": "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/completion.json",
+  "official_checks": {
+    "candidate_route_drc_violations": 0,
+    "candidate_standalone_drc_markers": 0,
+    "candidate_top_boundary_markers": 0,
+    "candidate_antenna_violations": 0
+  },
+  "top_signoff_path": "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/completion.json",
+  "signed_top_backup": "/mnt/f/Deepseek/work/cpu-gpu/backups/p3-cpu-rom11-zero-drc-20261206/verified-final-top",
+  "signed_top_hashes": {
+    "top-completion.json": "5aec7b1b6bc0cb1ea2627161d337a9ceba72e96588c12d8d0e8fd24ce903358e",
+    "selected-p3eco-r5.json": "b7ed8e02e61cee9786cf001622c659f2553fc72c5f32956c6b681f941f7f1e8e",
+    "top-sta.log": "71daf877532a2d234c93aad94c947c48ff86e5e9bc47431a42a8a70c419983a7",
+    "candidate-boundary-drc.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "candidate-boundary-drc.log": "6ae494bfccc6375e0b375bb464b6d381d2cc4049e530b2584301e3e06e542f8e",
+    "candidate-standalone-drc.rpt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "candidate-rom11-exact.lef": "97a798c7ffed5152c2c20738f6a71bd61788ac1eb20dfee6d84a2730c5dc0064"
+  },
+  "cpu_gate": {
+    "run_id": "p3eco-r5",
+    "checked": 1000,
+    "passed": 1000,
+    "protocol_checked": 90,
+    "protocol_passed": 90,
+    "preopt_hardware_time_ns": 475858820,
+    "postopt_hardware_time_ns": 427763810,
+    "total_time_reduction": 0.10106991397154308,
+    "equal_weight_geometric_time_reduction": 0.05079843503046011,
+    "simulation_wall_seconds": 5379.205108563998,
+    "evidence_sha256": {
+      "teacher-cpu-postopt-gate-p3eco-r5.json": "f53ec10a8861cd9f278430102cf4426aa96cf49b719c8e4e31a807ceacb8acf9",
+      "teacher-cpu-gate-protocol-p3eco-r5.json": "511f0c710246d548b3bd5ea6bbb199bc16029faf470a74c9e7a336a0167b00a7",
+      "teacher-cpu-preopt-gate-full.json": "32f23dcdbad604456e0f9ef87c13170b23c1957479aa7c6cc29c502e3559a211",
+      "gate-completion.json": "94267a417dcafd92397138669b0e930601f61d2071984ef150aef28d655965a5",
+      "gate-records.json": "64591a2da819ae54ec04de17861cd0b7dbaeaa42033ed378b3aab3c5c3487edf",
+      "top-completion.json": "5aec7b1b6bc0cb1ea2627161d337a9ceba72e96588c12d8d0e8fd24ce903358e"
+    }
+  }
+}

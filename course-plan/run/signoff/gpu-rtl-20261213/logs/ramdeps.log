@@ -1,0 +1,14 @@
+== start 2026-12-13T22:24:34+08:00 ==
+curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading
+fail https://ghfast.top/github.com/p-ranav/argparse/archive/refs/tags/v2.9.tar.gz
+ok https://ghproxy.net/github.com/p-ranav/argparse/archive/refs/tags/v2.9.tar.gz -> /home/h18/course/vortex-dl/ramdeps/argparse.tar.gz (103147 B)
+ext/argparse: CMakeLists.txt CONTRIBUTING.md LICENSE 
+curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading
+fail https://ghfast.top/github.com/gabime/spdlog/archive/refs/tags/v1.11.0.tar.gz
+ok https://ghproxy.net/github.com/gabime/spdlog/archive/refs/tags/v1.11.0.tar.gz -> /home/h18/course/vortex-dl/ramdeps/spdlog.tar.gz (373033 B)
+ext/spdlog: CMakeLists.txt INSTALL LICENSE 
+curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading
+fail https://ghfast.top/github.com/jbeder/yaml-cpp/archive/refs/tags/yaml-cpp-0.7.0.tar.gz
+ok https://ghproxy.net/github.com/jbeder/yaml-cpp/archive/refs/tags/yaml-cpp-0.7.0.tar.gz -> /home/h18/course/vortex-dl/ramdeps/yaml-cpp.tar.gz (1033237 B)
+ext/yaml-cpp: BUILD.bazel CMakeLists.txt CONTRIBUTING.md 
+== done 2026-12-13T22:28:07+08:00 ==

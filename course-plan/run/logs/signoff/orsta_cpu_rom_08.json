@@ -1,0 +1,19 @@
+{
+ "name": "cpu_rom_08",
+ "engine": "openroad",
+ "binary": "/opt/ord/bin/openroad",
+ "rc": 0,
+ "seconds": 1.6,
+ "top": "student_mini_cpu_rom_bank_08",
+ "log": "/mnt/c/1/course-plan/run/logs/signoff/orsta_cpu_rom_08.log",
+ "tcl": "/mnt/c/1/course-plan/run/logs/signoff/orsta_cpu_rom_08.tcl",
+ "wns_setup": 1.9982176479058584,
+ "tns_setup": 0.0,
+ "wns_hold": 3.3724286540133064,
+ "tns_hold": 0.0,
+ "clocks": 1.0,
+ "registers": 30.0,
+ "instances": 2174.0,
+ "errors": [],
+ "warnings_n": 0
+}

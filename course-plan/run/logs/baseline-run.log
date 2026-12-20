@@ -1,0 +1,2 @@
+{"work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/45193526b98cc11837b5d0e9bde8b53f93942a2c2fccdd4ce0b647f9c7cbd817", "stage": "WAITING_FOR_SERIAL_QUEUE"}
+{"work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/45193526b98cc11837b5d0e9bde8b53f93942a2c2fccdd4ce0b647f9c7cbd817", "complete": true, "reason": "Actual target transcript collected; independent token/state join, quality, physical and release gates remain separate"}

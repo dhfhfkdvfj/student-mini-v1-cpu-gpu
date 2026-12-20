@@ -1,0 +1,18 @@
+CMake Error at CMakeLists.txt:10 (message):
+  The CMake build of OpenROAD was removed on November 1, 2026.  Bazel is the
+  only supported build system:
+
+
+
+    bazelisk build //:openroad
+
+
+
+  See docs/user/Bazel.md or
+  https://openroad.readthedocs.io/en/latest/user/Bazel.html
+
+
+
+-- Configuring incomplete, errors occurred!
+gmake: Makefile: No such file or directory
+gmake: *** No rule to make target 'Makefile'.  Stop.

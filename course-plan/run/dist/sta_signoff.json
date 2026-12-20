@@ -1,0 +1,56 @@
+{
+ "generated_at": "2026-12-14T18:35:55+08:00",
+ "tool": "/opt/or/bin/sta",
+ "sky130_lib": "/home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+ "macro_libs": {
+  "rom": 25,
+  "quad": 4
+ },
+ "note": "replay of top-level STA with the package's own abstract Liberty (25 ROM banks + 4 GPU quadrants); the 12 OpenRAM SRAMs only have a single-bit stub on this machine, so their internal arcs are not modelled.",
+ "chips": {
+  "cpu": {
+   "chip": "cpu",
+   "top": "cpu_student_mini_physical_top_asic",
+   "rc": 0,
+   "wns_setup_ns": 1.1408,
+   "wns_hold_ns": 0.2189,
+   "tns_ns": 0.0,
+   "period_min_ns": 8.86,
+   "fmax_mhz": 112.88,
+   "registers": 31006,
+   "instances": 57397,
+   "elapsed_s": 18.31,
+   "rss_gb": 0.35,
+   "log": "/mnt/c/1/course-plan/run/logs/sta_signoff/cpu.log",
+   "libs_used": 26,
+   "tag": "rom abstracts x25 + SRAM single-bit stub",
+   "claim_wns_setup_ns": 0.0648086,
+   "claim_wns_hold_ns": 0.325232,
+   "delta_setup_ns": 1.075991,
+   "delta_hold_ns": -0.106332,
+   "verdict": "DIFFERS"
+  },
+  "gpu": {
+   "chip": "gpu",
+   "top": "vortex_physical_top",
+   "rc": 0,
+   "wns_setup_ns": -0.0415,
+   "wns_hold_ns": 0.4847,
+   "tns_ns": -0.0415,
+   "period_min_ns": 9.7,
+   "fmax_mhz": 103.13,
+   "registers": 7537,
+   "instances": 132,
+   "elapsed_s": 1.75,
+   "rss_gb": 0.13,
+   "log": "/mnt/c/1/course-plan/run/logs/sta_signoff/gpu.log",
+   "libs_used": 4,
+   "tag": "quadrant abstracts x4",
+   "claim_wns_setup_ns": -0.0414961,
+   "claim_wns_hold_ns": 0.48474,
+   "delta_setup_ns": -4e-06,
+   "delta_hold_ns": -4e-05,
+   "verdict": "REPRODUCED"
+  }
+ }
+}

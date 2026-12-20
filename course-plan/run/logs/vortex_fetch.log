@@ -1,0 +1,119 @@
++ DEST=/home/h18/course/vortex-src
++ mkdir -p /home/h18/course/vortex-src
++ cd /home/h18/course/vortex-src
++ PROXY=https://ghfast.top/
++ URL=https://ghfast.top/https://github.com/vortexgpgpu/vortex/archive/refs/heads/master.tar.gz
++ '[' '!' -s vortex-master.tar.gz ']'
++ timeout 900 curl -L --retry 3 -o vortex-master.tar.gz https://ghfast.top/https://github.com/vortexgpgpu/vortex/archive/refs/heads/master.tar.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:07              0  0      0   0      0   0      0      0      0           00:08              0  0      0   0      0   0      0      0      0           00:09              0  0      0   0      0   0      0      0      0           00:10              0  0      0   0      0   0      0      0      0           00:11              0  0      0   0      0   0      0      0      0           00:12              0  0      0   0      0   0      0      0      0           00:13              0100  49384   0  49384   0      0   3379      0           00:14           8842100 240.1k   0 240.1k   0      0  15373      0           00:15          41220100 414.9k   0 414.9k   0      0  24825      0           00:17          69855100 718.9k   0 718.9k   0      0  40254      0           00:18         117.7k100  1.01M   0  1.01M   0      0  54033      0           00:19         159.7k100  1.35M   0  1.35M   0      0  68163      0           00:20         213.7k100  1.66M   0  1.66M   0      0  79188      0           00:22         240.0k100  1.93M   0  1.93M   0      0  86902      0           00:23         250.8k100  2.18M   0  2.18M   0      0  93927      0           00:24         248.3k100  2.51M   0  2.51M   0      0 99.35k      0           00:25         246.7k100  2.87M   0  2.87M   0      0 106.8k      0           00:27         233.1k100  3.27M   0  3.27M   0      0 117.2k      0           00:28         252.4k100  3.56M   0  3.56M   0      0 122.9k      0           00:29         263.9k100  3.88M   0  3.88M   0      0 128.8k      0           00:30         268.1k100  4.26M   0  4.26M   0      0 136.5k      0           00:31         296.0k100  4.52M   0  4.52M   0      0 140.4k      0           00:33         309.5k100  4.77M   0  4.77M   0      0 142.3k      0           00:34         267.7k100  4.77M   0  4.77M   0      0 138.3k      0           00:35         218.2k100  5.20M   0  5.20M   0      0 146.1k      0           00:36         242.6k100  5.49M   0  5.49M   0      0 150.1k      0           00:37         228.8k100  5.85M   0  5.85M   0      0 154.7k      0           00:38         237.4k100  6.20M   0  6.20M   0      0 159.6k      0           00:39         269.7k100  6.52M   0  6.52M   0      0 163.2k      0           00:40         321.8k100  6.82M   0  6.82M   0      0 166.5k      0           00:41         301.6k100  7.23M   0  7.23M   0      0 170.6k      0           00:43         300.9k100  7.49M   0  7.49M   0      0 172.8k      0           00:44         296.1k100  7.70M   0  7.70M   0      0 173.5k      0           00:45         271.0k100  8.16M   0  8.16M   0      0 179.3k      0           00:46         294.6k100  8.46M   0  8.46M   0      0 181.7k      0           00:47         293.2k100  8.93M   0  8.93M   0      0 185.9k      0           00:49         299.4k100  9.38M   0  9.38M   0      0 191.2k      0           00:50         331.1k100  9.71M   0  9.71M   0      0 193.8k      0           00:51         351.3k100 10.15M   0 10.15M   0      0 197.4k      0           00:52         338.6k100 10.54M   0 10.54M   0      0 200.5k      0           00:53         345.5k100 10.88M   0 10.88M   0      0 202.2k      0           00:55         337.8k100 11.23M   0 11.23M   0      0 204.8k      0           00:56         320.9k100 11.74M   0 11.74M   0      0 209.5k      0           00:57         342.1k100 12.09M   0 12.09M   0      0 211.9k      0           00:58         343.3k100 12.45M   0 12.45M   0      0 214.4k      0           00:59         347.4k100 12.85M   0 12.85M   0      0 217.0k      0           01:00         364.0k100 13.30M   0 13.30M   0      0 220.6k      0           01:01         379.6k100 13.70M   0 13.70M   0      0 222.9k      0           01:02         362.0k100 14.20M   0 14.20M   0      0 227.1k      0           01:04         386.6k100 14.62M   0 14.62M   0      0 230.2k      0           01:05         399.9k100 14.85M   0 14.85M   0      0 230.3k      0           01:06         380.8k100 15.34M   0 15.34M   0      0 233.8k      0           01:07         384.2k100 15.93M   0 15.93M   0      0 239.0k      0           01:08         428.6k100 16.45M   0 16.45M   0      0 242.5k      0           01:09         422.7k100 16.91M   0 16.91M   0      0 245.4k      0           01:10         424.0k100 17.40M   0 17.40M   0      0 248.6k      0           01:11         464.5k100 17.87M   0 17.87M   0      0 251.7k      0           01:12         468.1k100 18.43M   0 18.43M   0      0 255.3k      0           01:13         451.5k100 19.03M   0 19.03M   0      0 258.9k      0           01:15         457.3k100 19.35M   0 19.35M   0      0 259.7k      0           01:16         435.8k100 19.76M   0 19.76M   0      0 261.6k      0           01:17         424.5k100 20.40M   0 20.40M   0      0 265.5k      0           01:18         434.8k100 20.85M   0 20.85M   0      0 267.8k      0           01:19         426.0k100 21.41M   0 21.41M   0      0 271.0k      0           01:20         431.9k100 21.90M   0 21.90M   0      0 273.6k      0           01:21         461.1k100 22.37M   0 22.37M   0      0 275.3k      0           01:23         456.2k100 22.96M   0 22.96M   0      0 278.6k      0           01:24         458.9k100 23.43M   0 23.43M   0      0 280.6k      0           01:25         459.5k100 23.87M   0 23.87M   0      0 281.8k      0           01:26         431.6k100 24.29M   0 24.29M   0      0 283.1k      0           01:27         413.8k100 24.79M   0 24.79M   0      0 285.5k      0           01:28         433.4k100 25.29M   0 25.29M   0      0 287.4k      0           01:30         416.8k100 25.70M   0 25.70M   0      0 288.6k      0           01:31         409.3k100 26.26M   0 26.26M   0      0 291.7k      0           01:32         449.7k100 26.73M   0 26.73M   0      0 292.9k      0           01:33         447.6k100 27.23M   0 27.23M   0      0 294.7k      0           01:34         438.8k100 27.74M   0 27.74M   0      0 297.1k      0           01:35         454.6k100 28.26M   0 28.26M   0      0 299.1k      0           01:36         471.0k100 28.48M   0 28.48M   0      0 297.8k      0           01:37         394.3k100 29.07M   0 29.07M   0      0 300.6k      0           01:39         430.2k100 29.51M   0 29.51M   0      0 301.8k      0           01:40         423.9k100 30.07M   0 30.07M   0      0 304.5k      0           01:41         433.6k100 30.49M   0 30.49M   0      0 305.7k      0           01:42         423.4k100 31.10M   0 31.10M   0      0 308.5k      0           01:43         506.2k100 31.51M   0 31.51M   0      0 309.1k      0           01:44         466.8k100 32.09M   0 32.09M   0      0 311.1k      0           01:45         480.7k100 32.76M   0 32.76M   0      0 314.5k      0           01:46         497.1k100 33.26M   0 33.26M   0      0 315.8k      0           01:47         495.1k100 33.62M   0 33.62M   0      0 316.0k      0           01:48         451.0k100 34.15M   0 34.15M   0      0 318.0k      0           01:49         484.3k100 34.63M   0 34.63M   0      0 319.0k      0           01:51         469.3k100 35.06M   0 35.06M   0      0 319.9k      0           01:52         425.3k100 35.63M   0 35.63M   0      0 322.0k      0           01:53         444.3k100 36.04M   0 36.04M   0      0 321.2k      0           01:54         418.2k100 36.70M   0 36.70M   0      0 324.1k      0           01:55         436.1k100 37.06M   0 37.06M   0      0 323.6k      0           01:57         408.9k100 37.59M   0 37.59M   0      0 324.6k      0           01:58         405.6k100 37.98M   0 37.98M   0      0 324.6k      0           01:59         371.6k100 38.51M   0 38.51M   0      0 325.9k      0           02:00         413.8k100 38.91M   0 38.91M   0      0 326.5k      0           02:02         371.8k100 39.46M   0 39.46M   0      0 328.2k      0           02:03         420.4k100 39.96M   0 39.96M   0      0 329.7k      0           02:04         440.3k100 40.35M   0 40.35M   0      0 330.2k      0           02:05         456.0k100 40.76M   0 40.76M   0      0 330.7k      0           02:06         442.3k100 41.32M   0 41.32M   0      0 332.0k      0           02:07         457.8k100 41.74M   0 41.74M   0      0 332.8k      0           02:08         438.0k100 42.01M   0 42.01M   0      0 332.1k      0           02:09         386.6k100 42.37M   0 42.37M   0      0 331.8k      0           02:10         367.3k100 42.96M   0 42.96M   0      0 333.4k      0           02:11         393.0k100 43.43M   0 43.43M   0      0 334.1k      0           02:13         379.2k100 43.98M   0 43.98M   0      0 335.0k      0           02:14         383.3k100 44.37M   0 44.37M   0      0 335.4k      0           02:15         407.7k100 44.79M   0 44.79M   0      0 336.0k      0           02:16         429.4k100 45.15M   0 45.15M   0      0 335.2k      0           02:17         375.7k100 45.62M   0 45.62M   0      0 336.3k      0           02:18         387.7k100 45.77M   0 45.77M   0      0 333.7k      0           02:20         304.4k100 46.35M   0 46.35M   0      0 335.5k      0           02:21         336.9k100 46.65M   0 46.65M   0      0 334.9k      0           02:22         311.1k100 46.95M   0 46.95M   0      0 334.5k      0           02:23         315.7k100 47.37M   0 47.37M   0      0 335.1k      0           02:24         307.2k100 47.82M   0 47.82M   0      0 336.0k      0           02:25         395.9k100 48.09M   0 48.09M   0      0 335.3k      0           02:26         331.5k100 48.56M   0 48.56M   0      0 335.4k      0           02:28         349.5k100 48.79M   0 48.79M   0      0 334.8k      0           02:29         343.5k100 49.37M   0 49.37M   0      0 335.7k      0           02:30         350.8k100 49.66M   0 49.66M   0      0 334.1k      0           02:32         292.3k100 50.23M   0 50.23M   0      0 335.4k      0           02:33         337.7k100 50.63M   0 50.63M   0      0 335.0k      0           02:34         325.4k100 51.21M   0 51.21M   0      0 336.6k      0           02:35         377.9k100 51.59M   0 51.59M   0      0 336.9k      0           02:36         365.3k100 51.90M   0 51.90M   0      0 336.2k      0           02:38         388.3k100 52.26M   0 52.26M   0      0 335.8k      0           02:39         345.6k100 52.73M   0 52.73M   0      0 336.6k      0           02:40         380.6k100 52.96M   0 52.96M   0      0 336.0k      0           02:41         318.5k100 53.07M   0 53.07M   0      0 334.2k      0           02:42         261.8k100 53.62M   0 53.62M   0      0 335.6k      0           02:43         319.6k100 53.90M   0 53.90M   0      0 335.3k      0           02:44         319.5k100 54.18M   0 54.18M   0      0 334.5k      0           02:45         273.3k100 54.77M   0 54.77M   0      0 335.8k      0           02:47         330.8k100 55.20M   0 55.20M   0      0 335.7k      0           02:48         377.7k100 55.63M   0 55.63M   0      0 336.4k      0           02:49         358.2k100 56.18M   0 56.18M   0      0 336.9k      0           02:50         380.0k100 56.49M   0 56.49M   0      0 336.0k      0           02:52         374.6k100 57.12M   0 57.12M   0      0 337.3k      0           02:53         376.7k100 57.49M   0 57.49M   0      0 336.9k      0           02:54         369.1k100 58.06M   0 58.06M   0      0 338.2k      0           02:55         387.8k100 58.46M   0 58.46M   0      0 337.5k      0           02:57         353.9k100 59.01M   0 59.01M   0      0 338.0k      0           02:58         390.5k100 59.54M   0 59.54M   0      0 339.1k      0           02:59         389.2k100 60.04M   0 60.04M   0      0 339.9k      0           03:00         425.8k100 60.66M   0 60.66M   0      0 340.0k      0           03:02         385.2k100 61.07M   0 61.07M   0      0 340.4k      0           03:03         421.5k100 61.37M   0 61.37M   0      0 338.9k      0           03:05         362.7k100 61.84M   0 61.84M   0      0 339.6k      0           03:06         352.0k100 62.23M   0 62.23M   0      0 339.8k      0           03:07         334.8k100 62.74M   0 62.74M   0      0 340.4k      0           03:08         351.5k100 63.15M   0 63.15M   0      0 340.8k      0           03:09         351.1k100 63.68M   0 63.68M   0      0 341.4k      0           03:11         423.7k100 63.96M   0 63.96M   0      0 341.0k      0           03:12         387.1k100 64.18M   0 64.18M   0      0 339.8k      0           03:13         341.2k100 64.76M   0 64.76M   0      0 340.6k      0           03:14         348.6k100 65.09M   0 65.09M   0      0 340.5k      0           03:15         331.4k100 65.57M   0 65.57M   0      0 341.2k      0           03:16         335.6k100 65.98M   0 65.98M   0      0 341.5k      0           03:17         357.9k100 66.37M   0 66.37M   0      0 341.3k      0           03:19         391.1k100 66.95M   0 66.95M   0      0 341.7k      0           03:20         378.1k100 67.56M   0 67.56M   0      0 342.6k      0           03:21         409.4k100 68.45M   0 68.45M   0      0 345.4k      0           03:22         478.8k100 68.60M   0 68.60M   0      0 343.7k      0           03:24         411.9k100 69.38M   0 69.38M   0      0 344.4k      0           03:26         430.4k100 70.35M   0 70.35M   0      0 347.2k      0           03:27         507.1k100 70.90M   0 70.90M   0      0 347.9k      0           03:28         507.1k100 71.49M   0 71.49M   0      0 349.1k      0           03:29         461.6k100 71.87M   0 71.87M   0      0 349.2k      0           03:30         522.8k100 72.37M   0 72.37M   0      0 349.1k      0           03:32         513.4k100 72.78M   0 72.78M   0      0 350.8k      0           03:32         513.4k100 72.78M   0 72.78M   0      0 350.8k      0           03:32         513.4k100 72.78M   0 72.78M   0      0 350.8k      0           03:32         513.4k
++ ls -la vortex-master.tar.gz
+-rw-r--r-- 1 h18 h18 76317904 Dec 13 21:04 vortex-master.tar.gz
++ tar xzf vortex-master.tar.gz
++ tail -2
++ du -sh vortex-master
+278M	vortex-master
++ echo '== gitmodules =='
+== gitmodules ==
++ cat vortex-master/.gitmodules
++ head -80
+[submodule "third_party/softfloat"]
+	path = third_party/softfloat
+	url = https://github.com/ucb-bar/berkeley-softfloat-3.git
+[submodule "third_party/ramulator"]
+	path = third_party/ramulator
+	url = https://github.com/CMU-SAFARI/ramulator2.git
+[submodule "third_party/cvfpu"]
+	path = third_party/cvfpu
+	url = https://github.com/openhwgroup/cvfpu.git
+[submodule "third_party/hardfloat"]
+	path = third_party/hardfloat
+	url = https://github.com/bsg-external/HardFloat.git
+[submodule "third_party/cocogfx"]
+	path = third_party/cocogfx
+	url = https://github.com/gtcasl/cocogfx.git
++ echo '== third_party =='
+== third_party ==
++ ls vortex-master/third_party
+Makefile
+cocogfx
+cvfpu
+hardfloat
+ramulator
+softfloat
++ echo '== ci =='
+== ci ==
++ ls vortex-master/ci
+asic_gate.py
+axi_trace_diff.py
+baselines
+beacon_install.sh.in
+blackbox.sh
+change_impact.py
+check_comment_history.py
+check_config_boundary.sh
+check_cpp_format.sh
+check_foldsim_discovery.sh
+check_geom_setup_gen.sh
+check_pipeline_isolation.sh
+check_rtl_style.py
+check_simx_mt_boundary.sh
+check_sw_sim_boundary.sh
+chipstar_install.sh.in
+circt_install.sh.in
+conftest.py
+datagen.py
+decl_before_use.py
+dtm_test.py
+firesim_env.sh
+foldsim_install.sh.in
+foldsim_mem_fires.py
+fpga_gate.py
+fpga_gate_dispatch.sh
+gate_report.py
+gem5_install.sh.in
+gem5_run_app.py
+gem5_run_hostless_app.py
+gen_config.py
+gen_config_doc.py
+install_dependencies.sh
+kria_display_check.py
+kria_sysroot.py
+last_green.py
+logic_gate.py
+mesa_install.sh.in
+perf_baseline.py
+perfetto.py
+precheck.sh
+profile_check.py
+pvr_app.sh
+record_runtimes.py
+register_icd.sh
+regression.sh.in
+roofline.py
+runtimes.json
+sst_install.sh.in
+sst_run_hostless_app.py
+sta_install.sh.in
+synth_gate.py
+synth_report.py
+test_change_impact.py
+test_perf_fingerprint.py
+test_ram_fold.py
+test_runner.py
+test_saif_filter.py
+test_saif_netlist.py
+test_saif_ports.py
+test_synth_gate_ref.py
+test_yosys_blackbox.py
+testcase.py
+testcases
+toolchain_install.sh.in
+toolchain_prebuilt.sh.in
+toolchain_rev.sh
+trace_csv.py
+travis_run.py
+v80_preflight.sh
+vk_loader_check.sh
+yosys_install.sh.in

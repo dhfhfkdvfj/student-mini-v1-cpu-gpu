@@ -1,0 +1,7 @@
+[15:14:40] finish2 start pid=10078 (PWR/GND_NETS_VOLTAGES 置空 → 跳过 IR-drop)
+[15:14:40] BEGIN report :: make do-6_report
+[15:54:16] END report rc=0 missing=0
+[15:54:16] BEGIN cdl :: make /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.cdl
+[15:54:16] MISSING /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.cdl
+[15:54:16] END cdl rc=2 missing=1
+[15:54:16] finish2: CDL FAILED

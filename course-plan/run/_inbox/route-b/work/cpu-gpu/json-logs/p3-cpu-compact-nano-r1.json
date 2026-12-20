@@ -1,0 +1,395 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-12-07T07:44:55.964273+00:00",
+  "primary_metric": "e2e_cycles",
+  "scope": "VexRiscv RTL device generation",
+  "count": 12,
+  "requested": 12,
+  "clock_period_ns": 10,
+  "geometric_time_reduction": 0.03030378559185709,
+  "source_receipt_sha256": "5338e37151882b9e3df114ed9fc530ef961d83ae6e5915739f01e2c180ad1c5f",
+  "candidate_bios_sha256": "767af7d7568927d8ef0106c821d532d5daafe5224f95fbe0f0dee955bf315caf",
+  "records": [
+    {
+      "question": "\u4f60\u53eb\u4ec0\u4e48",
+      "image_sha256": "4db433925cc2ba45974dbe54b5332d55754b96b2740051b0e9b642685c72dd78",
+      "tokens": [
+        67,
+        73,
+        58,
+        30,
+        68,
+        8,
+        4
+      ],
+      "hidden_and_logits_match": true,
+      "baseline_console_sha256": "f3150994d76be8fb67793376a648ba17c76d02bc9a04087f8b6c24c13c484ef7",
+      "candidate_console_sha256": "3cad66caa331edadf043221775b470acb01c7a7221dd97499e6428272fb01c6a",
+      "work": "/home/soclab/course/src/build/student-mini/p3-cpu-compact-nano-r1/00-0a7fb585f83b22a93e9bb9aa61b5583d1c0b2c44d82b9638aefc7a4af7838175",
+      "ttft_cycles": {
+        "baseline": 2693902,
+        "candidate": 2583725,
+        "reduction": 0.04089866669240383
+      },
+      "tpot_cycles": {
+        "baseline": 692172.5,
+        "candidate": 676859.0,
+        "reduction": 0.022123820290462226
+      },
+      "e2e_cycles": {
+        "baseline": 6846937,
+        "candidate": 6644879,
+        "reduction": 0.029510714060900556
+      }
+    },
+    {
+      "question": "\u4eca\u5929\u4f1a\u4e0b\u96e8\u5417\uff1f",
+      "image_sha256": "2b9df4e33f76f4b72ebf4898ed5fab4bb4f126daa804f4c3ef1a18218100cae4",
+      "tokens": [
+        67,
+        69,
+        84,
+        97,
+        90,
+        56,
+        71,
+        51,
+        82,
+        8,
+        4
+      ],
+      "hidden_and_logits_match": true,
+      "baseline_console_sha256": "92616fe2dbf7000ddb0d3be190142ae400cac31067331be4e76e81a65988d73c",
+      "candidate_console_sha256": "6481709dce290928246ed4e804f23e9bd4da807faa5ab726ad5b80b7b1b46452",
+      "work": "/home/soclab/course/src/build/student-mini/p3-cpu-compact-nano-r1/01-2cc31bf13fb9b88db4c56c9287c44ba8b0362495c98a635bbfe63e2d188c574b",
+      "ttft_cycles": {
+        "baseline": 3733719,
+        "candidate": 3578220,
+        "reduction": 0.04164721555103634
+      },
+      "tpot_cycles": {
+        "baseline": 780775.7,
+        "candidate": 765332.7,
+        "reduction": 0.019779047939119998
+      },
+      "e2e_cycles": {
+        "baseline": 11541476,
+        "candidate": 11231547,
+        "reduction": 0.026853497767529877
+      }
+    },
+    {
+      "question": "\u4e00\u52a0\u4e00\uff1f",
+      "image_sha256": "666c39a97a385eb9e9bb7777eb4a33e5e79bdbf703fe7a1ae84c2447f6170c04",
+      "tokens": [
+        92,
+        16,
+        15,
+        8,
+        4
+      ],
+      "hidden_and_logits_match": true,
+      "baseline_console_sha256": "1ed0dd7f0284f5b9bac36b0e1446b4bd1758418cf3246928bb23e0516a2e199c",
+      "candidate_console_sha256": "2873992cb651860c6dba73d756ba49da8445281714a5179feae9c96a1326c519",
+      "work": "/home/soclab/course/src/build/student-mini/p3-cpu-compact-nano-r1/02-2f4bd781665ca7d91ffb4c45f6c2be5e04a8ae57dd2267a462cb6affd8430e89",
+      "ttft_cycles": {
+        "baseline": 2689653,
+        "candidate": 2579389,
+        "reduction": 0.04099562285543901
+      },
+      "tpot_cycles": {
+        "baseline": 672693.25,
+        "candidate": 657181.0,
+        "reduction": 0.023059916239682843
+      },
+      "e2e_cycles": {
+        "baseline": 5380426,
+        "candidate": 5208113,
+        "reduction": 0.03202590278167561
+      }
+    },
+    {
+      "question": "1+1\u662f\u591a\u5c11\uff1f",
+      "image_sha256": "273538f160b6289b351f70f649d647df4e67690bb5fca590b4476cb5a385657f",
+      "tokens": [
+        92,
+        16,
+        15,
+        8,
+        4
+      ],
+      "hidden_and_logits_match": true,
+      "baseline_console_sha256": "61e870a6e93cdff515657d5a4fab48627a6e7236116b65301b1cf79d0bd61214",
+      "candidate_console_sha256": "31be1f7ee508f7b59fc49905b3e1bbffa4706a0551355b0b0fb0f1eb85d4b6be",
+      "work": "/home/soclab/course/src/build/student-mini/p3-cpu-compact-nano-r1/03-6355661efa3ca254ea866028a319d38f72ff2220f7f427036c0b1484c74741bc",
+      "ttft_cycles": {
+        "baseline": 3733476,
+        "candidate": 3578603,
+        "reduction": 0.04148225407100514
+      },
+      "tpot_cycles": {
+        "baseline": 728305.5,
+        "candidate": 712838.5,
+        "reduction": 0.021236967179294908
+      },
+      "e2e_cycles": {
+        "baseline": 6646698,
+        "candidate": 6429957,
+        "reduction": 0.03260882320815539
+      }
+    },
+    {
+      "question": "\u4eca\u5929\u5929\u6c14\u600e\u4e48\u6837\uff1f",
+      "image_sha256": "94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96",
+      "tokens": [
+        67,
+        69,
+        84,
+        97,
+        90,
+        56,
+        71,
+        51,
+        82,
+        8,
+        4
+      ],
+      "hidden_and_logits_match": true,
+      "baseline_console_sha256": "0a21c73a8197f9a3f53be9507bfa8f2b61a27a8ef4a45c2b43137b6e78f4cab1",
+      "candidate_console_sha256": "506ddfd63beb453afa14d92007585b25c6aaec8e117739acc906bd70248cd64c",
+      "work": "/home/soclab/course/src/build/student-mini/p3-cpu-compact-nano-r1/04-7de13d49c71d6a6a0b2e816757d1eb8e6a2480d4438c6bd40f5fc84cf50a1a64",
+      "ttft_cycles": {
+        "baseline": 4088885,
+        "candidate": 3918927,
+        "reduction": 0.041565854750133635
+      },
+      "tpot_cycles": {
+        "baseline": 798872.2,
+        "candidate": 783412.9,
+        "reduction": 0.019351405644106645
+      },
+      "e2e_cycles": {
+        "baseline": 12077607,
+        "candidate": 11753056,
+        "reduction": 0.02687212789752147
+      }
+    },
+    {
+      "question": "\u4ecb\u7ecd\u81ea\u5df1",
+      "image_sha256": "949f39d138c41884a55b20aa5aec12eb214d29940ea3bfb3bb59f4439e24a47c",
+      "tokens": [
+        67,
+        73,
+        58,
+        30,
+        68,
+        8,
+        4
+      ],
+      "hidden_and_logits_match": true,
+      "baseline_console_sha256": "a12da759112f6f0697e5836f60671a0eb3b926a46052c8bededc453b309f18f4",
+      "candidate_console_sha256": "72d951cac0651e4f8cfaa5a1c307245acba2c77e364d168863c73a62a979d276",
+      "work": "/home/soclab/course/src/build/student-mini/p3-cpu-compact-nano-r1/05-82311220bf7fb0baa0b3dfcb15a21387fc68e9e81f6cd56598f00ded097d9fdf",
+      "ttft_cycles": {
+        "baseline": 2690647,
+        "candidate": 2582176,
+        "reduction": 0.040314095457337995
+      },
+      "tpot_cycles": {
+        "baseline": 692298.1666666666,
+        "candidate": 676969.5,
+        "reduction": 0.022141712060964047
+      },
+      "e2e_cycles": {
+        "baseline": 6844436,
+        "candidate": 6643993,
+        "reduction": 0.029285539378262837
+      }
+    },
+    {
+      "question": "\u65e9\u4e0a\u597d",
+      "image_sha256": "7a231e329ed220b90d6ad8640d825e1a98e7c43de970d160a3ff266eb8861157",
+      "tokens": [
+        23,
+        52,
+        109,
+        4
+      ],
+      "hidden_and_logits_match": true,
+      "baseline_console_sha256": "fa6bc7da5cd727beeeb1382cdb3ef6567c8ebdd25da128eb5e71f9308470e5b9",
+      "candidate_console_sha256": "43ac55f169e27ff7aa82bea829fa5ea999e62c18f475fcbd95208918f7c915a5",
+      "work": "/home/soclab/course/src/build/student-mini/p3-cpu-compact-nano-r1/06-8dff2c5cbf0b618d81c1b36919e57ea9279e9f409468ba43075085b02a928da1",
+      "ttft_cycles": {
+        "baseline": 2337411,
+        "candidate": 2242372,
+        "reduction": 0.04065994384385119
+      },
+      "tpot_cycles": {
+        "baseline": 648031.6666666666,
+        "candidate": 632461.3333333334,
+        "reduction": 0.024027118016351934
+      },
+      "e2e_cycles": {
+        "baseline": 4281506,
+        "candidate": 4139756,
+        "reduction": 0.03310750936703111
+      }
+    },
+    {
+      "question": "\u4e00\u52a0\u4e00\u7b49\u4e8e\u51e0\uff1f",
+      "image_sha256": "6c51d6680ed34474bfe9a2267ecddeca2c492724faa857044ab1ee9d6067f5f5",
+      "tokens": [
+        92,
+        16,
+        15,
+        8,
+        4
+      ],
+      "hidden_and_logits_match": true,
+      "baseline_console_sha256": "39d8aab3164db50ce64015718966d93faa9947b89dac3110f1252d672e474b89",
+      "candidate_console_sha256": "4ec9275ce54883d2a4732aabc4c1502dfe3382406d431fc761773ae96bea940f",
+      "work": "/home/soclab/course/src/build/student-mini/p3-cpu-compact-nano-r1/07-b5590cc89b90d93b9235c2be0b8369d0f8f3d5ecb29aefe415f68c6b0a729f95",
+      "ttft_cycles": {
+        "baseline": 3739067,
+        "candidate": 3582122,
+        "reduction": 0.04197437489084843
+      },
+      "tpot_cycles": {
+        "baseline": 728708.5,
+        "candidate": 713190.75,
+        "reduction": 0.021294866191350903
+      },
+      "e2e_cycles": {
+        "baseline": 6653901,
+        "candidate": 6434885,
+        "reduction": 0.03291542810751169
+      }
+    },
+    {
+      "question": "\u4f60\u662f\u8c01\u5440",
+      "image_sha256": "018d6b5a10b135e4237572979d05b74b1e48f5d0da72d6d65de00580571f133f",
+      "tokens": [
+        67,
+        73,
+        58,
+        30,
+        68,
+        8,
+        4
+      ],
+      "hidden_and_logits_match": true,
+      "baseline_console_sha256": "40745eda5f16900169f4b2015bbb86f591188f9c8130f2e454e9faf8c7ce0979",
+      "candidate_console_sha256": "5bc457322a3f284de36c12b258fe52e3237479aba9a21f62a9c9cc25328562c3",
+      "work": "/home/soclab/course/src/build/student-mini/p3-cpu-compact-nano-r1/08-bc17655f548d82a3d211f400968e303c6c304c99ce3243e097fcb1069d11fd91",
+      "ttft_cycles": {
+        "baseline": 2690469,
+        "candidate": 2582280,
+        "reduction": 0.04021194817706508
+      },
+      "tpot_cycles": {
+        "baseline": 692301.3333333334,
+        "candidate": 676961.1666666666,
+        "reduction": 0.022158222045891462
+      },
+      "e2e_cycles": {
+        "baseline": 6844277,
+        "candidate": 6644047,
+        "reduction": 0.029255098821979297
+      }
+    },
+    {
+      "question": "\u55e8",
+      "image_sha256": "916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda",
+      "tokens": [
+        23,
+        52,
+        109,
+        4
+      ],
+      "hidden_and_logits_match": true,
+      "baseline_console_sha256": "8b4975f04854fffbeb8cd137449f98997cdf84ea681dcc537ab6356d075634f4",
+      "candidate_console_sha256": "98b52bcd36573c4886d80cd335fc8eaf63cdca0ba27088c92860d384186d4f14",
+      "work": "/home/soclab/course/src/build/student-mini/p3-cpu-compact-nano-r1/09-daff2462ea9ae84f0685b7430a088df6fcb9d1c20dbfd34b9bb3b4edda219cbe",
+      "ttft_cycles": {
+        "baseline": 1646146,
+        "candidate": 1582780,
+        "reduction": 0.03849354795990145
+      },
+      "tpot_cycles": {
+        "baseline": 610572.3333333334,
+        "candidate": 594993.3333333334,
+        "reduction": 0.025515404399260366
+      },
+      "e2e_cycles": {
+        "baseline": 3477863,
+        "candidate": 3367760,
+        "reduction": 0.03165823380621946
+      }
+    },
+    {
+      "question": "\u73b0\u5728\u51b7\u4e0d\u51b7\uff1f",
+      "image_sha256": "69ec337087c32a541cb484ea5469529803adc0754d7403774da493d72767aba2",
+      "tokens": [
+        67,
+        69,
+        84,
+        97,
+        90,
+        56,
+        71,
+        51,
+        82,
+        8,
+        4
+      ],
+      "hidden_and_logits_match": true,
+      "baseline_console_sha256": "5ff8f667ddca6040d7924fb9a67ecdf521b151533c68b09281a48869427c15c7",
+      "candidate_console_sha256": "0c190721653132c13254ce28b7c076315156f8263243eb01a7a3da6b24d52e54",
+      "work": "/home/soclab/course/src/build/student-mini/p3-cpu-compact-nano-r1/10-eb4be20e77e4236c4d5ba5614a674bfde80d637496d6c7f2601f4a8bf1fc433f",
+      "ttft_cycles": {
+        "baseline": 3383378,
+        "candidate": 3244484,
+        "reduction": 0.041051871827504915
+      },
+      "tpot_cycles": {
+        "baseline": 762958.4,
+        "candidate": 747522.3,
+        "reduction": 0.020231902551960834
+      },
+      "e2e_cycles": {
+        "baseline": 11012962,
+        "candidate": 10719707,
+        "reduction": 0.026628167789918833
+      }
+    },
+    {
+      "question": "\u4f60\u597d\u5440",
+      "image_sha256": "8f27d85e2e1c9abd62415c42e7e65bdac3d34589de6c91a33a3e7240dd8606c0",
+      "tokens": [
+        23,
+        52,
+        109,
+        4
+      ],
+      "hidden_and_logits_match": true,
+      "baseline_console_sha256": "b7ce97dac4f883cb1b8d658f972653e14c8824f24a3708aa1c3b0f10c3eedafb",
+      "candidate_console_sha256": "95d1d53a7a1794b8a37b41122d6afbcf3520b78466d9ce55b3ab2790f45f08e5",
+      "work": "/home/soclab/course/src/build/student-mini/p3-cpu-compact-nano-r1/11-ed5a20f62d288936ec42a7877ffc5b246ec19a8cfd955627a4ffa40ed4fd2d1b",
+      "ttft_cycles": {
+        "baseline": 2344840,
+        "candidate": 2250541,
+        "reduction": 0.04021553709421544
+      },
+      "tpot_cycles": {
+        "baseline": 648531.6666666666,
+        "candidate": 632930.6666666666,
+        "reduction": 0.024055880077816783
+      },
+      "e2e_cycles": {
+        "baseline": 4290435,
+        "candidate": 4149333,
+        "reduction": 0.03288757433686795
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+ "question": "根号5=？",
+ "engine": "Verilator-5.050 gate-level simulation (non-timing model) of routed netlist",
+ "tokens": [
+  67,
+  69,
+  84,
+  97,
+  90,
+  56,
+  71,
+  51,
+  82,
+  8,
+  4
+ ],
+ "match_rtl": true,
+ "rc": null,
+ "complete": true,
+ "instrs": 1738834,
+ "cycles": 19547456,
+ "seconds": 7594.55,
+ "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-rtl/gate-openq-nt",
+ "netlist": "/home/h18/course/student-mini-v1-cpu-gpu/physical/gpu/top/6_final.v.gz",
+ "netlist_sha256": "33fe9108bc0d2c6a9df0aaa108d2a4f1db7aa676d2af5a49a54c9392d57166fe",
+ "log": "run/logs/nanogpu_openq_gate.log",
+ "log_sha256": "7f9c57638bc6df0013957049881e33407162dc59650ee8d60e04e29ad442ae01",
+ "log_bytes": 18744
+}

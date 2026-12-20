@@ -1,0 +1,33 @@
+OpenROAD bazel-nostamp 
+Features included (+) or not (-): -GPU -GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+=== check_types violations (fanout) ===
+max fanout
+
+Pin                                   Limit Fanout  Slack
+---------------------------------------------------------
+place6225/X                              12     13        (VIOLATED)
+place6422/X                              12     13        (VIOLATED)
+place6552/X                              12     13        (VIOLATED)
+
+=== check_types violations (cap) ===
+=== setup ===
+wns max 0.00
+tns max 0.00
+worst slack max 0.50
+=== hold ===
+worst slack min 0.35
+=== power ===
+[WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             1.23e-02   9.33e-04   3.43e-08   1.32e-02  37.7%
+Combinational          2.76e-03   4.85e-03   7.33e-08   7.60e-03  21.6%
+Clock                  8.54e-03   5.76e-03   6.29e-09   1.43e-02  40.7%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  2.36e-02   1.15e-02   1.14e-07   3.51e-02 100.0%
+                          67.2%      32.8%       0.0%

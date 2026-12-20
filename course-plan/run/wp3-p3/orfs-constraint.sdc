@@ -1,0 +1,7 @@
+create_clock -name clk -period 10.0 [get_ports clk_i]
+set_input_delay 2.0 -clock clk [all_inputs]
+set_output_delay 2.0 -clock clk [all_outputs]
+set_load 0.05 [all_outputs]
+set_max_fanout 12 [current_design]
+set_max_transition 0.8 [current_design]
+set_max_capacitance 0.25 [current_design]

@@ -1,0 +1,39 @@
+=== dens022 result 20:21:27 ===
+--- do-4_1_cts 16:49:32
+--- do-4_cts 16:50:54
+--- do-5_1_grt 16:50:55
+--- do-5_2_route 17:04:30
+=== DENS022 done 20:21:09 rc=0 ===
+--- congestion.rpt (4190 B) ---
+--- congestion_post_repair_design.rpt (5029 B) ---
+--- congestion_post_repair_timing.rpt (5029 B) ---
+-- grt --
+Total congestion:      1.09
+Min resource:          -0.49
+[INFO GRT-0018] Total wirelength: 41663262 um
+-- per-iteration finals --
+no tmp log
+-- current tail --
+Took 11653 seconds: detailed_route -output_drc ./reports/sky130hd/sim/base/5_route_drc.rpt -output_m
+[INFO ANT-0002] Found 3512 net violations.
+[INFO ANT-0001] Found 4529 pin violations.
+Design area 8442312 um^2 36% utilization.
+write_sdc -no_timestamp ./results/sky130hd/sim/base/5_2_route.sdc
+write_db ./results/sky130hd/sim/base/5_2_route.odb
+Took 12 seconds: write_db ./results/sky130hd/sim/base/5_2_route.odb
+Elapsed time: 3:16:37.47[h:]min:sec. CPU time: user 17581.44 sys 1411.76 (160%). Peak memory: 127069
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+5_2_route              .odb      11797    18993     1.61    12409 4e2a9c22c1
+5_2_route              .sdc                                       d9c1c79ffe
+-- odb --
+902554205 20:21
+-- drc counts --
+5_route_drc.rpt: 2698468 B
+DRC_TOTAL=20177
+DRC_KIND Short = 10000
+DRC_KIND Metal Spacing = 10000
+DRC_KIND Cut Spacing = 142
+DRC_KIND Min Hole = 17
+DRC_KIND Recheck = 15
+DRC_KIND Cut Short = 3

@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "status": "MEASURED",
+ "generated_by": "run/py/d2_gpu_gate.py",
+ "d2_gpu": {
+  "status": "PASS",
+  "tests": 1000,
+  "counts": {
+   "PASS": 1000,
+   "FAIL": 0,
+   "total": 1000
+  },
+  "sum_cycles": 146119916,
+  "sum_rtl_cycles": 134027053,
+  "gate_vs_rtl_cycle_geomean": 1.085555,
+  "status_hist": {
+   "OK": 770,
+   "BAD_LENGTH": 20,
+   "NUMERIC_ERROR": 150,
+   "BUS_ERROR": 30,
+   "BAD_DESCRIPTOR": 30
+  },
+  "device_fault_tests": 30,
+  "instructions_equal_to_rtl": 1000,
+  "bits_equal_to_rtl": 1000,
+  "selected_equal_to_rtl": 1000,
+  "by_class": {
+   "A2.1": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0
+   },
+   "A2.2": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0
+   },
+   "A2.3": {
+    "cases": 18,
+    "pass": 18,
+    "rate": 1.0
+   },
+   "A2.4": {
+    "cases": 10,
+    "pass": 10,
+    "rate": 1.0
+   }
+  },
+  "gate_model": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gate-rtl-w1nt",
+  "host_binary": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/00372bfe366e21855ecf50acfbc3c218676b46b648cacd20e217c95710252351/student_mini",
+  "backend": "gate-rtl-w1nt-verilator-routed-netlist",
+  "case": "optimized kernel (gpu-platform-rtl/00372bfe) on gate-level platform model",
+  "implication": "清单 D.2 有效晋升（GPU）2 分：RTL 优化前后各 1000/1000（已有）+ 布线后网表优化后 1000/1000（本次），条件相同（同一 1000 冻结题、10 ns 时钟、同输入镜像），硬件网表未改（优化只改 kernel 软件）→ 无需重签核。A2 系数仍 0.7（缺 GPU 优化前网表与 CPU 前后网表）。"
+ },
+ "references": {
+  "gate_results": "run/gate-gpu-opt-results.json",
+  "rtl_opt_results": "run/gpu-fault-opt-results.json",
+  "rtl_base_results": "run/gpu-fault-base-results.json",
+  "vectors": "run/wp3-p3/vectors.jsonl",
+  "vectors_count": 1000,
+  "evidence_pack": "run/signoff/gpu-gate-opt-20261218/",
+  "gate_log": "run/logs/gpu_gate_1000.log"
+ }
+}

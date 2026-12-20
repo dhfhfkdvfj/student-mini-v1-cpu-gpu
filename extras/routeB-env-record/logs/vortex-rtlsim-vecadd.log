@@ -1,0 +1,42 @@
+      |             ~~~~~~~~~~~~~~~~~~~                                              
+ 1901 |             detail::mapped_type_constant<remove_cvref_t<T>, Context>::value>(
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+ 1902 |             FMT_FORWARD(args))...} {
+      |             ~~~~~~~~~~~~~~~~~~                                               
+/mnt/d/open-soc-ai-labs-vortex/third_party/ramulator/ext/spdlog/include/spdlog/fmt/bundled/core.h:1918:31:   required from ‘constexpr fmt::v9::format_arg_store<Context, typename std::remove_cv<typename std::remove_reference<Args>::type>::type ...> fmt::v9::make_format_args(Args&& ...) [with Context = basic_format_context<appender, char>; Args = {std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&}]’
+ 1918 |   return {FMT_FORWARD(args)...};
+      |                               ^
+/mnt/d/open-soc-ai-labs-vortex/third_party/ramulator/ext/spdlog/include/spdlog/fmt/bundled/core.h:3206:44:   required from ‘std::string fmt::v9::format(format_string<T ...>, T&& ...) [with T = {std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&}; std::string = std::__cxx11::basic_string<char>; format_string<T ...> = basic_format_string<char, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&>]’
+ 3206 |   return vformat(fmt, fmt::make_format_args(args...));
+      |                       ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+/mnt/d/open-soc-ai-labs-vortex/third_party/ramulator/src/base/exception.h:19:110:   required from ‘Ramulator::ConfigurationError::ConfigurationError(fmt::v9::format_string<T ...>, Args&& ...) [with Args = {std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&}; fmt::v9::format_string<T ...> = fmt::v9::basic_format_string<char, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&>]’
+   19 |   ConfigurationError(fmt::format_string<Args...> format_str, Args&&... args) : std::runtime_error(fmt::format(format_str, std::forward<Args>(args)...)){};
+      |                                                                                                   ~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/d/open-soc-ai-labs-vortex/third_party/ramulator/src/base/param.h:38:121:   required from here
+   38 |         throw ConfigurationError("ParamGroup \"{}\" is not specified for implementation \"{}\".", group_name, _impl_name);
+      |                                                                                                                         ^
+/mnt/d/open-soc-ai-labs-vortex/third_party/ramulator/ext/spdlog/include/spdlog/fmt/bundled/core.h:1735:15: warning: possibly dangling reference to a temporary [-Wdangling-reference]
+ 1735 |   const auto& arg = arg_mapper<Context>().map(FMT_FORWARD(val));
+      |               ^~~
+/mnt/d/open-soc-ai-labs-vortex/third_party/ramulator/ext/spdlog/include/spdlog/fmt/bundled/core.h:1735:21: note: ‘fmt::v9::detail::arg_mapper<fmt::v9::basic_format_context<fmt::v9::appender, char> >’ temporary created here
+ 1735 |   const auto& arg = arg_mapper<Context>().map(FMT_FORWARD(val));
+      |                     ^~~~~~~~~~~~~~~~~~~~~
+rm Vrtlsim_shim__ALL.verilator_deplist.tmp
+make[3]: Leaving directory '/mnt/d/open-soc-ai-labs-vortex/sw/runtime/librtlsim.so.obj_dir'
+- V e r i l a t i o n   R e p o r t: Verilator 5.050 2026-07-01 rev v5.050
+- Verilator: Built from 2.854 MB sources in 150 modules, into 37.522 MB in 76 C++ files needing 0.038 MB
+- Verilator: Walltime 23.598 s (elab=1.342, cvt=3.360, bld=18.480); cpu 5.368 s on 32 threads; allocated 635.891 MB
+make[2]: Leaving directory '/mnt/d/open-soc-ai-labs-vortex/sim/rtlsim'
+make[1]: Leaving directory '/mnt/d/open-soc-ai-labs-vortex/sw/runtime/rtlsim'
+LD_LIBRARY_PATH=/mnt/d/open-soc-ai-labs-vortex/sw/runtime: VORTEX_DRIVER=rtlsim ./vecadd -n64
+vecadd vortex2: n=64 buf=256B
+CONFIGS: num_threads=4, num_warps=4, num_cores=2, num_clusters=1, socket_size=1, local_mem_base=0xffff0000, num_barriers=8
+PERF: instrs=416, cycles=699, IPC=0.595
+PASSED!
+make: Leaving directory '/mnt/d/open-soc-ai-labs-vortex/tests/regression/vecadd'
+
+real	0m50.840s
+user	3m52.844s
+sys	1m54.863s
+RTLSIM_RC=0
+VORTEX_RTLSIM_RUN_DONE

@@ -1,0 +1,107 @@
+== decompress bank defs 10:59:18
+== decompress quadrant defs 10:59:19
+== bank 00 10:59:21
+[merge] top cells=132 top_instances=44015 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_00.gds 5504932 bytes
+== bank 01 10:59:22
+[merge] top cells=117 top_instances=43399 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_01.gds 5288014 bytes
+== bank 02 10:59:23
+[merge] top cells=117 top_instances=44719 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_02.gds 5508148 bytes
+== bank 03 10:59:23
+[merge] top cells=127 top_instances=44016 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_03.gds 5465928 bytes
+== bank 04 10:59:24
+[merge] top cells=131 top_instances=46626 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_04.gds 5912260 bytes
+== bank 05 10:59:25
+[merge] top cells=115 top_instances=43324 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_05.gds 5361574 bytes
+== bank 06 10:59:25
+[merge] top cells=129 top_instances=45430 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_06.gds 5689248 bytes
+== bank 07 10:59:26
+[merge] top cells=128 top_instances=43674 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_07.gds 5385332 bytes
+== bank 08 10:59:26
+[merge] top cells=131 top_instances=41703 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_08.gds 5192644 bytes
+== bank 09 10:59:27
+[merge] top cells=129 top_instances=42286 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_09.gds 5303800 bytes
+== bank 10 10:59:27
+[merge] top cells=128 top_instances=43135 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_10.gds 5328264 bytes
+== bank 11 10:59:27
+[merge] top cells=139 top_instances=43907 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_11.gds 5564878 bytes
+== bank 12 10:59:28
+[merge] top cells=117 top_instances=42619 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_12.gds 5202054 bytes
+== bank 13 10:59:28
+[merge] top cells=125 top_instances=45417 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_13.gds 5665570 bytes
+== bank 14 10:59:29
+[merge] top cells=114 top_instances=46809 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_14.gds 5774820 bytes
+== bank 15 10:59:29
+[merge] top cells=119 top_instances=41736 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_15.gds 5071546 bytes
+== bank 16 10:59:30
+[merge] top cells=113 top_instances=43824 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_16.gds 5267104 bytes
+== bank 17 10:59:30
+[merge] top cells=117 top_instances=44548 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_17.gds 5475204 bytes
+== bank 18 10:59:31
+[merge] top cells=128 top_instances=45627 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_18.gds 5691486 bytes
+== bank 19 10:59:31
+[merge] top cells=117 top_instances=47617 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_19.gds 5862272 bytes
+== bank 20 10:59:32
+[merge] top cells=98 top_instances=22696 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_20.gds 2669298 bytes
+== bank 21 10:59:32
+[merge] top cells=93 top_instances=27807 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_21.gds 3186034 bytes
+== bank 22 10:59:33
+[merge] top cells=80 top_instances=18726 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_22.gds 2090228 bytes
+== bank 23 10:59:33
+[merge] top cells=93 top_instances=24530 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_23.gds 2844524 bytes
+== bank 24 10:59:33
+[merge] top cells=93 top_instances=20352 empty=0 orphans=0 bbox=(0,0;300000,300000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/rom_24.gds 2384298 bytes
+== quad 0 10:59:34
+[merge] reading GDS /home/h18/openram_work/vortex_dp_80x64_w4/vortex_dp_80x64_w4.gds
+[merge] top cells=346 top_instances=3269255 empty=0 orphans=0 bbox=(-500,0;3628980,3628980)
+[merge] wrote /home/h18/sta-tmp/gdsfull/q0.gds 391487506 bytes
+== quad 1 10:59:58
+[merge] reading GDS /home/h18/openram_work/vortex_dp_80x64_w4/vortex_dp_80x64_w4.gds
+[merge] top cells=342 top_instances=2680529 empty=0 orphans=0 bbox=(-500,0;3628480,3628980)
+[merge] wrote /home/h18/sta-tmp/gdsfull/q1.gds 298952412 bytes
+== quad 2 11:00:19
+[merge] reading GDS /home/h18/openram_work/vortex_dp_80x64_w4/vortex_dp_80x64_w4.gds
+[merge] top cells=490 top_instances=2396160 empty=0 orphans=0 bbox=(0,-500;3628980,3628480)
+[merge] wrote /home/h18/sta-tmp/gdsfull/q2.gds 292472074 bytes
+== quad 3 11:00:39
+[merge] reading GDS /home/h18/openram_work/vortex_dp_80x64_w4/vortex_dp_80x64_w4.gds
+[merge] top cells=364 top_instances=2454196 empty=0 orphans=0 bbox=(-500,-500;3628480,3628480)
+[merge] wrote /home/h18/sta-tmp/gdsfull/q3.gds 283454986 bytes
+== cpu top 11:00:57
+[merge] reading GDS /home/h18/sta-tmp/gdsfull/rom_23.gds
+[merge] reading GDS /home/h18/sta-tmp/gdsfull/rom_24.gds
+[merge] reading GDS /home/h18/openram_work/vortex_sp_32x1024_w4/vortex_sp_32x1024_w4.gds
+[merge] top cells=427 top_instances=3306825 empty=0 orphans=0 bbox=(0,0;5200000,4600000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/cpu_top_full.gds 443141580 bytes
+== gpu top 11:01:44
+[merge] reading GDS /home/h18/sta-tmp/gdsfull/q1.gds
+[merge] reading GDS /home/h18/sta-tmp/gdsfull/q2.gds
+[merge] reading GDS /home/h18/sta-tmp/gdsfull/q3.gds
+[merge] top cells=806 top_instances=319386 empty=0 orphans=0 bbox=(-500,0;7400000,7400000)
+[merge] wrote /home/h18/sta-tmp/gdsfull/gpu_top_full.gds 1284852432 bytes
+FULL_GDS_BUILD_DONE
+RC=True

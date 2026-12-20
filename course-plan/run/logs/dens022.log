@@ -1,0 +1,2477 @@
+=== DENS022 start 16:34:43 ===
+--- do-3_1_place_gp_skip_io 16:34:43
+/home/h18/orfs/flow/scripts/flow.sh 3_1_place_gp_skip_io global_place_skip_io
+Running global_place_skip_io.tcl, stage 3_1_place_gp_skip_io
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/2_floorplan.odb
+read_sdc ./results/sky130hd/sim/base/2_floorplan.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+global_placement -skip_io -density 0.22 -pad_left 0 -pad_right 0
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 20.240 21.760 ) ( 5179.600 4577.760 ) um
+[INFO GPL-0016] Core area:                  23506044.160 um^2
+[INFO GPL-0036] Movable instances area:     6459681.597 um^2
+[INFO GPL-0037] Total instances area:       6851006.909 um^2
+[INFO GPL-0035] Pin density area adjust:    263480.278 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:            711356
+[INFO GPL-0007] Movable instances:              398596
+[INFO GPL-0008] Fixed instances:                312760
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                 441203
+[INFO GPL-0011] Number of pins:                1593161
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 5200.000 4600.000 ) um
+[INFO GPL-0013] Placement BBox: ( 20.240 21.760 ) ( 5179.600 4577.760 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                23506044.160 um^2
+[INFO GPL-0017] Fixed instances area:       391325.312 um^2
+[INFO GPL-0018] Movable instances area:     6723161.875 um^2
+[INFO GPL-0019] Utilization:                    29.086 %
+[INFO GPL-0020] Standard cells area:        6723161.875 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 398596	Region center = 0
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[WARNING GPL-0302] Target density 0.2200 is too low for the available free area.
+Automatically adjusting to uniform density 0.3000.
+[INFO GPL-0023] Placement target density:       0.3000
+[INFO GPL-0024] Movable insts average area:     16.867 um^2
+[INFO GPL-0025] Ideal bin area:                 56.224 um^2
+[INFO GPL-0026] Ideal bin count:                418080
+[INFO GPL-0027] Total bin area:             23506044.160 um^2
+[INFO GPL-0028] Bin count (X, Y):         512 ,    512
+[INFO GPL-0029] Bin size (W * H):      10.077 *  8.898 um
+[INFO GPL-0030] Number of bins:                 262144
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9999 |  1.226345e+06 |   +0.00% |  8.13e-17 |      
+       10 |   0.9999 |  5.465975e+05 |  -55.43% |  1.32e-16 |      
+       20 |   0.9999 |  5.278002e+05 |   -3.44% |  2.16e-16 |      
+       30 |   0.9999 |  5.238638e+05 |   -0.75% |  3.51e-16 |      
+       40 |   0.9999 |  5.220242e+05 |   -0.35% |  5.72e-16 |      
+       50 |   0.9999 |  5.212663e+05 |   -0.15% |  9.32e-16 |      
+       60 |   0.9999 |  5.277632e+05 |   +1.25% |  1.52e-15 |      
+       70 |   0.9999 |  5.527264e+05 |   +4.73% |  2.47e-15 |      
+       80 |   0.9998 |  6.151823e+05 |  +11.30% |  3.99e-15 |      
+       90 |   0.9998 |  7.322180e+05 |  +19.02% |  6.42e-15 |      
+      100 |   0.9997 |  9.168009e+05 |  +25.21% |  1.03e-14 |      
+      110 |   0.9995 |  1.182977e+06 |  +29.03% |  1.63e-14 |      
+      120 |   0.9992 |  1.489878e+06 |  +25.94% |  2.56e-14 |      
+      130 |   0.9988 |  1.817404e+06 |  +21.98% |  4.02e-14 |      
+      140 |   0.9981 |  2.171097e+06 |  +19.46% |  6.31e-14 |      
+      150 |   0.9972 |  2.591117e+06 |  +19.35% |  9.83e-14 |      
+      160 |   0.9958 |  3.127115e+06 |  +20.69% |  1.51e-13 |      
+      170 |   0.9939 |  3.794977e+06 |  +21.36% |  2.29e-13 |      
+      180 |   0.9913 |  4.592039e+06 |  +21.00% |  3.43e-13 |      
+      190 |   0.9877 |  5.522312e+06 |  +20.26% |  5.05e-13 |      
+      200 |   0.9829 |  6.590245e+06 |  +19.34% |  7.33e-13 |      
+      210 |   0.9772 |  7.789174e+06 |  +18.19% |  1.05e-12 |      
+      220 |   0.9700 |  9.120049e+06 |  +17.09% |  1.48e-12 |      
+      230 |   0.9606 |  1.055772e+07 |  +15.76% |  2.06e-12 |      
+      240 |   0.9502 |  1.205833e+07 |  +14.21% |  2.85e-12 |      
+      250 |   0.9383 |  1.358140e+07 |  +12.63% |  3.93e-12 |      
+      260 |   0.9261 |  1.512901e+07 |  +11.40% |  5.41e-12 |      
+      270 |   0.9119 |  1.671576e+07 |  +10.49% |  7.41e-12 |      
+      280 |   0.8948 |  1.822548e+07 |   +9.03% |  1.02e-11 |      
+      290 |   0.8765 |  1.958153e+07 |   +7.44% |  1.43e-11 |      
+      300 |   0.8560 |  2.087378e+07 |   +6.60% |  2.03e-11 |      
+      310 |   0.8325 |  2.218462e+07 |   +6.28% |  2.86e-11 |      
+      320 |   0.8115 |  2.369796e+07 |   +6.82% |  3.97e-11 |      
+      330 |   0.7926 |  2.573114e+07 |   +8.58% |  5.20e-11 |      
+      340 |   0.7753 |  2.775527e+07 |   +7.87% |  6.74e-11 |      
+      350 |   0.7573 |  2.913414e+07 |   +4.97% |  9.39e-11 |      
+      360 |   0.7351 |  3.022652e+07 |   +3.75% |  1.36e-10 |      
+      370 |   0.7077 |  3.137576e+07 |   +3.80% |  1.95e-10 |      
+      380 |   0.6784 |  3.198466e+07 |   +1.94% |  2.94e-10 |      
+      390 |   0.6462 |  3.200307e+07 |   +0.06% |  4.76e-10 |      
+      400 |   0.6144 |  3.292066e+07 |   +2.87% |  7.10e-10 |      
+      410 |   0.5907 |  3.378881e+07 |   +2.64% |  1.04e-09 |      
+      420 |   0.5574 |  3.321224e+07 |   -1.71% |  1.69e-09 |      
+      430 |   0.5245 |  3.367336e+07 |   +1.39% |  2.60e-09 |      
+      440 |   0.4854 |  3.322368e+07 |   -1.34% |  4.24e-09 |      
+      450 |   0.4459 |  3.318366e+07 |   -0.12% |  6.78e-09 |      
+      460 |   0.4031 |  3.271420e+07 |   -1.41% |  1.10e-08 |      
+      470 |   0.3605 |  3.231950e+07 |   -1.21% |  1.80e-08 |      
+      480 |   0.3227 |  3.193151e+07 |   -1.20% |  2.76e-08 |      
+      490 |   0.2897 |  3.174377e+07 |   -0.59% |  4.06e-08 |      
+      500 |   0.2592 |  3.162509e+07 |   -0.37% |  5.99e-08 |      
+      510 |   0.2310 |  3.156123e+07 |   -0.20% |  8.82e-08 |      
+      520 |   0.2056 |  3.153088e+07 |   -0.10% |  1.30e-07 |      
+      530 |   0.1820 |  3.153532e+07 |   +0.01% |  1.91e-07 |      
+      540 |   0.1592 |  3.156679e+07 |   +0.10% |  2.81e-07 |      
+      550 |   0.1382 |  3.161388e+07 |   +0.15% |  4.12e-07 |      
+      560 |   0.1197 |  3.167114e+07 |   +0.18% |  6.05e-07 |      
+      570 |   0.1055 |  3.173957e+07 |   +0.22% |  8.86e-07 |      
+      576 |   0.0997 |  3.178875e+07 |          |  1.16e-06 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 576
+[INFO GPL-1002] Placed Cell Area            6723161.8747
+[INFO GPL-1003] Available Free Area         23114718.8480
+[INFO GPL-1004] Minimum Feasible Density        0.3000 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.3232
+[INFO GPL-1008]     - For 80% usage of free space: 0.3636
+[INFO GPL-1009]     - For 50% usage of free space: 0.5817
+[INFO GPL-1014] Final placement area: 6723161.87 (+0.00%)
+[INFO GPL-1018] Final HPWL (um): 31784829.21
+Took 90 seconds: global_placement -skip_io -density 0.22 -pad_left 0 -pad_right 0
+Design area 6851007 um^2 29% utilization.
+write_sdc -no_timestamp ./results/sky130hd/sim/base/3_1_place_gp_skip_io.sdc
+write_db ./results/sky130hd/sim/base/3_1_place_gp_skip_io.odb
+Elapsed time: 1:31.26[h:]min:sec. CPU time: user 144.87 sys 2.01 (160%). Peak memory: 1767744KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_1_place_gp_skip_io   .odb         91      147     1.61     1726 45145a975a
+3_1_place_gp_skip_io   .sdc                                       d61b33d65b
+--- do-3_2_place_iop 16:36:15
+/home/h18/orfs/flow/scripts/flow.sh 3_2_place_iop io_placement
+Running io_placement.tcl, stage 3_2_place_iop
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/3_1_place_gp_skip_io.odb
+read_sdc ./results/sky130hd/sim/base/3_1_place_gp_skip_io.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+place_pins -hor_layers met3 -ver_layers met2
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 18056
+[INFO PPL-0002] Number of I/O             22
+[INFO PPL-0003] Number of I/O w/sink      22
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 47537.52 um.
+Design area 6851007 um^2 29% utilization.
+write_sdc -no_timestamp ./results/sky130hd/sim/base/3_2_place_iop.sdc
+write_db ./results/sky130hd/sim/base/3_2_place_iop.odb
+Elapsed time: 0:02.02[h:]min:sec. CPU time: user 1.21 sys 0.78 (98%). Peak memory: 1016120KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_2_place_iop          .odb          2        2     0.99      992 6794e4d7f1
+3_2_place_iop          .sdc                                       d61b33d65b
+--- do-3_3_place_gp 16:36:18
+/home/h18/orfs/flow/scripts/flow.sh 3_3_place_gp global_place
+Running global_place.tcl, stage 3_3_place_gp
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/3_2_place_iop.odb
+read_sdc ./results/sky130hd/sim/base/3_2_place_iop.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+[INFO RSZ-0026] Removed 26559 buffers.
+Perform port buffering...
+[INFO RSZ-0027] Inserted 10 sky130_fd_sc_hd__buf_1 input buffers.
+[INFO RSZ-0028] Inserted 10 sky130_fd_sc_hd__buf_1 output buffers.
+global_placement -density 0.22 -pad_left 0 -pad_right 0 -routability_driven -timing_driven -force_center_initial_place -min_phi_coef 0.95 -max_phi_coef 1.05
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 20.240 21.760 ) ( 5179.600 4577.760 ) um
+[INFO GPL-0016] Core area:                  23506044.160 um^2
+[INFO GPL-0036] Movable instances area:     6359780.784 um^2
+[INFO GPL-0037] Total instances area:       6751106.096 um^2
+[INFO GPL-0035] Pin density area adjust:    298981.353 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:            684817
+[INFO GPL-0007] Movable instances:              372057
+[INFO GPL-0008] Fixed instances:                312760
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                 414664
+[INFO GPL-0011] Number of pins:                1540105
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 5200.000 4600.000 ) um
+[INFO GPL-0013] Placement BBox: ( 20.240 21.760 ) ( 5179.600 4577.760 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                23506044.160 um^2
+[INFO GPL-0017] Fixed instances area:       391325.312 um^2
+[INFO GPL-0018] Movable instances area:     6658762.137 um^2
+[INFO GPL-0019] Utilization:                    28.807 %
+[INFO GPL-0020] Standard cells area:        6658762.137 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 372057	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00295027 HPWL: 24535270561
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00094545 HPWL: 4971619015
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00076886 HPWL: 5010215119
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00075194 HPWL: 5030970454
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00076788 HPWL: 5037210113
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.00073550 HPWL: 5044572401
+[InitialPlace]  Iter: 7 conjugate gradient residual: 0.00072951 HPWL: 5044863354
+[InitialPlace]  Iter: 8 conjugate gradient residual: 0.00072138 HPWL: 5049155403
+[InitialPlace]  Iter: 9 conjugate gradient residual: 0.00070721 HPWL: 5048027248
+[InitialPlace]  Iter: 10 conjugate gradient residual: 0.00067625 HPWL: 5051472038
+[InitialPlace]  Iter: 11 conjugate gradient residual: 0.00068369 HPWL: 5049768078
+[InitialPlace]  Iter: 12 conjugate gradient residual: 0.00064501 HPWL: 5052781598
+[InitialPlace]  Iter: 13 conjugate gradient residual: 0.00064471 HPWL: 5050891671
+[InitialPlace]  Iter: 14 conjugate gradient residual: 0.00060416 HPWL: 5053622229
+[InitialPlace]  Iter: 15 conjugate gradient residual: 0.00062570 HPWL: 5051700528
+[InitialPlace]  Iter: 16 conjugate gradient residual: 0.00055581 HPWL: 5054288585
+[InitialPlace]  Iter: 17 conjugate gradient residual: 0.00056172 HPWL: 5052308302
+[InitialPlace]  Iter: 18 conjugate gradient residual: 0.00050637 HPWL: 5054960379
+[InitialPlace]  Iter: 19 conjugate gradient residual: 0.00052117 HPWL: 5052792878
+[InitialPlace]  Iter: 20 conjugate gradient residual: 0.00045251 HPWL: 5055256226
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[WARNING GPL-0302] Target density 0.2200 is too low for the available free area.
+Automatically adjusting to uniform density 0.2900.
+[INFO GPL-0023] Placement target density:       0.2900
+[INFO GPL-0024] Movable insts average area:     17.897 um^2
+[INFO GPL-0025] Ideal bin area:                 61.714 um^2
+[INFO GPL-0026] Ideal bin count:                380884
+[INFO GPL-0027] Total bin area:             23506044.160 um^2
+[INFO GPL-0028] Bin count (X, Y):         512 ,    512
+[INFO GPL-0029] Bin size (W * H):      10.077 *  8.898 um
+[INFO GPL-0030] Number of bins:                 262144
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9998 |  5.521564e+05 |   +0.00% |  9.83e-19 |      
+       10 |   0.9996 |  5.690101e+05 |   +3.05% |  1.59e-18 |      
+       20 |   0.9994 |  5.903164e+05 |   +3.74% |  2.58e-18 |      
+       30 |   0.9992 |  6.163386e+05 |   +4.41% |  4.19e-18 |      
+       40 |   0.9991 |  6.377511e+05 |   +3.47% |  6.81e-18 |      
+       50 |   0.9990 |  6.482299e+05 |   +1.64% |  1.11e-17 |      
+       60 |   0.9989 |  6.511161e+05 |   +0.45% |  1.80e-17 |      
+       70 |   0.9988 |  6.508599e+05 |   -0.04% |  2.93e-17 |      
+       80 |   0.9987 |  6.500757e+05 |   -0.12% |  4.77e-17 |      
+       90 |   0.9987 |  6.531651e+05 |   +0.48% |  7.76e-17 |      
+      100 |   0.9987 |  6.624250e+05 |   +1.42% |  1.26e-16 |      
+      110 |   0.9987 |  6.730087e+05 |   +1.60% |  2.05e-16 |      
+      120 |   0.9987 |  6.803586e+05 |   +1.09% |  3.34e-16 |      
+      130 |   0.9987 |  6.854042e+05 |   +0.74% |  5.44e-16 |      
+      140 |   0.9987 |  6.922483e+05 |   +1.00% |  8.86e-16 |      
+      150 |   0.9987 |  7.045909e+05 |   +1.78% |  1.44e-15 |      
+      160 |   0.9987 |  7.256904e+05 |   +2.99% |  2.34e-15 |      
+      170 |   0.9986 |  7.593955e+05 |   +4.64% |  3.80e-15 |      
+      180 |   0.9985 |  8.099238e+05 |   +6.65% |  6.16e-15 |      
+      190 |   0.9984 |  8.891316e+05 |   +9.78% |  9.95e-15 |      
+      200 |   0.9981 |  1.003593e+06 |  +12.87% |  1.60e-14 |      
+      210 |   0.9976 |  1.159523e+06 |  +15.54% |  2.57e-14 |      
+      220 |   0.9970 |  1.361516e+06 |  +17.42% |  4.09e-14 |      
+      230 |   0.9960 |  1.614889e+06 |  +18.61% |  6.49e-14 |      
+      240 |   0.9946 |  1.931686e+06 |  +19.62% |  1.02e-13 |      
+      250 |   0.9927 |  2.330223e+06 |  +20.63% |  1.59e-13 |      
+      260 |   0.9900 |  2.830957e+06 |  +21.49% |  2.46e-13 |      
+      270 |   0.9863 |  3.453772e+06 |  +22.00% |  3.75e-13 |      
+      280 |   0.9812 |  4.210381e+06 |  +21.91% |  5.63e-13 |      
+      290 |   0.9745 |  5.106687e+06 |  +21.29% |  8.33e-13 |      
+      300 |   0.9662 |  6.128248e+06 |  +20.00% |  1.21e-12 |      
+      310 |   0.9570 |  7.267572e+06 |  +18.59% |  1.75e-12 |      
+      320 |   0.9466 |  8.495995e+06 |  +16.90% |  2.49e-12 |      
+      330 |   0.9346 |  9.765417e+06 |  +14.94% |  3.54e-12 |      
+      340 |   0.9211 |  1.105902e+07 |  +13.25% |  5.00e-12 |      
+      350 |   0.9077 |  1.230653e+07 |  +11.28% |  7.10e-12 |      
+      360 |   0.8940 |  1.344325e+07 |   +9.24% |  1.02e-11 |      
+      370 |   0.8796 |  1.441839e+07 |   +7.25% |  1.49e-11 |      
+      380 |   0.8648 |  1.529095e+07 |   +6.05% |  2.21e-11 |      
+      390 |   0.8485 |  1.617465e+07 |   +5.78% |  3.26e-11 |      
+      400 |   0.8287 |  1.728270e+07 |   +6.85% |  4.71e-11 |      
+      410 |   0.8102 |  1.802991e+07 |   +4.32% |  7.02e-11 |      
+      420 |   0.7884 |  1.847315e+07 |   +2.46% |  1.09e-10 |      
+      430 |   0.7604 |  1.922619e+07 |   +4.08% |  1.65e-10 |      
+      440 |   0.7381 |  2.027328e+07 |   +5.45% |  2.38e-10 |      
+      450 |   0.7162 |  2.034185e+07 |   +0.34% |  3.75e-10 |      
+      460 |   0.6839 |  1.947927e+07 |   -4.24% |  6.10e-10 |      
+      470 |   0.6451 |  2.060956e+07 |   +5.80% |  8.82e-10 |      
+[INFO GPL-0100] Timing-driven iteration 1/2, virtual: false.
+[INFO GPL-0101]    Iter: 475, overflow: 0.631, keep resizer changes at: 1, HPWL: 20380501993
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |    414720
+    final |     +9.4% |   14812 |   52765 |          9883 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 9302 slew violations.
+[INFO RSZ-0035] Found 5299 fanout violations.
+[INFO RSZ-0036] Found 1379 capacitance violations.
+[INFO RSZ-0037] Found 591 long wires.
+[INFO RSZ-0039] Resized 14812 instances.
+[INFO RSZ-0038] Inserted 52765 buffers in 9883 nets.
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |    414577
+    41400 |     +0.8% |     656 |     8577 |    373177
+    82800 |     +1.1% |    3157 |    14141 |    331777
+   124200 |     +1.9% |    5737 |    24924 |    290377
+   165600 |     +2.1% |    8469 |    29766 |    248977
+   207000 |     +3.1% |   26348 |    62417 |    207577
+   248400 |     +3.1% |   38204 |    77678 |    166177
+   289800 |     +3.1% |   41716 |    82605 |    124777
+   331200 |     +3.4% |   45197 |    89602 |     83377
+   372600 |     +3.4% |   45403 |    89826 |     41977
+   414000 |     +3.3% |   52311 |    97063 |       577
+    final |     +3.3% |   52765 |    97472 |         0
+-------------------------------------------------------
+[INFO GPL-0106] Timing-driven: worst slack -2.6718155e-08
+[INFO GPL-0107] Timing-driven: repair_design delta area: 863102.062 um^2 (+12.96%)
+[INFO GPL-0108] Timing-driven: repair_design, gpl delta gcells: 97472 (+26.20%)
+[INFO GPL-0109] Timing-driven: repair_design, gcells created: 150237, deleted: 52765
+[INFO GPL-0110] Timing-driven: new target density: 0.32733995
+[INFO GPL-0111] Timing-driven: restarting Nesterov momentum.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      480 |   0.6054 |  2.349402e+07 |   +0.00% |  1.43e-09 |      
+[INFO GPL-0038] Routability snapshot saved at iter = 483
+      482 |   0.5984 |  2.337199e+07 |          |           |      
+      490 |   0.5683 |  2.338808e+07 |   -0.45% |  2.32e-09 |      
+      500 |   0.5200 |  2.357638e+07 |   +0.81% |  3.69e-09 |      
+      510 |   0.4721 |  2.360319e+07 |   +0.11% |  5.99e-09 |      
+      520 |   0.4256 |  2.374942e+07 |   +0.62% |  9.62e-09 |      
+      530 |   0.3802 |  2.393972e+07 |   +0.80% |  1.53e-08 |      
+      540 |   0.3357 |  2.400865e+07 |   +0.29% |  2.43e-08 |      
+      550 |   0.3009 |  2.404472e+07 |   +0.15% |  3.57e-08 |      
+[WARNING GRT-0281] Net sys_clk has a large fanout of 133880 terminals.
+[INFO GPL-0040] Routability pass 1: weighted congestion 1.2626 (target 1.0100), 1205 of 228968 actionable tiles overflowed (0.5%).
+[INFO GPL-0048] Congestion improved on previous minimum (1e+30); updating minimum.
+[INFO GPL-0086] Inflation +69128.781 um^2 (+0.92% of movable), 1.04% of the 30.00% budget spent; target density 0.3284.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      560 |   0.5659 |  2.365726e+07 |   +0.00% |  2.20e-09 |      
+      570 |   0.5281 |  2.372746e+07 |   +0.30% |  3.21e-09 |      
+      580 |   0.4915 |  2.360458e+07 |   -0.52% |  4.74e-09 |      
+      590 |   0.4548 |  2.364534e+07 |   +0.17% |  6.95e-09 |      
+      600 |   0.4187 |  2.381801e+07 |   +0.73% |  1.01e-08 |      
+      610 |   0.3822 |  2.387926e+07 |   +0.26% |  1.48e-08 |      
+      620 |   0.3452 |  2.396645e+07 |   +0.37% |  2.16e-08 |      
+      630 |   0.3103 |  2.408107e+07 |   +0.48% |  3.15e-08 |      
+[INFO GPL-0040] Routability pass 2: weighted congestion 0.9354 (target 1.0100), 316 of 230645 actionable tiles overflowed (0.1%).
+[INFO GPL-0050] Weighted routing congestion is lower than target routing congestion(1.0100), end routability optimization.
+[INFO GPL-0090] Routability finished. Target routing congestion achieved succesfully.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      640 |   0.2774 |  2.417580e+07 |   +0.39% |  4.60e-08 |      
+      650 |   0.2479 |  2.425783e+07 |   +0.34% |  6.73e-08 |      
+      660 |   0.2207 |  2.434097e+07 |   +0.34% |  9.84e-08 |      
+      670 |   0.1969 |  2.441872e+07 |   +0.32% |  1.44e-07 |      
+[INFO GPL-0100] Timing-driven iteration 2/2, virtual: false.
+[INFO GPL-0101]    Iter: 672, overflow: 0.195, keep resizer changes at: 1, HPWL: 24427166165
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |    512192
+    final |     +0.5% |    1393 |    1664 |          2146 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 1512 slew violations.
+[INFO RSZ-0035] Found 36 fanout violations.
+[INFO RSZ-0036] Found 707 capacitance violations.
+[INFO RSZ-0037] Found 6 long wires.
+[INFO RSZ-0039] Resized 1393 instances.
+[INFO RSZ-0038] Inserted 1664 buffers in 2146 nets.
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |    414577
+    41400 |     +0.0% |    8715 |     8735 |    373177
+    82800 |     +0.1% |   14334 |    14578 |    331777
+   124200 |     +0.1% |   25356 |    25860 |    290377
+   165600 |     +0.0% |   30298 |    30310 |    248977
+   207000 |     +0.1% |   63398 |    63792 |    207577
+   248400 |     -0.5% |   79169 |    77329 |    166177
+   289800 |     -0.5% |   84179 |    82423 |    124777
+   331200 |     -0.5% |   91218 |    89444 |     83377
+   372600 |     -0.5% |   91446 |    89676 |     41977
+   414000 |     -0.5% |   98723 |    96823 |       577
+    final |     -0.5% |   99137 |    97227 |         0
+-------------------------------------------------------
+[INFO GPL-0106] Timing-driven: worst slack -2.5402644e-08
+[INFO GPL-0107] Timing-driven: repair_design delta area: -22570.590 um^2 (-0.30%)
+[INFO GPL-0108] Timing-driven: repair_design, gpl delta gcells: -246 (-0.05%)
+[INFO GPL-0109] Timing-driven: repair_design, gcells created: 98891, deleted: 99137
+[INFO GPL-0110] Timing-driven: new target density: 0.3274287
+[INFO GPL-0111] Timing-driven: restarting Nesterov momentum.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      680 |   0.1843 |  2.552678e+07 |   +0.00% |  2.09e-07 |      
+      690 |   0.1584 |  2.522017e+07 |   -1.20% |  3.07e-07 |      
+      700 |   0.1357 |  2.506763e+07 |   -0.60% |  4.53e-07 |      
+      710 |   0.1151 |  2.502280e+07 |   -0.18% |  6.67e-07 |      
+      718 |   0.0997 |  2.503431e+07 |          |  9.44e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 718
+[INFO GPL-1017] Routability mode iteration count: 152
+[INFO GPL-1005] Routability final weighted congestion: 0.8041
+[INFO GPL-1002] Placed Cell Area            7568422.3756
+[INFO GPL-1003] Available Free Area         23114718.8480
+[INFO GPL-1004] Minimum Feasible Density        0.2900 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.3638
+[INFO GPL-1008]     - For 80% usage of free space: 0.4093
+[INFO GPL-1009]     - For 50% usage of free space: 0.6549
+[INFO GPL-1011] Original area (um^2): 6658762.14
+[INFO GPL-1012] Total routability artificial inflation: 69128.78 (+1.04%)
+[INFO GPL-1013] Total timing-driven delta area: 840531.45 (+12.62%)
+[INFO GPL-1014] Final placement area: 7568422.38 (+13.66%)
+[INFO GPL-1018] Final HPWL (um): 25031394.34
+Took 444 seconds: global_placement -density 0.22 -pad_left 0 -pad_right 0 -routability_driven -timing_driven -force_center_initial_place -min_phi_coef 0.95 -max_phi_coef 1.05
+estimate_parasitics
+Took 5 seconds: estimate_parasitics
+write_sdc -no_timestamp ./results/sky130hd/sim/base/3_3_place_gp.sdc
+write_db ./results/sky130hd/sim/base/3_3_place_gp.odb
+Elapsed time: 7:41.02[h:]min:sec. CPU time: user 597.03 sys 33.24 (136%). Peak memory: 5061688KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_3_place_gp           .odb        461      630     1.37     4943 28e97f470e
+3_3_place_gp           .sdc                                       d61b33d65b
+--- do-3_4_place_resized 16:44:00
+/home/h18/orfs/flow/scripts/flow.sh 3_4_place_resized resize
+Running resize.tcl, stage 3_4_place_resized
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/3_3_place_gp.odb
+read_sdc ./results/sky130hd/sim/base/3_3_place_gp.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+estimate_parasitics
+Took 16 seconds: estimate_parasitics
+Perform buffer insertion and gate resizing...
+repair_design -verbose -match_cell_footprint
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |    511946
+     1000 |     +0.0% |       0 |       0 |             0 |    510946
+     2000 |     +0.0% |       0 |       0 |             0 |    509946
+     3000 |     +0.0% |       0 |       0 |             0 |    508946
+     4000 |     +0.0% |       0 |       0 |             0 |    507946
+     5000 |     +0.0% |       0 |       0 |             0 |    506946
+     6000 |     +0.0% |       0 |       0 |             0 |    505946
+     7000 |     +0.0% |       0 |       0 |             0 |    504946
+     8000 |     +0.0% |       0 |       0 |             0 |    503946
+     9000 |     +0.0% |       0 |       2 |             2 |    502946
+    10000 |     +0.0% |       0 |       2 |             2 |    501946
+    11000 |     +0.0% |       0 |       2 |             2 |    500946
+    12000 |     +0.0% |       0 |       2 |             2 |    499946
+    13000 |     +0.0% |       0 |       2 |             2 |    498946
+    14000 |     +0.0% |       0 |       2 |             2 |    497946
+    15000 |     +0.0% |       0 |       2 |             2 |    496946
+    16000 |     +0.0% |       0 |       2 |             2 |    495946
+    17000 |     +0.0% |       0 |       2 |             2 |    494946
+    18000 |     +0.0% |       1 |       3 |             3 |    493946
+    19000 |     +0.0% |       1 |       3 |             3 |    492946
+    20000 |     +0.0% |       1 |       3 |             3 |    491946
+    21000 |     +0.0% |       1 |       3 |             3 |    490946
+    22000 |     +0.0% |       1 |       3 |             3 |    489946
+    23000 |     +0.0% |       1 |       3 |             3 |    488946
+    24000 |     +0.0% |       1 |       3 |             3 |    487946
+    25000 |     +0.0% |       1 |       3 |             3 |    486946
+    26000 |     +0.0% |       1 |       3 |             3 |    485946
+    27000 |     +0.0% |       1 |       3 |             3 |    484946
+    28000 |     +0.0% |       1 |       3 |             3 |    483946
+    29000 |     +0.0% |       1 |       3 |             3 |    482946
+    30000 |     +0.0% |       1 |       3 |             3 |    481946
+    31000 |     +0.0% |       1 |       3 |             3 |    480946
+    32000 |     +0.0% |       1 |       3 |             3 |    479946
+    33000 |     +0.0% |       1 |       3 |             3 |    478946
+    34000 |     +0.0% |       1 |       3 |             3 |    477946
+    35000 |     +0.0% |       1 |       3 |             3 |    476946
+    36000 |     +0.0% |       1 |       3 |             3 |    475946
+    37000 |     +0.0% |       1 |       3 |             3 |    474946
+    38000 |     +0.0% |       1 |       3 |             3 |    473946
+    39000 |     +0.0% |       1 |       3 |             3 |    472946
+    40000 |     +0.0% |       1 |       3 |             3 |    471946
+    41000 |     +0.0% |       1 |       3 |             3 |    470946
+    42000 |     +0.0% |       1 |       3 |             3 |    469946
+    43000 |     +0.0% |       1 |       3 |             3 |    468946
+    44000 |     +0.0% |       1 |       3 |             3 |    467946
+    45000 |     +0.0% |       1 |       3 |             3 |    466946
+    46000 |     +0.0% |       1 |       3 |             3 |    465946
+    47000 |     +0.0% |       1 |       3 |             3 |    464946
+    48000 |     +0.0% |       1 |       3 |             3 |    463946
+    49000 |     +0.0% |       1 |       3 |             3 |    462946
+    50000 |     +0.0% |       1 |       3 |             3 |    461946
+    51000 |     +0.0% |       1 |       3 |             3 |    460946
+    52000 |     +0.0% |       1 |       3 |             3 |    459946
+    53000 |     +0.0% |       1 |       3 |             3 |    458946
+    54000 |     +0.0% |       1 |       3 |             3 |    457946
+    55000 |     +0.0% |       1 |       3 |             3 |    456946
+    56000 |     +0.0% |       1 |       3 |             3 |    455946
+    57000 |     +0.0% |       1 |       3 |             3 |    454946
+    58000 |     +0.0% |       1 |       3 |             3 |    453946
+    59000 |     +0.0% |       1 |       3 |             3 |    452946
+    60000 |     +0.0% |       1 |       3 |             3 |    451946
+    61000 |     +0.0% |       1 |       3 |             3 |    450946
+    62000 |     +0.0% |       1 |       3 |             3 |    449946
+    63000 |     +0.0% |       1 |       3 |             3 |    448946
+    64000 |     +0.0% |       1 |       3 |             3 |    447946
+    65000 |     +0.0% |       1 |       3 |             3 |    446946
+    66000 |     +0.0% |       1 |       3 |             3 |    445946
+    67000 |     +0.0% |       1 |       3 |             3 |    444946
+    68000 |     +0.0% |       1 |       3 |             3 |    443946
+    69000 |     +0.0% |       1 |       3 |             3 |    442946
+    70000 |     +0.0% |       1 |       3 |             3 |    441946
+    71000 |     +0.0% |       1 |       3 |             3 |    440946
+    72000 |     +0.0% |       1 |       3 |             3 |    439946
+    73000 |     +0.0% |       1 |       3 |             3 |    438946
+    74000 |     +0.0% |       1 |       3 |             3 |    437946
+    75000 |     +0.0% |       1 |       3 |             3 |    436946
+    76000 |     +0.0% |       1 |       3 |             3 |    435946
+    77000 |     +0.0% |       1 |       3 |             3 |    434946
+    78000 |     +0.0% |       1 |       3 |             3 |    433946
+    79000 |     +0.0% |       1 |       3 |             3 |    432946
+    80000 |     +0.0% |       1 |       4 |             4 |    431946
+    81000 |     +0.0% |       1 |       4 |             4 |    430946
+    82000 |     +0.0% |       1 |       4 |             4 |    429946
+    83000 |     +0.0% |       1 |       4 |             4 |    428946
+    84000 |     +0.0% |       1 |       4 |             4 |    427946
+    85000 |     +0.0% |       1 |       4 |             4 |    426946
+    86000 |     +0.0% |       2 |       5 |             5 |    425946
+    87000 |     +0.0% |       3 |       5 |             6 |    424946
+    88000 |     +0.0% |       3 |       6 |             7 |    423946
+    89000 |     +0.0% |       3 |       7 |             8 |    422946
+    90000 |     +0.0% |       3 |       7 |             8 |    421946
+    91000 |     +0.0% |       3 |      10 |            11 |    420946
+    92000 |     +0.0% |       3 |      10 |            11 |    419946
+    93000 |     +0.0% |       4 |      11 |            13 |    418946
+    94000 |     +0.0% |       6 |      13 |            15 |    417946
+    95000 |     +0.0% |       6 |      13 |            15 |    416946
+    96000 |     +0.0% |       6 |      13 |            15 |    415946
+    97000 |     +0.0% |       7 |      14 |            16 |    414946
+    98000 |     +0.0% |       7 |      14 |            16 |    413946
+    99000 |     +0.0% |       7 |      14 |            16 |    412946
+   100000 |     +0.0% |       7 |      14 |            16 |    411946
+   101000 |     +0.0% |       7 |      14 |            16 |    410946
+   102000 |     +0.0% |       7 |      14 |            16 |    409946
+   103000 |     +0.0% |       7 |      14 |            16 |    408946
+   104000 |     +0.0% |       8 |      15 |            17 |    407946
+   105000 |     +0.0% |       8 |      15 |            17 |    406946
+   106000 |     +0.0% |       8 |      15 |            17 |    405946
+   107000 |     +0.0% |       8 |      15 |            17 |    404946
+   108000 |     +0.0% |       8 |      15 |            17 |    403946
+   109000 |     +0.0% |       9 |      15 |            18 |    402946
+   110000 |     +0.0% |       9 |      15 |            18 |    401946
+   111000 |     +0.0% |       9 |      15 |            18 |    400946
+   112000 |     +0.0% |       9 |      16 |            19 |    399946
+   113000 |     +0.0% |       9 |      16 |            19 |    398946
+   114000 |     +0.0% |       9 |      17 |            20 |    397946
+   115000 |     +0.0% |       9 |      17 |            20 |    396946
+   116000 |     +0.0% |       9 |      18 |            21 |    395946
+   117000 |     +0.0% |       9 |      18 |            21 |    394946
+   118000 |     +0.0% |       9 |      18 |            21 |    393946
+   119000 |     +0.0% |       9 |      18 |            21 |    392946
+   120000 |     +0.0% |       9 |      18 |            21 |    391946
+   121000 |     +0.0% |       9 |      18 |            21 |    390946
+   122000 |     +0.0% |       9 |      18 |            21 |    389946
+   123000 |     +0.0% |       9 |      18 |            21 |    388946
+   124000 |     +0.0% |       9 |      18 |            21 |    387946
+   125000 |     +0.0% |       9 |      18 |            21 |    386946
+   126000 |     +0.0% |       9 |      18 |            21 |    385946
+   127000 |     +0.0% |       9 |      18 |            21 |    384946
+   128000 |     +0.0% |       9 |      18 |            21 |    383946
+   129000 |     +0.0% |       9 |      18 |            21 |    382946
+   130000 |     +0.0% |       9 |      18 |            21 |    381946
+   131000 |     +0.0% |       9 |      18 |            21 |    380946
+   132000 |     +0.0% |       9 |      18 |            21 |    379946
+   133000 |     +0.0% |       9 |      18 |            21 |    378946
+   134000 |     +0.0% |       9 |      18 |            21 |    377946
+   135000 |     +0.0% |       9 |      18 |            21 |    376946
+   136000 |     +0.0% |       9 |      18 |            21 |    375946
+   137000 |     +0.0% |       9 |      18 |            21 |    374946
+   138000 |     +0.0% |       9 |      18 |            21 |    373946
+   139000 |     +0.0% |       9 |      18 |            21 |    372946
+   140000 |     +0.0% |       9 |      18 |            21 |    371946
+   141000 |     +0.0% |       9 |      18 |            21 |    370946
+   142000 |     +0.0% |       9 |      18 |            21 |    369946
+   143000 |     +0.0% |       9 |      18 |            21 |    368946
+   144000 |     +0.0% |       9 |      18 |            21 |    367946
+   145000 |     +0.0% |       9 |      18 |            21 |    366946
+   146000 |     +0.0% |      11 |      18 |            23 |    365946
+   147000 |     +0.0% |      11 |      18 |            23 |    364946
+   148000 |     +0.0% |      11 |      18 |            23 |    363946
+   149000 |     +0.0% |      12 |      18 |            24 |    362946
+   150000 |     +0.0% |      12 |      21 |            27 |    361946
+   151000 |     +0.0% |      12 |      21 |            27 |    360946
+   152000 |     +0.0% |      12 |      21 |            27 |    359946
+   153000 |     +0.0% |      12 |      21 |            27 |    358946
+   154000 |     +0.0% |      12 |      21 |            27 |    357946
+   155000 |     +0.0% |      12 |      21 |            27 |    356946
+   156000 |     +0.0% |      13 |      24 |            30 |    355946
+   157000 |     +0.0% |      13 |      25 |            31 |    354946
+   158000 |     +0.0% |      13 |      25 |            31 |    353946
+   159000 |     +0.0% |      13 |      25 |            31 |    352946
+   160000 |     +0.0% |      13 |      25 |            31 |    351946
+   161000 |     +0.0% |      13 |      29 |            35 |    350946
+   162000 |     +0.0% |      13 |      29 |            35 |    349946
+   163000 |     +0.0% |      13 |      29 |            35 |    348946
+   164000 |     +0.0% |      13 |      29 |            35 |    347946
+   165000 |     +0.0% |      13 |      39 |            45 |    346946
+   166000 |     +0.0% |      13 |      39 |            45 |    345946
+   167000 |     +0.0% |      13 |      39 |            45 |    344946
+   168000 |     +0.0% |      13 |      39 |            45 |    343946
+   169000 |     +0.0% |      13 |      39 |            45 |    342946
+   170000 |     +0.0% |      14 |      45 |            51 |    341946
+   171000 |     +0.0% |      14 |      45 |            51 |    340946
+   172000 |     +0.0% |      14 |      45 |            51 |    339946
+   173000 |     +0.0% |      14 |      45 |            51 |    338946
+   174000 |     +0.0% |      14 |      45 |            51 |    337946
+   175000 |     +0.0% |      14 |      45 |            51 |    336946
+   176000 |     +0.0% |      14 |      45 |            51 |    335946
+   177000 |     +0.0% |      14 |      46 |            52 |    334946
+   178000 |     +0.0% |      14 |      46 |            52 |    333946
+   179000 |     +0.0% |      15 |      46 |            53 |    332946
+   180000 |     +0.0% |      15 |      46 |            53 |    331946
+   181000 |     +0.0% |      15 |      46 |            53 |    330946
+   182000 |     +0.0% |      15 |      46 |            53 |    329946
+   183000 |     +0.0% |      15 |      46 |            53 |    328946
+   184000 |     +0.0% |      15 |      46 |            53 |    327946
+   185000 |     +0.0% |      15 |      47 |            54 |    326946
+   186000 |     +0.0% |      15 |      49 |            56 |    325946
+   187000 |     +0.0% |      15 |      49 |            56 |    324946
+   188000 |     +0.0% |      15 |      49 |            56 |    323946
+   189000 |     +0.0% |      15 |      49 |            56 |    322946
+   190000 |     +0.0% |      15 |      49 |            56 |    321946
+   191000 |     +0.0% |      15 |      49 |            56 |    320946
+   192000 |     +0.0% |      15 |      49 |            56 |    319946
+   193000 |     +0.0% |      15 |      49 |            56 |    318946
+   194000 |     +0.0% |      15 |      59 |            66 |    317946
+   195000 |     +0.0% |      15 |      61 |            68 |    316946
+   196000 |     +0.0% |      15 |      61 |            68 |    315946
+   197000 |     +0.0% |      15 |      61 |            68 |    314946
+   198000 |     +0.0% |      15 |      61 |            68 |    313946
+   199000 |     +0.0% |      15 |      61 |            68 |    312946
+   200000 |     +0.0% |      15 |      61 |            68 |    311946
+   201000 |     +0.0% |      15 |      61 |            68 |    310946
+   202000 |     +0.0% |      15 |      61 |            68 |    309946
+   203000 |     +0.0% |      15 |      63 |            70 |    308946
+   204000 |     +0.0% |      15 |      63 |            70 |    307946
+   205000 |     +0.0% |      15 |      63 |            70 |    306946
+   206000 |     +0.0% |      15 |      63 |            70 |    305946
+   207000 |     +0.0% |      15 |      63 |            70 |    304946
+   208000 |     +0.0% |      15 |      63 |            70 |    303946
+   209000 |     +0.0% |      15 |      65 |            72 |    302946
+   210000 |     +0.0% |      15 |      68 |            75 |    301946
+   211000 |     +0.0% |      15 |      68 |            75 |    300946
+   212000 |     +0.0% |      15 |      68 |            75 |    299946
+   213000 |     +0.0% |      15 |      68 |            75 |    298946
+   214000 |     +0.0% |      15 |      68 |            75 |    297946
+   215000 |     +0.0% |      15 |      69 |            76 |    296946
+   216000 |     +0.0% |      15 |      70 |            77 |    295946
+   217000 |     +0.0% |      15 |      70 |            77 |    294946
+   218000 |     +0.0% |      15 |      70 |            77 |    293946
+   219000 |     +0.0% |      15 |      70 |            77 |    292946
+   220000 |     +0.0% |      15 |      76 |            83 |    291946
+   221000 |     +0.0% |      15 |      77 |            84 |    290946
+   222000 |     +0.0% |      15 |      77 |            84 |    289946
+   223000 |     +0.0% |      15 |      77 |            84 |    288946
+   224000 |     +0.0% |      15 |      77 |            84 |    287946
+   225000 |     +0.0% |      15 |      77 |            84 |    286946
+   226000 |     +0.0% |      15 |      81 |            88 |    285946
+   227000 |     +0.0% |      15 |      83 |            90 |    284946
+   228000 |     +0.0% |      15 |      85 |            92 |    283946
+   229000 |     +0.0% |      15 |      86 |            93 |    282946
+   230000 |     +0.0% |      15 |      86 |            93 |    281946
+   231000 |     +0.0% |      15 |      86 |            93 |    280946
+   232000 |     +0.0% |      15 |      86 |            93 |    279946
+   233000 |     +0.0% |      15 |      86 |            93 |    278946
+   234000 |     +0.0% |      15 |      93 |           100 |    277946
+   235000 |     +0.0% |      15 |      96 |           103 |    276946
+   236000 |     +0.0% |      15 |      98 |           105 |    275946
+   237000 |     +0.0% |      15 |     100 |           107 |    274946
+   238000 |     +0.0% |      15 |     100 |           107 |    273946
+   239000 |     +0.0% |      15 |     100 |           107 |    272946
+   240000 |     +0.0% |      15 |     100 |           107 |    271946
+   241000 |     +0.0% |      15 |     100 |           107 |    270946
+   242000 |     +0.0% |      15 |     107 |           114 |    269946
+   243000 |     +0.0% |      15 |     117 |           124 |    268946
+   244000 |     +0.0% |      15 |     125 |           132 |    267946
+   245000 |     +0.0% |      15 |     139 |           146 |    266946
+   246000 |     +0.0% |      15 |     140 |           147 |    265946
+   247000 |     +0.0% |      15 |     140 |           147 |    264946
+   248000 |     +0.0% |      16 |     140 |           148 |    263946
+   249000 |     +0.0% |      16 |     140 |           148 |    262946
+   250000 |     +0.0% |      16 |     140 |           148 |    261946
+   251000 |     +0.0% |      16 |     140 |           148 |    260946
+   252000 |     +0.1% |      16 |     163 |           171 |    259946
+   253000 |     +0.1% |      16 |     179 |           187 |    258946
+   254000 |     +0.1% |      16 |     187 |           195 |    257946
+   255000 |     +0.1% |      16 |     187 |           195 |    256946
+   256000 |     +0.1% |      16 |     187 |           195 |    255946
+   257000 |     +0.1% |      16 |     187 |           195 |    254946
+   258000 |     +0.1% |      16 |     187 |           195 |    253946
+   259000 |     +0.1% |      16 |     199 |           207 |    252946
+   260000 |     +0.1% |      16 |     224 |           232 |    251946
+   261000 |     +0.1% |      16 |     244 |           252 |    250946
+   262000 |     +0.1% |      16 |     249 |           257 |    249946
+   263000 |     +0.1% |      16 |     249 |           257 |    248946
+   264000 |     +0.1% |      16 |     249 |           257 |    247946
+   265000 |     +0.1% |      16 |     249 |           257 |    246946
+   266000 |     +0.1% |      16 |     249 |           257 |    245946
+   267000 |     +0.1% |      16 |     249 |           257 |    244946
+   268000 |     +0.1% |      16 |     274 |           281 |    243946
+   269000 |     +0.1% |      16 |     299 |           305 |    242946
+   270000 |     +0.1% |      16 |     299 |           305 |    241946
+   271000 |     +0.1% |      17 |     302 |           309 |    240946
+   272000 |     +0.1% |      17 |     302 |           309 |    239946
+   273000 |     +0.1% |      17 |     302 |           309 |    238946
+   274000 |     +0.1% |      17 |     302 |           309 |    237946
+   275000 |     +0.1% |      17 |     302 |           309 |    236946
+   276000 |     +0.1% |      17 |     314 |           321 |    235946
+   277000 |     +0.1% |      17 |     329 |           336 |    234946
+   278000 |     +0.1% |      18 |     333 |           341 |    233946
+   279000 |     +0.1% |      18 |     333 |           341 |    232946
+   280000 |     +0.1% |      18 |     333 |           341 |    231946
+   281000 |     +0.1% |      18 |     333 |           341 |    230946
+   282000 |     +0.1% |      18 |     333 |           341 |    229946
+   283000 |     +0.1% |      18 |     333 |           341 |    228946
+   284000 |     +0.1% |      18 |     341 |           349 |    227946
+   285000 |     +0.1% |      18 |     358 |           366 |    226946
+   286000 |     +0.1% |      18 |     362 |           370 |    225946
+   287000 |     +0.1% |      18 |     362 |           370 |    224946
+   288000 |     +0.1% |      18 |     362 |           370 |    223946
+   289000 |     +0.1% |      18 |     362 |           370 |    222946
+   290000 |     +0.1% |      18 |     362 |           370 |    221946
+   291000 |     +0.1% |      18 |     362 |           370 |    220946
+   292000 |     +0.1% |      18 |     366 |           374 |    219946
+   293000 |     +0.1% |      18 |     373 |           380 |    218946
+   294000 |     +0.1% |      18 |     373 |           380 |    217946
+   295000 |     +0.1% |      18 |     378 |           385 |    216946
+   296000 |     +0.1% |      18 |     378 |           385 |    215946
+   297000 |     +0.1% |      18 |     378 |           385 |    214946
+   298000 |     +0.1% |      18 |     378 |           385 |    213946
+   299000 |     +0.1% |      18 |     378 |           385 |    212946
+   300000 |     +0.1% |      18 |     378 |           385 |    211946
+   301000 |     +0.1% |      18 |     386 |           393 |    210946
+   302000 |     +0.1% |      18 |     388 |           395 |    209946
+   303000 |     +0.1% |      18 |     388 |           395 |    208946
+   304000 |     +0.1% |      18 |     391 |           397 |    207946
+   305000 |     +0.1% |      18 |     391 |           397 |    206946
+   306000 |     +0.1% |      18 |     391 |           397 |    205946
+   307000 |     +0.1% |      18 |     391 |           397 |    204946
+   308000 |     +0.1% |      18 |     391 |           397 |    203946
+   309000 |     +0.1% |      18 |     391 |           397 |    202946
+   310000 |     +0.1% |      18 |     392 |           398 |    201946
+   311000 |     +0.1% |      18 |     403 |           409 |    200946
+   312000 |     +0.1% |      18 |     403 |           409 |    199946
+   313000 |     +0.1% |      18 |     403 |           409 |    198946
+   314000 |     +0.1% |      18 |     403 |           409 |    197946
+   315000 |     +0.1% |      18 |     403 |           409 |    196946
+   316000 |     +0.1% |      18 |     403 |           409 |    195946
+   317000 |     +0.1% |      18 |     403 |           409 |    194946
+   318000 |     +0.1% |      18 |     403 |           409 |    193946
+   319000 |     +0.1% |      18 |     403 |           409 |    192946
+   320000 |     +0.1% |      18 |     403 |           409 |    191946
+   321000 |     +0.1% |      18 |     405 |           411 |    190946
+   322000 |     +0.1% |      18 |     407 |           413 |    189946
+   323000 |     +0.1% |      18 |     407 |           413 |    188946
+   324000 |     +0.1% |      18 |     407 |           413 |    187946
+   325000 |     +0.1% |      18 |     407 |           413 |    186946
+   326000 |     +0.1% |      18 |     407 |           413 |    185946
+   327000 |     +0.1% |      18 |     407 |           413 |    184946
+   328000 |     +0.1% |      18 |     407 |           413 |    183946
+   329000 |     +0.1% |      18 |     407 |           413 |    182946
+   330000 |     +0.1% |      18 |     409 |           415 |    181946
+   331000 |     +0.1% |      18 |     411 |           417 |    180946
+   332000 |     +0.1% |      18 |     411 |           417 |    179946
+   333000 |     +0.1% |      18 |     411 |           417 |    178946
+   334000 |     +0.1% |      18 |     411 |           417 |    177946
+   335000 |     +0.1% |      18 |     411 |           417 |    176946
+   336000 |     +0.1% |      18 |     411 |           417 |    175946
+   337000 |     +0.1% |      18 |     411 |           417 |    174946
+   338000 |     +0.1% |      18 |     412 |           418 |    173946
+   339000 |     +0.1% |      18 |     414 |           420 |    172946
+   340000 |     +0.1% |      18 |     414 |           420 |    171946
+   341000 |     +0.1% |      18 |     414 |           420 |    170946
+   342000 |     +0.1% |      18 |     415 |           421 |    169946
+   343000 |     +0.1% |      18 |     415 |           421 |    168946
+   344000 |     +0.1% |      18 |     423 |           429 |    167946
+   345000 |     +0.1% |      18 |     424 |           430 |    166946
+   346000 |     +0.1% |      18 |     424 |           430 |    165946
+   347000 |     +0.1% |      18 |     424 |           430 |    164946
+   348000 |     +0.1% |      18 |     424 |           430 |    163946
+   349000 |     +0.1% |      18 |     427 |           433 |    162946
+   350000 |     +0.1% |      18 |     435 |           441 |    161946
+   351000 |     +0.1% |      18 |     435 |           441 |    160946
+   352000 |     +0.1% |      18 |     435 |           441 |    159946
+   353000 |     +0.1% |      18 |     435 |           441 |    158946
+   354000 |     +0.1% |      18 |     435 |           441 |    157946
+   355000 |     +0.1% |      18 |     435 |           441 |    156946
+   356000 |     +0.2% |      18 |     444 |           450 |    155946
+   357000 |     +0.2% |      18 |     444 |           450 |    154946
+   358000 |     +0.2% |      18 |     445 |           451 |    153946
+   359000 |     +0.2% |      18 |     445 |           451 |    152946
+   360000 |     +0.2% |      18 |     445 |           451 |    151946
+   361000 |     +0.2% |      18 |     445 |           451 |    150946
+   362000 |     +0.2% |      18 |     447 |           453 |    149946
+   363000 |     +0.2% |      18 |     450 |           456 |    148946
+   364000 |     +0.2% |      18 |     451 |           457 |    147946
+   365000 |     +0.2% |      18 |     452 |           458 |    146946
+   366000 |     +0.2% |      18 |     452 |           458 |    145946
+   367000 |     +0.2% |      18 |     452 |           458 |    144946
+   368000 |     +0.2% |      18 |     452 |           458 |    143946
+   369000 |     +0.2% |      18 |     453 |           459 |    142946
+   370000 |     +0.2% |      18 |     471 |           477 |    141946
+   371000 |     +0.2% |      18 |     475 |           481 |    140946
+   372000 |     +0.2% |      18 |     480 |           486 |    139946
+   373000 |     +0.2% |      18 |     480 |           486 |    138946
+   374000 |     +0.2% |      18 |     480 |           486 |    137946
+   375000 |     +0.2% |      19 |     480 |           487 |    136946
+   376000 |     +0.2% |      19 |     480 |           487 |    135946
+   377000 |     +0.2% |      19 |     480 |           487 |    134946
+   378000 |     +0.2% |      19 |     480 |           487 |    133946
+   379000 |     +0.2% |      19 |     480 |           487 |    132946
+   380000 |     +0.2% |      19 |     480 |           487 |    131946
+   381000 |     +0.2% |      19 |     480 |           487 |    130946
+   382000 |     +0.2% |      19 |     480 |           487 |    129946
+   383000 |     +0.2% |      19 |     480 |           487 |    128946
+   384000 |     +0.2% |      19 |     480 |           487 |    127946
+   385000 |     +0.2% |      19 |     480 |           487 |    126946
+   386000 |     +0.2% |      19 |     480 |           487 |    125946
+   387000 |     +0.2% |      19 |     480 |           487 |    124946
+   388000 |     +0.2% |      19 |     480 |           487 |    123946
+   389000 |     +0.2% |      19 |     480 |           487 |    122946
+   390000 |     +0.2% |      19 |     480 |           487 |    121946
+   391000 |     +0.2% |      19 |     480 |           487 |    120946
+   392000 |     +0.2% |      19 |     480 |           487 |    119946
+   393000 |     +0.2% |      19 |     480 |           487 |    118946
+   394000 |     +0.2% |      19 |     480 |           487 |    117946
+   395000 |     +0.2% |      19 |     480 |           487 |    116946
+   396000 |     +0.2% |      19 |     480 |           487 |    115946
+   397000 |     +0.2% |      19 |     480 |           487 |    114946
+   398000 |     +0.2% |      19 |     480 |           487 |    113946
+   399000 |     +0.2% |      19 |     480 |           487 |    112946
+   400000 |     +0.2% |      19 |     480 |           487 |    111946
+   401000 |     +0.2% |      19 |     480 |           487 |    110946
+   402000 |     +0.2% |      19 |     480 |           487 |    109946
+   403000 |     +0.2% |      19 |     480 |           487 |    108946
+   404000 |     +0.2% |      19 |     480 |           487 |    107946
+   405000 |     +0.2% |      19 |     480 |           487 |    106946
+   406000 |     +0.2% |      19 |     480 |           487 |    105946
+   407000 |     +0.2% |      19 |     480 |           487 |    104946
+   408000 |     +0.2% |      19 |     480 |           487 |    103946
+   409000 |     +0.2% |      19 |     480 |           487 |    102946
+   410000 |     +0.2% |      19 |     480 |           487 |    101946
+   411000 |     +0.2% |      19 |     480 |           487 |    100946
+   412000 |     +0.2% |      19 |     480 |           487 |     99946
+   413000 |     +0.2% |      19 |     480 |           487 |     98946
+   414000 |     +0.2% |      19 |     480 |           487 |     97946
+   415000 |     +0.2% |      19 |     480 |           487 |     96946
+   416000 |     +0.2% |      19 |     480 |           487 |     95946
+   417000 |     +0.2% |      19 |     480 |           487 |     94946
+   418000 |     +0.2% |      19 |     480 |           487 |     93946
+   419000 |     +0.2% |      19 |     480 |           487 |     92946
+   420000 |     +0.2% |      19 |     480 |           487 |     91946
+   421000 |     +0.2% |      19 |     480 |           487 |     90946
+   422000 |     +0.2% |      19 |     480 |           487 |     89946
+   423000 |     +0.2% |      19 |     480 |           487 |     88946
+   424000 |     +0.2% |      19 |     480 |           487 |     87946
+   425000 |     +0.2% |      19 |     480 |           487 |     86946
+   426000 |     +0.2% |      19 |     480 |           487 |     85946
+   427000 |     +0.2% |      19 |     480 |           487 |     84946
+   428000 |     +0.2% |      19 |     480 |           487 |     83946
+   429000 |     +0.2% |      19 |     480 |           487 |     82946
+   430000 |     +0.2% |      19 |     480 |           487 |     81946
+   431000 |     +0.2% |      19 |     480 |           487 |     80946
+   432000 |     +0.2% |      19 |     480 |           487 |     79946
+   433000 |     +0.2% |      19 |     480 |           487 |     78946
+   434000 |     +0.2% |      19 |     480 |           487 |     77946
+   435000 |     +0.2% |      19 |     480 |           487 |     76946
+   436000 |     +0.2% |      19 |     480 |           487 |     75946
+   437000 |     +0.2% |      19 |     480 |           487 |     74946
+   438000 |     +0.2% |      19 |     480 |           487 |     73946
+   439000 |     +0.2% |      19 |     480 |           487 |     72946
+   440000 |     +0.2% |      19 |     480 |           487 |     71946
+   441000 |     +0.2% |      19 |     480 |           487 |     70946
+   442000 |     +0.2% |      19 |     480 |           487 |     69946
+   443000 |     +0.2% |      19 |     480 |           487 |     68946
+   444000 |     +0.2% |      19 |     480 |           487 |     67946
+   445000 |     +0.2% |      19 |     480 |           487 |     66946
+   446000 |     +0.2% |      19 |     480 |           487 |     65946
+   447000 |     +0.2% |      19 |     480 |           487 |     64946
+   448000 |     +0.2% |      19 |     480 |           487 |     63946
+   449000 |     +0.2% |      19 |     480 |           487 |     62946
+   450000 |     +0.2% |      19 |     480 |           487 |     61946
+   451000 |     +0.2% |      19 |     480 |           487 |     60946
+   452000 |     +0.2% |      19 |     480 |           487 |     59946
+   453000 |     +0.2% |      19 |     480 |           487 |     58946
+   454000 |     +0.2% |      19 |     480 |           487 |     57946
+   455000 |     +0.2% |      19 |     480 |           487 |     56946
+   456000 |     +0.2% |      19 |     480 |           487 |     55946
+   457000 |     +0.2% |      19 |     480 |           487 |     54946
+   458000 |     +0.2% |      19 |     480 |           487 |     53946
+   459000 |     +0.2% |      19 |     480 |           487 |     52946
+   460000 |     +0.2% |      19 |     480 |           487 |     51946
+   461000 |     +0.2% |      19 |     480 |           487 |     50946
+   462000 |     +0.2% |      19 |     480 |           487 |     49946
+   463000 |     +0.2% |      19 |     480 |           487 |     48946
+   464000 |     +0.2% |      19 |     480 |           487 |     47946
+   465000 |     +0.2% |      19 |     480 |           487 |     46946
+   466000 |     +0.2% |      19 |     480 |           487 |     45946
+   467000 |     +0.2% |      19 |     480 |           487 |     44946
+   468000 |     +0.2% |      19 |     480 |           487 |     43946
+   469000 |     +0.2% |      19 |     480 |           487 |     42946
+   470000 |     +0.2% |      19 |     480 |           487 |     41946
+   471000 |     +0.2% |      19 |     480 |           487 |     40946
+   472000 |     +0.2% |      19 |     480 |           487 |     39946
+   473000 |     +0.2% |      19 |     480 |           487 |     38946
+   474000 |     +0.2% |      19 |     480 |           487 |     37946
+   475000 |     +0.2% |      19 |     480 |           487 |     36946
+   476000 |     +0.2% |      19 |     480 |           487 |     35946
+   477000 |     +0.2% |      19 |     480 |           487 |     34946
+   478000 |     +0.2% |      19 |     480 |           487 |     33946
+   479000 |     +0.2% |      19 |     480 |           487 |     32946
+   480000 |     +0.2% |      19 |     480 |           487 |     31946
+   481000 |     +0.2% |      19 |     480 |           487 |     30946
+   482000 |     +0.2% |      19 |     480 |           487 |     29946
+   483000 |     +0.2% |      19 |     480 |           487 |     28946
+   484000 |     +0.2% |      19 |     480 |           487 |     27946
+   485000 |     +0.2% |      19 |     480 |           487 |     26946
+   486000 |     +0.2% |      19 |     480 |           487 |     25946
+   487000 |     +0.2% |      19 |     480 |           487 |     24946
+   488000 |     +0.2% |      19 |     480 |           487 |     23946
+   489000 |     +0.2% |      19 |     480 |           487 |     22946
+   490000 |     +0.2% |      19 |     480 |           487 |     21946
+   491000 |     +0.2% |      19 |     480 |           487 |     20946
+   492000 |     +0.2% |      19 |     480 |           487 |     19946
+   493000 |     +0.2% |      19 |     480 |           487 |     18946
+   494000 |     +0.2% |      19 |     480 |           487 |     17946
+   495000 |     +0.2% |      19 |     480 |           487 |     16946
+   496000 |     +0.2% |      19 |     480 |           487 |     15946
+   497000 |     +0.2% |      19 |     480 |           487 |     14946
+   498000 |     +0.2% |      19 |     480 |           487 |     13946
+   499000 |     +0.2% |      19 |     480 |           487 |     12946
+   500000 |     +0.2% |      19 |     480 |           487 |     11946
+   501000 |     +0.2% |      19 |     480 |           487 |     10946
+   502000 |     +0.2% |      19 |     480 |           487 |      9946
+   503000 |     +0.2% |      19 |     480 |           487 |      8946
+   504000 |     +0.2% |      19 |     480 |           487 |      7946
+   505000 |     +0.2% |      19 |     480 |           487 |      6946
+   506000 |     +0.2% |      19 |     480 |           487 |      5946
+   507000 |     +0.2% |      19 |     480 |           487 |      4946
+   508000 |     +0.2% |      19 |     480 |           487 |      3946
+   509000 |     +0.2% |      19 |     480 |           487 |      2946
+   510000 |     +0.2% |      19 |     480 |           487 |      1946
+   511000 |     +0.2% |      19 |     480 |           487 |       946
+    final |     +0.2% |      19 |     480 |           487 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 17 slew violations.
+[INFO RSZ-0035] Found 5 fanout violations.
+[INFO RSZ-0036] Found 465 capacitance violations.
+[INFO RSZ-0039] Resized 19 instances.
+[INFO RSZ-0038] Inserted 480 buffers in 487 nets.
+[INFO RSZ-0504] Runtime: 37.33s
+Took 38 seconds: repair_design -verbose -match_cell_footprint
+Floating nets: 
+Instance count before 782043, after 782523
+Pin count before 1734591, after 1735551
+write_sdc -no_timestamp ./results/sky130hd/sim/base/3_4_place_resized.sdc
+write_db ./results/sky130hd/sim/base/3_4_place_resized.odb
+Elapsed time: 0:56.72[h:]min:sec. CPU time: user 63.88 sys 4.32 (120%). Peak memory: 2857356KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_4_place_resized      .odb         56       68     1.20     2790 220bab6fc7
+3_4_place_resized      .sdc                                       d61b33d65b
+--- do-3_5_place_dp 16:44:57
+/home/h18/orfs/flow/scripts/flow.sh 3_5_place_dp detail_place
+Running detail_place.tcl, stage 3_5_place_dp
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/3_4_place_resized.odb
+read_sdc ./results/sky130hd/sim/base/3_4_place_resized.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+detailed_placement
+[INFO DPL-0006] Core area: 23506044.16 um^2
+[INFO DPL-0007] Movable instances area: 7246934.13 um^2
+[INFO DPL-0008] Fixed instances area within core: 391325.31 um^2
+[INFO DPL-0009] Utilization: 32.5%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 782523 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |      40551 |     10427 |     30085
+        1 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 1.
+[INFO DPL-0500] Runtime: 12.49s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves              474274
+total displacement    1276490.9 u
+average displacement        1.6 u
+max displacement           14.3 u
+original HPWL        25078095.5 u
+legalized HPWL       25745317.8 u
+delta HPWL                    3 %
+
+Took 12 seconds: detailed_placement
+improve_placement -max_displacement "5 1"
+Detailed placement improvement.
+[INFO DPL-0401] Setting random seed to 1.
+[INFO DPL-0402] Setting maximum displacement 5 1 to 13600 2720 units.
+[INFO DPL-0320] Collected 312782 fixed cells.
+[INFO DPL-0318] Collected 469763 single height cells.
+[INFO DPL-0321] Collected 0 wide cells.
+[INFO DPL-0322] Image (20240, 21760) - (5179600, 4577760)
+[INFO DPL-0310] Assigned 469763 cells into segments.  Movement in X-direction is 0.000000, movement in Y-direction is 0.000000.
+[INFO DPL-0313] Found 0 cells in wrong regions.
+[INFO DPL-0315] Found 0 row alignment problems.
+[INFO DPL-0314] Found 0 site alignment problems.
+[INFO DPL-0311] Found 0 overlaps between adjacent cells.
+[INFO DPL-0312] Found 0 edge spacing violations and 0 padding violations.
+[INFO DPL-0303] Running algorithm for independent set matching.
+[INFO DPL-0300] Set matching objective is wirelength.
+[INFO DPL-0301] Pass   1 of matching; objective is 2.574415e+10.
+[INFO DPL-0302] End of matching; objective is 2.574034e+10, improvement is 0.01 percent.
+[INFO DPL-0303] Running algorithm for global swaps.
+[INFO DPL-0306] Pass   1 of global swaps; hpwl is 2.556707e+10.
+[INFO DPL-0307] End of global swaps; objective is 2.556707e+10, improvement is 0.67 percent.
+[INFO DPL-0303] Running algorithm for vertical swaps.
+[INFO DPL-0308] Pass   1 of vertical swaps; hpwl is 2.550047e+10.
+[INFO DPL-0309] End of vertical swaps; objective is 2.550047e+10, improvement is 0.26 percent.
+[INFO DPL-0303] Running algorithm for reordering.
+[INFO DPL-0304] Pass   1 of reordering; objective is 2.549794e+10.
+[INFO DPL-0305] End of reordering; objective is 2.549794e+10, improvement is 0.01 percent.
+[INFO DPL-0303] Running algorithm for random improvement.
+[INFO DPL-0324] Random improver is using random generator.
+[INFO DPL-0325] Random improver is using hpwl objective.
+[INFO DPL-0326] Random improver cost string is (a).
+[INFO DPL-0332] End of pass, Generator random called 9395260 times.
+[INFO DPL-0335] Generator random, Cumulative attempts 9395260, swaps 812147, moves 3355839 since last reset.
+[INFO DPL-0333] End of pass, Objective hpwl, Initial cost 2.548822e+10, Scratch cost 2.529395e+10, Incremental cost 2.529395e+10, Mismatch? N
+[INFO DPL-0338] End of pass, Total cost is 2.529395e+10.
+[INFO DPL-0327] Pass   1 of random improver; improvement in cost is 0.76 percent.
+[INFO DPL-0328] End of random improver; improvement is 0.762180 percent.
+[INFO DPL-0380] Cell flipping.
+[INFO DPL-0382] Changed 0 cell orientations for row compatibility.
+[INFO DPL-0383] Performed 114996 cell flips.
+[INFO DPL-0384] End of flipping; objective is 2.506068e+10, improvement is 0.96 percent.
+[INFO DPL-0313] Found 0 cells in wrong regions.
+[INFO DPL-0315] Found 0 row alignment problems.
+[INFO DPL-0314] Found 0 site alignment problems.
+[INFO DPL-0311] Found 0 overlaps between adjacent cells.
+[INFO DPL-0312] Found 0 edge spacing violations and 0 padding violations.
+Place Optimization Analysis
+---------------------------------
+total attempts          9395260
+relocated cells          255720
+total displacement    1316570.2 u
+average displacement        5.1 u
+max displacement           16.1 u
+original HPWL        25745317.8 u
+improved HPWL        25061618.9 u
+delta HPWL                   -3 %
+
+Took 163 seconds: improve_placement -max_displacement "5 1"
+optimize_mirroring
+[INFO DPL-0020] Mirrored 24525 instances
+[INFO DPL-0021] HPWL before          25061618.9 u
+[INFO DPL-0022] HPWL after           25054376.3 u
+[INFO DPL-0023] HPWL delta               -0.0 %
+Took 11 seconds: optimize_mirroring
+[INFO FLW-0012] Placement violations .
+estimate_parasitics
+Took 15 seconds: estimate_parasitics
+write_sdc -no_timestamp ./results/sky130hd/sim/base/3_5_place_dp.sdc
+write_db ./results/sky130hd/sim/base/3_5_place_dp.odb
+Elapsed time: 3:27.45[h:]min:sec. CPU time: user 206.27 sys 4.53 (101%). Peak memory: 2961008KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_5_place_dp           .odb        207      211     1.02     2891 a9b76a99de
+3_5_place_dp           .sdc                                       d61b33d65b
+--- do-3_place 16:48:25
+cp ./results/sky130hd/sim/base/3_5_place_dp.sdc ./results/sky130hd/sim/base/3_place.sdc
+cp ./results/sky130hd/sim/base/3_5_place_dp.odb ./results/sky130hd/sim/base/3_place.odb
+--- do-4_cts 16:48:25
+cp ./results/sky130hd/sim/base/4_1_cts.sdc ./results/sky130hd/sim/base/4_cts.sdc
+cp ./results/sky130hd/sim/base/4_1_cts.odb ./results/sky130hd/sim/base/4_cts.odb
+cp: cannot stat './results/sky130hd/sim/base/4_1_cts.odb': No such file or directory
+make: *** [Makefile:601: do-4_cts] Error 1
+FAILED: do-4_cts
+=== DENS022-CONT start 16:49:32 ===
+--- do-4_1_cts 16:49:32
+/home/h18/orfs/flow/scripts/flow.sh 4_1_cts cts
+Running cts.tcl, stage 4_1_cts
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/3_place.odb
+read_sdc ./results/sky130hd/sim/base/3_place.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+clock_tree_synthesis -sink_clustering_enable -repair_clock_nets
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_16
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0007] Net "sys_clk" found for clock "core_clock".
+[INFO CTS-0010]  Clock net "sys_clk" has 133879 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net sys_clk.
+[INFO CTS-0028]  Total number of sinks: 133879.
+[INFO CTS-0060]  Register sinks will be clustered in groups of up to 12 and based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from clustering size of 12 and max clustering diameter of 234.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 14236.
+[INFO CTS-0024]  Normalized sink region: [(1.83364, 2.38634), (380.241, 335.835)].
+[INFO CTS-0025]     Width:  378.4072.
+[INFO CTS-0026]     Height: 333.4485.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 7118
+    Sub-region size: 189.2036 X 333.4485
+[INFO CTS-0034]     Segment length (rounded): 94.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 3559
+    Sub-region size: 189.2036 X 166.7242
+[INFO CTS-0034]     Segment length (rounded): 84.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 1780
+    Sub-region size: 94.6018 X 166.7242
+[INFO CTS-0034]     Segment length (rounded): 48.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 890
+    Sub-region size: 94.6018 X 83.3621
+[INFO CTS-0034]     Segment length (rounded): 42.
+ Level 5
+    Direction: Horizontal
+    Sinks per sub-region: 445
+    Sub-region size: 47.3009 X 83.3621
+[INFO CTS-0034]     Segment length (rounded): 24.
+ Level 6
+    Direction: Vertical
+    Sinks per sub-region: 223
+    Sub-region size: 47.3009 X 41.6811
+[INFO CTS-0034]     Segment length (rounded): 20.
+ Level 7
+    Direction: Horizontal
+    Sinks per sub-region: 112
+    Sub-region size: 23.6504 X 41.6811
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 8
+    Direction: Vertical
+    Sinks per sub-region: 56
+    Sub-region size: 23.6504 X 20.8405
+[INFO CTS-0034]     Segment length (rounded): 10.
+ Level 9
+    Direction: Horizontal
+    Sinks per sub-region: 28
+    Sub-region size: 11.8252 X 20.8405
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 10
+    Direction: Vertical
+    Sinks per sub-region: 14
+    Sub-region size: 11.8252 X 10.4203
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 11
+    Direction: Horizontal
+    Sinks per sub-region: 7
+    Sub-region size: 5.9126 X 10.4203
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 12
+    Direction: Vertical
+    Sinks per sub-region: 4
+    Sub-region size: 5.9126 X 5.2101
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 13
+    Direction: Horizontal
+    Sinks per sub-region: 2
+    Sub-region size: 2.9563 X 5.2101
+[INFO CTS-0034]     Segment length (rounded): 1.
+ Level 14
+    Direction: Vertical
+    Sinks per sub-region: 1
+    Sub-region size: 2.9563 X 2.6051
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (1911.535 um) and max number of sinks is 12.
+[INFO CTS-0035]  Number of sinks covered: 14236.
+[INFO CTS-0018]     Created 30918 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 15.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 15.
+[INFO CTS-0015]     Created 30918 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 1:14235, 2:18, 3:25, 4:39, 5:95, 6:208, 7:742, 8:2014, 9:3990, 10:4155, 11:2276, 12:674..
+[INFO CTS-0017]     Max level of the clock tree: 14.
+[INFO CTS-0098] Clock net "sys_clk"
+[INFO CTS-0099]  Sinks 134703
+[INFO CTS-0100]  Leaf buffers 14236
+[INFO CTS-0101]  Average sink wire length 9481.20 um
+[INFO CTS-0102]  Path depth 13 - 15
+[INFO CTS-0207]  Dummy loads inserted 824
+[INFO RSZ-0047] Found 131 long wires.
+[INFO RSZ-0048] Inserted 225 buffers in 131 nets.
+[INFO CTS-0500] Runtime: 24.12s
+Took 24 seconds: clock_tree_synthesis -sink_clustering_enable -repair_clock_nets
+detailed_placement -quiet
+[INFO DPL-0009] Utilization: 35.9%
+[INFO DPL-0501] Legalized with 253566 moves: displacement total 632242.5 u, max 64.4 u; HPWL 27756285.7 -> 28091688.8 u (+1.2 %).
+[INFO DPL-0500] Runtime: 45.39s
+Took 46 seconds: detailed_placement -quiet
+estimate_parasitics
+Took 5 seconds: estimate_parasitics
+write_sdc -no_timestamp ./results/sky130hd/sim/base/4_1_cts.sdc
+write_db ./results/sky130hd/sim/base/4_1_cts.odb
+Elapsed time: 1:21.85[h:]min:sec. CPU time: user 90.47 sys 5.10 (116%). Peak memory: 3958380KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+4_1_cts                .odb         81       96     1.17     3865 f4a5287bfb
+4_1_cts                .sdc                                       d9c1c79ffe
+--- do-4_cts 16:50:54
+cp ./results/sky130hd/sim/base/4_1_cts.sdc ./results/sky130hd/sim/base/4_cts.sdc
+cp ./results/sky130hd/sim/base/4_1_cts.odb ./results/sky130hd/sim/base/4_cts.odb
+--- do-5_1_grt 16:50:55
+/home/h18/orfs/flow/scripts/flow.sh 5_1_grt global_route
+Running global_route.tcl, stage 5_1_grt
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/4_cts.odb
+read_sdc ./results/sky130hd/sim/base/4_cts.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+source /mnt/c/1/course-plan/run/wp3-p3/pre_grt_repair.tcl
+PRE_GRT_REPAIR: begin (guide 5.A step 4)
+PRE_GRT_REPAIR: estimate done, running repair_design
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |    544393
+     1000 |     +0.0% |       0 |       0 |             0 |    543393
+     2000 |     +0.0% |       0 |       0 |             0 |    542393
+     3000 |     +0.0% |       0 |       0 |             0 |    541393
+     4000 |     +0.0% |       0 |       0 |             0 |    540393
+     5000 |     +0.0% |       0 |       0 |             0 |    539393
+     6000 |     +0.0% |       0 |       0 |             0 |    538393
+     7000 |     +0.0% |       0 |       0 |             0 |    537393
+     8000 |     +0.0% |       0 |       0 |             0 |    536393
+     9000 |     +0.0% |       0 |       0 |             0 |    535393
+    10000 |     +0.0% |       0 |       0 |             0 |    534393
+    11000 |     +0.0% |       0 |       0 |             0 |    533393
+    12000 |     +0.0% |       0 |       0 |             0 |    532393
+    13000 |     +0.0% |       0 |       0 |             0 |    531393
+    14000 |     +0.0% |       0 |       0 |             0 |    530393
+    15000 |     +0.0% |       0 |       0 |             0 |    529393
+    16000 |     +0.0% |       0 |       0 |             0 |    528393
+    17000 |     +0.0% |       0 |       0 |             0 |    527393
+    18000 |     +0.0% |       0 |       0 |             0 |    526393
+    19000 |     +0.0% |       0 |       0 |             0 |    525393
+    20000 |     +0.0% |       0 |       0 |             0 |    524393
+    21000 |     +0.0% |       0 |       0 |             0 |    523393
+    22000 |     +0.0% |       0 |       0 |             0 |    522393
+    23000 |     +0.0% |       0 |       0 |             0 |    521393
+    24000 |     +0.0% |       0 |       0 |             0 |    520393
+    25000 |     +0.0% |       0 |       0 |             0 |    519393
+    26000 |     +0.0% |       0 |       0 |             0 |    518393
+    27000 |     +0.0% |       0 |       0 |             0 |    517393
+    28000 |     +0.0% |       0 |       0 |             0 |    516393
+    29000 |     +0.0% |       0 |       0 |             0 |    515393
+    30000 |     +0.0% |       0 |       0 |             0 |    514393
+    31000 |     +0.0% |       0 |       0 |             0 |    513393
+    32000 |     +0.0% |       0 |       0 |             0 |    512393
+    33000 |     +0.0% |       0 |       0 |             0 |    511393
+    34000 |     +0.0% |       0 |       0 |             0 |    510393
+    35000 |     +0.0% |       0 |       0 |             0 |    509393
+    36000 |     +0.0% |       0 |       0 |             0 |    508393
+    37000 |     +0.0% |       0 |       0 |             0 |    507393
+    38000 |     +0.0% |       0 |       0 |             0 |    506393
+    39000 |     +0.0% |       0 |       0 |             0 |    505393
+    40000 |     +0.0% |       0 |       0 |             0 |    504393
+    41000 |     +0.0% |       0 |       0 |             0 |    503393
+    42000 |     +0.0% |       0 |       0 |             0 |    502393
+    43000 |     +0.0% |       0 |       0 |             0 |    501393
+    44000 |     +0.0% |       0 |       0 |             0 |    500393
+    45000 |     +0.0% |       0 |       0 |             0 |    499393
+    46000 |     +0.0% |       0 |       0 |             0 |    498393
+    47000 |     +0.0% |       0 |       0 |             0 |    497393
+    48000 |     +0.0% |       0 |       0 |             0 |    496393
+    49000 |     +0.0% |       0 |       0 |             0 |    495393
+    50000 |     +0.0% |       0 |       0 |             0 |    494393
+    51000 |     +0.0% |       0 |       0 |             0 |    493393
+    52000 |     +0.0% |       0 |       0 |             0 |    492393
+    53000 |     +0.0% |       0 |       0 |             0 |    491393
+    54000 |     +0.0% |       0 |       0 |             0 |    490393
+    55000 |     +0.0% |       0 |       0 |             0 |    489393
+    56000 |     +0.0% |       0 |       0 |             0 |    488393
+    57000 |     +0.0% |       0 |       0 |             0 |    487393
+    58000 |     +0.0% |       0 |       0 |             0 |    486393
+    59000 |     +0.0% |       1 |       0 |             1 |    485393
+    60000 |     +0.0% |       1 |       0 |             1 |    484393
+    61000 |     +0.0% |       1 |       0 |             1 |    483393
+    62000 |     +0.0% |       1 |       0 |             1 |    482393
+    63000 |     +0.0% |       1 |       0 |             1 |    481393
+    64000 |     +0.0% |       1 |       0 |             1 |    480393
+    65000 |     +0.0% |       1 |       0 |             1 |    479393
+    66000 |     +0.0% |       1 |       0 |             1 |    478393
+    67000 |     +0.0% |       1 |       0 |             1 |    477393
+    68000 |     +0.0% |       1 |       0 |             1 |    476393
+    69000 |     +0.0% |       1 |       0 |             1 |    475393
+    70000 |     +0.0% |       1 |       0 |             1 |    474393
+    71000 |     +0.0% |       1 |       0 |             1 |    473393
+    72000 |     +0.0% |       1 |       0 |             1 |    472393
+    73000 |     +0.0% |       1 |       0 |             1 |    471393
+    74000 |     +0.0% |       1 |       0 |             1 |    470393
+    75000 |     +0.0% |       1 |       0 |             1 |    469393
+    76000 |     +0.0% |       1 |       0 |             1 |    468393
+    77000 |     +0.0% |       1 |       0 |             1 |    467393
+    78000 |     +0.0% |       1 |       0 |             1 |    466393
+    79000 |     +0.0% |       1 |       0 |             1 |    465393
+    80000 |     +0.0% |       1 |       0 |             1 |    464393
+    81000 |     +0.0% |       1 |       0 |             1 |    463393
+    82000 |     +0.0% |       1 |       0 |             1 |    462393
+    83000 |     +0.0% |       1 |       0 |             1 |    461393
+    84000 |     +0.0% |       1 |       0 |             1 |    460393
+    85000 |     +0.0% |       1 |       0 |             1 |    459393
+    86000 |     +0.0% |       1 |       1 |             2 |    458393
+    87000 |     +0.0% |       1 |       1 |             2 |    457393
+    88000 |     +0.0% |       1 |       1 |             2 |    456393
+    89000 |     +0.0% |       1 |       1 |             2 |    455393
+    90000 |     +0.0% |       1 |       1 |             2 |    454393
+    91000 |     +0.0% |       1 |       1 |             2 |    453393
+    92000 |     +0.0% |       1 |       1 |             2 |    452393
+    93000 |     +0.0% |       1 |       1 |             2 |    451393
+    94000 |     +0.0% |       1 |       1 |             2 |    450393
+    95000 |     +0.0% |       1 |       1 |             2 |    449393
+    96000 |     +0.0% |       1 |       1 |             2 |    448393
+    97000 |     +0.0% |       1 |       1 |             2 |    447393
+    98000 |     +0.0% |       1 |       1 |             2 |    446393
+    99000 |     +0.0% |       1 |       1 |             2 |    445393
+   100000 |     +0.0% |       1 |       1 |             2 |    444393
+   101000 |     +0.0% |       1 |       1 |             2 |    443393
+   102000 |     +0.0% |       1 |       1 |             2 |    442393
+   103000 |     +0.0% |       2 |       2 |             3 |    441393
+   104000 |     +0.0% |       2 |       2 |             3 |    440393
+   105000 |     +0.0% |       2 |       2 |             3 |    439393
+   106000 |     +0.0% |       2 |       2 |             3 |    438393
+   107000 |     +0.0% |       2 |       2 |             3 |    437393
+   108000 |     +0.0% |       2 |       2 |             3 |    436393
+   109000 |     +0.0% |       2 |       2 |             3 |    435393
+   110000 |     +0.0% |       2 |       2 |             3 |    434393
+   111000 |     +0.0% |       2 |       2 |             3 |    433393
+   112000 |     +0.0% |       2 |       2 |             3 |    432393
+   113000 |     +0.0% |       2 |       2 |             3 |    431393
+   114000 |     +0.0% |       2 |       2 |             3 |    430393
+   115000 |     +0.0% |       2 |       2 |             3 |    429393
+   116000 |     +0.0% |       2 |       2 |             3 |    428393
+   117000 |     +0.0% |       2 |       2 |             3 |    427393
+   118000 |     +0.0% |       2 |       2 |             3 |    426393
+   119000 |     +0.0% |       2 |       2 |             3 |    425393
+   120000 |     +0.0% |       2 |       2 |             3 |    424393
+   121000 |     +0.0% |       2 |       2 |             3 |    423393
+   122000 |     +0.0% |       2 |       2 |             3 |    422393
+   123000 |     +0.0% |       2 |       2 |             3 |    421393
+   124000 |     +0.0% |       2 |       2 |             3 |    420393
+   125000 |     +0.0% |       2 |       2 |             3 |    419393
+   126000 |     +0.0% |       2 |       2 |             3 |    418393
+   127000 |     +0.0% |       2 |       2 |             3 |    417393
+   128000 |     +0.0% |       2 |       2 |             3 |    416393
+   129000 |     +0.0% |       2 |       2 |             3 |    415393
+   130000 |     +0.0% |       2 |       2 |             3 |    414393
+   131000 |     +0.0% |       2 |       2 |             3 |    413393
+   132000 |     +0.0% |       2 |       2 |             3 |    412393
+   133000 |     +0.0% |       2 |       2 |             3 |    411393
+   134000 |     +0.0% |       2 |       2 |             3 |    410393
+   135000 |     +0.0% |       2 |       2 |             3 |    409393
+   136000 |     +0.0% |       2 |       2 |             3 |    408393
+   137000 |     +0.0% |       2 |       2 |             3 |    407393
+   138000 |     +0.0% |       2 |       2 |             3 |    406393
+   139000 |     +0.0% |       2 |       2 |             3 |    405393
+   140000 |     +0.0% |       2 |       2 |             3 |    404393
+   141000 |     +0.0% |       2 |       2 |             3 |    403393
+   142000 |     +0.0% |       2 |       2 |             3 |    402393
+   143000 |     +0.0% |       2 |       2 |             3 |    401393
+   144000 |     +0.0% |       2 |       2 |             3 |    400393
+   145000 |     +0.0% |       2 |       2 |             3 |    399393
+   146000 |     +0.0% |       2 |       2 |             3 |    398393
+   147000 |     +0.0% |       2 |       2 |             3 |    397393
+   148000 |     +0.0% |       2 |       2 |             3 |    396393
+   149000 |     +0.0% |       2 |       2 |             3 |    395393
+   150000 |     +0.0% |       2 |       2 |             3 |    394393
+   151000 |     +0.0% |       2 |       5 |             6 |    393393
+   152000 |     +0.0% |       2 |       5 |             6 |    392393
+   153000 |     +0.0% |       2 |       5 |             6 |    391393
+   154000 |     +0.0% |       2 |       5 |             6 |    390393
+   155000 |     +0.0% |       2 |       5 |             6 |    389393
+   156000 |     +0.0% |       2 |       5 |             6 |    388393
+   157000 |     +0.0% |       2 |       8 |             9 |    387393
+   158000 |     +0.0% |       2 |       8 |             9 |    386393
+   159000 |     +0.0% |       2 |       8 |             9 |    385393
+   160000 |     +0.0% |       2 |       8 |             9 |    384393
+   161000 |     +0.0% |       2 |      10 |            11 |    383393
+   162000 |     +0.0% |       2 |      10 |            11 |    382393
+   163000 |     +0.0% |       2 |      10 |            11 |    381393
+   164000 |     +0.0% |       2 |      10 |            11 |    380393
+   165000 |     +0.0% |       2 |      11 |            12 |    379393
+   166000 |     +0.0% |       2 |      12 |            13 |    378393
+   167000 |     +0.0% |       2 |      12 |            13 |    377393
+   168000 |     +0.0% |       2 |      12 |            13 |    376393
+   169000 |     +0.0% |       2 |      12 |            13 |    375393
+   170000 |     +0.0% |       2 |      12 |            13 |    374393
+   171000 |     +0.0% |       2 |      13 |            14 |    373393
+   172000 |     +0.0% |       2 |      13 |            14 |    372393
+   173000 |     +0.0% |       2 |      13 |            14 |    371393
+   174000 |     +0.0% |       2 |      13 |            14 |    370393
+   175000 |     +0.0% |       2 |      13 |            14 |    369393
+   176000 |     +0.0% |       2 |      13 |            14 |    368393
+   177000 |     +0.0% |       2 |      13 |            14 |    367393
+   178000 |     +0.0% |       2 |      13 |            14 |    366393
+   179000 |     +0.0% |       2 |      13 |            14 |    365393
+   180000 |     +0.0% |       3 |      13 |            15 |    364393
+   181000 |     +0.0% |       3 |      13 |            15 |    363393
+   182000 |     +0.0% |       3 |      13 |            15 |    362393
+   183000 |     +0.0% |       3 |      13 |            15 |    361393
+   184000 |     +0.0% |       3 |      13 |            15 |    360393
+   185000 |     +0.0% |       3 |      13 |            15 |    359393
+   186000 |     +0.0% |       3 |      13 |            15 |    358393
+   187000 |     +0.0% |       3 |      13 |            15 |    357393
+   188000 |     +0.0% |       3 |      13 |            15 |    356393
+   189000 |     +0.0% |       3 |      13 |            15 |    355393
+   190000 |     +0.0% |       3 |      13 |            15 |    354393
+   191000 |     +0.0% |       3 |      13 |            15 |    353393
+   192000 |     +0.0% |       3 |      13 |            15 |    352393
+   193000 |     +0.0% |       3 |      13 |            15 |    351393
+   194000 |     +0.0% |       3 |      13 |            15 |    350393
+   195000 |     +0.0% |       3 |      13 |            15 |    349393
+   196000 |     +0.0% |       3 |      13 |            15 |    348393
+   197000 |     +0.0% |       3 |      13 |            15 |    347393
+   198000 |     +0.0% |       3 |      13 |            15 |    346393
+   199000 |     +0.0% |       3 |      13 |            15 |    345393
+   200000 |     +0.0% |       3 |      13 |            15 |    344393
+   201000 |     +0.0% |       3 |      13 |            15 |    343393
+   202000 |     +0.0% |       3 |      13 |            15 |    342393
+   203000 |     +0.0% |       3 |      15 |            17 |    341393
+   204000 |     +0.0% |       3 |      15 |            17 |    340393
+   205000 |     +0.0% |       3 |      16 |            18 |    339393
+   206000 |     +0.0% |       3 |      16 |            18 |    338393
+   207000 |     +0.0% |       3 |      16 |            18 |    337393
+   208000 |     +0.0% |       3 |      16 |            18 |    336393
+   209000 |     +0.0% |       3 |      16 |            18 |    335393
+   210000 |     +0.0% |       3 |      16 |            18 |    334393
+   211000 |     +0.0% |       3 |      16 |            18 |    333393
+   212000 |     +0.0% |       3 |      16 |            18 |    332393
+   213000 |     +0.0% |       3 |      16 |            18 |    331393
+   214000 |     +0.0% |       3 |      16 |            18 |    330393
+   215000 |     +0.0% |       3 |      16 |            18 |    329393
+   216000 |     +0.0% |       3 |      16 |            18 |    328393
+   217000 |     +0.0% |       3 |      16 |            18 |    327393
+   218000 |     +0.0% |       3 |      17 |            19 |    326393
+   219000 |     +0.0% |       3 |      17 |            19 |    325393
+   220000 |     +0.0% |       3 |      17 |            19 |    324393
+   221000 |     +0.0% |       3 |      22 |            24 |    323393
+   222000 |     +0.0% |       3 |      22 |            24 |    322393
+   223000 |     +0.0% |       3 |      22 |            24 |    321393
+   224000 |     +0.0% |       3 |      22 |            24 |    320393
+   225000 |     +0.0% |       3 |      22 |            24 |    319393
+   226000 |     +0.0% |       3 |      22 |            24 |    318393
+   227000 |     +0.0% |       3 |      22 |            24 |    317393
+   228000 |     +0.0% |       3 |      22 |            24 |    316393
+   229000 |     +0.0% |       3 |      25 |            27 |    315393
+   230000 |     +0.0% |       3 |      25 |            27 |    314393
+   231000 |     +0.0% |       3 |      26 |            28 |    313393
+   232000 |     +0.0% |       3 |      26 |            28 |    312393
+   233000 |     +0.0% |       3 |      26 |            28 |    311393
+   234000 |     +0.0% |       3 |      26 |            28 |    310393
+   235000 |     +0.0% |       3 |      26 |            28 |    309393
+   236000 |     +0.0% |       3 |      26 |            28 |    308393
+   237000 |     +0.0% |       3 |      40 |            42 |    307393
+   238000 |     +0.0% |       3 |      40 |            42 |    306393
+   239000 |     +0.0% |       3 |      40 |            42 |    305393
+   240000 |     +0.0% |       3 |      40 |            42 |    304393
+   241000 |     +0.0% |       3 |      40 |            42 |    303393
+   242000 |     +0.0% |       3 |      40 |            42 |    302393
+   243000 |     +0.0% |       3 |      40 |            42 |    301393
+   244000 |     +0.0% |       3 |      40 |            42 |    300393
+   245000 |     +0.0% |       3 |      55 |            57 |    299393
+   246000 |     +0.0% |       3 |      55 |            57 |    298393
+   247000 |     +0.0% |       3 |      55 |            57 |    297393
+   248000 |     +0.0% |       3 |      61 |            63 |    296393
+   249000 |     +0.0% |       3 |      61 |            63 |    295393
+   250000 |     +0.0% |       3 |      61 |            63 |    294393
+   251000 |     +0.0% |       3 |      61 |            63 |    293393
+   252000 |     +0.0% |       3 |      61 |            63 |    292393
+   253000 |     +0.0% |       3 |      61 |            63 |    291393
+   254000 |     +0.0% |       3 |      69 |            71 |    290393
+   255000 |     +0.0% |       3 |      70 |            72 |    289393
+   256000 |     +0.0% |       3 |      71 |            73 |    288393
+   257000 |     +0.0% |       3 |      72 |            74 |    287393
+   258000 |     +0.0% |       3 |      72 |            74 |    286393
+   259000 |     +0.0% |       3 |      72 |            74 |    285393
+   260000 |     +0.0% |       3 |      72 |            74 |    284393
+   261000 |     +0.0% |       3 |      81 |            83 |    283393
+   262000 |     +0.0% |       3 |      81 |            83 |    282393
+   263000 |     +0.0% |       3 |      81 |            83 |    281393
+   264000 |     +0.0% |       3 |      81 |            83 |    280393
+   265000 |     +0.0% |       3 |      81 |            83 |    279393
+   266000 |     +0.0% |       3 |      81 |            83 |    278393
+   267000 |     +0.0% |       3 |      81 |            83 |    277393
+   268000 |     +0.0% |       3 |      81 |            83 |    276393
+   269000 |     +0.0% |       3 |      87 |            89 |    275393
+   270000 |     +0.0% |       3 |      87 |            89 |    274393
+   271000 |     +0.0% |       3 |      87 |            89 |    273393
+   272000 |     +0.0% |       3 |      89 |            91 |    272393
+   273000 |     +0.0% |       3 |      90 |            92 |    271393
+   274000 |     +0.0% |       3 |      90 |            92 |    270393
+   275000 |     +0.0% |       3 |      90 |            92 |    269393
+   276000 |     +0.0% |       3 |      90 |            92 |    268393
+   277000 |     +0.0% |       3 |      95 |            97 |    267393
+   278000 |     +0.0% |       3 |      95 |            97 |    266393
+   279000 |     +0.0% |       3 |      96 |            98 |    265393
+   280000 |     +0.0% |       3 |      96 |            98 |    264393
+   281000 |     +0.0% |       3 |      98 |           100 |    263393
+   282000 |     +0.0% |       3 |      98 |           100 |    262393
+   283000 |     +0.0% |       3 |      98 |           100 |    261393
+   284000 |     +0.0% |       3 |      98 |           100 |    260393
+   285000 |     +0.0% |       3 |      98 |           100 |    259393
+   286000 |     +0.0% |       3 |     100 |           102 |    258393
+   287000 |     +0.0% |       3 |     100 |           102 |    257393
+   288000 |     +0.0% |       3 |     101 |           103 |    256393
+   289000 |     +0.0% |       3 |     101 |           103 |    255393
+   290000 |     +0.0% |       3 |     101 |           103 |    254393
+   291000 |     +0.0% |       3 |     101 |           103 |    253393
+   292000 |     +0.0% |       3 |     101 |           103 |    252393
+   293000 |     +0.0% |       3 |     101 |           103 |    251393
+   294000 |     +0.0% |       3 |     101 |           103 |    250393
+   295000 |     +0.0% |       3 |     101 |           103 |    249393
+   296000 |     +0.0% |       3 |     101 |           103 |    248393
+   297000 |     +0.0% |       3 |     101 |           103 |    247393
+   298000 |     +0.0% |       3 |     101 |           103 |    246393
+   299000 |     +0.0% |       3 |     101 |           103 |    245393
+   300000 |     +0.0% |       3 |     101 |           103 |    244393
+   301000 |     +0.0% |       3 |     101 |           103 |    243393
+   302000 |     +0.0% |       3 |     101 |           103 |    242393
+   303000 |     +0.0% |       3 |     102 |           104 |    241393
+   304000 |     +0.0% |       3 |     102 |           104 |    240393
+   305000 |     +0.0% |       3 |     102 |           104 |    239393
+   306000 |     +0.0% |       3 |     102 |           104 |    238393
+   307000 |     +0.0% |       3 |     102 |           104 |    237393
+   308000 |     +0.0% |       3 |     102 |           104 |    236393
+   309000 |     +0.0% |       3 |     102 |           104 |    235393
+   310000 |     +0.0% |       3 |     102 |           104 |    234393
+   311000 |     +0.0% |       3 |     102 |           104 |    233393
+   312000 |     +0.0% |       3 |     102 |           104 |    232393
+   313000 |     +0.0% |       3 |     102 |           104 |    231393
+   314000 |     +0.0% |       3 |     102 |           104 |    230393
+   315000 |     +0.0% |       3 |     102 |           104 |    229393
+   316000 |     +0.0% |       3 |     102 |           104 |    228393
+   317000 |     +0.0% |       3 |     102 |           104 |    227393
+   318000 |     +0.0% |       3 |     102 |           104 |    226393
+   319000 |     +0.0% |       3 |     102 |           104 |    225393
+   320000 |     +0.0% |       3 |     102 |           104 |    224393
+   321000 |     +0.0% |       3 |     102 |           104 |    223393
+   322000 |     +0.0% |       3 |     104 |           106 |    222393
+   323000 |     +0.0% |       3 |     104 |           106 |    221393
+   324000 |     +0.0% |       3 |     104 |           106 |    220393
+   325000 |     +0.0% |       3 |     104 |           106 |    219393
+   326000 |     +0.0% |       3 |     104 |           106 |    218393
+   327000 |     +0.0% |       3 |     104 |           106 |    217393
+   328000 |     +0.0% |       3 |     104 |           106 |    216393
+   329000 |     +0.0% |       3 |     104 |           106 |    215393
+   330000 |     +0.0% |       3 |     105 |           107 |    214393
+   331000 |     +0.0% |       3 |     105 |           107 |    213393
+   332000 |     +0.0% |       3 |     105 |           107 |    212393
+   333000 |     +0.0% |       3 |     105 |           107 |    211393
+   334000 |     +0.0% |       3 |     105 |           107 |    210393
+   335000 |     +0.0% |       3 |     105 |           107 |    209393
+   336000 |     +0.0% |       3 |     105 |           107 |    208393
+   337000 |     +0.0% |       3 |     105 |           107 |    207393
+   338000 |     +0.0% |       3 |     107 |           109 |    206393
+   339000 |     +0.0% |       3 |     107 |           109 |    205393
+   340000 |     +0.0% |       3 |     108 |           110 |    204393
+   341000 |     +0.0% |       3 |     108 |           110 |    203393
+   342000 |     +0.0% |       3 |     108 |           110 |    202393
+   343000 |     +0.0% |       3 |     108 |           110 |    201393
+   344000 |     +0.0% |       3 |     111 |           113 |    200393
+   345000 |     +0.0% |       3 |     111 |           113 |    199393
+   346000 |     +0.0% |       3 |     111 |           113 |    198393
+   347000 |     +0.0% |       3 |     111 |           113 |    197393
+   348000 |     +0.0% |       3 |     111 |           113 |    196393
+   349000 |     +0.0% |       3 |     111 |           113 |    195393
+   350000 |     +0.0% |       3 |     114 |           116 |    194393
+   351000 |     +0.0% |       3 |     114 |           116 |    193393
+   352000 |     +0.0% |       3 |     114 |           116 |    192393
+   353000 |     +0.0% |       3 |     114 |           116 |    191393
+   354000 |     +0.0% |       3 |     114 |           116 |    190393
+   355000 |     +0.0% |       3 |     114 |           116 |    189393
+   356000 |     +0.0% |       3 |     119 |           121 |    188393
+   357000 |     +0.0% |       3 |     119 |           121 |    187393
+   358000 |     +0.0% |       3 |     119 |           121 |    186393
+   359000 |     +0.0% |       3 |     120 |           122 |    185393
+   360000 |     +0.0% |       3 |     120 |           122 |    184393
+   361000 |     +0.0% |       3 |     120 |           122 |    183393
+   362000 |     +0.0% |       3 |     120 |           122 |    182393
+   363000 |     +0.0% |       3 |     129 |           131 |    181393
+   364000 |     +0.0% |       3 |     129 |           131 |    180393
+   365000 |     +0.0% |       3 |     129 |           131 |    179393
+   366000 |     +0.0% |       3 |     130 |           132 |    178393
+   367000 |     +0.0% |       3 |     130 |           132 |    177393
+   368000 |     +0.0% |       3 |     130 |           132 |    176393
+   369000 |     +0.0% |       3 |     130 |           132 |    175393
+   370000 |     +0.0% |       3 |     130 |           132 |    174393
+   371000 |     +0.0% |       3 |     132 |           134 |    173393
+   372000 |     +0.0% |       3 |     132 |           134 |    172393
+   373000 |     +0.0% |       3 |     132 |           134 |    171393
+   374000 |     +0.0% |       3 |     132 |           134 |    170393
+   375000 |     +0.0% |       3 |     132 |           134 |    169393
+   376000 |     +0.0% |       3 |     132 |           134 |    168393
+   377000 |     +0.0% |       3 |     132 |           134 |    167393
+   378000 |     +0.0% |       3 |     132 |           134 |    166393
+   379000 |     +0.0% |       3 |     132 |           134 |    165393
+   380000 |     +0.0% |       3 |     132 |           134 |    164393
+   381000 |     +0.0% |       3 |     132 |           134 |    163393
+   382000 |     +0.0% |       3 |     132 |           134 |    162393
+   383000 |     +0.0% |       3 |     132 |           134 |    161393
+   384000 |     +0.0% |       3 |     132 |           134 |    160393
+   385000 |     +0.0% |       3 |     132 |           134 |    159393
+   386000 |     +0.0% |       3 |     132 |           134 |    158393
+   387000 |     +0.0% |       3 |     132 |           134 |    157393
+   388000 |     +0.0% |       3 |     132 |           134 |    156393
+   389000 |     +0.0% |       3 |     132 |           134 |    155393
+   390000 |     +0.0% |       3 |     132 |           134 |    154393
+   391000 |     +0.0% |       3 |     132 |           134 |    153393
+   392000 |     +0.0% |       3 |     132 |           134 |    152393
+   393000 |     +0.0% |       3 |     132 |           134 |    151393
+   394000 |     +0.0% |       3 |     132 |           134 |    150393
+   395000 |     +0.0% |       3 |     132 |           134 |    149393
+   396000 |     +0.0% |       3 |     132 |           134 |    148393
+   397000 |     +0.0% |       3 |     132 |           134 |    147393
+   398000 |     +0.0% |       3 |     132 |           134 |    146393
+   399000 |     +0.0% |       3 |     132 |           134 |    145393
+   400000 |     +0.0% |       3 |     132 |           134 |    144393
+   401000 |     +0.0% |       3 |     132 |           134 |    143393
+   402000 |     +0.0% |       3 |     132 |           134 |    142393
+   403000 |     +0.0% |       3 |     132 |           134 |    141393
+   404000 |     +0.0% |       3 |     132 |           134 |    140393
+   405000 |     +0.0% |       3 |     132 |           134 |    139393
+   406000 |     +0.0% |       3 |     132 |           134 |    138393
+   407000 |     +0.0% |       3 |     132 |           134 |    137393
+   408000 |     +0.0% |       3 |     132 |           134 |    136393
+   409000 |     +0.0% |       3 |     132 |           134 |    135393
+   410000 |     +0.0% |       3 |     132 |           134 |    134393
+   411000 |     +0.0% |       3 |     132 |           134 |    133393
+   412000 |     +0.0% |       3 |     132 |           134 |    132393
+   413000 |     +0.0% |       3 |     132 |           134 |    131393
+   414000 |     +0.0% |       3 |     132 |           134 |    130393
+   415000 |     +0.0% |       3 |     132 |           134 |    129393
+   416000 |     +0.0% |       3 |     132 |           134 |    128393
+   417000 |     +0.0% |       3 |     132 |           134 |    127393
+   418000 |     +0.0% |       3 |     132 |           134 |    126393
+   419000 |     +0.0% |       3 |     132 |           134 |    125393
+   420000 |     +0.0% |       3 |     132 |           134 |    124393
+   421000 |     +0.0% |       3 |     132 |           134 |    123393
+   422000 |     +0.0% |       3 |     132 |           134 |    122393
+   423000 |     +0.0% |       3 |     132 |           134 |    121393
+   424000 |     +0.0% |       3 |     132 |           134 |    120393
+   425000 |     +0.0% |       3 |     132 |           134 |    119393
+   426000 |     +0.0% |       3 |     132 |           134 |    118393
+   427000 |     +0.0% |       3 |     132 |           134 |    117393
+   428000 |     +0.0% |       3 |     132 |           134 |    116393
+   429000 |     +0.0% |       3 |     132 |           134 |    115393
+   430000 |     +0.0% |       3 |     132 |           134 |    114393
+   431000 |     +0.0% |       3 |     132 |           134 |    113393
+   432000 |     +0.0% |       3 |     132 |           134 |    112393
+   433000 |     +0.0% |       3 |     132 |           134 |    111393
+   434000 |     +0.0% |       3 |     132 |           134 |    110393
+   435000 |     +0.0% |       3 |     132 |           134 |    109393
+   436000 |     +0.0% |       3 |     132 |           134 |    108393
+   437000 |     +0.0% |       3 |     132 |           134 |    107393
+   438000 |     +0.0% |       3 |     132 |           134 |    106393
+   439000 |     +0.0% |       3 |     132 |           134 |    105393
+   440000 |     +0.0% |       3 |     132 |           134 |    104393
+   441000 |     +0.0% |       3 |     132 |           134 |    103393
+   442000 |     +0.0% |       3 |     132 |           134 |    102393
+   443000 |     +0.0% |       3 |     132 |           134 |    101393
+   444000 |     +0.0% |       3 |     132 |           134 |    100393
+   445000 |     +0.0% |       3 |     132 |           134 |     99393
+   446000 |     +0.0% |       3 |     132 |           134 |     98393
+   447000 |     +0.0% |       3 |     132 |           134 |     97393
+   448000 |     +0.0% |       3 |     132 |           134 |     96393
+   449000 |     +0.0% |       3 |     132 |           134 |     95393
+   450000 |     +0.0% |       3 |     132 |           134 |     94393
+   451000 |     +0.0% |       3 |     132 |           134 |     93393
+   452000 |     +0.0% |       3 |     132 |           134 |     92393
+   453000 |     +0.0% |       3 |     132 |           134 |     91393
+   454000 |     +0.0% |       3 |     132 |           134 |     90393
+   455000 |     +0.0% |       3 |     132 |           134 |     89393
+   456000 |     +0.0% |       3 |     132 |           134 |     88393
+   457000 |     +0.0% |       3 |     132 |           134 |     87393
+   458000 |     +0.0% |       3 |     132 |           134 |     86393
+   459000 |     +0.0% |       3 |     132 |           134 |     85393
+   460000 |     +0.0% |       3 |     132 |           134 |     84393
+   461000 |     +0.0% |       3 |     132 |           134 |     83393
+   462000 |     +0.0% |       3 |     132 |           134 |     82393
+   463000 |     +0.0% |       3 |     132 |           134 |     81393
+   464000 |     +0.0% |       3 |     132 |           134 |     80393
+   465000 |     +0.0% |       3 |     132 |           134 |     79393
+   466000 |     +0.0% |       3 |     132 |           134 |     78393
+   467000 |     +0.0% |       3 |     132 |           134 |     77393
+   468000 |     +0.0% |       3 |     132 |           134 |     76393
+   469000 |     +0.0% |       3 |     132 |           134 |     75393
+   470000 |     +0.0% |       3 |     132 |           134 |     74393
+   471000 |     +0.0% |       3 |     132 |           134 |     73393
+   472000 |     +0.0% |       3 |     132 |           134 |     72393
+   473000 |     +0.0% |       3 |     132 |           134 |     71393
+   474000 |     +0.0% |       3 |     132 |           134 |     70393
+   475000 |     +0.0% |       3 |     132 |           134 |     69393
+   476000 |     +0.0% |       3 |     132 |           134 |     68393
+   477000 |     +0.0% |       3 |     132 |           134 |     67393
+   478000 |     +0.0% |       3 |     132 |           134 |     66393
+   479000 |     +0.0% |       3 |     132 |           134 |     65393
+   480000 |     +0.0% |       3 |     132 |           134 |     64393
+   481000 |     +0.0% |       3 |     132 |           134 |     63393
+   482000 |     +0.0% |       3 |     132 |           134 |     62393
+   483000 |     +0.0% |       3 |     132 |           134 |     61393
+   484000 |     +0.0% |       3 |     132 |           134 |     60393
+   485000 |     +0.0% |       3 |     132 |           134 |     59393
+   486000 |     +0.0% |       3 |     132 |           134 |     58393
+   487000 |     +0.0% |       3 |     132 |           134 |     57393
+   488000 |     +0.0% |       3 |     132 |           134 |     56393
+   489000 |     +0.0% |       3 |     132 |           134 |     55393
+   490000 |     +0.0% |       3 |     132 |           134 |     54393
+   491000 |     +0.0% |       3 |     132 |           134 |     53393
+   492000 |     +0.0% |       3 |     132 |           134 |     52393
+   493000 |     +0.0% |       3 |     132 |           134 |     51393
+   494000 |     +0.0% |       3 |     132 |           134 |     50393
+   495000 |     +0.0% |       3 |     132 |           134 |     49393
+   496000 |     +0.0% |       3 |     132 |           134 |     48393
+   497000 |     +0.0% |       3 |     132 |           134 |     47393
+   498000 |     +0.0% |       3 |     132 |           134 |     46393
+   499000 |     +0.0% |       3 |     132 |           134 |     45393
+   500000 |     +0.0% |       3 |     132 |           134 |     44393
+   501000 |     +0.0% |       3 |     132 |           134 |     43393
+   502000 |     +0.0% |       3 |     132 |           134 |     42393
+   503000 |     +0.0% |       3 |     132 |           134 |     41393
+   504000 |     +0.0% |       3 |     132 |           134 |     40393
+   505000 |     +0.0% |       3 |     132 |           134 |     39393
+   506000 |     +0.0% |       3 |     132 |           134 |     38393
+   507000 |     +0.0% |       3 |     132 |           134 |     37393
+   508000 |     +0.0% |       3 |     132 |           134 |     36393
+   509000 |     +0.0% |       3 |     132 |           134 |     35393
+   510000 |     +0.0% |       3 |     132 |           134 |     34393
+   511000 |     +0.0% |       3 |     132 |           134 |     33393
+   512000 |     +0.0% |       3 |     132 |           134 |     32393
+   513000 |     +0.0% |       3 |     132 |           134 |     31393
+   514000 |     +0.0% |       3 |     132 |           134 |     30393
+   515000 |     +0.0% |       3 |     132 |           134 |     29393
+   516000 |     +0.0% |       3 |     132 |           134 |     28393
+   517000 |     +0.0% |       3 |     132 |           134 |     27393
+   518000 |     +0.0% |       3 |     132 |           134 |     26393
+   519000 |     +0.0% |       3 |     132 |           134 |     25393
+   520000 |     +0.0% |       3 |     132 |           134 |     24393
+   521000 |     +0.0% |       3 |     132 |           134 |     23393
+   522000 |     +0.0% |       3 |     132 |           134 |     22393
+   523000 |     +0.0% |       3 |     132 |           134 |     21393
+   524000 |     +0.0% |       3 |     132 |           134 |     20393
+   525000 |     +0.0% |       3 |     132 |           134 |     19393
+   526000 |     +0.0% |       3 |     132 |           134 |     18393
+   527000 |     +0.0% |       3 |     132 |           134 |     17393
+   528000 |     +0.0% |       3 |     132 |           134 |     16393
+   529000 |     +0.0% |       3 |     132 |           134 |     15393
+   530000 |     +0.0% |       3 |     132 |           134 |     14393
+   531000 |     +0.0% |       3 |     132 |           134 |     13393
+   532000 |     +0.0% |       3 |     132 |           134 |     12393
+   533000 |     +0.0% |       3 |     132 |           134 |     11393
+   534000 |     +0.0% |       3 |     132 |           134 |     10393
+   535000 |     +0.0% |       3 |     132 |           134 |      9393
+   536000 |     +0.0% |       3 |     132 |           134 |      8393
+   537000 |     +0.0% |       3 |     132 |           134 |      7393
+   538000 |     +0.0% |       3 |     132 |           134 |      6393
+   539000 |     +0.0% |       3 |     132 |           134 |      5393
+   540000 |     +0.0% |       3 |     132 |           134 |      4393
+   541000 |     +0.0% |       3 |     132 |           134 |      3393
+   542000 |     +0.0% |       3 |     132 |           134 |      2393
+   543000 |     +0.0% |       3 |     132 |           134 |      1393
+   544000 |     +0.0% |       3 |     132 |           134 |       393
+    final |     +0.0% |       3 |     132 |           134 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 4 slew violations.
+[INFO RSZ-0036] Found 130 capacitance violations.
+[INFO RSZ-0039] Resized 3 instances.
+[INFO RSZ-0038] Inserted 132 buffers in 134 nets.
+[INFO RSZ-0504] Runtime: 39.02s
+PRE_GRT_REPAIR: repair_design done, legalizing
+[INFO DPL-0006] Core area: 23506044.16 um^2
+[INFO DPL-0007] Movable instances area: 8050986.53 um^2
+[INFO DPL-0008] Fixed instances area within core: 391325.31 um^2
+[INFO DPL-0009] Utilization: 35.9%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 814622 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |        179 |        21 |       158
+        1 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 1.
+[INFO DPL-0500] Runtime: 9.04s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                2204
+total displacement        656.4 u
+average displacement        0.0 u
+max displacement           14.2 u
+original HPWL        28093839.4 u
+legalized HPWL       28094091.9 u
+delta HPWL                    0 %
+
+PRE_GRT_REPAIR: done
+Took 69 seconds: source /mnt/c/1/course-plan/run/wp3-p3/pre_grt_repair.tcl
+pin_access
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     441
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   sim
+Die area:                 ( 0 0 ) ( 5200000 4600000 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     814622
+Number of terminals:      24
+Number of snets:          2
+Number of nets:           543645
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+  Complete 100000 instances.
+  Complete 200000 instances.
+  Complete 300000 instances.
+  Complete 400000 instances.
+  Complete 500000 instances.
+  Complete 600000 instances.
+  Complete 700000 instances.
+  Complete 800000 instances.
+[INFO DRT-0164] Number of unique instances = 395.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0018]   Complete 100000 insts.
+[INFO DRT-0018]   Complete 200000 insts.
+[INFO DRT-0018]   Complete 300000 insts.
+[INFO DRT-0018]   Complete 400000 insts.
+[INFO DRT-0018]   Complete 500000 insts.
+[INFO DRT-0018]   Complete 600000 insts.
+[INFO DRT-0018]   Complete 700000 insts.
+[INFO DRT-0018]   Complete 800000 insts.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 23002787.
+[INFO DRT-0033] mcon shape region query size = 15380181.
+[INFO DRT-0033] met1 shape region query size = 4902691.
+[INFO DRT-0033] via shape region query size = 1592200.
+[INFO DRT-0033] met2 shape region query size = 955329.
+[INFO DRT-0033] via2 shape region query size = 1273760.
+[INFO DRT-0033] met3 shape region query size = 955333.
+[INFO DRT-0033] via3 shape region query size = 1273760.
+[INFO DRT-0033] met4 shape region query size = 382470.
+[INFO DRT-0033] via4 shape region query size = 63650.
+[INFO DRT-0033] met5 shape region query size = 64320.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0076]   Complete 2000 pins.
+[INFO DRT-0076]   Complete 3000 pins.
+[INFO DRT-0078]   Complete 3307 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0079]   Complete 200 unique inst patterns.
+[INFO DRT-0079]   Complete 300 unique inst patterns.
+[INFO DRT-0081]   Complete 395 unique inst patterns.
+[INFO DRT-0082]   Complete 10000 groups.
+[INFO DRT-0082]   Complete 20000 groups.
+[INFO DRT-0082]   Complete 30000 groups.
+[INFO DRT-0082]   Complete 40000 groups.
+[INFO DRT-0082]   Complete 50000 groups.
+[INFO DRT-0082]   Complete 60000 groups.
+[INFO DRT-0082]   Complete 70000 groups.
+[INFO DRT-0082]   Complete 80000 groups.
+[INFO DRT-0082]   Complete 90000 groups.
+[INFO DRT-0082]   Complete 100000 groups.
+[INFO DRT-0082]   Complete 200000 groups.
+[INFO DRT-0082]   Complete 300000 groups.
+[INFO DRT-0084]   Complete 399327 groups.
+#scanned instances     = 814622
+#unique  instances     = 395
+#stdCellGenAp          = 15292
+#stdCellValidPlanarAp  = 213
+#stdCellValidViaAp     = 9892
+#stdCellPinNoAp        = 15
+#stdCellPinCnt         = 1798869
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:13:44, elapsed time = 00:06:54, memory = 7161.86 (MB), peak = 7666.14 (MB)
+Took 440 seconds: pin_access
+set_global_routing_layer_adjustment met1 0.10000000149011612
+set_global_routing_layer_adjustment met2 0.10000000149011612
+set_global_routing_layer_adjustment met3 0.10000000149011612
+set_global_routing_layer_adjustment met4 0.10000000149011612
+set_global_routing_layer_adjustment met5 0.10000000149011612
+global_route -congestion_report_file ./reports/sky130hd/sim/base/congestion.rpt -congestion_iterations 10 -congestion_iterations 50 -verbose -use_cugr
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 3504912
+[INFO GRT-0019] Found 31144 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 13
+Design statistics
+Nets:                542903
+Special nets:        2
+Routing layers:      6
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal    6941237       6247114          10.00%
+met2       Vertical      7081220       6373098          10.00%
+met3       Horizontal    4784969       4306472          10.00%
+met4       Vertical      3068629       2761766          10.00%
+met5       Horizontal     516184        488502          5.36%
+---------------------------------------------------------------
+
+Stage 1: Pattern routing.
+Stage 3: Pattern routing with detours.
+Stage 4: Maze routing on sparsified graph.
+Stage 5: Iterative rip-up and re-route.
+[INFO GRT-0117] Start extra iteration 1/50
+[INFO GRT-0117] Start extra iteration 2/50
+[INFO GRT-0117] Start extra iteration 3/50
+[INFO GRT-0117] Start extra iteration 4/50
+[INFO GRT-0124] Iterative RRR stopped after iteration 4: the last 2 iterations each removed less than 1 track of overflow.
+[WARNING GRT-0118] Iterative RRR finished with congestion remaining (2).
+Routing statistics
+Wire length:           92949353
+Total via count:       3047499
+Total congestion:      1.09
+Min resource:          -0.49
+Bottleneck:            (3, 271, 109)
+[INFO GRT-0130] CUGR congestion report:
+Layer   Dir     Resource     Wire Dmd      Via Dmd    Total Dmd  Usage (%)   Wire Ovf    Via Ovf  Max Edge Ovf
+--------------------------------------------------------------------------------------------------------------
+li1       V         0.00         0.00         0.00         0.00       0.00       0.00       0.00          0.00
+met1      H   6247113.70   1782893.00    168260.36   1951153.36      31.23       0.00       0.00          0.00
+met2      V   6373097.62   2037610.00    125478.76   2163088.76      33.94       0.00       0.00          0.00
+met3      H   4306472.50    566521.56     17534.99    584056.55      13.56       0.58       0.00          0.49
+met4      V   2761765.98    195054.15      6039.83    201093.98       7.28       0.48       0.02          0.13
+met5      H    488501.90         5.00         0.82         5.82       0.00       0.00       0.00          0.00
+--------------------------------------------------------------------------------------------------------------
+Total        20176951.70   4582083.71    317314.76   4899398.48      24.28       1.06       0.02          0.49
+[INFO GRT-0018] Total wirelength: 41663262 um
+[INFO GRT-0014] Routed nets: 542903
+[WARNING GRT-0115] Global routing finished with congestion. Check the congestion regions in the DRC Viewer.
+[INFO GRT-0303] Global routing runtime = 00:03:56
+Took 236 seconds: global_route -congestion_report_file ./reports/sky130hd/sim/base/congestion.rpt -congestion_iterations 10 -congestion_iterations 50 -verbose -use_cugr
+estimate_parasitics
+Took 17 seconds: estimate_parasitics
+report_congestion
+[INFO GRT-0130] CUGR congestion report:
+Layer   Dir     Resource     Wire Dmd      Via Dmd    Total Dmd  Usage (%)   Wire Ovf    Via Ovf  Max Edge Ovf
+--------------------------------------------------------------------------------------------------------------
+li1       V         0.00         0.00         0.00         0.00       0.00       0.00       0.00          0.00
+met1      H   6247113.70   1782893.00    168260.36   1951153.36      31.23       0.00       0.00          0.00
+met2      V   6373097.62   2037610.00    125478.76   2163088.76      33.94       0.00       0.00          0.00
+met3      H   4306472.50    566521.56     17534.99    584056.55      13.56       0.58       0.00          0.49
+met4      V   2761765.98    195054.15      6039.83    201093.98       7.28       0.48       0.02          0.13
+met5      H    488501.90         5.00         0.82         5.82       0.00       0.00       0.00          0.00
+--------------------------------------------------------------------------------------------------------------
+Total        20176951.70   4582083.71    317314.76   4899398.48      24.28       1.06       0.02          0.49
+[INFO FLW-0007] clock core_clock period 10.000000
+[INFO FLW-0008] Clock core_clock period 34.035
+[INFO FLW-0009] Clock core_clock slack -25.826
+write_sdc -no_timestamp ./results/sky130hd/sim/base/updated_clks.sdc
+[INFO FLW-0011] Path endpoint path count 266402
+write_sdc -no_timestamp ./results/sky130hd/sim/base/5_1_grt.sdc
+write_db ./results/sky130hd/sim/base/5_1_grt.odb
+Took 6 seconds: write_db ./results/sky130hd/sim/base/5_1_grt.odb
+Elapsed time: 13:32.79[h:]min:sec. CPU time: user 1239.85 sys 64.50 (160%). Peak memory: 10975444KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+5_1_grt                .odb        812     1304     1.60    10718 1dd337b7cb
+5_1_grt                .sdc                                       d9c1c79ffe
+--- do-5_2_route 17:04:30
+/home/h18/orfs/flow/scripts/flow.sh 5_2_route detail_route
+Running detail_route.tcl, stage 5_2_route
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/5_1_grt.odb
+Took 8 seconds: read_db ./results/sky130hd/sim/base/5_1_grt.odb
+read_sdc ./results/sky130hd/sim/base/5_1_grt.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+detailed_route -output_drc ./reports/sky130hd/sim/base/5_route_drc.rpt -output_maze ./results/sky130hd/sim/base/maze.log -droute_end_iter 1 -verbose 1 -drc_report_iter_step 5
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     441
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   sim
+Die area:                 ( 0 0 ) ( 5200000 4600000 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     814622
+Number of terminals:      24
+Number of snets:          2
+Number of nets:           543645
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+  Complete 100000 instances.
+  Complete 200000 instances.
+  Complete 300000 instances.
+  Complete 400000 instances.
+  Complete 500000 instances.
+  Complete 600000 instances.
+  Complete 700000 instances.
+  Complete 800000 instances.
+[INFO DRT-0164] Number of unique instances = 395.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0018]   Complete 100000 insts.
+[INFO DRT-0018]   Complete 200000 insts.
+[INFO DRT-0018]   Complete 300000 insts.
+[INFO DRT-0018]   Complete 400000 insts.
+[INFO DRT-0018]   Complete 500000 insts.
+[INFO DRT-0018]   Complete 600000 insts.
+[INFO DRT-0018]   Complete 700000 insts.
+[INFO DRT-0018]   Complete 800000 insts.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 23002787.
+[INFO DRT-0033] mcon shape region query size = 15380181.
+[INFO DRT-0033] met1 shape region query size = 4902691.
+[INFO DRT-0033] via shape region query size = 1592200.
+[INFO DRT-0033] met2 shape region query size = 955329.
+[INFO DRT-0033] via2 shape region query size = 1273760.
+[INFO DRT-0033] met3 shape region query size = 955333.
+[INFO DRT-0033] via3 shape region query size = 1273760.
+[INFO DRT-0033] met4 shape region query size = 382470.
+[INFO DRT-0033] via4 shape region query size = 63650.
+[INFO DRT-0033] met5 shape region query size = 64320.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0076]   Complete 2000 pins.
+[INFO DRT-0076]   Complete 3000 pins.
+[INFO DRT-0078]   Complete 3307 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0079]   Complete 200 unique inst patterns.
+[INFO DRT-0079]   Complete 300 unique inst patterns.
+[INFO DRT-0081]   Complete 395 unique inst patterns.
+[INFO DRT-0082]   Complete 10000 groups.
+[INFO DRT-0082]   Complete 20000 groups.
+[INFO DRT-0082]   Complete 30000 groups.
+[INFO DRT-0082]   Complete 40000 groups.
+[INFO DRT-0082]   Complete 50000 groups.
+[INFO DRT-0082]   Complete 60000 groups.
+[INFO DRT-0082]   Complete 70000 groups.
+[INFO DRT-0082]   Complete 80000 groups.
+[INFO DRT-0082]   Complete 90000 groups.
+[INFO DRT-0082]   Complete 100000 groups.
+[INFO DRT-0082]   Complete 200000 groups.
+[INFO DRT-0082]   Complete 300000 groups.
+[INFO DRT-0084]   Complete 399327 groups.
+#scanned instances     = 814622
+#unique  instances     = 395
+#stdCellGenAp          = 15292
+#stdCellValidPlanarAp  = 213
+#stdCellValidViaAp     = 9892
+#stdCellPinNoAp        = 15
+#stdCellPinCnt         = 1798869
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:19:10, elapsed time = 00:09:39, memory = 4916.89 (MB), peak = 5495.48 (MB)
+[INFO DRT-0156] guideIn read 100000 guides.
+[INFO DRT-0156] guideIn read 200000 guides.
+[INFO DRT-0156] guideIn read 300000 guides.
+[INFO DRT-0156] guideIn read 400000 guides.
+[INFO DRT-0156] guideIn read 500000 guides.
+[INFO DRT-0156] guideIn read 600000 guides.
+[INFO DRT-0156] guideIn read 700000 guides.
+[INFO DRT-0156] guideIn read 800000 guides.
+[INFO DRT-0156] guideIn read 900000 guides.
+[INFO DRT-0156] guideIn read 1000000 guides.
+[INFO DRT-0156] guideIn read 2000000 guides.
+[INFO DRT-0156] guideIn read 3000000 guides.
+[INFO DRT-0156] guideIn read 4000000 guides.
+
+[INFO DRT-0157] Number of guides:     4682758
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 753 STEP 6900 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 666 STEP 6900 ;
+[INFO DRT-0026]   Complete 100000 origin guides.
+[INFO DRT-0026]   Complete 200000 origin guides.
+[INFO DRT-0026]   Complete 300000 origin guides.
+[INFO DRT-0026]   Complete 400000 origin guides.
+[INFO DRT-0026]   Complete 500000 origin guides.
+[INFO DRT-0026]   Complete 600000 origin guides.
+[INFO DRT-0026]   Complete 700000 origin guides.
+[INFO DRT-0026]   Complete 800000 origin guides.
+[INFO DRT-0026]   Complete 900000 origin guides.
+[INFO DRT-0027]   Complete 1000000 origin guides.
+[INFO DRT-0027]   Complete 2000000 origin guides.
+[INFO DRT-0027]   Complete 3000000 origin guides.
+[INFO DRT-0027]   Complete 4000000 origin guides.
+[INFO DRT-0028]   Complete FR_MASTERSLICE.
+[INFO DRT-0028]   Complete Fr_VIA.
+[INFO DRT-0028]   Complete li1.
+[INFO DRT-0028]   Complete mcon.
+[INFO DRT-0028]   Complete met1.
+[INFO DRT-0028]   Complete via.
+[INFO DRT-0028]   Complete met2.
+[INFO DRT-0028]   Complete via2.
+[INFO DRT-0028]   Complete met3.
+[INFO DRT-0028]   Complete via3.
+[INFO DRT-0028]   Complete met4.
+[INFO DRT-0028]   Complete via4.
+[INFO DRT-0028]   Complete met5.
+  complete 100000 nets.
+  complete 200000 nets.
+  complete 300000 nets.
+  complete 400000 nets.
+  complete 500000 nets.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0029]   Complete 100000 nets (guide).
+[INFO DRT-0029]   Complete 200000 nets (guide).
+[INFO DRT-0029]   Complete 300000 nets (guide).
+[INFO DRT-0029]   Complete 400000 nets (guide).
+[INFO DRT-0029]   Complete 500000 nets (guide).
+[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).
+[INFO DRT-0035]   Complete Fr_VIA (guide).
+[INFO DRT-0035]   Complete li1 (guide).
+[INFO DRT-0035]   Complete mcon (guide).
+[INFO DRT-0035]   Complete met1 (guide).
+[INFO DRT-0035]   Complete via (guide).
+[INFO DRT-0035]   Complete met2 (guide).
+[INFO DRT-0035]   Complete via2 (guide).
+[INFO DRT-0035]   Complete met3 (guide).
+[INFO DRT-0035]   Complete via3 (guide).
+[INFO DRT-0035]   Complete met4 (guide).
+[INFO DRT-0035]   Complete via4 (guide).
+[INFO DRT-0035]   Complete met5 (guide).
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] FR_VIA guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 1494183.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 1417018.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 768276.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 92274.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 28865.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 1.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:00:16, elapsed time = 00:00:12, memory = 6642.75 (MB), peak = 6642.08 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 2291324 vertical wires in 16 frboxes and 1509293 horizontal wires in 14 frboxes.
+[INFO DRT-0186] Done with 214514 vertical wires in 16 frboxes and 384555 horizontal wires in 14 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:08:52, elapsed time = 00:05:31, memory = 6827.37 (MB), peak = 10437.26 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:06, elapsed time = 00:00:06, memory = 7477.72 (MB), peak = 10437.26 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 24311 violations.
+    elapsed time = 00:09:23, memory = 4051.09 (MB).
+    Completing 20% with 51841 violations.
+    elapsed time = 00:18:09, memory = 4041.32 (MB).
+    Completing 30% with 64558 violations.
+    elapsed time = 00:23:48, memory = 8612.88 (MB).
+    Completing 40% with 88454 violations.
+    elapsed time = 00:31:53, memory = 8510.30 (MB).
+    Completing 50% with 115642 violations.
+    elapsed time = 00:40:06, memory = 8462.82 (MB).
+    Completing 60% with 152762 violations.
+    elapsed time = 00:49:09, memory = 4878.68 (MB).
+    Completing 70% with 181543 violations.
+    elapsed time = 00:58:26, memory = 5118.27 (MB).
+    Completing 80% with 193979 violations.
+    elapsed time = 01:04:28, memory = 9262.26 (MB).
+    Completing 90% with 219045 violations.
+    elapsed time = 01:14:16, memory = 8918.64 (MB).
+    Completing 100% with 260036 violations.
+    elapsed time = 01:24:14, memory = 5897.20 (MB).
+[INFO DRT-0199]   Number of violations = 306569.
+Viol/Layer         li1   mcon   met1    via   met2   via2   met3   via3   met4   met5
+Cut Spacing          0    480      0    141      0      3      0      4      0      0
+Metal Spacing        0      0  74144      0  13944      0    900      0     98      1
+Min Hole             0      0    413      0      6      0      0      0      0      0
+NS Metal             0      0      4      0      0      0      0      0      0      0
+Recheck            368      0  26899      0  16457      0   1985      0    810     14
+Short                0     23 138347    458  28974      3   1764     29    299      1
+[INFO DRT-0267] cpu time = 02:22:06, elapsed time = 01:25:03, memory = 6536.55 (MB), peak = 12409.17 (MB)
+Total wire length = 32429765 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 12993801 um.
+Total wire length on LAYER met2 = 14467584 um.
+Total wire length on LAYER met3 = 3795032 um.
+Total wire length on LAYER met4 = 1173319 um.
+Total wire length on LAYER met5 = 28 um.
+Total number of vias = 4045765.
+Up-via summary (total 4045765):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1    1711720
+           met1    2164550
+           met2     130507
+           met3      38986
+           met4          2
+--------------------------
+               4045765
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+    Completing 10% with 284949 violations.
+    elapsed time = 00:08:14, memory = 5573.08 (MB).
+    Completing 20% with 264065 violations.
+    elapsed time = 00:17:56, memory = 5850.67 (MB).
+    Completing 30% with 255115 violations.
+    elapsed time = 00:23:50, memory = 9506.61 (MB).
+    Completing 40% with 233852 violations.
+    elapsed time = 00:32:50, memory = 9358.78 (MB).
+    Completing 50% with 211303 violations.
+    elapsed time = 00:42:16, memory = 9328.26 (MB).
+    Completing 60% with 182265 violations.
+    elapsed time = 00:52:46, memory = 6157.95 (MB).
+    Completing 70% with 162014 violations.
+    elapsed time = 01:03:38, memory = 6338.75 (MB).
+    Completing 80% with 154774 violations.
+    elapsed time = 01:10:00, memory = 9747.36 (MB).
+    Completing 90% with 133889 violations.
+    elapsed time = 01:20:14, memory = 9208.07 (MB).
+    Completing 100% with 105593 violations.
+    elapsed time = 01:31:15, memory = 7220.83 (MB).
+[INFO DRT-0199]   Number of violations = 105597.
+Viol/Layer        mcon   met1    via   met2   met3   met4
+Cut Spacing        142      0      0      0      0      0
+Metal Spacing        0  28207      0   3513    216     15
+Min Hole             0     15      0      2      0      0
+Recheck              0     10      0      5      0      0
+Short                0  66891      3   6546     22     10
+[INFO DRT-0267] cpu time = 02:20:22, elapsed time = 01:32:01, memory = 7482.41 (MB), peak = 12409.17 (MB)
+Total wire length = 32259016 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 12940002 um.
+Total wire length on LAYER met2 = 14393475 um.
+Total wire length on LAYER met3 = 3773596 um.
+Total wire length on LAYER met4 = 1151915 um.
+Total wire length on LAYER met5 = 27 um.
+Total number of vias = 3999625.
+Up-via summary (total 3999625):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1    1712081
+           met1    2126073
+           met2     126949
+           met3      34520
+           met4          2
+--------------------------
+               3999625
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 32259016 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 12940002 um.
+Total wire length on LAYER met2 = 14393475 um.
+Total wire length on LAYER met3 = 3773596 um.
+Total wire length on LAYER met4 = 1151915 um.
+Total wire length on LAYER met5 = 27 um.
+Total number of vias = 3999625.
+Up-via summary (total 3999625):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1    1712081
+           met1    2126073
+           met2     126949
+           met3      34520
+           met4          2
+--------------------------
+               3999625
+
+
+[INFO DRT-0267] cpu time = 04:42:34, elapsed time = 02:57:12, memory = 7566.02 (MB), peak = 12409.17 (MB)
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0501] Runtime: 11652.51s
+Took 11653 seconds: detailed_route -output_drc ./reports/sky130hd/sim/base/5_route_drc.rpt -output_maze ./results/sky130hd/sim/base/maze.log -droute_end_iter 1 -verbose 1 -drc_report_iter_step 5
+[INFO ANT-0002] Found 3512 net violations.
+[INFO ANT-0001] Found 4529 pin violations.
+Design area 8442312 um^2 36% utilization.
+write_sdc -no_timestamp ./results/sky130hd/sim/base/5_2_route.sdc
+write_db ./results/sky130hd/sim/base/5_2_route.odb
+Took 12 seconds: write_db ./results/sky130hd/sim/base/5_2_route.odb
+Elapsed time: 3:16:37.47[h:]min:sec. CPU time: user 17581.44 sys 1411.76 (160%). Peak memory: 12706992KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+5_2_route              .odb      11797    18993     1.61    12409 4e2a9c22c1
+5_2_route              .sdc                                       d9c1c79ffe
+=== DENS022 done 20:21:09 rc=0 ===
+--- congestion.rpt (4190 B) ---
+violation type: Horizontal congestion
+	comment: capacity:9 usage:9 congestion:1 (wires + vias)
+violation type: Horizontal congestion
+	comment: capacity:9 usage:9 congestion:1 (wires + vias)
+violation type: Vertical congestion
+	comment: capacity:7 usage:7 congestion:1 (vias)
+violation type: Vertical congestion
+	comment: capacity:7 usage:7 congestion:1 (vias)
+violation type: Vertical congestion
+	comment: capacity:7 usage:7 congestion:1 (vias)
+violation type: Vertical congestion
+	comment: capacity:7 usage:7 congestion:1 (vias)
+violation type: Vertical congestion
+	comment: capacity:7 usage:7 congestion:1 (vias)
+violation type: Vertical congestion
+	comment: capacity:7 usage:7 congestion:1 (vias)
+violation type: Vertical congestion
+	comment: capacity:7 usage:7 congestion:1 (vias)
+violation type: Vertical congestion
+	comment: capacity:6 usage:6 congestion:1 (vias)
+
+--- congestion_post_repair_design.rpt (5029 B) ---
+violation type: Horizontal congestion
+	comment: capacity:8 usage:8 congestion:1 (vias)
+violation type: Horizontal congestion
+	comment: capacity:9 usage:9 congestion:1 (vias)
+violation type: Horizontal congestion
+	comment: capacity:8 usage:8 congestion:1 (vias)
+violation type: Horizontal congestion
+	comment: capacity:6 usage:6 congestion:1 (vias)
+violation type: Vertical congestion
+	comment: capacity:6 usage:6 congestion:1 (vias)
+violation type: Vertical congestion
+	comment: capacity:6 usage:7 congestion:1 (wires + vias)
+violation type: Vertical congestion
+	comment: capacity:4 usage:5 congestion:1 (wires + vias)
+violation type: Vertical congestion
+	comment: capacity:4 usage:5 congestion:1 (wires + vias)
+violation type: Vertical congestion
+	comment: capacity:4 usage:5 congestion:1 (wires + vias)
+violation type: Vertical congestion
+	comment: capacity:6 usage:6 congestion:1 (vias)
+violation type: Vertical congestion
+	comment: capacity:7 usage:8 congestion:2 (wires + vias)
+violation type: Vertical congestion
+	comment: capacity:7 usage:7 congestion:1 (vias)
+
+--- congestion_post_repair_timing.rpt (5029 B) ---
+violation type: Horizontal congestion
+	comment: capacity:8 usage:8 congestion:1 (vias)
+violation type: Horizontal congestion
+	comment: capacity:9 usage:9 congestion:1 (vias)
+violation type: Horizontal congestion
+	comment: capacity:8 usage:8 congestion:1 (vias)
+violation type: Horizontal congestion
+	comment: capacity:6 usage:6 congestion:1 (vias)
+violation type: Vertical congestion
+	comment: capacity:6 usage:6 congestion:1 (vias)
+violation type: Vertical congestion
+	comment: capacity:6 usage:7 congestion:1 (wires + vias)
+violation type: Vertical congestion
+	comment: capacity:4 usage:5 congestion:1 (wires + vias)
+violation type: Vertical congestion
+	comment: capacity:4 usage:5 congestion:1 (wires + vias)
+violation type: Vertical congestion
+	comment: capacity:4 usage:5 congestion:1 (wires + vias)
+violation type: Vertical congestion
+	comment: capacity:6 usage:6 congestion:1 (vias)
+violation type: Vertical congestion
+	comment: capacity:7 usage:8 congestion:2 (wires + vias)
+violation type: Vertical congestion
+	comment: capacity:7 usage:7 congestion:1 (vias)
+
+5_route_drc.rpt: 2698468 B
+DRC_TOTAL=20177
+DRC_KIND Short = 10000
+DRC_KIND Metal Spacing = 10000
+DRC_KIND Cut Spacing = 142
+DRC_KIND Min Hole = 17
+DRC_KIND Recheck = 15
+DRC_KIND Cut Short = 3

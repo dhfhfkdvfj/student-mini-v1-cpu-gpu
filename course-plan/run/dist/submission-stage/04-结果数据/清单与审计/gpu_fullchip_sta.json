@@ -1,0 +1,209 @@
+{
+  "generated_at": "2026-12-16T03:46:45Z",
+  "question": "GPU 物理后端整芯片 STA：包内声明 GPU_FULLCHIP_SIGNOFF_PASS（+0.090 / +0.178 ns），本机复算独立复核",
+  "shipped": {
+    "status": "GPU_FULLCHIP_SIGNOFF_PASS",
+    "reason": "setup and hold closed at 10 ns over the assembled GPU",
+    "setup_wns_ns": 0.09,
+    "setup_tns_ns": 0.0,
+    "hold_wns_ns": 0.178,
+    "hold_tns_ns": 0.0,
+    "clock_period_ns": 10,
+    "elapsed_seconds": 130.07630533700285,
+    "peak_rss_bytes": 3176087552,
+    "report_sha256": "8bca0ceca28933968b11389e6e0ce98a130b011a002eccbfee59cd2114b675d5",
+    "log_sha256": "c07f48dfa4ac9e363002559ca335ff5231af3d897a081499135d169f3d314271",
+    "completion_sha256": "2b52e31f9f1302f3023a38f675d86284c16387b03963b5db093d6450a0697e31",
+    "marker_lines": [
+      "STUDENT_MINI_FULLCHIP_SETUP",
+      "worst slack max 0.090",
+      "tns max 0.000",
+      "STUDENT_MINI_FULLCHIP_HOLD",
+      "worst slack min 0.178",
+      "tns min 0.000",
+      "STUDENT_MINI_FULLCHIP_COMPLETE"
+    ],
+    "worst_setup_path": "q0 dispatcher data_out_r[171] → q1 muldiv p10[32]（slack +0.090；最差 5 条中第 2–5 条为 q0 sp_64x128_w8 宏启动路径 +0.098…+0.146）",
+    "worst_hold_path": "q1 fpu fdivsqrt srt 流水线寄存器（+0.178）"
+  },
+  "ours": {
+    "engine": "OpenSTA 2.3.1 (/opt/or/bin/sta)",
+    "setup_wns_ns": 0.11192025401015343,
+    "setup_tns_ns": 0.0,
+    "hold_wns_ns": 0.1781113085211063,
+    "hold_tns_ns": 0.0,
+    "clocks": 2.0,
+    "registers": 242213.0,
+    "instances": 132.0,
+    "log": "/home/h18/sta-tmp/fullchip/fullchip2.log",
+    "log_bytes": 15399366,
+    "log_sha256": "f16a1347da082051a7dbf9fabcc2a81733f30f2d5de5197d92fe9d0b38a0920f",
+    "report": "/home/h18/sta-tmp/fullchip/fullchip_repro.rpt",
+    "report_bytes": 115117,
+    "report_sha256": "cc272036a787d3cf872be156b8473b7fabd0be7990558a3f8d4af702d3ff8fbe",
+    "tcl": "run/sta_fullchip.tcl",
+    "driver": "run/sh/gpu_fullchip_run2.sh",
+    "macro_libs": "6 个 OpenRAM 宏用无时序弧 Liberty 桩（run/py/gen_sram_stub_lib.py 生成：总线引脚、clock:true、无 timing arc/无电容）",
+    "openroad_attempt": "/opt/or/bin/openroad 内嵌 STA：read_spef -path 报 STA-0433（db 展平后 q*_inst 不存在）⇒ 无法复现层次化 fullchip 场景",
+    "delta_setup_ns": 0.021920254,
+    "delta_hold_ns": 0.000111309
+  },
+  "bindings": {
+    "checks": [
+      {
+        "label": "top 6_final.v(.gz 解压)",
+        "got_sha256": "1986b073afda29bed1003432daefb23c2595b6367156281050a462c5b5edde55",
+        "binding": "/home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/vortex_physical_top/student-mini-gpu-final-b7ec62286c946774/6_final.v",
+        "binding_sha256": "1986b073afda29bed1003432daefb23c2595b6367156281050a462c5b5edde55",
+        "match": true
+      },
+      {
+        "label": "top 6_final.spef(.gz 解压)",
+        "got_sha256": "937d0d74eb8ec1d5de582cf03561ae79f91155f7f20593d5073df584e6cfe442",
+        "binding": "/home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/vortex_physical_top/student-mini-gpu-final-b7ec62286c946774/6_final.spef",
+        "binding_sha256": "937d0d74eb8ec1d5de582cf03561ae79f91155f7f20593d5073df584e6cfe442",
+        "match": true
+      },
+      {
+        "label": "q0 6_final.v(.gz 解压)",
+        "got_sha256": "e76c47db887ce9b588e0b4c41ff48c4e592396ca98f9a98b6eb2e14183a52ce7",
+        "binding": "/home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/vortex_physical_top_q0/student-mini-gpu-block-final-1161c4163d2556ad/6_final.v",
+        "binding_sha256": "e76c47db887ce9b588e0b4c41ff48c4e592396ca98f9a98b6eb2e14183a52ce7",
+        "match": true
+      },
+      {
+        "label": "q0 6_final.spef(.gz 解压)",
+        "got_sha256": "82e2720d8c38a69ffe73372fb87df31b44d014d60aa475448e732324f71207c6",
+        "binding": "/home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/vortex_physical_top_q0/student-mini-gpu-block-final-1161c4163d2556ad/6_final.spef",
+        "binding_sha256": "82e2720d8c38a69ffe73372fb87df31b44d014d60aa475448e732324f71207c6",
+        "match": true
+      },
+      {
+        "label": "q1 6_final.v(.gz 解压)",
+        "got_sha256": "1f6333af107ad1f2b274459ce8a0d5e50c326cbfdd1fa17c3c4b003996e72ea7",
+        "binding": "/home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/vortex_physical_top_q1/student-mini-gpu-block-final-e9f0cde51ef9dd12/6_final.v",
+        "binding_sha256": "1f6333af107ad1f2b274459ce8a0d5e50c326cbfdd1fa17c3c4b003996e72ea7",
+        "match": true
+      },
+      {
+        "label": "q1 6_final.spef(.gz 解压)",
+        "got_sha256": "94b7c719f385d3a67e97b51a03d27f7e3d62e6224babcfb2614cfd7f53b6250d",
+        "binding": "/home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/vortex_physical_top_q1/student-mini-gpu-block-final-e9f0cde51ef9dd12/6_final.spef",
+        "binding_sha256": "94b7c719f385d3a67e97b51a03d27f7e3d62e6224babcfb2614cfd7f53b6250d",
+        "match": true
+      },
+      {
+        "label": "q2 6_final.v(.gz 解压)",
+        "got_sha256": "561f2c306203fc28e59fc55b55c9273f42dcfb4563dd7bb3fee6822716495a31",
+        "binding": "/home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/vortex_physical_top_q2/student-mini-gpu-block-final-940bd5533128d2b1/6_final.v",
+        "binding_sha256": "561f2c306203fc28e59fc55b55c9273f42dcfb4563dd7bb3fee6822716495a31",
+        "match": true
+      },
+      {
+        "label": "q2 6_final.spef(.gz 解压)",
+        "got_sha256": "9b70f236608fe6fbca6ac65f313cf3939e34a72724151fdeb3be087088e41f51",
+        "binding": "/home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/vortex_physical_top_q2/student-mini-gpu-block-final-940bd5533128d2b1/6_final.spef",
+        "binding_sha256": "9b70f236608fe6fbca6ac65f313cf3939e34a72724151fdeb3be087088e41f51",
+        "match": true
+      },
+      {
+        "label": "q3 6_final.v(.gz 解压)",
+        "got_sha256": "30cee57b8cd74ddffbd6b3e1c35d69c83ab29afd3eda5a798b2c6372211a8fdf",
+        "binding": "/home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/vortex_physical_top_q3/student-mini-gpu-block-final-189841ed9ce2e063/6_final.v",
+        "binding_sha256": "30cee57b8cd74ddffbd6b3e1c35d69c83ab29afd3eda5a798b2c6372211a8fdf",
+        "match": true
+      },
+      {
+        "label": "q3 6_final.spef(.gz 解压)",
+        "got_sha256": "fb20bef871a4f079e7c84c5d3f0b4604599ea33be0a11bd84772eb7d1b92921c",
+        "binding": "/home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/vortex_physical_top_q3/student-mini-gpu-block-final-189841ed9ce2e063/6_final.spef",
+        "binding_sha256": "fb20bef871a4f079e7c84c5d3f0b4604599ea33be0a11bd84772eb7d1b92921c",
+        "match": true
+      },
+      {
+        "label": "top 6_final.sdc",
+        "got_sha256": "786307b748e83ada7928d8bfe38f19f483e70b868a798a2cd920d4b6a54496ec",
+        "binding": "/home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/vortex_physical_top/student-mini-gpu-final-b7ec62286c946774/6_final.sdc",
+        "binding_sha256": "786307b748e83ada7928d8bfe38f19f483e70b868a798a2cd920d4b6a54496ec",
+        "match": true
+      },
+      {
+        "label": "gpu_fullchip_sta.tcl",
+        "got_sha256": "0ab3a13ac36a01951704578eddf8d11ee80f55c839b70deb09569af97abeec90",
+        "binding": "/mnt/c/Users/admin/Downloads/open-soc-ai-labs/integration/student-mini/gpu_fullchip_sta.tcl",
+        "binding_sha256": "0ab3a13ac36a01951704578eddf8d11ee80f55c839b70deb09569af97abeec90",
+        "match": true
+      },
+      {
+        "label": "run_student_mini_gpu_fullchip_sta.py",
+        "got_sha256": "3602eec06ae8047723da6f987b043876ba115793252bb7b6584b9bc1534c965d",
+        "binding": "/mnt/c/Users/admin/Downloads/open-soc-ai-labs/scripts/run_student_mini_gpu_fullchip_sta.py",
+        "binding_sha256": "3602eec06ae8047723da6f987b043876ba115793252bb7b6584b9bc1534c965d",
+        "match": true
+      },
+      {
+        "label": "sky130 std liberty",
+        "got_sha256": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9",
+        "binding": "/home/soclab/src/orfs-clean-aabf2a/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+        "binding_sha256": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9",
+        "match": true
+      }
+    ],
+    "all_match": true,
+    "missing_macro_libs": [
+      "vortex_dp_80x64_w4",
+      "vortex_sp_128x128_w16",
+      "vortex_sp_32x1024_w4",
+      "vortex_sp_32x256_w1",
+      "vortex_sp_32x512_w4",
+      "vortex_sp_64x128_w8"
+    ],
+    "macro_libs": {
+      "vortex_dp_80x64_w4": {
+        "path": "/mnt/c/Users/admin/Downloads/open-soc-ai-labs/build/openram/vortex-banked/vortex_dp_80x64_w4/vortex_dp_80x64_w4_TT_1p8V_25C.lib",
+        "sha256": "f4742fb2e9c42f374b530881b53e96ed7a0f75e9cf9f50ca78f69bd249965886",
+        "present_locally": false
+      },
+      "vortex_sp_128x128_w16": {
+        "path": "/mnt/c/Users/admin/Downloads/open-soc-ai-labs/build/openram/vortex-banked/vortex_sp_128x128_w16/vortex_sp_128x128_w16_TT_1p8V_25C.lib",
+        "sha256": "8b942ab557c8437788dc867f494ba31346ceef1e1182b3efe399018d15d46b5e",
+        "present_locally": false
+      },
+      "vortex_sp_32x1024_w4": {
+        "path": "/mnt/c/Users/admin/Downloads/open-soc-ai-labs/build/openram/vortex-banked/vortex_sp_32x1024_w4/vortex_sp_32x1024_w4_TT_1p8V_25C.lib",
+        "sha256": "05a9685f05b441f680ad062074d647241ca649a3c608e8951e9408a04e53519c",
+        "present_locally": false
+      },
+      "vortex_sp_32x256_w1": {
+        "path": "/mnt/c/Users/admin/Downloads/open-soc-ai-labs/build/openram/vortex-banked/vortex_sp_32x256_w1/vortex_sp_32x256_w1_TT_1p8V_25C.lib",
+        "sha256": "bec3c12fae51e95a0c0615e3afd6cc12255bfa9db94d02ed2149f88bfcc2bd16",
+        "present_locally": false
+      },
+      "vortex_sp_32x512_w4": {
+        "path": "/mnt/c/Users/admin/Downloads/open-soc-ai-labs/build/openram/vortex-banked/vortex_sp_32x512_w4/vortex_sp_32x512_w4_TT_1p8V_25C.lib",
+        "sha256": "8fde4c93af38d6f39ed947faea8496e4d90ee3c5374e1b7f537d483e1f9d43ad",
+        "present_locally": false
+      },
+      "vortex_sp_64x128_w8": {
+        "path": "/mnt/c/Users/admin/Downloads/open-soc-ai-labs/build/openram/vortex-banked/vortex_sp_64x128_w8/vortex_sp_64x128_w8_TT_1p8V_25C.lib",
+        "sha256": "993bc3b30374cd2c5aa3cfa3a57ad6a891e9ea197bb3f461daf353278830f7eb",
+        "present_locally": false
+      }
+    }
+  },
+  "verdict": {
+    "can_claim": "GPU full-chip STA（10 ns）由包内完整证据 + 我方独立复算同号 MET 支持：setup TNS 0、hold TNS 0",
+    "why_partial": "6 个 OpenRAM 宏 Liberty 与 GDS/LEF 不在包内；宏时序弧/引脚电容与版图层 DRC/LVS/天线/带工作负载功耗不能独立复核；我方 setup 与包内差 0.021920254 ns（缺宏时序弧与层次边界负载模型差异），hold 差 0.000111309 ns"
+  },
+  "files": {
+    "dist": "run/dist/gpu_fullchip_sta.json",
+    "our_log": "/home/h18/sta-tmp/fullchip/fullchip2.log",
+    "our_report": "/home/h18/sta-tmp/fullchip/fullchip_repro.rpt",
+    "shipped_report": "/home/h18/sta-tmp/fullchip/shipped/fullchip.rpt",
+    "shipped_log_gz": "/home/h18/course/student-mini-v1-cpu-gpu/physical/gpu/fullchip-sta/sta.log.gz",
+    "completion": "/home/h18/course/student-mini-v1-cpu-gpu/physical/gpu/fullchip-sta/completion.json",
+    "tcl": "/mnt/c/1/student-mini-v1-cpu-gpu/sources/integration/student-mini/gpu_fullchip_sta.tcl",
+    "runner": "/mnt/c/1/student-mini-v1-cpu-gpu/sources/scripts/run_student_mini_gpu_fullchip_sta.py",
+    "stdlib": "/home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
+  }
+}

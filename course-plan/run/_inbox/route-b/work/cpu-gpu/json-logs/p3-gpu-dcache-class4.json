@@ -1,0 +1,541 @@
+{
+  "status": "PASS",
+  "scope": "Vortex RTLSIM counter class 4",
+  "expected": 30,
+  "groups": {
+    "P1": {
+      "cases": 10,
+      "baseline_requests": 8664,
+      "candidate_requests": 8744,
+      "relative_change": 0.009233610341643494
+    },
+    "P2": {
+      "cases": 10,
+      "baseline_requests": 8620,
+      "candidate_requests": 8700,
+      "relative_change": 0.009280742459396807
+    },
+    "P3": {
+      "cases": 10,
+      "baseline_requests": 25082,
+      "candidate_requests": 23067,
+      "relative_change": -0.08033649629216166
+    }
+  },
+  "records": [
+    {
+      "ordinal": 0,
+      "case_id": "P1-MINI-01",
+      "seed": 1,
+      "baseline": {
+        "requests": 865,
+        "cycles": 104582,
+        "transcript_sha256": "0bfc6c5b12e1ba506dad3e0b1c3a9134d392ee91d16e39ac34784c1162cd00a3",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0000-c4/record.json"
+      },
+      "candidate": {
+        "requests": 873,
+        "cycles": 102832,
+        "transcript_sha256": "e5e9429f8d5a8e14c7085e613c0d1dc9dbd013532fa428f052704901bb5ce86f",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0000-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 1,
+      "case_id": "P1-MINI-01",
+      "seed": 2,
+      "baseline": {
+        "requests": 867,
+        "cycles": 110913,
+        "transcript_sha256": "9ac8e3cf97a59fa7be7f2d57814fe26dbd28bb0fdcbafb0d437bd4e257cb5acf",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0001-c4/record.json"
+      },
+      "candidate": {
+        "requests": 875,
+        "cycles": 109163,
+        "transcript_sha256": "37052a359ff5f3dfa4658452fde6aecd827012d5a77ff21055e47165bca8024a",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0001-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 2,
+      "case_id": "P1-MINI-01",
+      "seed": 3,
+      "baseline": {
+        "requests": 867,
+        "cycles": 110913,
+        "transcript_sha256": "e147a17eb21ed002c55132bdee093d139380b56cf9fac962b3f47273ccb5158e",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0002-c4/record.json"
+      },
+      "candidate": {
+        "requests": 875,
+        "cycles": 109163,
+        "transcript_sha256": "f906602b13686aef800bf233bc54c29a4b662645499f089278d6d2b2dde59df6",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0002-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 3,
+      "case_id": "P1-MINI-01",
+      "seed": 4,
+      "baseline": {
+        "requests": 867,
+        "cycles": 112571,
+        "transcript_sha256": "1590021ba6f0b805c22c8352122f85d39d550fff9953878f2da606951711045c",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0003-c4/record.json"
+      },
+      "candidate": {
+        "requests": 875,
+        "cycles": 110845,
+        "transcript_sha256": "b8409b32d9a7728668b4f5346fe9195a114cc92ef172b13ee656db3953c97517",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0003-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 4,
+      "case_id": "P1-MINI-01",
+      "seed": 5,
+      "baseline": {
+        "requests": 865,
+        "cycles": 105262,
+        "transcript_sha256": "bfa38c99db6253b388ef19edfa8151c332a3e0bd53ccc6f9ba7ec62484e6bf58",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0004-c4/record.json"
+      },
+      "candidate": {
+        "requests": 873,
+        "cycles": 103536,
+        "transcript_sha256": "9221d4fe2048d2a7074e247c9f9957dcc1e9421039df527858e501f377a48b72",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0004-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 5,
+      "case_id": "P1-MINI-01",
+      "seed": 6,
+      "baseline": {
+        "requests": 865,
+        "cycles": 104610,
+        "transcript_sha256": "234588d340827336b39fe4a812f1cef5ffd536718903239a12cb7b7e30e468b6",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0005-c4/record.json"
+      },
+      "candidate": {
+        "requests": 873,
+        "cycles": 102884,
+        "transcript_sha256": "2b40587586d71ec0486c690607a0ba42730fb091bb9875a62ad617d39bb5331b",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0005-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 6,
+      "case_id": "P1-MINI-01",
+      "seed": 7,
+      "baseline": {
+        "requests": 867,
+        "cycles": 110261,
+        "transcript_sha256": "0ab2e2424b236035bcf763aa9f9420f148dddf1f79b2ecabf1e828a1d97e62a6",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0006-c4/record.json"
+      },
+      "candidate": {
+        "requests": 875,
+        "cycles": 108511,
+        "transcript_sha256": "06e9f57bc40d043b257d4847a38db5ff3f05ec7b0dee8fc49c838d0006d00623",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0006-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 7,
+      "case_id": "P1-MINI-01",
+      "seed": 8,
+      "baseline": {
+        "requests": 867,
+        "cycles": 112543,
+        "transcript_sha256": "332200a8189df4c6633074297d4a826d109c23b0b98346a1b006a5fe674beea0",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0007-c4/record.json"
+      },
+      "candidate": {
+        "requests": 875,
+        "cycles": 110793,
+        "transcript_sha256": "6cdbb7eb60252cf78ac7c141c7ce3c0f2dca8ff1caa66b55437af1737a523ee3",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0007-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 8,
+      "case_id": "P1-MINI-01",
+      "seed": 9,
+      "baseline": {
+        "requests": 867,
+        "cycles": 112245,
+        "transcript_sha256": "88d91020a47c8a0d5d1c8a13cbe217d4823ea8f0647bae8553b4ddb58b324355",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0008-c4/record.json"
+      },
+      "candidate": {
+        "requests": 875,
+        "cycles": 110519,
+        "transcript_sha256": "1b17c971e68155db81f2c766bdd712fa65ce7282db213328936bd225c981bdc0",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0008-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 9,
+      "case_id": "P1-MINI-01",
+      "seed": 10,
+      "baseline": {
+        "requests": 867,
+        "cycles": 111891,
+        "transcript_sha256": "062934a3dd10c098770dc1bf111b57f8b6bf5f3c06dd1285c08a7a2fc64ca36b",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0009-c4/record.json"
+      },
+      "candidate": {
+        "requests": 875,
+        "cycles": 110141,
+        "transcript_sha256": "df73ed3d5b22c82c2e8b10b79c92cf3b1ea60e6b7375ba45d1f4a95f38cb2b75",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0009-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 330,
+      "case_id": "P2-MINI-01",
+      "seed": 1,
+      "baseline": {
+        "requests": 863,
+        "cycles": 112569,
+        "transcript_sha256": "0bfabf8b4eae05dd1fb63d62e93e145c57a2cbe86693c6dfd2b995e0eea2cc9e",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0330-c4/record.json"
+      },
+      "candidate": {
+        "requests": 871,
+        "cycles": 110840,
+        "transcript_sha256": "dbbb25e04b4c08af8e0667a3b760dc5b385658c106ef0586f1ea03875ddcdeea",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0330-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 331,
+      "case_id": "P2-MINI-01",
+      "seed": 2,
+      "baseline": {
+        "requests": 863,
+        "cycles": 111917,
+        "transcript_sha256": "227f3834e362518887f0656f01582845e15aa732570808ba3858c6cb13b85c64",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0331-c4/record.json"
+      },
+      "candidate": {
+        "requests": 871,
+        "cycles": 110188,
+        "transcript_sha256": "a18c64c6e3d9dd3b76de4abb805423663897b25654aa80581125c68ffc0151b0",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0331-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 332,
+      "case_id": "P2-MINI-01",
+      "seed": 3,
+      "baseline": {
+        "requests": 861,
+        "cycles": 103956,
+        "transcript_sha256": "8ea834ca6849fb4adbf4fad8add51c2ae13a6c1d89528f7563a95759bad35beb",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0332-c4/record.json"
+      },
+      "candidate": {
+        "requests": 869,
+        "cycles": 102227,
+        "transcript_sha256": "6b3fc9cd815340e14be89ffc5bb64d0228f0ebe683fcce0d8d76216c389d0668",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0332-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 333,
+      "case_id": "P2-MINI-01",
+      "seed": 4,
+      "baseline": {
+        "requests": 861,
+        "cycles": 104962,
+        "transcript_sha256": "307593d2acc31d6cc4d9492e8222b6bf87892fb016c4b85b6f2180c8ab17fb06",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0333-c4/record.json"
+      },
+      "candidate": {
+        "requests": 869,
+        "cycles": 103257,
+        "transcript_sha256": "ca83eb6633a7c24737e60b30643cd014d2fdc75ea9424eaaf5771547919352a9",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0333-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 334,
+      "case_id": "P2-MINI-01",
+      "seed": 5,
+      "baseline": {
+        "requests": 861,
+        "cycles": 103658,
+        "transcript_sha256": "4363cd5d5906d16dd12971ba428fb927498484c12a50509a12b4bbb324fc4a4b",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0334-c4/record.json"
+      },
+      "candidate": {
+        "requests": 869,
+        "cycles": 101953,
+        "transcript_sha256": "e3afd5e3daf288cf189b45ef2417f7a7cc168ebadd570bb451ef3ab255bd3575",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0334-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 335,
+      "case_id": "P2-MINI-01",
+      "seed": 6,
+      "baseline": {
+        "requests": 863,
+        "cycles": 111293,
+        "transcript_sha256": "0daa117a954bc4c71d95d908260bc577a018ee4a371b512a68c38a63097ee42f",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0335-c4/record.json"
+      },
+      "candidate": {
+        "requests": 871,
+        "cycles": 109588,
+        "transcript_sha256": "548599d7a7321a732e78065dd6b89322d5ccbab17bf3e8b32870e5d7bdd4e190",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0335-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 336,
+      "case_id": "P2-MINI-01",
+      "seed": 7,
+      "baseline": {
+        "requests": 863,
+        "cycles": 111591,
+        "transcript_sha256": "f4c6aa8588e2c87357e0e5769e3d3740cb45d5b32fe96d0ff13e1ca7e24ee849",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0336-c4/record.json"
+      },
+      "candidate": {
+        "requests": 871,
+        "cycles": 109862,
+        "transcript_sha256": "db2a922529bf3c6492794b69f11579d3a5e9d0e0fc4ff609819644b9efc4273d",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0336-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 337,
+      "case_id": "P2-MINI-01",
+      "seed": 8,
+      "baseline": {
+        "requests": 863,
+        "cycles": 111917,
+        "transcript_sha256": "65a8dbbc62a00c1c2e4f45b03faf12b7a2b60cd460f928ffea4962153813bc93",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0337-c4/record.json"
+      },
+      "candidate": {
+        "requests": 871,
+        "cycles": 110188,
+        "transcript_sha256": "5a70b791bce8d592c552a3c8fcd2902b7ec82c0ba5ab7b765be25d3ebda13191",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0337-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 338,
+      "case_id": "P2-MINI-01",
+      "seed": 9,
+      "baseline": {
+        "requests": 863,
+        "cycles": 113249,
+        "transcript_sha256": "b3d194755ecfde48e2ff876466f240d037a6dfaaca8b2513e3872355c38a7bd4",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0338-c4/record.json"
+      },
+      "candidate": {
+        "requests": 871,
+        "cycles": 111544,
+        "transcript_sha256": "e830a2b3518adfb43ad776312c07f07bd9162bc2808759d078b9450a59703098",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0338-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 339,
+      "case_id": "P2-MINI-01",
+      "seed": 10,
+      "baseline": {
+        "requests": 859,
+        "cycles": 97951,
+        "transcript_sha256": "04d12c0e4c803e01af0dc7559e9f594bc26d915760f0dec68972035ca9bce144",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0339-c4/record.json"
+      },
+      "candidate": {
+        "requests": 867,
+        "cycles": 96222,
+        "transcript_sha256": "b8fe0bc8d4cb894f0f7a5723fda71d965ffc93ec72823e877fb410ff2b1aa380",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0339-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 660,
+      "case_id": "P3-MINI-01",
+      "seed": 1,
+      "baseline": {
+        "requests": 2506,
+        "cycles": 211720,
+        "transcript_sha256": "5187dc5c8ebf2ead1674cc57a6bf234b4e1739e58c7dba183d1d27bd3a2b47e0",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0660-c4/record.json"
+      },
+      "candidate": {
+        "requests": 2305,
+        "cycles": 103562,
+        "transcript_sha256": "9cb06d58bd55821ac343eac02dcc48c56a959137ec4548a2e51c5760bb3fce8c",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0660-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 661,
+      "case_id": "P3-MINI-01",
+      "seed": 2,
+      "baseline": {
+        "requests": 2510,
+        "cycles": 211732,
+        "transcript_sha256": "12eb341fcc1be3918406a377717c2db9d8e045cc2e3891991fe7d8fa5673ff9c",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0661-c4/record.json"
+      },
+      "candidate": {
+        "requests": 2306,
+        "cycles": 103653,
+        "transcript_sha256": "45fdc9c37080cc06410dfeddea759025e48dde667f2549909a0722a52277a815",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0661-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 662,
+      "case_id": "P3-MINI-01",
+      "seed": 3,
+      "baseline": {
+        "requests": 2510,
+        "cycles": 211440,
+        "transcript_sha256": "8602f819487dc71625877d829a89d217cc56469ea8c1400538c1ad62976bc346",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0662-c4/record.json"
+      },
+      "candidate": {
+        "requests": 2307,
+        "cycles": 103420,
+        "transcript_sha256": "6e6217ba988d46bcc52412189704097f741f480777ab1d8a4b65ed086013acbd",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0662-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 663,
+      "case_id": "P3-MINI-01",
+      "seed": 4,
+      "baseline": {
+        "requests": 2510,
+        "cycles": 211488,
+        "transcript_sha256": "e6e53f7ad14b1cc983a37dfb3e07768ca46bb5ef394dbcedaebf46975322965b",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0663-c4/record.json"
+      },
+      "candidate": {
+        "requests": 2308,
+        "cycles": 103657,
+        "transcript_sha256": "e8a21a2988486c07f0e6eb732d14005a9ee852523dfcd555b1a05318b0d91d9a",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0663-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 664,
+      "case_id": "P3-MINI-01",
+      "seed": 5,
+      "baseline": {
+        "requests": 2502,
+        "cycles": 211272,
+        "transcript_sha256": "38211b6a2fa08e0251e1a4752f01485fb18893301146661bdb28228137894d8b",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0664-c4/record.json"
+      },
+      "candidate": {
+        "requests": 2307,
+        "cycles": 103412,
+        "transcript_sha256": "da5e5eb9650b511052bb98e772ca3a99d626d17be5e2fcfea1ddcfa034343552",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0664-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 665,
+      "case_id": "P3-MINI-01",
+      "seed": 6,
+      "baseline": {
+        "requests": 2514,
+        "cycles": 211700,
+        "transcript_sha256": "3e3a4e1f11b2f8b28b4bdd84e19843d5ae83bca382d4b227510732b4b8e97a5d",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0665-c4/record.json"
+      },
+      "candidate": {
+        "requests": 2305,
+        "cycles": 103332,
+        "transcript_sha256": "f89e30a01bdac34f66f19d953ea7d4c3568e0bc8ceccc5d3a2fa1407914e83fb",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0665-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 666,
+      "case_id": "P3-MINI-01",
+      "seed": 7,
+      "baseline": {
+        "requests": 2506,
+        "cycles": 211408,
+        "transcript_sha256": "431630b4440abc4b700da3c67e6515d0cbe1cb879a3c6c0232ff595ba1535329",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0666-c4/record.json"
+      },
+      "candidate": {
+        "requests": 2307,
+        "cycles": 103488,
+        "transcript_sha256": "6701db3f4947811fd4fbecd5206bffda83aae0407e6ae643f8057bebc82368ca",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0666-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 667,
+      "case_id": "P3-MINI-01",
+      "seed": 8,
+      "baseline": {
+        "requests": 2510,
+        "cycles": 211412,
+        "transcript_sha256": "6041f7becdcadb51767962bf19a89504d935da24b424e0df16825c5cf5988866",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0667-c4/record.json"
+      },
+      "candidate": {
+        "requests": 2308,
+        "cycles": 103551,
+        "transcript_sha256": "85ff5e5e7c90385ca98246062fcea2267f189d4bed0369605ec5422b6ef7eb68",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0667-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 668,
+      "case_id": "P3-MINI-01",
+      "seed": 9,
+      "baseline": {
+        "requests": 2506,
+        "cycles": 211408,
+        "transcript_sha256": "2489151cb8d72977d6dab3cebe8a92c69782e570aa8d67599c4dc9b79c39e7f1",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0668-c4/record.json"
+      },
+      "candidate": {
+        "requests": 2307,
+        "cycles": 103488,
+        "transcript_sha256": "7387c4b9489b54303708e638d6be8fb3c8d8cc4d44acc3708c2555626025096d",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0668-c4/record.json"
+      }
+    },
+    {
+      "ordinal": 669,
+      "case_id": "P3-MINI-01",
+      "seed": 10,
+      "baseline": {
+        "requests": 2508,
+        "cycles": 211596,
+        "transcript_sha256": "9c2d4b0252eb5eb838a5d0a48b3209f6054d72d22ab8d7d9453135bd0e520fdc",
+        "raw_record": "/home/soclab/course/src/build/student-mini/recovered-gpu-activity-rtl/496bbca16183012729f934f0519c6e43a61bfcd79d3c4df962f60ab44a38315b/runs/0669-c4/record.json"
+      },
+      "candidate": {
+        "requests": 2307,
+        "cycles": 103686,
+        "transcript_sha256": "44021c24638b5838cc7247631a2527a744099c6ede9fb3645c38aae6cc6e1fd2",
+        "raw_record": "/home/soclab/course/src/build/student-mini/p3-fast-rounding-gpu-r3/runs/0669-c4/record.json"
+      }
+    }
+  ],
+  "bindings": {
+    "/mnt/f/Deepseek/work/cpu-gpu/json-logs/teacher-gpu-stimulus-qualified-r2.json": "c3da46c732481fa6155c0841d030fde70f1a2441fb3e4ff0d10cf0d356451600",
+    "/mnt/f/Deepseek/work/cpu-gpu/json-logs/p3-fast-rounding-gpu-full-r1.json": "8b40e287563ba420a3035fae654603fd40659bd42a1fe8665f877854fe3628d4"
+  }
+}

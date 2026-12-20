@@ -1,0 +1,47 @@
+/mnt/c/1/course-plan/run/py/build_report.py:4: SyntaxWarning: "\c" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\c"? A raw string is also an option.
+  输出：C:\1\course-plan\run\report\report.html
+wrote /mnt/c/1/course-plan/run/report/report.html 81706 bytes
+evidence-index.html 35667 packs 21 files 230
+negative-results.html 5639
+1679876 bytes written to file C:\1\course-plan\run\dist\report.pdf
+708886 bytes written to file C:\1\course-plan\run\dist\evidence-index.pdf
+799325 bytes written to file C:\1\course-plan\run\dist\negative-results.pdf
+report.pdf 1679876 bytes  %PDF-
+evidence-index.pdf 708886 bytes  %PDF-
+negative-results.pdf 799325 bytes  %PDF-
+zip         /mnt/c/1/course-plan/run/dist/submission-final.zip
+zip bytes   13049253
+zip sha256  e3ba43529bbff03eade3632a0468fb7b1de590f1e4bf39028614366102d4134f
+files       2934 uncompressed 133144966
+skipped     23
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/README.md
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/cpu_final.sdc
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/cpu_final.spef
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/cpu_final.v
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/cpu_sta.tcl
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/gpu_final.sdc
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/gpu_final.spef
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/gpu_final.v
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/gpu_sta.tcl
+   skip missing /mnt/c/1/course-plan/run/wp2-cpu-baseline.json
+   skip duplicate content /mnt/c/1/course-plan/run/gpu-results-r2.json
+   skip duplicate content /mnt/c/1/course-plan/run/wp1-env.json
+frozen 390 files -> manifest-20261217T091313Z.json fingerprint=f8344b31e6286154… ext=2a1868dc2c339c73…
+PASS G01  交付文件齐备  —  20/20 个必需文件存在且非空
+PASS G02  冻结清单 verify  —  OK: 390 files match
+PASS G03  报告章闭合与锚点  —  29 章 / 29 闭合 / 81706 字符 / 关键锚点 5/5
+PASS G04  自评可复算且三处一致  —  score_project TOTAL=93.7；report.html 含该值=True；执行报告含该值=True
+PASS G05  关键数字跨文档一致  —  5/5 个关键数字同时出现在 report.html 与执行报告
+PASS G06  证据包 SHA256SUMS 自检  —  7/7 个证据包通过（125 个文件）
+PASS G07  提交包 sha256 与文件清单  —  sha256 匹配=True；清单 2934 项全部在包内=True；包内多出 8 项（校验和文件）=True
+PASS G08  物理签核包结构与自检  —  28 门（cpu 14 / gpu 14）；json 可解析=True；SHA256SUMS=OK
+PASS G09  独立复算项全部通过  —  复算项 62 / PASS 62 / FAIL 0；表内 C/D 行 62
+PASS G10  失败与负结果登记  —  11 条负结果
+
+10/10 PASS  release_decision=PASS
+-> /mnt/c/1/course-plan/run/dist/release.json  (2380 B)
+OK: 390 files match manifest-20261217T091313Z.json (fingerprint f8344b31e6286154…)
+DELIVERY_SHA_OK
+== files: 43  bytes: 76840872
+74M	.
+FINAL_V11_OK

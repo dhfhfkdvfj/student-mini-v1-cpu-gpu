@@ -1,0 +1,493 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Running command `
+read_verilog -sv /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv
+synth -top fp32_positive_mul_rne -run begin:fine
+dfflibmap -liberty /opt/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+abc -liberty /opt/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib -fast -D 10000
+opt_clean
+stat -liberty /opt/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+write_verilog -noattr /mnt/c/1/course-plan/run/wp3-p3/mul_fast.v
+' --
+
+1. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv
+Parsing SystemVerilog input from `/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv' to AST representation.
+Generating RTLIL representation for module `\fp32_positive_mul_rne'.
+Successfully finished Verilog frontend.
+
+2. Executing SYNTH pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \fp32_positive_mul_rne
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \fp32_positive_mul_rne
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 5 switch rules as full_case in process $proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:0$1 in module fp32_positive_mul_rne.
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 12 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~5 debug messages>
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\fp32_positive_mul_rne.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:0$1'.
+     1/18: $3\invalid_o[0:0]
+     2/18: $3\product_o[31:0]
+     3/18: $2\invalid_o[0:0]
+     4/18: $2\product_o[31:0]
+     5/18: $3\exponent[31:0]
+     6/18: $3\kept[23:0]
+     7/18: $2\exponent[31:0]
+     8/18: $2\sticky[0:0]
+     9/18: $2\guard[0:0]
+    10/18: $2\kept[23:0]
+    11/18: $1\invalid_o[0:0]
+    12/18: $1\product_o[31:0]
+    13/18: $1\exponent[31:0]
+    14/18: $1\kept[23:0]
+    15/18: $1\rounded[24:0]
+    16/18: $1\sticky[0:0]
+    17/18: $1\guard[0:0]
+    18/18: $1\raw[47:0]
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\fp32_positive_mul_rne.\product_o' from process `\fp32_positive_mul_rne.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:0$1'.
+No latch inferred for signal `\fp32_positive_mul_rne.\invalid_o' from process `\fp32_positive_mul_rne.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:0$1'.
+No latch inferred for signal `\fp32_positive_mul_rne.\a_exp' from process `\fp32_positive_mul_rne.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:0$1'.
+No latch inferred for signal `\fp32_positive_mul_rne.\b_exp' from process `\fp32_positive_mul_rne.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:0$1'.
+No latch inferred for signal `\fp32_positive_mul_rne.\a_frac' from process `\fp32_positive_mul_rne.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:0$1'.
+No latch inferred for signal `\fp32_positive_mul_rne.\b_frac' from process `\fp32_positive_mul_rne.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:0$1'.
+No latch inferred for signal `\fp32_positive_mul_rne.\raw' from process `\fp32_positive_mul_rne.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:0$1'.
+No latch inferred for signal `\fp32_positive_mul_rne.\rounded' from process `\fp32_positive_mul_rne.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:0$1'.
+No latch inferred for signal `\fp32_positive_mul_rne.\kept' from process `\fp32_positive_mul_rne.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:0$1'.
+No latch inferred for signal `\fp32_positive_mul_rne.\guard' from process `\fp32_positive_mul_rne.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:0$1'.
+No latch inferred for signal `\fp32_positive_mul_rne.\sticky' from process `\fp32_positive_mul_rne.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:0$1'.
+No latch inferred for signal `\fp32_positive_mul_rne.\exponent' from process `\fp32_positive_mul_rne.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:0$1'.
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 5 empty switches in `\fp32_positive_mul_rne.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:0$1'.
+Removing empty process `fp32_positive_mul_rne.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:0$1'.
+Cleaned up 5 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne.
+<suppressed ~6 debug messages>
+
+2.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne.
+
+2.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne..
+Removed 6 unused cells and 74 unused wires.
+<suppressed ~13 debug messages>
+
+2.5. Executing CHECK pass (checking for obvious problems).
+Checking module fp32_positive_mul_rne...
+Found and reported 0 problems.
+
+2.6. Executing OPT pass (performing simple optimizations).
+
+2.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne.
+
+2.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+2.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fp32_positive_mul_rne..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port B of cell $procmux$71: $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:38$29_Y [24:1] -> { 1'1 $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:38$29_Y [23:1] }
+      Replacing known input bits on port B of cell $procmux$95: $mul$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:30$20_Y [47:24] -> { 1'1 $mul$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:30$20_Y [46:24] }
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$38.
+    dead port 2/2 on $mux $procmux$40.
+    dead port 1/2 on $mux $procmux$47.
+    dead port 2/2 on $mux $procmux$49.
+    dead port 2/2 on $mux $procmux$55.
+    dead port 2/2 on $mux $procmux$61.
+    dead port 2/2 on $mux $procmux$73.
+Removed 7 multiplexer ports.
+<suppressed ~7 debug messages>
+
+2.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fp32_positive_mul_rne.
+Performed a total of 0 changes.
+
+2.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne'.
+Removed a total of 0 cells.
+
+2.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne..
+Removed 0 unused cells and 8 unused wires.
+<suppressed ~1 debug messages>
+
+2.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne.
+
+2.6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fp32_positive_mul_rne..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~7 debug messages>
+
+2.6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fp32_positive_mul_rne.
+Performed a total of 0 changes.
+
+2.6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne'.
+Removed a total of 0 cells.
+
+2.6.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne..
+
+2.6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne.
+
+2.6.16. Finished OPT passes. (There is nothing left to do.)
+
+2.7. Executing FSM pass (extract and optimize FSM).
+
+2.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+2.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+2.7.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne..
+
+2.7.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.7.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+2.7.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+2.7.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+2.8. Executing OPT pass (performing simple optimizations).
+
+2.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne.
+
+2.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne'.
+Removed a total of 0 cells.
+
+2.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fp32_positive_mul_rne..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~7 debug messages>
+
+2.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fp32_positive_mul_rne.
+Performed a total of 0 changes.
+
+2.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne'.
+Removed a total of 0 cells.
+
+2.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne..
+
+2.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne.
+
+2.8.9. Finished OPT passes. (There is nothing left to do.)
+
+2.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 24 bits (of 48) from port A of cell fp32_positive_mul_rne.$mul$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:30$20 ($mul).
+Removed top 24 bits (of 48) from port B of cell fp32_positive_mul_rne.$mul$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:30$20 ($mul).
+Removed top 24 bits (of 32) from port A of cell fp32_positive_mul_rne.$add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:33$22 ($add).
+Removed top 24 bits (of 32) from port B of cell fp32_positive_mul_rne.$add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:33$22 ($add).
+Removed top 23 bits (of 32) from port Y of cell fp32_positive_mul_rne.$add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:33$22 ($add).
+Removed top 23 bits (of 32) from port A of cell fp32_positive_mul_rne.$sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:33$23 ($sub).
+Removed top 25 bits (of 32) from port B of cell fp32_positive_mul_rne.$sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:33$23 ($sub).
+Removed top 22 bits (of 32) from port Y of cell fp32_positive_mul_rne.$sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:33$23 ($sub).
+Removed top 23 bits (of 32) from port A of cell fp32_positive_mul_rne.$sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:36$26 ($sub).
+Removed top 25 bits (of 32) from port B of cell fp32_positive_mul_rne.$sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:36$26 ($sub).
+Removed top 22 bits (of 32) from port Y of cell fp32_positive_mul_rne.$sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:36$26 ($sub).
+Removed top 1 bits (of 25) from port A of cell fp32_positive_mul_rne.$add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:38$29 ($add).
+Removed top 24 bits (of 25) from port B of cell fp32_positive_mul_rne.$add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:38$29 ($add).
+Removed top 30 bits (of 32) from port B of cell fp32_positive_mul_rne.$add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:40$30 ($add).
+Removed top 23 bits (of 32) from port B of cell fp32_positive_mul_rne.$ge$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:42$31 ($ge).
+Removed top 31 bits (of 32) from port B of cell fp32_positive_mul_rne.$le$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:45$32 ($le).
+Removed top 1 bits (of 32) from mux cell fp32_positive_mul_rne.$procmux$44 ($mux).
+Removed top 1 bits (of 32) from mux cell fp32_positive_mul_rne.$procmux$59 ($mux).
+Removed top 1 bits (of 24) from mux cell fp32_positive_mul_rne.$procmux$71 ($mux).
+Removed top 1 bits (of 32) from mux cell fp32_positive_mul_rne.$procmux$103 ($mux).
+Removed top 1 bits (of 32) from wire fp32_positive_mul_rne.$2\product_o[31:0].
+Removed top 1 bits (of 24) from wire fp32_positive_mul_rne.$3\kept[23:0].
+Removed top 1 bits (of 32) from wire fp32_positive_mul_rne.$3\product_o[31:0].
+Removed top 23 bits (of 32) from wire fp32_positive_mul_rne.$add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:33$22_Y.
+Removed top 27 bits (of 32) from wire fp32_positive_mul_rne.$add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:40$30_Y.
+Removed top 24 bits (of 25) from wire fp32_positive_mul_rne.$logic_and$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:38$28_Y.
+
+2.10. Executing PEEPOPT pass (run peephole optimizers).
+
+2.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne..
+Removed 0 unused cells and 5 unused wires.
+<suppressed ~1 debug messages>
+
+2.12. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module fp32_positive_mul_rne:
+  creating $macc model for $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:33$22 ($add).
+  creating $macc model for $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:38$29 ($add).
+  creating $macc model for $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:40$30 ($add).
+  creating $macc model for $mul$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:30$20 ($mul).
+  creating $macc model for $sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:33$23 ($sub).
+  creating $macc model for $sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:36$26 ($sub).
+  creating $alu model for $macc $sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:36$26.
+  creating $alu model for $macc $sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:33$23.
+  creating $alu model for $macc $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:40$30.
+  creating $alu model for $macc $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:38$29.
+  creating $alu model for $macc $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:33$22.
+  creating $macc cell for $mul$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:30$20: $auto$alumacc.cc:365:replace_macc$129
+  creating $alu model for $ge$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:42$31 ($ge): new $alu
+  creating $alu model for $le$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:45$32 ($le): new $alu
+  creating $alu cell for $le$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:45$32: $auto$alumacc.cc:495:replace_alu$132
+  creating $alu cell for $ge$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:42$31: $auto$alumacc.cc:495:replace_alu$143
+  creating $alu cell for $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:33$22: $auto$alumacc.cc:495:replace_alu$158
+  creating $alu cell for $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:38$29: $auto$alumacc.cc:495:replace_alu$161
+  creating $alu cell for $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:40$30: $auto$alumacc.cc:495:replace_alu$164
+  creating $alu cell for $sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:33$23: $auto$alumacc.cc:495:replace_alu$167
+  creating $alu cell for $sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv:36$26: $auto$alumacc.cc:495:replace_alu$170
+  created 7 $alu and 1 $macc cells.
+
+2.13. Executing SHARE pass (SAT-based resource sharing).
+
+2.14. Executing OPT pass (performing simple optimizations).
+
+2.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne.
+<suppressed ~3 debug messages>
+
+2.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne'.
+Removed a total of 0 cells.
+
+2.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fp32_positive_mul_rne..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~7 debug messages>
+
+2.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fp32_positive_mul_rne.
+Performed a total of 0 changes.
+
+2.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne'.
+Removed a total of 0 cells.
+
+2.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne..
+Removed 0 unused cells and 7 unused wires.
+<suppressed ~2 debug messages>
+
+2.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne.
+
+2.14.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.14.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fp32_positive_mul_rne..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~7 debug messages>
+
+2.14.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fp32_positive_mul_rne.
+Performed a total of 0 changes.
+
+2.14.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne'.
+Removed a total of 0 cells.
+
+2.14.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.14.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne..
+
+2.14.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne.
+
+2.14.16. Finished OPT passes. (There is nothing left to do.)
+
+2.15. Executing MEMORY pass.
+
+2.15.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+2.15.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+2.15.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+2.15.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+2.15.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+2.15.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne..
+
+2.15.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+2.15.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+2.15.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne..
+
+2.15.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne..
+
+3. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_1 (noninv, pins=3, area=20.02) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtn_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_NN0_.
+  cell sky130_fd_sc_hd__dfrtp_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__edfxtp_1 (noninv, pins=4, area=30.03) is a direct match for cell type $_DFFE_PP_.
+  cell sky130_fd_sc_hd__dfbbn_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_NNN_.
+  cell sky130_fd_sc_hd__dfbbp_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_1 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    \sky130_fd_sc_hd__dfrtn_1 _DFF_NN0_ (.CLK_N( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    \sky130_fd_sc_hd__edfxtp_1 _DFFE_PP_ (.CLK( C), .D( D), .DE( E), .Q( Q));
+    \sky130_fd_sc_hd__dfbbn_1 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \sky130_fd_sc_hd__dfbbp_1 _DFFSR_PNN_ (.CLK( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+3.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~24 debug messages>
+Mapping DFF cells in module `\fp32_positive_mul_rne':
+
+4. Executing ABC pass (technology mapping using ABC).
+
+4.1. Extracting gate netlist of module `\fp32_positive_mul_rne' to `<abc-temp-dir>/input.blif'..
+Extracted 0 gates and 0 wires to a netlist network with 0 inputs and 0 outputs.
+Don't call ABC as there is nothing to map.
+Removing temp directory.
+
+5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne..
+
+6. Printing statistics.
+
+=== fp32_positive_mul_rne ===
+
+   Number of wires:                 74
+   Number of wire bits:            963
+   Number of public wires:           8
+   Number of public wire bits:     159
+   Number of ports:                  4
+   Number of port bits:             97
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 55
+     $alu                            6
+     $eq                             2
+     $logic_and                      5
+     $logic_not                      3
+     $logic_or                       6
+     $macc_v2                        1
+     $mux                           17
+     $not                            2
+     $or                             1
+     $reduce_and                     2
+     $reduce_bool                    4
+     $reduce_or                      4
+     $xor                            2
+
+   Area for cell type $not is unknown!
+   Area for cell type $reduce_and is unknown!
+   Area for cell type $reduce_or is unknown!
+   Area for cell type $reduce_bool is unknown!
+   Area for cell type $logic_not is unknown!
+   Area for cell type $or is unknown!
+   Area for cell type $xor is unknown!
+   Area for cell type $eq is unknown!
+   Area for cell type $logic_and is unknown!
+   Area for cell type $logic_or is unknown!
+   Area for cell type $mux is unknown!
+   Area for cell type $alu is unknown!
+   Area for cell type $macc_v2 is unknown!
+
+7. Executing Verilog backend.
+
+7.1. Executing BMUXMAP pass.
+
+7.2. Executing DEMUXMAP pass.
+terminate called after throwing an instance of 'std::out_of_range'
+  what():  Cell::getParam()

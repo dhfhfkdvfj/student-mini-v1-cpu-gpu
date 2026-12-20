@@ -1,0 +1,131 @@
+{"schema_version": 1, "status": "MEASURED", "platform": "cpu", "label": "cpu_post_netlist", "backend": "verilator-verilog-netlist", "source_log": "/home/h18/sta-tmp/cpu-netlist-opt/run.log", "counts": {"total": 1000, "PASS": 1000, "FAIL": 0}, "sum_cycles": 41109644, "sum_instructions": 20570651, "nano_tokens": [], "nano_complete": null}
+{"schema_version": 1, "status": "MEASURED", "platform": "gpu", "backend": "gate-rtl-w1nt-verilator-routed-netlist-base", "case": "baseline kernel (gpu-platform-rtl/206dede4) on gate-level platform model", "network": null, "gate_model": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gate-rtl-w1nt", "host_binary": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/206dede404dc431be6fe7a78a57a25213f243a3ae5d9f2895229ffeecc670d2e/student_mini", "counts": {"PASS": 1000, "FAIL": 0, "total": 1000}, "sum_cycles": 203687457, "sum_rtl_cycles": 187088542, "gatesim_partial": false}
+FAIL rows: []
+{"schema_version": 1, "status": "MEASURED", "platform": "gpu", "backend": "gate-rtl-w1nt-verilator-routed-netlist-base", "case": "baseline kernel (gpu-platform-rtl/206dede4) on gate-level platform model", "source_gate": "gate-gpu-base-results.json", "counts": {"gate": {"PASS": 1000, "FAIL": 0, "total": 1000}, "checklist": {"PASS": 1000, "FAIL": 0, "total": 1000}}}
+{"schema_version": 1, "status": "MEASURED", "platform": "gpu", "backend": "gate-rtl-w1nt-verilator-routed-netlist", "case": "optimized kernel (gpu-platform-rtl/00372bfe) on gate-level platform model", "source_gate": "gate-gpu-opt-results.json", "counts": {"gate": {"PASS": 1000, "FAIL": 0, "total": 1000}, "checklist": {"PASS": 1000, "FAIL": 0, "total": 1000}}}
+{
+ "source": "run/logs/cpuonly-os.log vs cpuonly-o2b.log (1000 ordinals each)",
+ "operator_geomean": 1.391551,
+ "by_operator": {
+  "p1": 1.255335,
+  "p2": 1.628857,
+  "p3": 1.311544
+ },
+ "slower_count": 0,
+ "worst_slowdown_pct": -7.466,
+ "total_before": 42654314,
+ "total_after": 32691143,
+ "arms_geomean_vs_os": {
+  "o2": {
+   "n": 1000,
+   "geomean": 1.201352648218411,
+   "speedup_pct": 20.13526482184109,
+   "slower_count": 84,
+   "worst_slowdown_pct": 11.311983471074383,
+   "worst_ordinal": 78,
+   "min_ratio": 0.8868801652892562,
+   "max_ratio": 2.0836892782161733
+  },
+  "o2b": {
+   "n": 1000,
+   "geomean": 1.3915510713842147,
+   "speedup_pct": 39.15510713842147,
+   "slower_count": 0,
+   "worst_slowdown_pct": 0.0,
+   "worst_ordinal": -1,
+   "min_ratio": 1.0746602288984264,
+   "max_ratio": 2.3535857388175647
+  }
+ }
+}
+{
+ "source": "run/gpu-fault-base-results.json vs run/gpu-fault-opt-results.json (both 1000 PASS)",
+ "operator_geomean": 1.237307,
+ "by_operator": {
+  "p1": 1.081597,
+  "p2": 1.1997,
+  "p3": 1.461168
+ },
+ "slower_count": 0,
+ "worst_slowdown_pct": -2.203,
+ "total_before": 187088542,
+ "total_after": 134027053,
+ "bit_exact": 1000,
+ "n": 1000
+}
+A2 score 11.2 raw 16.0 coef 0.7
+A2_calc {'A2.1': 1.0, 'A2.2': 1.0, 'A2.3': 1.0, 'A2.4': 1.0}
+wrote run/dist/checklist_metrics.json
+A2 score 16.0 raw 16.0 coef 1.0 missing []
+A2 group avg {'A2.1': 1.0, 'A2.2': 1.0, 'A2.3': 1.0, 'A2.4': 1.0}
+D_2 CPU pass pre 47514384 post 41109644 speedup 1.155797
+A3.5 CPU tokens equal: True [67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4]
+wrote run/dist/checklist_metrics.json
+v9 docs done A2 16.0 A3.5cpu 1 D2cpu True total 100.0
+PACK_CPU_NETLIST_OK
+total 1996
+-rwxrwxrwx 1 h18 h18    1977 Dec 20 07:06 README.md
+-rwxrwxrwx 1 h18 h18    4687 Dec 20 07:06 SHA256SUMS
+drwxrwxrwx 1 h18 h18    4096 Dec 20 07:06 banks
+-rwxrwxrwx 1 h18 h18 1003976 Dec 20 07:06 cpu_netlist_post.json
+-rwxrwxrwx 1 h18 h18 1004111 Dec 20 07:06 cpu_netlist_pre.json
+-rwxrwxrwx 1 h18 h18   13259 Dec 20 07:06 cpu_optbanks_signoff.json
+drwxrwxrwx 1 h18 h18    4096 Dec 20 07:06 logs
+drwxrwxrwx 1 h18 h18    4096 Dec 20 07:06 scripts
+PACK_GPU_NETLIST_OK
+total 24620
+-rwxrwxrwx 1 h18 h18     1297 Dec 20 07:06 README.md
+-rwxrwxrwx 1 h18 h18     1205 Dec 20 07:06 SHA256SUMS
+-rwxrwxrwx 1 h18 h18   473408 Dec 20 07:06 gate-gpu-base-results.json
+-rwxrwxrwx 1 h18 h18   473404 Dec 20 07:06 gate-gpu-opt-results.json
+-rwxrwxrwx 1 h18 h18    61283 Dec 20 07:06 gpu_gate_base_1000.log
+-rwxrwxrwx 1 h18 h18 12093134 Dec 20 07:06 gpu_netlist_post.json
+-rwxrwxrwx 1 h18 h18 12093349 Dec 20 07:06 gpu_netlist_pre.json
+drwxrwxrwx 1 h18 h18     4096 Dec 20 07:06 scripts
+/mnt/c/1/course-plan/run/py/build_report.py:4: SyntaxWarning: "\c" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\c"? A raw string is also an option.
+  输出：C:\1\course-plan\run\report\report.html
+wrote /mnt/c/1/course-plan/run/report/report.html 82838 bytes
+evidence-index.html 46913 packs 25 files 309
+negative-results.html 5639
+1695889 bytes written to file C:\1\course-plan\run\dist\report.pdf
+861926 bytes written to file C:\1\course-plan\run\dist\evidence-index.pdf
+799325 bytes written to file C:\1\course-plan\run\dist\negative-results.pdf
+report.pdf 1695889 bytes  %PDF-
+evidence-index.pdf 861926 bytes  %PDF-
+negative-results.pdf 799325 bytes  %PDF-
+zip         /mnt/c/1/course-plan/run/dist/submission-final.zip
+zip bytes   17245333
+zip sha256  92c88ba5c076af46d0e98b0d66c9d8e861c68c75eb89f8066d7414e0c953710a
+files       3384 uncompressed 191921210
+skipped     25
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/README.md
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/cpu_final.sdc
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/cpu_final.spef
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/cpu_final.v
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/cpu_sta.tcl
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/gpu_final.sdc
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/gpu_final.spef
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/gpu_final.v
+   skip third-party reference excluded /mnt/c/1/course-plan/run/signoff/external-route-b-ref/gpu_sta.tcl
+   skip missing /mnt/c/1/course-plan/run/wp2-cpu-baseline.json
+   skip duplicate content /mnt/c/1/course-plan/run/gate-gpu-base-results.json
+   skip duplicate content /mnt/c/1/course-plan/run/gate-gpu-opt-results.json
+frozen 472 files -> manifest-20261219T231014Z.json fingerprint=82396b2ce3c6600f… ext=dd845b28beaef455…
+PASS G01  交付文件齐备  —  20/20 个必需文件存在且非空
+PASS G02  冻结清单 verify  —  OK: 472 files match
+PASS G03  报告章闭合与锚点  —  29 章 / 29 闭合 / 82838 字符 / 关键锚点 5/5
+PASS G04  自评可复算且三处一致  —  score_project TOTAL=93.7；report.html 含该值=True；执行报告含该值=True
+PASS G05  关键数字跨文档一致  —  5/5 个关键数字同时出现在 report.html 与执行报告
+PASS G06  证据包 SHA256SUMS 自检  —  11/11 个证据包通过（200 个文件）
+PASS G07  提交包 sha256 与文件清单  —  sha256 匹配=True；清单 3384 项全部在包内=True；包内多出 8 项（校验和文件）=True
+PASS G08  物理签核包结构与自检  —  28 门（cpu 14 / gpu 14）；json 可解析=True；SHA256SUMS=OK
+PASS G09  独立复算项全部通过  —  复算项 62 / PASS 62 / FAIL 0；表内 C/D 行 62
+PASS G10  失败与负结果登记  —  11 条负结果
+
+10/10 PASS  release_decision=PASS
+-> /mnt/c/1/course-plan/run/dist/release.json  (2382 B)
+OK: 472 files match manifest-20261219T231014Z.json (fingerprint 82396b2ce3c6600f…)
+DELIVERY_SHA_OK
+== files: 60  bytes: 109465637
+105M	.
+FINAL_V20_OK

@@ -1,0 +1,29 @@
+{
+  "status": "CPU_ROM11_TEACHER_ECO_PASS",
+  "clock_period_ns": 10,
+  "work": "/home/soclab/build/cpu-rom11-eco-c1/directtapeco",
+  "teacher_odb_sha256": "8168004b27e776f923df252f946ee05b81adf2456f3c8a3f91a80fa9ab236ec1",
+  "rtl_sha256": "94e1bd7f2f60014a6fa49fc89d247e5f9f81c11bb806621714e76dc0ea2d0004",
+  "netlist": "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/candidate.v",
+  "netlist_sha256": "78bf5239bc428436fc4c183ddc14a62f77a10383ce3fabe5c671aa4a1246d472",
+  "setup_ns": 0.11518697433019966,
+  "hold_ns": 3.683552234162918,
+  "tns_ns": 0.0,
+  "drc_violations": 0,
+  "antenna_violations": 0,
+  "checked_addresses": 512,
+  "teacher_routes_fixed": 1340,
+  "artifacts": {
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/candidate.odb": "d7eac8aee05203bf2c14080f51c6cbb62ad4a6da629df4cfd4b4bfa62740b88f",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/candidate.v": "78bf5239bc428436fc4c183ddc14a62f77a10383ce3fabe5c671aa4a1246d472",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/candidate.spef": "aae94581661d18e7ca01b43c240a2f2013fbb5a28d008324ef6249d03973c3f6",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/candidate.def": "68c186bd1203bc92d14d2aa7d6d0f1455e6f555071c96bdc6c43b7e06e4dbec0",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/detail.log": "ef7cdab3eb92deb2fdbb54ba3a692e5d7257f9c3249b56dc673b78a0933cd93f",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/timing.log": "706d5cfc1e21791e24eab617714c215d72317f85fff7b364840f61edd82f515e",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/physical-audit.log": "ced2b18ccc36a0f442294fbec60776aa9f9ce436b7762964b5b88027ff739a2e",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/verify.log": "37eea3d413b0ca581705f278679fdc3c30ffb0d4dc19363f3c6884929273b146",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/graft.log": "e0257f5ae3383d90524cb02f6c1f7d262d8e8acb366b615bb3d4a20bdd5f2720",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/candidate-bank-11.v": "94e1bd7f2f60014a6fa49fc89d247e5f9f81c11bb806621714e76dc0ea2d0004",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/top-wire-clearance.json": "d08224ca36c449fd22b09bef4ff7bf9e724784e3563f7a602d5315d0e78d391a"
+  }
+}

@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/mnt/c/1/course-plan/run/py/build_soc_cpu_only.py", line 43, in <module>
+    build_soc(
+    ~~~~~~~~~^
+        output_dir=OUT,
+        ^^^^^^^^^^^^^^^
+    ...<9 lines>...
+        student_mini_count=IMAGE.stat().st_size // 1936,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/litex/soc.py", line 520, in build_soc
+    raise ValueError("scalar execution is currently defined only for nano sessions")
+ValueError: scalar execution is currently defined only for nano sessions

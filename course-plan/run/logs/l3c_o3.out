@@ -1,0 +1,23 @@
+[16:36:20] BEGIN L3c (-O3 BIOS)
+['CFLAGS += -O3 -finline-functions -funroll-loops -fpeel-loops']
+[16:36:44] build rc=0 bios.bin=99632
+[16:38:35] ordinal count=1000 -> stop sim
+ordinals=1000
+=== bit-exactness ===
+p1: n= 330 bits_ok= 330 status_ok= 330
+p2: n= 340 bits_ok= 340 status_ok= 340
+p3: n= 330 bits_ok= 330 status_ok= 330
+TOTAL: matched=1000 bits_ok=1000/1000
+wrote /mnt/c/1/course-plan/run/wp5-cpu-platform-1000.json
+=== speedups ===
+missing in accel 0 []
+cases compared 1000
+geomean speedup all   1.7033
+  p1 n=330 geomean 1.0225  min 0.799  max 1.124
+  p2 n=340 geomean 1.0592  min 0.786  max 1.272
+  p3 n=330 geomean 4.6294  min 0.444  max 5.991
+total cycles baseline 37912561  accel 17941411  ratio 2.1131
+improvement over baseline: 70.33%
+[16:38:38] END L3c
+mprovement over baseline: 70.33%
+[16:38:31] END L3c

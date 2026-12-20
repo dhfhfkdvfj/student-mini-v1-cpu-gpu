@@ -1,0 +1,27 @@
+{
+  "our_setup_ns": 0.11192025401015343,
+  "our_hold_ns": 0.1781113085211063,
+  "our_setup_tns_ns": 0.0,
+  "our_hold_tns_ns": 0.0,
+  "clocks": 2.0,
+  "registers": 242213.0,
+  "instances": 132.0,
+  "delta_setup_ns": 0.021920254,
+  "delta_hold_ns": 0.000111309,
+  "log_sha256": "f16a1347da082051a7dbf9fabcc2a81733f30f2d5de5197d92fe9d0b38a0920f",
+  "report_sha256": "cc272036a787d3cf872be156b8473b7fabd0be7990558a3f8d4af702d3ff8fbe",
+  "macro_libs_missing": [
+    "vortex_dp_80x64_w4",
+    "vortex_sp_128x128_w16",
+    "vortex_sp_32x1024_w4",
+    "vortex_sp_32x256_w1",
+    "vortex_sp_32x512_w4",
+    "vortex_sp_64x128_w8"
+  ],
+  "bindings_all_match": true,
+  "engine": "OpenSTA 2.3.1 (/opt/or/bin/sta)",
+  "files": {
+    "dist": "run/dist/gpu_fullchip_sta.json",
+    "md": "run/GPU整芯片STA复核.md"
+  }
+}

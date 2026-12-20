@@ -1,0 +1,1438 @@
+Startpoint: rst_ni (input port clocked by io_clock)
+Endpoint: vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.core_rsp_queue.genblk1.genblk1.g_eb2.stream_buffer.g_buffer.data_out_r[1]$_DFFE_PP_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock io_clock (rise edge)
+   4.500    4.500   clock network delay (ideal)
+   0.500    5.000 ^ input external delay
+   0.000    5.000 ^ rst_ni (in)
+   0.338    5.338 ^ wire9/X (sky130_fd_sc_hd__buf_16)
+   0.206    5.544 ^ place122/X (sky130_fd_sc_hd__buf_12)
+   0.303    5.847 ^ place121/X (sky130_fd_sc_hd__buf_12)
+   0.283    6.129 ^ place120/X (sky130_fd_sc_hd__buf_12)
+   0.370    6.500 ^ vortex_physical_top_q2_inst/input1692/X (sky130_fd_sc_hd__buf_4)
+   0.376    6.875 ^ vortex_physical_top_q2_inst/load_slew34663/X (sky130_fd_sc_hd__buf_16)
+   0.446    7.321 ^ vortex_physical_top_q2_inst/place33564/X (sky130_fd_sc_hd__buf_8)
+   0.536    7.857 ^ vortex_physical_top_q2_inst/place33563/X (sky130_fd_sc_hd__buf_8)
+   0.562    8.420 ^ vortex_physical_top_q2_inst/place33561/X (sky130_fd_sc_hd__buf_12)
+   0.517    8.937 ^ vortex_physical_top_q2_inst/place33560/X (sky130_fd_sc_hd__buf_6)
+   0.568    9.505 ^ vortex_physical_top_q2_inst/place33559/X (sky130_fd_sc_hd__buf_12)
+   0.418    9.923 ^ vortex_physical_top_q2_inst/wire37144/X (sky130_fd_sc_hd__buf_16)
+   0.682   10.605 ^ vortex_physical_top_q2_inst/place33558/X (sky130_fd_sc_hd__buf_8)
+   0.143   10.748 v vortex_physical_top_q2_inst/_346018_/Y (sky130_fd_sc_hd__nand2_1)
+   0.312   11.060 v vortex_physical_top_q2_inst/_291449_/X (sky130_fd_sc_hd__or2_4)
+   0.383   11.443 v vortex_physical_top_q2_inst/place29840/X (sky130_fd_sc_hd__buf_4)
+   0.387   11.830 ^ vortex_physical_top_q2_inst/_291455_/Y (sky130_fd_sc_hd__o22ai_4)
+   0.294   12.124 v vortex_physical_top_q2_inst/_291466_/Y (sky130_fd_sc_hd__o21ai_4)
+   0.328   12.452 v vortex_physical_top_q2_inst/wire36253/X (sky130_fd_sc_hd__buf_12)
+   0.462   12.913 v vortex_physical_top_q2_inst/wire36252/X (sky130_fd_sc_hd__buf_12)
+   0.380   13.293 v vortex_physical_top_q2_inst/wire36251/X (sky130_fd_sc_hd__buf_12)
+   0.349   13.642 v vortex_physical_top_q2_inst/wire34222/X (sky130_fd_sc_hd__buf_12)
+   0.503   14.145 v vortex_physical_top_q2_inst/_291520_/X (sky130_fd_sc_hd__mux4_2)
+   0.146   14.290 v vortex_physical_top_q2_inst/place26620/X (sky130_fd_sc_hd__buf_12)
+   0.087   14.377 ^ vortex_physical_top_q2_inst/_291537_/Y (sky130_fd_sc_hd__o21ai_2)
+   0.000   14.377 ^ vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.core_rsp_queue.genblk1.genblk1.g_eb2.stream_buffer.g_buffer.data_out_r[1]$_DFFE_PP_/D (sky130_fd_sc_hd__edfxtp_1)
+           14.377   data arrival time
+
+  10.000   10.000   clock core_clock (rise edge)
+   0.000   10.000   clock source latency
+   0.000   10.000 ^ clk_i (in)
+   0.238   10.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224   10.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183   10.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168   10.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268   11.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.193   11.274 ^ clkpin_buf_vortex_physical_top_q2_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.225   11.500 ^ vortex_physical_top_q2_inst/wire35899/X (sky130_fd_sc_hd__buf_16)
+   0.242   11.742 ^ vortex_physical_top_q2_inst/wire35898/X (sky130_fd_sc_hd__buf_16)
+   0.159   11.901 ^ vortex_physical_top_q2_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.215   12.116 ^ vortex_physical_top_q2_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.221   12.337 ^ vortex_physical_top_q2_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.224   12.561 ^ vortex_physical_top_q2_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.210   12.771 ^ vortex_physical_top_q2_inst/clkbuf_2_3_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.216   12.987 ^ vortex_physical_top_q2_inst/clkbuf_2_3_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.214   13.201 ^ vortex_physical_top_q2_inst/clkbuf_3_7_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.227   13.428 ^ vortex_physical_top_q2_inst/clkbuf_4_14_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.313   13.741 ^ vortex_physical_top_q2_inst/clkbuf_6_58_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.236   13.977 ^ vortex_physical_top_q2_inst/clkbuf_10_929_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.260   14.238 ^ vortex_physical_top_q2_inst/clkbuf_12_3718__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.214   14.452 ^ vortex_physical_top_q2_inst/clkbuf_leaf_340_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.197   14.649 ^ vortex_physical_top_q2_inst/useful_skew_4/X (sky130_fd_sc_hd__clkdlybuf4s18_1)
+   0.000   14.649 ^ vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.core_rsp_queue.genblk1.genblk1.g_eb2.stream_buffer.g_buffer.data_out_r[1]$_DFFE_PP_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   0.000   14.649   clock reconvergence pessimism
+  -0.160   14.489   library setup time
+           14.489   data required time
+-----------------------------------------------------------
+           14.489   data required time
+          -14.377   data arrival time
+-----------------------------------------------------------
+            0.112   slack (MET)
+
+
+Startpoint: rst_ni (input port clocked by io_clock)
+Endpoint: vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.core_rsp_queue.genblk1.genblk1.g_eb2.stream_buffer.g_buffer.data_out_r[30]$_DFFE_PP_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock io_clock (rise edge)
+   4.500    4.500   clock network delay (ideal)
+   0.500    5.000 ^ input external delay
+   0.000    5.000 ^ rst_ni (in)
+   0.338    5.338 ^ wire9/X (sky130_fd_sc_hd__buf_16)
+   0.206    5.544 ^ place122/X (sky130_fd_sc_hd__buf_12)
+   0.303    5.847 ^ place121/X (sky130_fd_sc_hd__buf_12)
+   0.283    6.129 ^ place120/X (sky130_fd_sc_hd__buf_12)
+   0.370    6.500 ^ vortex_physical_top_q2_inst/input1692/X (sky130_fd_sc_hd__buf_4)
+   0.376    6.875 ^ vortex_physical_top_q2_inst/load_slew34663/X (sky130_fd_sc_hd__buf_16)
+   0.446    7.321 ^ vortex_physical_top_q2_inst/place33564/X (sky130_fd_sc_hd__buf_8)
+   0.536    7.857 ^ vortex_physical_top_q2_inst/place33563/X (sky130_fd_sc_hd__buf_8)
+   0.562    8.420 ^ vortex_physical_top_q2_inst/place33561/X (sky130_fd_sc_hd__buf_12)
+   0.517    8.937 ^ vortex_physical_top_q2_inst/place33560/X (sky130_fd_sc_hd__buf_6)
+   0.568    9.505 ^ vortex_physical_top_q2_inst/place33559/X (sky130_fd_sc_hd__buf_12)
+   0.418    9.923 ^ vortex_physical_top_q2_inst/wire37144/X (sky130_fd_sc_hd__buf_16)
+   0.349   10.272 v vortex_physical_top_q2_inst/_346101_/Y (sky130_fd_sc_hd__nand2_1)
+   0.561   10.833 v vortex_physical_top_q2_inst/_291485_/X (sky130_fd_sc_hd__or2_4)
+   0.429   11.261 ^ vortex_physical_top_q2_inst/_292253_/Y (sky130_fd_sc_hd__o22ai_4)
+   0.103   11.365 v vortex_physical_top_q2_inst/_292255_/Y (sky130_fd_sc_hd__o21ai_1)
+   0.250   11.614 v vortex_physical_top_q2_inst/place27618/X (sky130_fd_sc_hd__buf_4)
+   1.395   13.010 v vortex_physical_top_q2_inst/wire36322/X (sky130_fd_sc_hd__buf_16)
+   0.747   13.757 v vortex_physical_top_q2_inst/_292260_/X (sky130_fd_sc_hd__mux4_2)
+   0.142   13.899 v vortex_physical_top_q2_inst/place26591/X (sky130_fd_sc_hd__buf_12)
+   0.099   13.998 ^ vortex_physical_top_q2_inst/_292267_/Y (sky130_fd_sc_hd__o21ai_2)
+   0.000   13.998 ^ vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.core_rsp_queue.genblk1.genblk1.g_eb2.stream_buffer.g_buffer.data_out_r[30]$_DFFE_PP_/D (sky130_fd_sc_hd__edfxtp_1)
+           13.998   data arrival time
+
+  10.000   10.000   clock core_clock (rise edge)
+   0.000   10.000   clock source latency
+   0.000   10.000 ^ clk_i (in)
+   0.238   10.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224   10.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183   10.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168   10.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268   11.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.193   11.274 ^ clkpin_buf_vortex_physical_top_q2_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.225   11.500 ^ vortex_physical_top_q2_inst/wire35899/X (sky130_fd_sc_hd__buf_16)
+   0.242   11.742 ^ vortex_physical_top_q2_inst/wire35898/X (sky130_fd_sc_hd__buf_16)
+   0.159   11.901 ^ vortex_physical_top_q2_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.215   12.116 ^ vortex_physical_top_q2_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.221   12.337 ^ vortex_physical_top_q2_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.224   12.561 ^ vortex_physical_top_q2_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.210   12.771 ^ vortex_physical_top_q2_inst/clkbuf_2_3_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.216   12.987 ^ vortex_physical_top_q2_inst/clkbuf_2_3_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.214   13.201 ^ vortex_physical_top_q2_inst/clkbuf_3_7_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.227   13.428 ^ vortex_physical_top_q2_inst/clkbuf_4_14_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.313   13.741 ^ vortex_physical_top_q2_inst/clkbuf_6_58_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.236   13.977 ^ vortex_physical_top_q2_inst/clkbuf_10_930_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.201   14.179 ^ vortex_physical_top_q2_inst/clkbuf_12_3721__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.174   14.352 ^ vortex_physical_top_q2_inst/clkbuf_leaf_335_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.001   14.353 ^ vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.core_rsp_queue.genblk1.genblk1.g_eb2.stream_buffer.g_buffer.data_out_r[30]$_DFFE_PP_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   0.000   14.353   clock reconvergence pessimism
+  -0.163   14.190   library setup time
+           14.190   data required time
+-----------------------------------------------------------
+           14.190   data required time
+          -13.998   data arrival time
+-----------------------------------------------------------
+            0.192   slack (MET)
+
+
+Startpoint: vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.reg_s0.g_pipe.genblk1.g_partial_reset.pipe_free[66]$_DFFE_PN_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_repl.g_enable.genblk1.g_fifo.fifo_store.g_no_asic.g_sync.genblk1.g_auto.genblk1.g_read_first.g_no_wren.rdata_r[0]$_DFFE_PN_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183    0.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168    0.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268    1.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.193    1.274 ^ clkpin_buf_vortex_physical_top_q2_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.225    1.500 ^ vortex_physical_top_q2_inst/wire35899/X (sky130_fd_sc_hd__buf_16)
+   0.242    1.742 ^ vortex_physical_top_q2_inst/wire35898/X (sky130_fd_sc_hd__buf_16)
+   0.159    1.901 ^ vortex_physical_top_q2_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.215    2.116 ^ vortex_physical_top_q2_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.221    2.337 ^ vortex_physical_top_q2_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.224    2.561 ^ vortex_physical_top_q2_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.210    2.771 ^ vortex_physical_top_q2_inst/clkbuf_2_2_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.237    3.008 ^ vortex_physical_top_q2_inst/clkbuf_2_2_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.264    3.272 ^ vortex_physical_top_q2_inst/clkbuf_3_5_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.281    3.552 ^ vortex_physical_top_q2_inst/clkbuf_4_11_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.348    3.900 ^ vortex_physical_top_q2_inst/clkbuf_6_47_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.225    4.125 ^ vortex_physical_top_q2_inst/clkbuf_10_766_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.125    4.250 ^ vortex_physical_top_q2_inst/clkbuf_12_3066__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.115    4.365 ^ vortex_physical_top_q2_inst/clkbuf_leaf_1084_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000    4.365 ^ vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.reg_s0.g_pipe.genblk1.g_partial_reset.pipe_free[66]$_DFFE_PN_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   0.535    4.900 v vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.reg_s0.g_pipe.genblk1.g_partial_reset.pipe_free[66]$_DFFE_PN_/Q (sky130_fd_sc_hd__edfxtp_1)
+   0.258    5.158 v vortex_physical_top_q2_inst/load_slew5485/X (sky130_fd_sc_hd__clkbuf_16)
+   0.186    5.344 v vortex_physical_top_q2_inst/wire5483/X (sky130_fd_sc_hd__buf_12)
+   0.403    5.747 v vortex_physical_top_q2_inst/load_slew5482/X (sky130_fd_sc_hd__buf_16)
+   0.262    6.009 ^ vortex_physical_top_q2_inst/_273547_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.190    6.199 ^ vortex_physical_top_q2_inst/place30442/X (sky130_fd_sc_hd__buf_4)
+   0.154    6.353 v vortex_physical_top_q2_inst/_273658_/Y (sky130_fd_sc_hd__nand4_1)
+   0.239    6.592 v vortex_physical_top_q2_inst/place29842/X (sky130_fd_sc_hd__buf_6)
+   0.467    7.059 v vortex_physical_top_q2_inst/wire36542/X (sky130_fd_sc_hd__buf_16)
+   0.509    7.569 ^ vortex_physical_top_q2_inst/_322120_/Y (sky130_fd_sc_hd__nor4_4)
+   0.300    7.868 v vortex_physical_top_q2_inst/_322131_/Y (sky130_fd_sc_hd__nand3b_1)
+   0.535    8.403 v vortex_physical_top_q2_inst/_322142_/X (sky130_fd_sc_hd__or4_4)
+   0.181    8.585 ^ vortex_physical_top_q2_inst/_323998_/Y (sky130_fd_sc_hd__nand3_4)
+   0.226    8.811 ^ vortex_physical_top_q2_inst/place26426/X (sky130_fd_sc_hd__buf_12)
+   0.366    9.177 ^ vortex_physical_top_q2_inst/wire36245/X (sky130_fd_sc_hd__buf_16)
+   0.512    9.689 v vortex_physical_top_q2_inst/_347818_/Y (sky130_fd_sc_hd__a311oi_1)
+   0.253    9.942 ^ vortex_physical_top_q2_inst/_347819_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.180   10.122 ^ vortex_physical_top_q2_inst/place26223/X (sky130_fd_sc_hd__buf_4)
+   0.068   10.190 v vortex_physical_top_q2_inst/_347821_/Y (sky130_fd_sc_hd__a211oi_2)
+   0.217   10.407 v vortex_physical_top_q2_inst/place25903/X (sky130_fd_sc_hd__buf_4)
+   0.926   11.334 ^ vortex_physical_top_q2_inst/_347823_/Y (sky130_fd_sc_hd__a21oi_4)
+   0.219   11.553 ^ vortex_physical_top_q2_inst/place25830/X (sky130_fd_sc_hd__buf_12)
+   0.163   11.716 ^ vortex_physical_top_q2_inst/place25829/X (sky130_fd_sc_hd__buf_16)
+   0.526   12.241 ^ vortex_physical_top_q2_inst/place25815/X (sky130_fd_sc_hd__buf_6)
+   0.219   12.460 ^ vortex_physical_top_q2_inst/_304005_/X (sky130_fd_sc_hd__and3_1)
+   0.067   12.527 v vortex_physical_top_q2_inst/_304006_/Y (sky130_fd_sc_hd__a311oi_2)
+   0.404   12.932 ^ vortex_physical_top_q2_inst/_304007_/Y (sky130_fd_sc_hd__a211oi_2)
+   0.196   13.128 ^ vortex_physical_top_q2_inst/place25547/X (sky130_fd_sc_hd__buf_4)
+   0.052   13.180 v vortex_physical_top_q2_inst/_304008_/Y (sky130_fd_sc_hd__a211oi_2)
+   0.155   13.334 v vortex_physical_top_q2_inst/place25505/X (sky130_fd_sc_hd__buf_4)
+   0.213   13.547 ^ vortex_physical_top_q2_inst/_304009_/Y (sky130_fd_sc_hd__a31oi_2)
+   0.171   13.718 ^ vortex_physical_top_q2_inst/place25479/X (sky130_fd_sc_hd__buf_4)
+   0.088   13.806 v vortex_physical_top_q2_inst/_304053_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.000   13.806 v vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_repl.g_enable.genblk1.g_fifo.fifo_store.g_no_asic.g_sync.genblk1.g_auto.genblk1.g_read_first.g_no_wren.rdata_r[0]$_DFFE_PN_/D (sky130_fd_sc_hd__edfxtp_1)
+           13.806   data arrival time
+
+  10.000   10.000   clock core_clock (rise edge)
+   0.000   10.000   clock source latency
+   0.000   10.000 ^ clk_i (in)
+   0.238   10.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224   10.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183   10.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168   10.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268   11.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.193   11.274 ^ clkpin_buf_vortex_physical_top_q2_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.225   11.500 ^ vortex_physical_top_q2_inst/wire35899/X (sky130_fd_sc_hd__buf_16)
+   0.242   11.742 ^ vortex_physical_top_q2_inst/wire35898/X (sky130_fd_sc_hd__buf_16)
+   0.159   11.901 ^ vortex_physical_top_q2_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.215   12.116 ^ vortex_physical_top_q2_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.221   12.337 ^ vortex_physical_top_q2_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.224   12.561 ^ vortex_physical_top_q2_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.210   12.771 ^ vortex_physical_top_q2_inst/clkbuf_2_3_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.216   12.987 ^ vortex_physical_top_q2_inst/clkbuf_2_3_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.214   13.201 ^ vortex_physical_top_q2_inst/clkbuf_3_7_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.227   13.428 ^ vortex_physical_top_q2_inst/clkbuf_4_14_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.328   13.756 ^ vortex_physical_top_q2_inst/clkbuf_6_57_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.234   13.990 ^ vortex_physical_top_q2_inst/clkbuf_10_912_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.129   14.118 ^ vortex_physical_top_q2_inst/clkbuf_12_3650__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.133   14.251 ^ vortex_physical_top_q2_inst/clkbuf_leaf_402_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.247   14.498 ^ vortex_physical_top_q2_inst/useful_skew_3/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+   0.000   14.498 ^ vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_repl.g_enable.genblk1.g_fifo.fifo_store.g_no_asic.g_sync.genblk1.g_auto.genblk1.g_read_first.g_no_wren.rdata_r[0]$_DFFE_PN_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   0.000   14.498   clock reconvergence pessimism
+  -0.269   14.229   library setup time
+           14.229   data required time
+-----------------------------------------------------------
+           14.229   data required time
+          -13.806   data arrival time
+-----------------------------------------------------------
+            0.423   slack (MET)
+
+
+Startpoint: vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.reg_s0.g_pipe.genblk1.g_partial_reset.pipe_free[66]$_DFFE_PN_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_repl.g_enable.genblk1.g_fifo.fifo_store.g_no_asic.g_sync.genblk1.g_auto.genblk1.g_read_first.g_no_wren.rdata_r[1]$_DFFE_PN_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183    0.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168    0.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268    1.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.193    1.274 ^ clkpin_buf_vortex_physical_top_q2_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.225    1.500 ^ vortex_physical_top_q2_inst/wire35899/X (sky130_fd_sc_hd__buf_16)
+   0.242    1.742 ^ vortex_physical_top_q2_inst/wire35898/X (sky130_fd_sc_hd__buf_16)
+   0.159    1.901 ^ vortex_physical_top_q2_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.215    2.116 ^ vortex_physical_top_q2_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.221    2.337 ^ vortex_physical_top_q2_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.224    2.561 ^ vortex_physical_top_q2_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.210    2.771 ^ vortex_physical_top_q2_inst/clkbuf_2_2_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.237    3.008 ^ vortex_physical_top_q2_inst/clkbuf_2_2_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.264    3.272 ^ vortex_physical_top_q2_inst/clkbuf_3_5_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.281    3.552 ^ vortex_physical_top_q2_inst/clkbuf_4_11_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.348    3.900 ^ vortex_physical_top_q2_inst/clkbuf_6_47_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.225    4.125 ^ vortex_physical_top_q2_inst/clkbuf_10_766_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.125    4.250 ^ vortex_physical_top_q2_inst/clkbuf_12_3066__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.115    4.365 ^ vortex_physical_top_q2_inst/clkbuf_leaf_1084_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000    4.365 ^ vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.reg_s0.g_pipe.genblk1.g_partial_reset.pipe_free[66]$_DFFE_PN_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   0.535    4.900 v vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.reg_s0.g_pipe.genblk1.g_partial_reset.pipe_free[66]$_DFFE_PN_/Q (sky130_fd_sc_hd__edfxtp_1)
+   0.258    5.158 v vortex_physical_top_q2_inst/load_slew5485/X (sky130_fd_sc_hd__clkbuf_16)
+   0.186    5.344 v vortex_physical_top_q2_inst/wire5483/X (sky130_fd_sc_hd__buf_12)
+   0.403    5.747 v vortex_physical_top_q2_inst/load_slew5482/X (sky130_fd_sc_hd__buf_16)
+   0.262    6.009 ^ vortex_physical_top_q2_inst/_273547_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.190    6.199 ^ vortex_physical_top_q2_inst/place30442/X (sky130_fd_sc_hd__buf_4)
+   0.154    6.353 v vortex_physical_top_q2_inst/_273658_/Y (sky130_fd_sc_hd__nand4_1)
+   0.239    6.592 v vortex_physical_top_q2_inst/place29842/X (sky130_fd_sc_hd__buf_6)
+   0.467    7.059 v vortex_physical_top_q2_inst/wire36542/X (sky130_fd_sc_hd__buf_16)
+   0.509    7.569 ^ vortex_physical_top_q2_inst/_322120_/Y (sky130_fd_sc_hd__nor4_4)
+   0.300    7.868 v vortex_physical_top_q2_inst/_322131_/Y (sky130_fd_sc_hd__nand3b_1)
+   0.535    8.403 v vortex_physical_top_q2_inst/_322142_/X (sky130_fd_sc_hd__or4_4)
+   0.181    8.585 ^ vortex_physical_top_q2_inst/_323998_/Y (sky130_fd_sc_hd__nand3_4)
+   0.226    8.811 ^ vortex_physical_top_q2_inst/place26426/X (sky130_fd_sc_hd__buf_12)
+   0.366    9.177 ^ vortex_physical_top_q2_inst/wire36245/X (sky130_fd_sc_hd__buf_16)
+   0.512    9.689 v vortex_physical_top_q2_inst/_347818_/Y (sky130_fd_sc_hd__a311oi_1)
+   0.253    9.942 ^ vortex_physical_top_q2_inst/_347819_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.180   10.122 ^ vortex_physical_top_q2_inst/place26223/X (sky130_fd_sc_hd__buf_4)
+   0.068   10.190 v vortex_physical_top_q2_inst/_347821_/Y (sky130_fd_sc_hd__a211oi_2)
+   0.217   10.407 v vortex_physical_top_q2_inst/place25903/X (sky130_fd_sc_hd__buf_4)
+   0.926   11.334 ^ vortex_physical_top_q2_inst/_347823_/Y (sky130_fd_sc_hd__a21oi_4)
+   0.219   11.553 ^ vortex_physical_top_q2_inst/place25830/X (sky130_fd_sc_hd__buf_12)
+   0.163   11.716 ^ vortex_physical_top_q2_inst/place25829/X (sky130_fd_sc_hd__buf_16)
+   0.493   12.209 ^ vortex_physical_top_q2_inst/place25828/X (sky130_fd_sc_hd__buf_12)
+   0.184   12.393 ^ vortex_physical_top_q2_inst/place25821/X (sky130_fd_sc_hd__buf_12)
+   0.145   12.539 ^ vortex_physical_top_q2_inst/place25820/X (sky130_fd_sc_hd__buf_12)
+   0.113   12.652 v vortex_physical_top_q2_inst/_352145_/Y (sky130_fd_sc_hd__mux2i_1)
+   0.495   13.147 v vortex_physical_top_q2_inst/_352149_/X (sky130_fd_sc_hd__mux4_2)
+   0.379   13.526 ^ vortex_physical_top_q2_inst/_352164_/Y (sky130_fd_sc_hd__a211oi_1)
+   0.111   13.637 v vortex_physical_top_q2_inst/_352165_/Y (sky130_fd_sc_hd__a311oi_1)
+   0.169   13.805 ^ vortex_physical_top_q2_inst/_352167_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.000   13.806 ^ vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_repl.g_enable.genblk1.g_fifo.fifo_store.g_no_asic.g_sync.genblk1.g_auto.genblk1.g_read_first.g_no_wren.rdata_r[1]$_DFFE_PN_/D (sky130_fd_sc_hd__edfxtp_1)
+           13.806   data arrival time
+
+  10.000   10.000   clock core_clock (rise edge)
+   0.000   10.000   clock source latency
+   0.000   10.000 ^ clk_i (in)
+   0.238   10.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224   10.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183   10.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168   10.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268   11.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.193   11.274 ^ clkpin_buf_vortex_physical_top_q2_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.225   11.500 ^ vortex_physical_top_q2_inst/wire35899/X (sky130_fd_sc_hd__buf_16)
+   0.242   11.742 ^ vortex_physical_top_q2_inst/wire35898/X (sky130_fd_sc_hd__buf_16)
+   0.159   11.901 ^ vortex_physical_top_q2_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.215   12.116 ^ vortex_physical_top_q2_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.221   12.337 ^ vortex_physical_top_q2_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.224   12.561 ^ vortex_physical_top_q2_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.210   12.771 ^ vortex_physical_top_q2_inst/clkbuf_2_3_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.216   12.987 ^ vortex_physical_top_q2_inst/clkbuf_2_3_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.214   13.201 ^ vortex_physical_top_q2_inst/clkbuf_3_7_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.227   13.428 ^ vortex_physical_top_q2_inst/clkbuf_4_14_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.328   13.756 ^ vortex_physical_top_q2_inst/clkbuf_6_57_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.228   13.984 ^ vortex_physical_top_q2_inst/clkbuf_10_914_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.124   14.108 ^ vortex_physical_top_q2_inst/clkbuf_12_3656__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.134   14.242 ^ vortex_physical_top_q2_inst/clkbuf_leaf_403_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.179   14.421 ^ vortex_physical_top_q2_inst/useful_skew_6/X (sky130_fd_sc_hd__clkdlybuf4s15_1)
+   0.000   14.421 ^ vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_repl.g_enable.genblk1.g_fifo.fifo_store.g_no_asic.g_sync.genblk1.g_auto.genblk1.g_read_first.g_no_wren.rdata_r[1]$_DFFE_PN_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   0.000   14.421   clock reconvergence pessimism
+  -0.161   14.261   library setup time
+           14.261   data required time
+-----------------------------------------------------------
+           14.261   data required time
+          -13.806   data arrival time
+-----------------------------------------------------------
+            0.455   slack (MET)
+
+
+Startpoint: vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.reg_s0.g_pipe.genblk1.g_partial_reset.pipe_free[66]$_DFFE_PN_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_tags.valid_store.g_no_asic.g_sync.genblk1.g_lutram.genblk1.g_read_first.g_wren.rdata_r[1]$_DFFE_PN_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183    0.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168    0.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268    1.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.193    1.274 ^ clkpin_buf_vortex_physical_top_q2_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.225    1.500 ^ vortex_physical_top_q2_inst/wire35899/X (sky130_fd_sc_hd__buf_16)
+   0.242    1.742 ^ vortex_physical_top_q2_inst/wire35898/X (sky130_fd_sc_hd__buf_16)
+   0.159    1.901 ^ vortex_physical_top_q2_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.215    2.116 ^ vortex_physical_top_q2_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.221    2.337 ^ vortex_physical_top_q2_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.224    2.561 ^ vortex_physical_top_q2_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.210    2.771 ^ vortex_physical_top_q2_inst/clkbuf_2_2_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.237    3.008 ^ vortex_physical_top_q2_inst/clkbuf_2_2_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.264    3.272 ^ vortex_physical_top_q2_inst/clkbuf_3_5_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.281    3.552 ^ vortex_physical_top_q2_inst/clkbuf_4_11_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.348    3.900 ^ vortex_physical_top_q2_inst/clkbuf_6_47_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.225    4.125 ^ vortex_physical_top_q2_inst/clkbuf_10_766_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.125    4.250 ^ vortex_physical_top_q2_inst/clkbuf_12_3066__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.115    4.365 ^ vortex_physical_top_q2_inst/clkbuf_leaf_1084_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000    4.365 ^ vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.reg_s0.g_pipe.genblk1.g_partial_reset.pipe_free[66]$_DFFE_PN_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   0.535    4.900 v vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.reg_s0.g_pipe.genblk1.g_partial_reset.pipe_free[66]$_DFFE_PN_/Q (sky130_fd_sc_hd__edfxtp_1)
+   0.258    5.158 v vortex_physical_top_q2_inst/load_slew5485/X (sky130_fd_sc_hd__clkbuf_16)
+   0.186    5.344 v vortex_physical_top_q2_inst/wire5483/X (sky130_fd_sc_hd__buf_12)
+   0.403    5.747 v vortex_physical_top_q2_inst/load_slew5482/X (sky130_fd_sc_hd__buf_16)
+   0.262    6.009 ^ vortex_physical_top_q2_inst/_273547_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.190    6.199 ^ vortex_physical_top_q2_inst/place30442/X (sky130_fd_sc_hd__buf_4)
+   0.154    6.353 v vortex_physical_top_q2_inst/_273658_/Y (sky130_fd_sc_hd__nand4_1)
+   0.239    6.592 v vortex_physical_top_q2_inst/place29842/X (sky130_fd_sc_hd__buf_6)
+   0.467    7.059 v vortex_physical_top_q2_inst/wire36542/X (sky130_fd_sc_hd__buf_16)
+   0.509    7.569 ^ vortex_physical_top_q2_inst/_322120_/Y (sky130_fd_sc_hd__nor4_4)
+   0.300    7.868 v vortex_physical_top_q2_inst/_322131_/Y (sky130_fd_sc_hd__nand3b_1)
+   0.535    8.403 v vortex_physical_top_q2_inst/_322142_/X (sky130_fd_sc_hd__or4_4)
+   0.181    8.585 ^ vortex_physical_top_q2_inst/_323998_/Y (sky130_fd_sc_hd__nand3_4)
+   0.226    8.811 ^ vortex_physical_top_q2_inst/place26426/X (sky130_fd_sc_hd__buf_12)
+   0.366    9.177 ^ vortex_physical_top_q2_inst/wire36245/X (sky130_fd_sc_hd__buf_16)
+   0.512    9.689 v vortex_physical_top_q2_inst/_347818_/Y (sky130_fd_sc_hd__a311oi_1)
+   0.253    9.942 ^ vortex_physical_top_q2_inst/_347819_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.180   10.122 ^ vortex_physical_top_q2_inst/place26223/X (sky130_fd_sc_hd__buf_4)
+   0.068   10.190 v vortex_physical_top_q2_inst/_347821_/Y (sky130_fd_sc_hd__a211oi_2)
+   0.217   10.407 v vortex_physical_top_q2_inst/place25903/X (sky130_fd_sc_hd__buf_4)
+   0.926   11.334 ^ vortex_physical_top_q2_inst/_347823_/Y (sky130_fd_sc_hd__a21oi_4)
+   0.219   11.553 ^ vortex_physical_top_q2_inst/place25830/X (sky130_fd_sc_hd__buf_12)
+   0.163   11.716 ^ vortex_physical_top_q2_inst/place25829/X (sky130_fd_sc_hd__buf_16)
+   0.493   12.209 ^ vortex_physical_top_q2_inst/place25828/X (sky130_fd_sc_hd__buf_12)
+   0.251   12.460 ^ vortex_physical_top_q2_inst/place25826/X (sky130_fd_sc_hd__buf_6)
+   0.364   12.824 ^ vortex_physical_top_q2_inst/_302425_/Y (sky130_fd_sc_hd__mux2i_1)
+   0.172   12.996 ^ vortex_physical_top_q2_inst/place25787/X (sky130_fd_sc_hd__buf_4)
+   0.228   13.224 ^ vortex_physical_top_q2_inst/_302427_/X (sky130_fd_sc_hd__mux4_2)
+   0.112   13.337 v vortex_physical_top_q2_inst/_302428_/Y (sky130_fd_sc_hd__nand2_1)
+   0.301   13.637 ^ vortex_physical_top_q2_inst/_302451_/Y (sky130_fd_sc_hd__a311oi_1)
+   0.171   13.808 ^ vortex_physical_top_q2_inst/place25481/X (sky130_fd_sc_hd__buf_4)
+   0.051   13.859 v vortex_physical_top_q2_inst/_302452_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.000   13.860 v vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_tags.valid_store.g_no_asic.g_sync.genblk1.g_lutram.genblk1.g_read_first.g_wren.rdata_r[1]$_DFFE_PN_/D (sky130_fd_sc_hd__edfxtp_1)
+           13.860   data arrival time
+
+  10.000   10.000   clock core_clock (rise edge)
+   0.000   10.000   clock source latency
+   0.000   10.000 ^ clk_i (in)
+   0.238   10.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224   10.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183   10.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168   10.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268   11.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.193   11.274 ^ clkpin_buf_vortex_physical_top_q2_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.225   11.500 ^ vortex_physical_top_q2_inst/wire35899/X (sky130_fd_sc_hd__buf_16)
+   0.242   11.742 ^ vortex_physical_top_q2_inst/wire35898/X (sky130_fd_sc_hd__buf_16)
+   0.159   11.901 ^ vortex_physical_top_q2_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.215   12.116 ^ vortex_physical_top_q2_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.221   12.337 ^ vortex_physical_top_q2_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.224   12.561 ^ vortex_physical_top_q2_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.210   12.771 ^ vortex_physical_top_q2_inst/clkbuf_2_3_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.216   12.987 ^ vortex_physical_top_q2_inst/clkbuf_2_3_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.214   13.201 ^ vortex_physical_top_q2_inst/clkbuf_3_7_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.227   13.428 ^ vortex_physical_top_q2_inst/clkbuf_4_14_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.328   13.756 ^ vortex_physical_top_q2_inst/clkbuf_6_57_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.234   13.990 ^ vortex_physical_top_q2_inst/clkbuf_10_912_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.132   14.122 ^ vortex_physical_top_q2_inst/clkbuf_12_3648__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.139   14.260 ^ vortex_physical_top_q2_inst/clkbuf_leaf_406_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.318   14.579 ^ vortex_physical_top_q2_inst/useful_skew_2/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+   0.000   14.579 ^ vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_tags.valid_store.g_no_asic.g_sync.genblk1.g_lutram.genblk1.g_read_first.g_wren.rdata_r[1]$_DFFE_PN_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   0.000   14.579   clock reconvergence pessimism
+  -0.257   14.322   library setup time
+           14.322   data required time
+-----------------------------------------------------------
+           14.322   data required time
+          -13.860   data arrival time
+-----------------------------------------------------------
+            0.462   slack (MET)
+
+
+Startpoint: vortex_physical_top_q2_inst/core.kmu.cluster_size_r[1]$_SDFF_PN0_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: busy_o (output port clocked by io_clock)
+Path Group: io_clock
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183    0.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168    0.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268    1.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.193    1.274 ^ clkpin_buf_vortex_physical_top_q2_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.225    1.500 ^ vortex_physical_top_q2_inst/wire35899/X (sky130_fd_sc_hd__buf_16)
+   0.242    1.742 ^ vortex_physical_top_q2_inst/wire35898/X (sky130_fd_sc_hd__buf_16)
+   0.159    1.901 ^ vortex_physical_top_q2_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.215    2.116 ^ vortex_physical_top_q2_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.252    2.368 ^ vortex_physical_top_q2_inst/clkbuf_1_0_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.240    2.608 ^ vortex_physical_top_q2_inst/clkbuf_1_0_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.202    2.810 ^ vortex_physical_top_q2_inst/clkbuf_2_0_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.225    3.035 ^ vortex_physical_top_q2_inst/clkbuf_2_0_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.249    3.284 ^ vortex_physical_top_q2_inst/clkbuf_3_0_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.304    3.588 ^ vortex_physical_top_q2_inst/clkbuf_4_0_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.390    3.978 ^ vortex_physical_top_q2_inst/clkbuf_6_0_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.247    4.226 ^ vortex_physical_top_q2_inst/clkbuf_10_6_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.138    4.364 ^ vortex_physical_top_q2_inst/clkbuf_12_25__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.133    4.497 ^ vortex_physical_top_q2_inst/clkbuf_leaf_3796_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.002    4.499 ^ vortex_physical_top_q2_inst/core.kmu.cluster_size_r[1]$_SDFF_PN0_/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.555    5.054 ^ vortex_physical_top_q2_inst/core.kmu.cluster_size_r[1]$_SDFF_PN0_/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.338    5.392 v vortex_physical_top_q2_inst/_425800_/SUM (sky130_fd_sc_hd__ha_1)
+   0.129    5.521 v vortex_physical_top_q2_inst/_338091_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.323    5.844 ^ vortex_physical_top_q2_inst/_338093_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.070    5.914 v vortex_physical_top_q2_inst/_338098_/Y (sky130_fd_sc_hd__nor2_1)
+   0.240    6.154 ^ vortex_physical_top_q2_inst/_338099_/Y (sky130_fd_sc_hd__a31oi_1)
+   0.254    6.409 ^ vortex_physical_top_q2_inst/_425992_/COUT (sky130_fd_sc_hd__ha_1)
+   0.441    6.850 v vortex_physical_top_q2_inst/_409415_/SUM (sky130_fd_sc_hd__fa_1)
+   0.147    6.997 v vortex_physical_top_q2_inst/_318589_/Y (sky130_fd_sc_hd__nor3b_1)
+   0.292    7.289 v vortex_physical_top_q2_inst/_318590_/X (sky130_fd_sc_hd__or2_2)
+   0.529    7.818 ^ vortex_physical_top_q2_inst/_318593_/Y (sky130_fd_sc_hd__a31oi_4)
+   0.174    7.992 ^ vortex_physical_top_q2_inst/_338100_/X (sky130_fd_sc_hd__a211o_1)
+   0.095    8.087 v vortex_physical_top_q2_inst/_338101_/Y (sky130_fd_sc_hd__o31ai_1)
+   0.389    8.476 v vortex_physical_top_q2_inst/_338104_/X (sky130_fd_sc_hd__o211a_4)
+   0.453    8.929 v vortex_physical_top_q2_inst/_340191_/X (sky130_fd_sc_hd__or3_2)
+   0.443    9.373 v vortex_physical_top_q2_inst/output2175/X (sky130_fd_sc_hd__clkdlybuf4s50_1)
+   0.126    9.498 v vortex_physical_top_q0_inst/input1481/X (sky130_fd_sc_hd__buf_6)
+   0.138    9.637 v vortex_physical_top_q0_inst/place48565/X (sky130_fd_sc_hd__buf_12)
+   0.156    9.793 v vortex_physical_top_q0_inst/place48564/X (sky130_fd_sc_hd__buf_16)
+   0.510   10.302 ^ vortex_physical_top_q0_inst/_340195_/Y (sky130_fd_sc_hd__nor2_4)
+   0.301   10.603 ^ vortex_physical_top_q0_inst/place39660/X (sky130_fd_sc_hd__buf_12)
+   0.462   11.065 ^ vortex_physical_top_q0_inst/place39659/X (sky130_fd_sc_hd__buf_6)
+   0.264   11.329 v vortex_physical_top_q0_inst/_340197_/Y (sky130_fd_sc_hd__clkinvlp_4)
+   0.227   11.556 v vortex_physical_top_q0_inst/output3174/X (sky130_fd_sc_hd__buf_6)
+   0.000   11.556 v busy_o (out)
+           11.556   data arrival time
+
+  10.000   10.000   clock io_clock (rise edge)
+   4.500   14.500   clock network delay (ideal)
+   0.000   14.500   clock reconvergence pessimism
+  -0.500   14.000   output external delay
+           14.000   data required time
+-----------------------------------------------------------
+           14.000   data required time
+          -11.556   data arrival time
+-----------------------------------------------------------
+            2.444   slack (MET)
+
+
+Startpoint: vortex_physical_top_q2_inst/core.kmu.cluster_size_r[1]$_SDFF_PN0_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: host_cmd_ready_o (output port clocked by io_clock)
+Path Group: io_clock
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183    0.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168    0.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268    1.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.193    1.274 ^ clkpin_buf_vortex_physical_top_q2_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.225    1.500 ^ vortex_physical_top_q2_inst/wire35899/X (sky130_fd_sc_hd__buf_16)
+   0.242    1.742 ^ vortex_physical_top_q2_inst/wire35898/X (sky130_fd_sc_hd__buf_16)
+   0.159    1.901 ^ vortex_physical_top_q2_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.215    2.116 ^ vortex_physical_top_q2_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.252    2.368 ^ vortex_physical_top_q2_inst/clkbuf_1_0_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.240    2.608 ^ vortex_physical_top_q2_inst/clkbuf_1_0_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.202    2.810 ^ vortex_physical_top_q2_inst/clkbuf_2_0_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.225    3.035 ^ vortex_physical_top_q2_inst/clkbuf_2_0_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.249    3.284 ^ vortex_physical_top_q2_inst/clkbuf_3_0_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.304    3.588 ^ vortex_physical_top_q2_inst/clkbuf_4_0_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.390    3.978 ^ vortex_physical_top_q2_inst/clkbuf_6_0_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.247    4.226 ^ vortex_physical_top_q2_inst/clkbuf_10_6_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.138    4.364 ^ vortex_physical_top_q2_inst/clkbuf_12_25__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.133    4.497 ^ vortex_physical_top_q2_inst/clkbuf_leaf_3796_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.002    4.499 ^ vortex_physical_top_q2_inst/core.kmu.cluster_size_r[1]$_SDFF_PN0_/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.555    5.054 ^ vortex_physical_top_q2_inst/core.kmu.cluster_size_r[1]$_SDFF_PN0_/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.338    5.392 v vortex_physical_top_q2_inst/_425800_/SUM (sky130_fd_sc_hd__ha_1)
+   0.129    5.521 v vortex_physical_top_q2_inst/_338091_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.323    5.844 ^ vortex_physical_top_q2_inst/_338093_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.070    5.914 v vortex_physical_top_q2_inst/_338098_/Y (sky130_fd_sc_hd__nor2_1)
+   0.240    6.154 ^ vortex_physical_top_q2_inst/_338099_/Y (sky130_fd_sc_hd__a31oi_1)
+   0.254    6.409 ^ vortex_physical_top_q2_inst/_425992_/COUT (sky130_fd_sc_hd__ha_1)
+   0.441    6.850 v vortex_physical_top_q2_inst/_409415_/SUM (sky130_fd_sc_hd__fa_1)
+   0.147    6.997 v vortex_physical_top_q2_inst/_318589_/Y (sky130_fd_sc_hd__nor3b_1)
+   0.292    7.289 v vortex_physical_top_q2_inst/_318590_/X (sky130_fd_sc_hd__or2_2)
+   0.529    7.818 ^ vortex_physical_top_q2_inst/_318593_/Y (sky130_fd_sc_hd__a31oi_4)
+   0.174    7.992 ^ vortex_physical_top_q2_inst/_338100_/X (sky130_fd_sc_hd__a211o_1)
+   0.095    8.087 v vortex_physical_top_q2_inst/_338101_/Y (sky130_fd_sc_hd__o31ai_1)
+   0.389    8.476 v vortex_physical_top_q2_inst/_338104_/X (sky130_fd_sc_hd__o211a_4)
+   0.453    8.929 v vortex_physical_top_q2_inst/_340191_/X (sky130_fd_sc_hd__or3_2)
+   0.443    9.373 v vortex_physical_top_q2_inst/output2175/X (sky130_fd_sc_hd__clkdlybuf4s50_1)
+   0.126    9.498 v vortex_physical_top_q0_inst/input1481/X (sky130_fd_sc_hd__buf_6)
+   0.138    9.637 v vortex_physical_top_q0_inst/place48565/X (sky130_fd_sc_hd__buf_12)
+   0.156    9.793 v vortex_physical_top_q0_inst/place48564/X (sky130_fd_sc_hd__buf_16)
+   0.510   10.302 ^ vortex_physical_top_q0_inst/_340195_/Y (sky130_fd_sc_hd__nor2_4)
+   0.301   10.603 ^ vortex_physical_top_q0_inst/place39660/X (sky130_fd_sc_hd__buf_12)
+   0.522   11.125 ^ vortex_physical_top_q0_inst/_340689_/X (sky130_fd_sc_hd__o21a_1)
+   0.114   11.240 ^ vortex_physical_top_q0_inst/place39117/X (sky130_fd_sc_hd__buf_6)
+   0.076   11.316 ^ vortex_physical_top_q0_inst/place20060/X (sky130_fd_sc_hd__buf_12)
+   0.000   11.316 ^ host_cmd_ready_o (out)
+           11.316   data arrival time
+
+  10.000   10.000   clock io_clock (rise edge)
+   4.500   14.500   clock network delay (ideal)
+   0.000   14.500   clock reconvergence pessimism
+  -0.500   14.000   output external delay
+           14.000   data required time
+-----------------------------------------------------------
+           14.000   data required time
+          -11.316   data arrival time
+-----------------------------------------------------------
+            2.684   slack (MET)
+
+
+Startpoint: vortex_physical_top_q0_inst/g_memory_adapter[0].adapter.rsp_tag_q[0]$_SDFFE_PN0P_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: mem_rsp_ready_o[0] (output port clocked by io_clock)
+Path Group: io_clock
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.175    0.637 ^ clkbuf_1_0_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.160    0.797 ^ clkbuf_1_0_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.180    0.977 ^ clkbuf_1_0_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.237    1.214 ^ wire124/X (sky130_fd_sc_hd__buf_16)
+   0.164    1.378 ^ clkpin_buf_vortex_physical_top_q0_inst/X (sky130_fd_sc_hd__clkbuf_4)
+   0.205    1.583 ^ vortex_physical_top_q0_inst/wire49706/X (sky130_fd_sc_hd__buf_16)
+   0.198    1.781 ^ vortex_physical_top_q0_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.204    1.984 ^ vortex_physical_top_q0_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.217    2.202 ^ vortex_physical_top_q0_inst/clkbuf_1_0_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.212    2.413 ^ vortex_physical_top_q0_inst/clkbuf_1_0_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.206    2.619 ^ vortex_physical_top_q0_inst/clkbuf_2_0_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.242    2.861 ^ vortex_physical_top_q0_inst/clkbuf_2_0_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.256    3.118 ^ vortex_physical_top_q0_inst/clkbuf_3_0_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.297    3.415 ^ vortex_physical_top_q0_inst/clkbuf_4_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.329    3.744 ^ vortex_physical_top_q0_inst/clkbuf_6_4_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.319    4.063 ^ vortex_physical_top_q0_inst/clkbuf_9_34__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.202    4.265 ^ vortex_physical_top_q0_inst/clkbuf_leaf_285_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.001    4.265 ^ vortex_physical_top_q0_inst/g_memory_adapter[0].adapter.rsp_tag_q[0]$_SDFFE_PN0P_/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.311    4.576 ^ vortex_physical_top_q0_inst/g_memory_adapter[0].adapter.rsp_tag_q[0]$_SDFFE_PN0P_/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.512    5.088 ^ vortex_physical_top_q0_inst/place43918/X (sky130_fd_sc_hd__buf_4)
+   0.439    5.527 ^ vortex_physical_top_q0_inst/_402287_/Y (sky130_fd_sc_hd__mux2i_4)
+   0.506    6.032 ^ vortex_physical_top_q0_inst/place42255/X (sky130_fd_sc_hd__buf_4)
+   0.526    6.558 v vortex_physical_top_q0_inst/_402398_/Y (sky130_fd_sc_hd__nand2_1)
+   0.536    7.094 v vortex_physical_top_q0_inst/output4437/X (sky130_fd_sc_hd__clkdlybuf4s50_1)
+   0.000    7.094 v mem_rsp_ready_o[0] (out)
+            7.094   data arrival time
+
+  10.000   10.000   clock io_clock (rise edge)
+   4.500   14.500   clock network delay (ideal)
+   0.000   14.500   clock reconvergence pessimism
+  -0.500   14.000   output external delay
+           14.000   data required time
+-----------------------------------------------------------
+           14.000   data required time
+           -7.094   data arrival time
+-----------------------------------------------------------
+            6.906   slack (MET)
+
+
+Startpoint: vortex_physical_top_q0_inst/core.g_clusters[0].cluster.g_sockets[0].socket.dcache.g_cache_wrap[0].cache_wrap.g_cache.cache.core_rsp_xbar.g_fallback.xbar_switch.g_multi_inputs.g_multiple_outputs.g_xbar_arbs[1].xbar_arb.g_input_select.g_arbiter.g_out_buf[0].out_buf.genblk1.g_eb1.pipe_buffer.g_register.g_pipe_regs[0].pipe_register.g_pipe.genblk1.g_partial_reset.pipe_rst$_SDFFE_PN0P_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: mem_rsp_ready_o[1] (output port clocked by io_clock)
+Path Group: io_clock
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.175    0.637 ^ clkbuf_1_0_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.160    0.797 ^ clkbuf_1_0_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.180    0.977 ^ clkbuf_1_0_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.237    1.214 ^ wire124/X (sky130_fd_sc_hd__buf_16)
+   0.164    1.378 ^ clkpin_buf_vortex_physical_top_q0_inst/X (sky130_fd_sc_hd__clkbuf_4)
+   0.205    1.583 ^ vortex_physical_top_q0_inst/wire49706/X (sky130_fd_sc_hd__buf_16)
+   0.198    1.781 ^ vortex_physical_top_q0_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.204    1.984 ^ vortex_physical_top_q0_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.210    2.194 ^ vortex_physical_top_q0_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.201    2.395 ^ vortex_physical_top_q0_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.189    2.585 ^ vortex_physical_top_q0_inst/clkbuf_2_3_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.224    2.809 ^ vortex_physical_top_q0_inst/clkbuf_2_3_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.239    3.048 ^ vortex_physical_top_q0_inst/clkbuf_3_7_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.269    3.318 ^ vortex_physical_top_q0_inst/clkbuf_4_14_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.288    3.605 ^ vortex_physical_top_q0_inst/clkbuf_6_56_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.309    3.914 ^ vortex_physical_top_q0_inst/clkbuf_9_448__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.204    4.119 ^ vortex_physical_top_q0_inst/clkbuf_leaf_2848_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000    4.119 ^ vortex_physical_top_q0_inst/core.g_clusters[0].cluster.g_sockets[0].socket.dcache.g_cache_wrap[0].cache_wrap.g_cache.cache.core_rsp_xbar.g_fallback.xbar_switch.g_multi_inputs.g_multiple_outputs.g_xbar_arbs[1].xbar_arb.g_input_select.g_arbiter.g_out_buf[0].out_buf.genblk1.g_eb1.pipe_buffer.g_register.g_pipe_regs[0].pipe_register.g_pipe.genblk1.g_partial_reset.pipe_rst$_SDFFE_PN0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.367    4.486 v vortex_physical_top_q0_inst/core.g_clusters[0].cluster.g_sockets[0].socket.dcache.g_cache_wrap[0].cache_wrap.g_cache.cache.core_rsp_xbar.g_fallback.xbar_switch.g_multi_inputs.g_multiple_outputs.g_xbar_arbs[1].xbar_arb.g_input_select.g_arbiter.g_out_buf[0].out_buf.genblk1.g_eb1.pipe_buffer.g_register.g_pipe_regs[0].pipe_register.g_pipe.genblk1.g_partial_reset.pipe_rst$_SDFFE_PN0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.364    4.850 ^ vortex_physical_top_q0_inst/_401732_/Y (sky130_fd_sc_hd__o21bai_2)
+   0.345    5.195 ^ vortex_physical_top_q0_inst/place42256/X (sky130_fd_sc_hd__buf_4)
+   0.268    5.462 v vortex_physical_top_q0_inst/_401954_/Y (sky130_fd_sc_hd__a31oi_4)
+   0.126    5.589 ^ vortex_physical_top_q0_inst/_402065_/Y (sky130_fd_sc_hd__nand2_2)
+   0.516    6.105 ^ vortex_physical_top_q0_inst/place39443/X (sky130_fd_sc_hd__buf_4)
+   0.337    6.442 ^ vortex_physical_top_q0_inst/wire31078/X (sky130_fd_sc_hd__buf_12)
+   0.000    6.442 ^ mem_rsp_ready_o[1] (out)
+            6.442   data arrival time
+
+  10.000   10.000   clock io_clock (rise edge)
+   4.500   14.500   clock network delay (ideal)
+   0.000   14.500   clock reconvergence pessimism
+  -0.500   14.000   output external delay
+           14.000   data required time
+-----------------------------------------------------------
+           14.000   data required time
+           -6.442   data arrival time
+-----------------------------------------------------------
+            7.558   slack (MET)
+
+
+Startpoint: vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_tag_q[7]$_SDFFE_PN0P_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: mem_req_tag_o[17] (output port clocked by io_clock)
+Path Group: io_clock
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.175    0.637 ^ clkbuf_1_0_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.160    0.797 ^ clkbuf_1_0_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.180    0.977 ^ clkbuf_1_0_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.237    1.214 ^ wire124/X (sky130_fd_sc_hd__buf_16)
+   0.164    1.378 ^ clkpin_buf_vortex_physical_top_q0_inst/X (sky130_fd_sc_hd__clkbuf_4)
+   0.205    1.583 ^ vortex_physical_top_q0_inst/wire49706/X (sky130_fd_sc_hd__buf_16)
+   0.198    1.781 ^ vortex_physical_top_q0_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.204    1.984 ^ vortex_physical_top_q0_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.217    2.202 ^ vortex_physical_top_q0_inst/clkbuf_1_0_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.212    2.413 ^ vortex_physical_top_q0_inst/clkbuf_1_0_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.206    2.619 ^ vortex_physical_top_q0_inst/clkbuf_2_0_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.242    2.861 ^ vortex_physical_top_q0_inst/clkbuf_2_0_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.256    3.118 ^ vortex_physical_top_q0_inst/clkbuf_3_0_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.297    3.415 ^ vortex_physical_top_q0_inst/clkbuf_4_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.337    3.752 ^ vortex_physical_top_q0_inst/clkbuf_6_7_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.334    4.086 ^ vortex_physical_top_q0_inst/clkbuf_9_58__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.208    4.294 ^ vortex_physical_top_q0_inst/clkbuf_leaf_448_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.001    4.296 ^ vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_tag_q[7]$_SDFFE_PN0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   1.022    5.317 ^ vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_tag_q[7]$_SDFFE_PN0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.669    5.986 ^ vortex_physical_top_q0_inst/output4424/X (sky130_fd_sc_hd__clkdlybuf4s50_1)
+   0.000    5.986 ^ mem_req_tag_o[17] (out)
+            5.986   data arrival time
+
+  10.000   10.000   clock io_clock (rise edge)
+   4.500   14.500   clock network delay (ideal)
+   0.000   14.500   clock reconvergence pessimism
+  -0.500   14.000   output external delay
+           14.000   data required time
+-----------------------------------------------------------
+           14.000   data required time
+           -5.986   data arrival time
+-----------------------------------------------------------
+            8.014   slack (MET)
+
+
+Startpoint: vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[15].srt_reg.g_pipe.genblk1.g_no_reset.pipe[12]$_DFFE_PP_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[16].sign_reg.g_pipe.genblk1.g_no_reset.pipe[13]$_DFFE_PP_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183    0.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168    0.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268    1.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.199    1.280 ^ clkpin_buf_vortex_physical_top_q1_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.195    1.475 ^ vortex_physical_top_q1_inst/wire38126/X (sky130_fd_sc_hd__buf_16)
+   0.185    1.661 ^ vortex_physical_top_q1_inst/wire38125/X (sky130_fd_sc_hd__buf_16)
+   0.125    1.786 ^ vortex_physical_top_q1_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.182    1.967 ^ vortex_physical_top_q1_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.163 ^ vortex_physical_top_q1_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.218    2.381 ^ vortex_physical_top_q1_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.578 ^ vortex_physical_top_q1_inst/clkbuf_2_3_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.184    2.762 ^ vortex_physical_top_q1_inst/clkbuf_3_6_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.192    2.954 ^ vortex_physical_top_q1_inst/clkbuf_4_13_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.209    3.163 ^ vortex_physical_top_q1_inst/clkbuf_5_26_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.172    3.335 ^ vortex_physical_top_q1_inst/clkbuf_7_107_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.197    3.532 ^ vortex_physical_top_q1_inst/clkbuf_8_214__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.167    3.699 ^ vortex_physical_top_q1_inst/clkbuf_leaf_2190_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.002    3.700 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[15].srt_reg.g_pipe.genblk1.g_no_reset.pipe[12]$_DFFE_PP_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   0.319    4.019 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[15].srt_reg.g_pipe.genblk1.g_no_reset.pipe[12]$_DFFE_PP_/Q (sky130_fd_sc_hd__edfxtp_1)
+   0.000    4.019 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[16].sign_reg.g_pipe.genblk1.g_no_reset.pipe[13]$_DFFE_PP_/D (sky130_fd_sc_hd__edfxtp_1)
+            4.019   data arrival time
+
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183    0.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168    0.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268    1.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.199    1.280 ^ clkpin_buf_vortex_physical_top_q1_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.195    1.475 ^ vortex_physical_top_q1_inst/wire38126/X (sky130_fd_sc_hd__buf_16)
+   0.185    1.661 ^ vortex_physical_top_q1_inst/wire38125/X (sky130_fd_sc_hd__buf_16)
+   0.125    1.786 ^ vortex_physical_top_q1_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.182    1.967 ^ vortex_physical_top_q1_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.163 ^ vortex_physical_top_q1_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.218    2.381 ^ vortex_physical_top_q1_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.578 ^ vortex_physical_top_q1_inst/clkbuf_2_3_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.186    2.764 ^ vortex_physical_top_q1_inst/clkbuf_3_7_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.180    2.944 ^ vortex_physical_top_q1_inst/clkbuf_4_15_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.211    3.155 ^ vortex_physical_top_q1_inst/clkbuf_5_30_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.189    3.345 ^ vortex_physical_top_q1_inst/clkbuf_7_120_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.363    3.707 ^ vortex_physical_top_q1_inst/clkbuf_8_241__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.239    3.946 ^ vortex_physical_top_q1_inst/clkbuf_leaf_2176_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.002    3.948 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[16].sign_reg.g_pipe.genblk1.g_no_reset.pipe[13]$_DFFE_PP_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   0.000    3.948   clock reconvergence pessimism
+  -0.106    3.841   library hold time
+            3.841   data required time
+-----------------------------------------------------------
+            3.841   data required time
+           -4.019   data arrival time
+-----------------------------------------------------------
+            0.178   slack (MET)
+
+
+Startpoint: vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[16].srt_reg.g_pipe.genblk1.g_no_reset.pipe[0]$_DFFE_PP_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[17].sign_reg.g_pipe.genblk1.g_no_reset.pipe[1]$_DFFE_PP_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183    0.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168    0.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268    1.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.199    1.280 ^ clkpin_buf_vortex_physical_top_q1_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.195    1.475 ^ vortex_physical_top_q1_inst/wire38126/X (sky130_fd_sc_hd__buf_16)
+   0.185    1.661 ^ vortex_physical_top_q1_inst/wire38125/X (sky130_fd_sc_hd__buf_16)
+   0.125    1.786 ^ vortex_physical_top_q1_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.182    1.967 ^ vortex_physical_top_q1_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.163 ^ vortex_physical_top_q1_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.218    2.381 ^ vortex_physical_top_q1_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.578 ^ vortex_physical_top_q1_inst/clkbuf_2_3_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.184    2.762 ^ vortex_physical_top_q1_inst/clkbuf_3_6_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.192    2.954 ^ vortex_physical_top_q1_inst/clkbuf_4_13_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.209    3.163 ^ vortex_physical_top_q1_inst/clkbuf_5_26_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.172    3.335 ^ vortex_physical_top_q1_inst/clkbuf_7_107_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.197    3.532 ^ vortex_physical_top_q1_inst/clkbuf_8_214__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.169    3.702 ^ vortex_physical_top_q1_inst/clkbuf_leaf_2175_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.001    3.702 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[16].srt_reg.g_pipe.genblk1.g_no_reset.pipe[0]$_DFFE_PP_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   0.319    4.021 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[16].srt_reg.g_pipe.genblk1.g_no_reset.pipe[0]$_DFFE_PP_/Q (sky130_fd_sc_hd__edfxtp_1)
+   0.000    4.021 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[17].sign_reg.g_pipe.genblk1.g_no_reset.pipe[1]$_DFFE_PP_/D (sky130_fd_sc_hd__edfxtp_1)
+            4.021   data arrival time
+
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183    0.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168    0.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268    1.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.199    1.280 ^ clkpin_buf_vortex_physical_top_q1_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.195    1.475 ^ vortex_physical_top_q1_inst/wire38126/X (sky130_fd_sc_hd__buf_16)
+   0.185    1.661 ^ vortex_physical_top_q1_inst/wire38125/X (sky130_fd_sc_hd__buf_16)
+   0.125    1.786 ^ vortex_physical_top_q1_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.182    1.967 ^ vortex_physical_top_q1_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.163 ^ vortex_physical_top_q1_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.218    2.381 ^ vortex_physical_top_q1_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.578 ^ vortex_physical_top_q1_inst/clkbuf_2_3_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.186    2.764 ^ vortex_physical_top_q1_inst/clkbuf_3_7_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.180    2.944 ^ vortex_physical_top_q1_inst/clkbuf_4_15_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.211    3.155 ^ vortex_physical_top_q1_inst/clkbuf_5_30_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.189    3.345 ^ vortex_physical_top_q1_inst/clkbuf_7_120_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.363    3.707 ^ vortex_physical_top_q1_inst/clkbuf_8_241__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.239    3.946 ^ vortex_physical_top_q1_inst/clkbuf_leaf_2176_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.002    3.948 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[17].sign_reg.g_pipe.genblk1.g_no_reset.pipe[1]$_DFFE_PP_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   0.000    3.948   clock reconvergence pessimism
+  -0.106    3.841   library hold time
+            3.841   data required time
+-----------------------------------------------------------
+            3.841   data required time
+           -4.021   data arrival time
+-----------------------------------------------------------
+            0.180   slack (MET)
+
+
+Startpoint: vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[19].srt_reg.g_pipe.genblk1.g_no_reset.pipe[0]$_DFFE_PP_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[20].sign_reg.g_pipe.genblk1.g_no_reset.pipe[1]$_DFFE_PP_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183    0.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168    0.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268    1.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.199    1.280 ^ clkpin_buf_vortex_physical_top_q1_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.195    1.475 ^ vortex_physical_top_q1_inst/wire38126/X (sky130_fd_sc_hd__buf_16)
+   0.185    1.661 ^ vortex_physical_top_q1_inst/wire38125/X (sky130_fd_sc_hd__buf_16)
+   0.125    1.786 ^ vortex_physical_top_q1_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.182    1.967 ^ vortex_physical_top_q1_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.163 ^ vortex_physical_top_q1_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.218    2.381 ^ vortex_physical_top_q1_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.578 ^ vortex_physical_top_q1_inst/clkbuf_2_3_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.184    2.762 ^ vortex_physical_top_q1_inst/clkbuf_3_6_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.192    2.954 ^ vortex_physical_top_q1_inst/clkbuf_4_13_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.209    3.163 ^ vortex_physical_top_q1_inst/clkbuf_5_26_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.172    3.335 ^ vortex_physical_top_q1_inst/clkbuf_7_107_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.197    3.532 ^ vortex_physical_top_q1_inst/clkbuf_8_214__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.170    3.702 ^ vortex_physical_top_q1_inst/clkbuf_leaf_2170_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000    3.703 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[19].srt_reg.g_pipe.genblk1.g_no_reset.pipe[0]$_DFFE_PP_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   0.321    4.023 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[19].srt_reg.g_pipe.genblk1.g_no_reset.pipe[0]$_DFFE_PP_/Q (sky130_fd_sc_hd__edfxtp_1)
+   0.000    4.023 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[20].sign_reg.g_pipe.genblk1.g_no_reset.pipe[1]$_DFFE_PP_/D (sky130_fd_sc_hd__edfxtp_1)
+            4.023   data arrival time
+
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183    0.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168    0.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268    1.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.199    1.280 ^ clkpin_buf_vortex_physical_top_q1_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.195    1.475 ^ vortex_physical_top_q1_inst/wire38126/X (sky130_fd_sc_hd__buf_16)
+   0.185    1.661 ^ vortex_physical_top_q1_inst/wire38125/X (sky130_fd_sc_hd__buf_16)
+   0.125    1.786 ^ vortex_physical_top_q1_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.182    1.967 ^ vortex_physical_top_q1_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.163 ^ vortex_physical_top_q1_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.218    2.381 ^ vortex_physical_top_q1_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.578 ^ vortex_physical_top_q1_inst/clkbuf_2_3_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.186    2.764 ^ vortex_physical_top_q1_inst/clkbuf_3_7_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.180    2.944 ^ vortex_physical_top_q1_inst/clkbuf_4_15_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.211    3.155 ^ vortex_physical_top_q1_inst/clkbuf_5_30_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.189    3.345 ^ vortex_physical_top_q1_inst/clkbuf_7_120_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.363    3.707 ^ vortex_physical_top_q1_inst/clkbuf_8_241__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.240    3.948 ^ vortex_physical_top_q1_inst/clkbuf_leaf_2178_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.001    3.949 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[20].sign_reg.g_pipe.genblk1.g_no_reset.pipe[1]$_DFFE_PP_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   0.000    3.949   clock reconvergence pessimism
+  -0.106    3.843   library hold time
+            3.843   data required time
+-----------------------------------------------------------
+            3.843   data required time
+           -4.023   data arrival time
+-----------------------------------------------------------
+            0.181   slack (MET)
+
+
+Startpoint: vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[18].srt_reg.g_pipe.genblk1.g_no_reset.pipe[8]$_DFFE_PP_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[19].sign_reg.g_pipe.genblk1.g_no_reset.pipe[9]$_DFFE_PP_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183    0.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168    0.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268    1.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.199    1.280 ^ clkpin_buf_vortex_physical_top_q1_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.195    1.475 ^ vortex_physical_top_q1_inst/wire38126/X (sky130_fd_sc_hd__buf_16)
+   0.185    1.661 ^ vortex_physical_top_q1_inst/wire38125/X (sky130_fd_sc_hd__buf_16)
+   0.125    1.786 ^ vortex_physical_top_q1_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.182    1.967 ^ vortex_physical_top_q1_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.163 ^ vortex_physical_top_q1_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.218    2.381 ^ vortex_physical_top_q1_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.578 ^ vortex_physical_top_q1_inst/clkbuf_2_3_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.184    2.762 ^ vortex_physical_top_q1_inst/clkbuf_3_6_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.192    2.954 ^ vortex_physical_top_q1_inst/clkbuf_4_13_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.209    3.163 ^ vortex_physical_top_q1_inst/clkbuf_5_26_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.172    3.335 ^ vortex_physical_top_q1_inst/clkbuf_7_107_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.197    3.532 ^ vortex_physical_top_q1_inst/clkbuf_8_214__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.169    3.701 ^ vortex_physical_top_q1_inst/clkbuf_leaf_2177_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.001    3.702 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[18].srt_reg.g_pipe.genblk1.g_no_reset.pipe[8]$_DFFE_PP_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   0.321    4.024 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[18].srt_reg.g_pipe.genblk1.g_no_reset.pipe[8]$_DFFE_PP_/Q (sky130_fd_sc_hd__edfxtp_1)
+   0.000    4.024 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[19].sign_reg.g_pipe.genblk1.g_no_reset.pipe[9]$_DFFE_PP_/D (sky130_fd_sc_hd__edfxtp_1)
+            4.024   data arrival time
+
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183    0.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168    0.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268    1.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.199    1.280 ^ clkpin_buf_vortex_physical_top_q1_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.195    1.475 ^ vortex_physical_top_q1_inst/wire38126/X (sky130_fd_sc_hd__buf_16)
+   0.185    1.661 ^ vortex_physical_top_q1_inst/wire38125/X (sky130_fd_sc_hd__buf_16)
+   0.125    1.786 ^ vortex_physical_top_q1_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.182    1.967 ^ vortex_physical_top_q1_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.163 ^ vortex_physical_top_q1_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.218    2.381 ^ vortex_physical_top_q1_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.578 ^ vortex_physical_top_q1_inst/clkbuf_2_3_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.186    2.764 ^ vortex_physical_top_q1_inst/clkbuf_3_7_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.180    2.944 ^ vortex_physical_top_q1_inst/clkbuf_4_15_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.211    3.155 ^ vortex_physical_top_q1_inst/clkbuf_5_30_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.189    3.345 ^ vortex_physical_top_q1_inst/clkbuf_7_120_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.363    3.707 ^ vortex_physical_top_q1_inst/clkbuf_8_241__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.240    3.948 ^ vortex_physical_top_q1_inst/clkbuf_leaf_2178_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.001    3.949 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[19].sign_reg.g_pipe.genblk1.g_no_reset.pipe[9]$_DFFE_PP_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   0.000    3.949   clock reconvergence pessimism
+  -0.106    3.843   library hold time
+            3.843   data required time
+-----------------------------------------------------------
+            3.843   data required time
+           -4.024   data arrival time
+-----------------------------------------------------------
+            0.181   slack (MET)
+
+
+Startpoint: vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[18].sign_reg.g_pipe.genblk1.g_no_reset.pipe[4]$_DFFE_PP_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[18].srt_reg.g_pipe.genblk1.g_no_reset.pipe[3]$_DFFE_PP_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183    0.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168    0.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268    1.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.199    1.280 ^ clkpin_buf_vortex_physical_top_q1_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.195    1.475 ^ vortex_physical_top_q1_inst/wire38126/X (sky130_fd_sc_hd__buf_16)
+   0.185    1.661 ^ vortex_physical_top_q1_inst/wire38125/X (sky130_fd_sc_hd__buf_16)
+   0.125    1.786 ^ vortex_physical_top_q1_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.182    1.967 ^ vortex_physical_top_q1_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.163 ^ vortex_physical_top_q1_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.218    2.381 ^ vortex_physical_top_q1_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.578 ^ vortex_physical_top_q1_inst/clkbuf_2_3_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.184    2.762 ^ vortex_physical_top_q1_inst/clkbuf_3_6_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.192    2.954 ^ vortex_physical_top_q1_inst/clkbuf_4_13_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.209    3.163 ^ vortex_physical_top_q1_inst/clkbuf_5_26_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.172    3.335 ^ vortex_physical_top_q1_inst/clkbuf_7_107_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.197    3.532 ^ vortex_physical_top_q1_inst/clkbuf_8_214__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.169    3.701 ^ vortex_physical_top_q1_inst/clkbuf_leaf_2177_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.001    3.702 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[18].sign_reg.g_pipe.genblk1.g_no_reset.pipe[4]$_DFFE_PP_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   0.322    4.024 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[18].sign_reg.g_pipe.genblk1.g_no_reset.pipe[4]$_DFFE_PP_/Q (sky130_fd_sc_hd__edfxtp_1)
+   0.000    4.025 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[18].srt_reg.g_pipe.genblk1.g_no_reset.pipe[3]$_DFFE_PP_/D (sky130_fd_sc_hd__edfxtp_1)
+            4.025   data arrival time
+
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.183    0.645 ^ clkbuf_1_1_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.168    0.813 ^ clkbuf_1_1_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.268    1.081 ^ clkbuf_1_1_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.199    1.280 ^ clkpin_buf_vortex_physical_top_q1_inst/X (sky130_fd_sc_hd__clkbuf_16)
+   0.195    1.475 ^ vortex_physical_top_q1_inst/wire38126/X (sky130_fd_sc_hd__buf_16)
+   0.185    1.661 ^ vortex_physical_top_q1_inst/wire38125/X (sky130_fd_sc_hd__buf_16)
+   0.125    1.786 ^ vortex_physical_top_q1_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.182    1.967 ^ vortex_physical_top_q1_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.163 ^ vortex_physical_top_q1_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.218    2.381 ^ vortex_physical_top_q1_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.196    2.578 ^ vortex_physical_top_q1_inst/clkbuf_2_3_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.186    2.764 ^ vortex_physical_top_q1_inst/clkbuf_3_7_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.180    2.944 ^ vortex_physical_top_q1_inst/clkbuf_4_15_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.211    3.155 ^ vortex_physical_top_q1_inst/clkbuf_5_30_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.189    3.345 ^ vortex_physical_top_q1_inst/clkbuf_7_120_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.363    3.707 ^ vortex_physical_top_q1_inst/clkbuf_8_241__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.239    3.946 ^ vortex_physical_top_q1_inst/clkbuf_leaf_2176_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.002    3.948 ^ vortex_physical_top_q1_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.fpu_unit.g_blocks[0].fpu_std.g_fdivsqrt.g_units[3].fdiv_sqrt_unit.g_srt[18].srt_reg.g_pipe.genblk1.g_no_reset.pipe[3]$_DFFE_PP_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   0.000    3.948   clock reconvergence pessimism
+  -0.107    3.841   library hold time
+            3.841   data required time
+-----------------------------------------------------------
+            3.841   data required time
+           -4.025   data arrival time
+-----------------------------------------------------------
+            0.184   slack (MET)
+
+
+Startpoint: vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_data_q[42]$_SDFFE_PN0P_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: mem_req_data_o[554] (output port clocked by io_clock)
+Path Group: io_clock
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.175    0.637 ^ clkbuf_1_0_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.160    0.797 ^ clkbuf_1_0_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.180    0.977 ^ clkbuf_1_0_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.237    1.214 ^ wire124/X (sky130_fd_sc_hd__buf_16)
+   0.164    1.378 ^ clkpin_buf_vortex_physical_top_q0_inst/X (sky130_fd_sc_hd__clkbuf_4)
+   0.205    1.583 ^ vortex_physical_top_q0_inst/wire49706/X (sky130_fd_sc_hd__buf_16)
+   0.198    1.781 ^ vortex_physical_top_q0_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.204    1.984 ^ vortex_physical_top_q0_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.210    2.194 ^ vortex_physical_top_q0_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.201    2.395 ^ vortex_physical_top_q0_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.192    2.587 ^ vortex_physical_top_q0_inst/clkbuf_2_2_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.214    2.801 ^ vortex_physical_top_q0_inst/clkbuf_2_2_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251    3.052 ^ vortex_physical_top_q0_inst/clkbuf_3_4_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251    3.303 ^ vortex_physical_top_q0_inst/clkbuf_4_8_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.294    3.597 ^ vortex_physical_top_q0_inst/clkbuf_6_33_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.242    3.840 ^ vortex_physical_top_q0_inst/clkbuf_9_269__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.158    3.997 ^ vortex_physical_top_q0_inst/clkbuf_leaf_3834_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.001    3.998 ^ vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_data_q[42]$_SDFFE_PN0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.336    4.334 v vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_data_q[42]$_SDFFE_PN0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.123    4.457 v vortex_physical_top_q0_inst/wire9230/X (sky130_fd_sc_hd__buf_12)
+   0.000    4.457 v mem_req_data_o[554] (out)
+            4.457   data arrival time
+
+   0.000    0.000   clock io_clock (rise edge)
+   4.500    4.500   clock network delay (ideal)
+   0.000    4.500   clock reconvergence pessimism
+  -0.500    4.000   output external delay
+            4.000   data required time
+-----------------------------------------------------------
+            4.000   data required time
+           -4.457   data arrival time
+-----------------------------------------------------------
+            0.457   slack (MET)
+
+
+Startpoint: vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_data_q[239]$_SDFFE_PN0P_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: mem_req_data_o[751] (output port clocked by io_clock)
+Path Group: io_clock
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.175    0.637 ^ clkbuf_1_0_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.160    0.797 ^ clkbuf_1_0_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.180    0.977 ^ clkbuf_1_0_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.237    1.214 ^ wire124/X (sky130_fd_sc_hd__buf_16)
+   0.164    1.378 ^ clkpin_buf_vortex_physical_top_q0_inst/X (sky130_fd_sc_hd__clkbuf_4)
+   0.205    1.583 ^ vortex_physical_top_q0_inst/wire49706/X (sky130_fd_sc_hd__buf_16)
+   0.198    1.781 ^ vortex_physical_top_q0_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.204    1.984 ^ vortex_physical_top_q0_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.210    2.194 ^ vortex_physical_top_q0_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.201    2.395 ^ vortex_physical_top_q0_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.192    2.587 ^ vortex_physical_top_q0_inst/clkbuf_2_2_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.214    2.801 ^ vortex_physical_top_q0_inst/clkbuf_2_2_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251    3.052 ^ vortex_physical_top_q0_inst/clkbuf_3_4_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251    3.303 ^ vortex_physical_top_q0_inst/clkbuf_4_8_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.294    3.597 ^ vortex_physical_top_q0_inst/clkbuf_6_33_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.245    3.842 ^ vortex_physical_top_q0_inst/clkbuf_9_271__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.163    4.005 ^ vortex_physical_top_q0_inst/clkbuf_leaf_3829_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.001    4.006 ^ vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_data_q[239]$_SDFFE_PN0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.304    4.310 ^ vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_data_q[239]$_SDFFE_PN0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.082    4.393 ^ vortex_physical_top_q0_inst/place43731/X (sky130_fd_sc_hd__buf_4)
+   0.067    4.459 ^ vortex_physical_top_q0_inst/wire31575/X (sky130_fd_sc_hd__buf_12)
+   0.000    4.459 ^ mem_req_data_o[751] (out)
+            4.459   data arrival time
+
+   0.000    0.000   clock io_clock (rise edge)
+   4.500    4.500   clock network delay (ideal)
+   0.000    4.500   clock reconvergence pessimism
+  -0.500    4.000   output external delay
+            4.000   data required time
+-----------------------------------------------------------
+            4.000   data required time
+           -4.459   data arrival time
+-----------------------------------------------------------
+            0.459   slack (MET)
+
+
+Startpoint: vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_data_q[99]$_SDFFE_PN0P_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: mem_req_data_o[611] (output port clocked by io_clock)
+Path Group: io_clock
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.175    0.637 ^ clkbuf_1_0_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.160    0.797 ^ clkbuf_1_0_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.180    0.977 ^ clkbuf_1_0_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.237    1.214 ^ wire124/X (sky130_fd_sc_hd__buf_16)
+   0.164    1.378 ^ clkpin_buf_vortex_physical_top_q0_inst/X (sky130_fd_sc_hd__clkbuf_4)
+   0.205    1.583 ^ vortex_physical_top_q0_inst/wire49706/X (sky130_fd_sc_hd__buf_16)
+   0.198    1.781 ^ vortex_physical_top_q0_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.204    1.984 ^ vortex_physical_top_q0_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.210    2.194 ^ vortex_physical_top_q0_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.201    2.395 ^ vortex_physical_top_q0_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.192    2.587 ^ vortex_physical_top_q0_inst/clkbuf_2_2_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.214    2.801 ^ vortex_physical_top_q0_inst/clkbuf_2_2_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251    3.052 ^ vortex_physical_top_q0_inst/clkbuf_3_4_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251    3.303 ^ vortex_physical_top_q0_inst/clkbuf_4_8_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.297    3.601 ^ vortex_physical_top_q0_inst/clkbuf_6_34_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.275    3.875 ^ vortex_physical_top_q0_inst/clkbuf_9_275__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.179    4.055 ^ vortex_physical_top_q0_inst/clkbuf_leaf_3690_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.001    4.056 ^ vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_data_q[99]$_SDFFE_PN0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.303    4.359 ^ vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_data_q[99]$_SDFFE_PN0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.092    4.451 ^ vortex_physical_top_q0_inst/place43381/X (sky130_fd_sc_hd__buf_4)
+   0.070    4.521 ^ vortex_physical_top_q0_inst/wire31647/X (sky130_fd_sc_hd__buf_12)
+   0.000    4.521 ^ mem_req_data_o[611] (out)
+            4.521   data arrival time
+
+   0.000    0.000   clock io_clock (rise edge)
+   4.500    4.500   clock network delay (ideal)
+   0.000    4.500   clock reconvergence pessimism
+  -0.500    4.000   output external delay
+            4.000   data required time
+-----------------------------------------------------------
+            4.000   data required time
+           -4.521   data arrival time
+-----------------------------------------------------------
+            0.521   slack (MET)
+
+
+Startpoint: vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_data_q[366]$_SDFFE_PN0P_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: mem_req_data_o[878] (output port clocked by io_clock)
+Path Group: io_clock
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.175    0.637 ^ clkbuf_1_0_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.160    0.797 ^ clkbuf_1_0_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.180    0.977 ^ clkbuf_1_0_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.237    1.214 ^ wire124/X (sky130_fd_sc_hd__buf_16)
+   0.164    1.378 ^ clkpin_buf_vortex_physical_top_q0_inst/X (sky130_fd_sc_hd__clkbuf_4)
+   0.205    1.583 ^ vortex_physical_top_q0_inst/wire49706/X (sky130_fd_sc_hd__buf_16)
+   0.198    1.781 ^ vortex_physical_top_q0_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.204    1.984 ^ vortex_physical_top_q0_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.210    2.194 ^ vortex_physical_top_q0_inst/clkbuf_1_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.201    2.395 ^ vortex_physical_top_q0_inst/clkbuf_1_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.192    2.587 ^ vortex_physical_top_q0_inst/clkbuf_2_2_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.214    2.801 ^ vortex_physical_top_q0_inst/clkbuf_2_2_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251    3.052 ^ vortex_physical_top_q0_inst/clkbuf_3_4_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251    3.303 ^ vortex_physical_top_q0_inst/clkbuf_4_8_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.297    3.600 ^ vortex_physical_top_q0_inst/clkbuf_6_35_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.274    3.874 ^ vortex_physical_top_q0_inst/clkbuf_9_283__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.186    4.060 ^ vortex_physical_top_q0_inst/clkbuf_leaf_3910_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.002    4.061 ^ vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_data_q[366]$_SDFFE_PN0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.310    4.371 ^ vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_data_q[366]$_SDFFE_PN0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.091    4.463 ^ vortex_physical_top_q0_inst/place43590/X (sky130_fd_sc_hd__buf_4)
+   0.069    4.532 ^ vortex_physical_top_q0_inst/wire31501/X (sky130_fd_sc_hd__buf_12)
+   0.000    4.532 ^ mem_req_data_o[878] (out)
+            4.532   data arrival time
+
+   0.000    0.000   clock io_clock (rise edge)
+   4.500    4.500   clock network delay (ideal)
+   0.000    4.500   clock reconvergence pessimism
+  -0.500    4.000   output external delay
+            4.000   data required time
+-----------------------------------------------------------
+            4.000   data required time
+           -4.532   data arrival time
+-----------------------------------------------------------
+            0.532   slack (MET)
+
+
+Startpoint: vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_tag_q[6]$_SDFFE_PN0P_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: mem_req_tag_o[16] (output port clocked by io_clock)
+Path Group: io_clock
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock source latency
+   0.000    0.000 ^ clk_i (in)
+   0.238    0.238 ^ wire123/X (sky130_fd_sc_hd__buf_16)
+   0.224    0.462 ^ clkbuf_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.175    0.637 ^ clkbuf_1_0_0_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.160    0.797 ^ clkbuf_1_0_1_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.180    0.977 ^ clkbuf_1_0_2_clk_i/X (sky130_fd_sc_hd__clkbuf_16)
+   0.237    1.214 ^ wire124/X (sky130_fd_sc_hd__buf_16)
+   0.164    1.378 ^ clkpin_buf_vortex_physical_top_q0_inst/X (sky130_fd_sc_hd__clkbuf_4)
+   0.205    1.583 ^ vortex_physical_top_q0_inst/wire49706/X (sky130_fd_sc_hd__buf_16)
+   0.198    1.781 ^ vortex_physical_top_q0_inst/clkbuf_regs_0_core_clock/X (sky130_fd_sc_hd__clkbuf_16)
+   0.204    1.984 ^ vortex_physical_top_q0_inst/clkbuf_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.217    2.202 ^ vortex_physical_top_q0_inst/clkbuf_1_0_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.212    2.413 ^ vortex_physical_top_q0_inst/clkbuf_1_0_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.205    2.619 ^ vortex_physical_top_q0_inst/clkbuf_2_1_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.229    2.847 ^ vortex_physical_top_q0_inst/clkbuf_2_1_1_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.231    3.078 ^ vortex_physical_top_q0_inst/clkbuf_3_3_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.269    3.348 ^ vortex_physical_top_q0_inst/clkbuf_4_6_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.304    3.652 ^ vortex_physical_top_q0_inst/clkbuf_6_24_0_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.326    3.978 ^ vortex_physical_top_q0_inst/clkbuf_9_194__f_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.209    4.187 ^ vortex_physical_top_q0_inst/clkbuf_leaf_772_clk_i_regs/X (sky130_fd_sc_hd__clkbuf_16)
+   0.002    4.189 ^ vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_tag_q[6]$_SDFFE_PN0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.318    4.507 v vortex_physical_top_q0_inst/g_memory_adapter[1].adapter.req_tag_q[6]$_SDFFE_PN0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.103    4.609 v vortex_physical_top_q0_inst/output4423/X (sky130_fd_sc_hd__buf_2)
+   0.000    4.609 v mem_req_tag_o[16] (out)
+            4.609   data arrival time
+
+   0.000    0.000   clock io_clock (rise edge)
+   4.500    4.500   clock network delay (ideal)
+   0.000    4.500   clock reconvergence pessimism
+  -0.500    4.000   output external delay
+            4.000   data required time
+-----------------------------------------------------------
+            4.000   data required time
+           -4.609   data arrival time
+-----------------------------------------------------------
+            0.609   slack (MET)
+
+
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+vortex_physical_top_q2_inst/_307212_/X    1.50    3.44   -1.94 (VIOLATED)
+vortex_physical_top_q2_inst/_291801_/B1    1.50    2.78   -1.28 (VIOLATED)
+vortex_physical_top_q2_inst/_291435_/B    1.50    2.50   -1.00 (VIOLATED)
+vortex_physical_top_q2_inst/_320676_/B    1.50    2.49   -0.99 (VIOLATED)
+vortex_physical_top_q0_inst/wire50319/X    1.50    2.46   -0.97 (VIOLATED)
+vortex_physical_top_q2_inst/place33112/A    1.50    2.44   -0.94 (VIOLATED)
+vortex_physical_top_q2_inst/_291102_/Y    1.50    2.39   -0.88 (VIOLATED)
+vortex_physical_top_q2_inst/_318040_/S1    1.50    2.27   -0.77 (VIOLATED)
+vortex_physical_top_q2_inst/_316823_/S1    1.50    2.27   -0.77 (VIOLATED)
+vortex_physical_top_q2_inst/_316827_/S1    1.50    2.27   -0.77 (VIOLATED)
+vortex_physical_top_q2_inst/_316747_/S1    1.50    2.27   -0.77 (VIOLATED)
+vortex_physical_top_q2_inst/_316891_/S1    1.50    2.26   -0.76 (VIOLATED)
+vortex_physical_top_q2_inst/_316667_/S1    1.50    2.26   -0.76 (VIOLATED)
+vortex_physical_top_q0_inst/wire50337/X    1.50    2.19   -0.69 (VIOLATED)
+vortex_physical_top_q2_inst/_316831_/B1    1.50    2.08   -0.58 (VIOLATED)
+vortex_physical_top_q1_inst/_375941_/A1    1.50    1.99   -0.49 (VIOLATED)
+vortex_physical_top_q2_inst/_316830_/X    1.51    1.88   -0.37 (VIOLATED)
+vortex_physical_top_q2_inst/_347834_/B    1.50    1.78   -0.28 (VIOLATED)
+vortex_physical_top_q0_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_mem_bus_if[0].g_i0.mem_arb.g_rsp_select.rsp_switch.g_out_buf[0].out_buf.genblk1.genblk1.g_eb2.stream_buffer.g_buffer.buffer_r[275]$_DFFE_PP_/D    1.50    1.75   -0.25 (VIOLATED)
+vortex_physical_top_q0_inst/_269213_/A1    1.50    1.75   -0.25 (VIOLATED)
+vortex_physical_top_q0_inst/_268580_/A1    1.50    1.74   -0.24 (VIOLATED)
+vortex_physical_top_q0_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_mem_bus_if[0].g_i0.mem_arb.g_rsp_select.rsp_switch.g_out_buf[1].out_buf.genblk1.genblk1.g_eb2.stream_buffer.g_buffer.buffer_r[275]$_DFFE_PP_/D    1.50    1.74   -0.24 (VIOLATED)
+vortex_physical_top_q0_inst/_378887_/A    1.50    1.72   -0.22 (VIOLATED)
+vortex_physical_top_q2_inst/_291560_/B1    1.50    1.72   -0.22 (VIOLATED)
+vortex_physical_top_q0_inst/g_memory_adapter[0].adapter.rsp_data_q[266]$_SDFFE_PN0P_/Q    1.50    1.72   -0.22 (VIOLATED)
+vortex_physical_top_q2_inst/place28491/X    1.51    1.70   -0.19 (VIOLATED)
+vortex_physical_top_q2_inst/place30314/A    1.50    1.65   -0.15 (VIOLATED)
+vortex_physical_top_q2_inst/_316851_/A    1.50    1.64   -0.14 (VIOLATED)
+vortex_physical_top_q2_inst/_316685_/A    1.50    1.64   -0.14 (VIOLATED)
+vortex_physical_top_q1_inst/_375928_/A1    1.50    1.64   -0.14 (VIOLATED)
+vortex_physical_top_q1_inst/_276902_/B    1.50    1.63   -0.13 (VIOLATED)
+vortex_physical_top_q2_inst/_347835_/A2    1.50    1.63   -0.13 (VIOLATED)
+vortex_physical_top_q2_inst/_316900_/C1    1.50    1.61   -0.11 (VIOLATED)
+vortex_physical_top_q1_inst/_276916_/B    1.50    1.60   -0.10 (VIOLATED)
+vortex_physical_top_q1_inst/place32998/A    1.50    1.60   -0.10 (VIOLATED)
+vortex_physical_top_q2_inst/place27596/X    1.51    1.61   -0.09 (VIOLATED)
+vortex_physical_top_q1_inst/_277655_/Y    1.50    1.58   -0.09 (VIOLATED)
+vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.issue.g_slices[0].issue_slice.operands.g_collectors[0].opc_unit.g_gpr_rams[1].gpr_ram.g_no_asic.g_sync.genblk1.g_auto.genblk1.g_read_first.g_wren.ram[1][22]$_DFFE_PP_/D    1.50    1.59   -0.09 (VIOLATED)
+vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.issue.g_slices[0].issue_slice.operands.g_collectors[0].opc_unit.g_gpr_rams[1].gpr_ram.g_no_asic.g_sync.genblk1.g_auto.genblk1.g_read_first.g_wren.ram[2][22]$_DFFE_PP_/D    1.50    1.59   -0.09 (VIOLATED)
+vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.issue.g_slices[0].issue_slice.operands.g_collectors[0].opc_unit.g_gpr_rams[1].gpr_ram.g_no_asic.g_sync.genblk1.g_auto.genblk1.g_read_first.g_wren.ram[3][22]$_DFFE_PP_/D    1.50    1.59   -0.09 (VIOLATED)
+vortex_physical_top_q1_inst/_375862_/A1    1.50    1.59   -0.09 (VIOLATED)
+vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.issue.g_slices[0].issue_slice.operands.g_collectors[0].opc_unit.g_gpr_rams[1].gpr_ram.g_no_asic.g_sync.genblk1.g_auto.genblk1.g_read_first.g_wren.ram[0][22]$_DFFE_PP_/D    1.50    1.59   -0.09 (VIOLATED)
+vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.issue.g_slices[0].issue_slice.operands.g_collectors[0].opc_unit.g_gpr_rams[1].gpr_ram.g_no_asic.g_sync.genblk1.g_auto.genblk1.g_read_first.g_wren.ram[9][22]$_DFFE_PP_/D    1.50    1.59   -0.09 (VIOLATED)
+vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.issue.g_slices[0].issue_slice.operands.g_collectors[0].opc_unit.g_gpr_rams[1].gpr_ram.g_no_asic.g_sync.genblk1.g_auto.genblk1.g_read_first.g_wren.ram[11][22]$_DFFE_PP_/D    1.50    1.59   -0.09 (VIOLATED)
+vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.issue.g_slices[0].issue_slice.operands.g_collectors[0].opc_unit.g_gpr_rams[1].gpr_ram.g_no_asic.g_sync.genblk1.g_auto.genblk1.g_read_first.g_wren.ram[10][22]$_DFFE_PP_/D    1.50    1.59   -0.09 (VIOLATED)
+vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.issue.g_slices[0].issue_slice.operands.g_collectors[0].opc_unit.g_gpr_rams[1].gpr_ram.g_no_asic.g_sync.genblk1.g_auto.genblk1.g_read_first.g_wren.ram[8][22]$_DFFE_PP_/D    1.50    1.58   -0.08 (VIOLATED)
+vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.issue.g_slices[0].issue_slice.operands.g_collectors[0].opc_unit.g_gpr_rams[1].gpr_ram.g_no_asic.g_sync.genblk1.g_auto.genblk1.g_read_first.g_wren.ram[6][22]$_DFFE_PP_/D    1.50    1.58   -0.08 (VIOLATED)
+vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.issue.g_slices[0].issue_slice.operands.g_collectors[0].opc_unit.g_gpr_rams[1].gpr_ram.g_no_asic.g_sync.genblk1.g_auto.genblk1.g_read_first.g_wren.ram[7][22]$_DFFE_PP_/D    1.50    1.58   -0.08 (VIOLATED)
+vortex_physical_top_q2_inst/wire36461/X    1.51    1.59   -0.08 (VIOLATED)
+vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.issue.g_slices[0].issue_slice.operands.g_collectors[0].opc_unit.g_gpr_rams[1].gpr_ram.g_no_asic.g_sync.genblk1.g_auto.genblk1.g_read_first.g_wren.ram[5][22]$_DFFE_PP_/D    1.50    1.58   -0.08 (VIOLATED)
+vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.issue.g_slices[0].issue_slice.operands.g_collectors[0].opc_unit.g_gpr_rams[1].gpr_ram.g_no_asic.g_sync.genblk1.g_auto.genblk1.g_read_first.g_wren.ram[4][22]$_DFFE_PP_/D    1.50    1.58   -0.08 (VIOLATED)
+vortex_physical_top_q0_inst/_378415_/A1    1.50    1.58   -0.08 (VIOLATED)
+vortex_physical_top_q0_inst/_378413_/Y    1.50    1.56   -0.07 (VIOLATED)
+vortex_physical_top_q0_inst/wire50321/X    1.51    1.57   -0.06 (VIOLATED)
+vortex_physical_top_q1_inst/_375870_/A1    1.50    1.56   -0.06 (VIOLATED)
+vortex_physical_top_q0_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_mem_bus_if[0].g_i0.mem_arb.g_rsp_select.rsp_switch.g_out_buf[0].out_buf.genblk1.genblk1.g_eb2.stream_buffer.g_buffer.data_out_r[173]$_DFFE_PP_/D    1.50    1.55   -0.05 (VIOLATED)
+vortex_physical_top_q1_inst/_277652_/B    1.50    1.54   -0.04 (VIOLATED)
+vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_mshr.addr_table[10][6]$_DFFE_PP_/D    1.50    1.54   -0.04 (VIOLATED)
+vortex_physical_top_q2_inst/place30612/A    1.50    1.54   -0.04 (VIOLATED)
+vortex_physical_top_q2_inst/_321730_/B    1.50    1.54   -0.04 (VIOLATED)
+vortex_physical_top_q1_inst/_375951_/A1    1.50    1.54   -0.04 (VIOLATED)
+vortex_physical_top_q2_inst/core.g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_mshr.addr_table[9][6]$_DFFE_PP_/D    1.50    1.54   -0.04 (VIOLATED)
+vortex_physical_top_q2_inst/_320998_/B    1.50    1.54   -0.04 (VIOLATED)
+vortex_physical_top_q0_inst/_373400_/A1    1.50    1.54   -0.04 (VIOLATED)
+vortex_physical_top_q2_inst/wire36387/X    1.51    1.54   -0.03 (VIOLATED)
+vortex_physical_top_q1_inst/_277651_/Y    1.50    1.53   -0.03 (VIOLATED)
+vortex_physical_top_q2_inst/_291823_/B1    1.50    1.53   -0.03 (VIOLATED)
+vortex_physical_top_q3_inst/_359630_/A1    1.50    1.53   -0.03 (VIOLATED)
+vortex_physical_top_q1_inst/_375873_/A1    1.50    1.51   -0.01 (VIOLATED)
+vortex_physical_top_q0_inst/_269088_/X    1.51    1.52   -0.01 (VIOLATED)
+vortex_physical_top_q2_inst/wire36504/X    1.51    1.51   -0.01 (VIOLATED)
+vortex_physical_top_q0_inst/_269283_/A1    1.50    1.51   -0.01 (VIOLATED)
+vortex_physical_top_q0_inst/core.g_clusters[0].cluster.g_sockets[0].socket.g_mem_bus_if[0].g_i0.mem_arb.g_rsp_select.rsp_switch.g_out_buf[0].out_buf.genblk1.genblk1.g_eb2.stream_buffer.g_buffer.buffer_r[331]$_DFFE_PP_/D    1.50    1.51   -0.01 (VIOLATED)
+vortex_physical_top_q3_inst/_359180_/A1    1.50    1.50   -0.00 (VIOLATED)
+
+max capacitance
+
+Pin                                    Limit     Cap   Slack
+------------------------------------------------------------
+vortex_physical_top_q2_inst/_307212_/X    0.22    0.51   -0.29 (VIOLATED)
+vortex_physical_top_q2_inst/_291102_/Y    0.21    0.34   -0.13 (VIOLATED)
+vortex_physical_top_q2_inst/place28491/X    0.56    0.68   -0.11 (VIOLATED)
+vortex_physical_top_q2_inst/place27596/X    0.56    0.67   -0.11 (VIOLATED)
+vortex_physical_top_q0_inst/wire50319/X    0.16    0.26   -0.10 (VIOLATED)
+vortex_physical_top_q2_inst/_316830_/X    0.30    0.38   -0.08 (VIOLATED)
+vortex_physical_top_q0_inst/wire50337/X    0.16    0.23   -0.07 (VIOLATED)
+vortex_physical_top_q0_inst/g_memory_adapter[0].adapter.rsp_data_q[266]$_SDFFE_PN0P_/Q    0.30    0.34   -0.04 (VIOLATED)
+vortex_physical_top_q1_inst/_277655_/Y    0.17    0.18   -0.01 (VIOLATED)
+vortex_physical_top_q2_inst/wire36461/X    0.13    0.14   -0.01 (VIOLATED)
+vortex_physical_top_q0_inst/_378413_/Y    0.17    0.17   -0.01 (VIOLATED)
+vortex_physical_top_q0_inst/wire50321/X    0.13    0.14   -0.01 (VIOLATED)
+vortex_physical_top_q1_inst/_277651_/Y    0.17    0.17   -0.01 (VIOLATED)
+vortex_physical_top_q2_inst/wire36387/X    0.13    0.13   -0.00 (VIOLATED)
+vortex_physical_top_q0_inst/_269088_/X    0.30    0.30   -0.00 (VIOLATED)
+vortex_physical_top_q2_inst/wire36504/X    0.13    0.13   -0.00 (VIOLATED)
+vortex_physical_top_q1_inst/_277669_/Y    0.17    0.17   -0.00 (VIOLATED)
+

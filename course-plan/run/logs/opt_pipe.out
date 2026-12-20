@@ -1,0 +1,16 @@
+=== opt_sim 17:37:13
+banks found 25 missing []
+netlist_all lines 519677
+masters used 220 defined 428 missing [] 0
+opt work prepared /home/h18/sta-tmp/cpu-netlist-opt
+=== starting verilator (opt netlist) ===
+=== opt_sim 17:37:46
+banks found 25 missing []
+netlist_all lines 519677
+masters used 220 defined 428 missing [] 0
+opt work prepared /home/h18/sta-tmp/cpu-netlist-opt
+=== starting verilator (opt netlist) ===
+BUILD_RC=0
+-rwxr-xr-x 1 h18 h18 6973944 Dec 20 01:40 /home/h18/sta-tmp/cpu-netlist-opt/obj_dir/cpu_sim
+OPT_BUILD_OK
+Sat Dec 19 17:40:37 UTC 2026

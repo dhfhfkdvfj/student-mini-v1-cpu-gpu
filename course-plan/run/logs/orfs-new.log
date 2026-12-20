@@ -1,0 +1,14 @@
+=== orfs new-binary run start Wed Dec  9 18:21:10 CST 2026 ===
+/usr/bin/python3 /home/h18/orfs/flow/scripts/run_command.py --log /home/h18/orfs/flow/logs/sky130hd/p3_actcache/base/6_cdl.log --tee -- /opt/ord/bin/openroad -exit -no_init -threads 32  /home/h18/orfs/flow/scripts/cdl.tcl
+OpenROAD bazel-nostamp 
+Features included (+) or not (-): -GPU -GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 32 thread(s).
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/p3_actcache/base/6_final.odb
+read_sdc ./results/sky130hd/p3_actcache/base/6_final.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+Elapsed time: 0:00.68[h:]min:sec. CPU time: user 0.34 sys 0.33 (99%). Peak memory: 237796KB.
+cat results/sky130hd/p3_actcache/base/6_final.cdl /home/h18/orfs/flow/platforms/sky130hd/cdl/sky130hd.cdl > objects/sky130hd/p3_actcache/base/6_final_concat.cdl
+=== orfs run done Wed Dec  9 18:21:11 CST 2026 rc=0 ===

@@ -1,0 +1,33 @@
+== start 2026-12-13T22:40:59+08:00 ==
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+Done configuring yaml-cpp.
+Configuring spdlog...
+-- Build spdlog: 1.11.0
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Build type: Release
+Done configuring spdlog.
+Configuring argparse...
+Done configuring argparse.
+-- Configuring done (151.6s)
+-- Generating done (4.7s)
+-- Build files have been written to: /mnt/d/open-soc-ai-labs-vortex/third_party/ramulator/build
+[ 95%] Building CXX object src/dram_controller/CMakeFiles/ramulator-controller.dir/impl/plugin/blockhammer/blockhammer.cpp.o
+[ 96%] Building CXX object src/dram_controller/CMakeFiles/ramulator-controller.dir/impl/plugin/device_config/device_config.cpp.o
+[ 97%] Building CXX object src/dram_controller/CMakeFiles/ramulator-controller.dir/impl/plugin/bliss/bliss.cpp.o
+[ 98%] Building CXX object src/dram_controller/CMakeFiles/ramulator-controller.dir/impl/plugin/prac/prac.cpp.o
+[ 98%] Built target ramulator-controller
+[ 98%] Linking CXX shared library /mnt/d/open-soc-ai-labs-vortex/third_party/ramulator/libramulator.so
+[ 98%] Built target ramulator
+[ 99%] Building CXX object CMakeFiles/ramulator-exe.dir/src/main.cpp.o
+[100%] Linking CXX executable ramulator2
+[100%] Built target ramulator-exe
+-rwxrwxrwx 1 h18 h18 6045256 Dec 13 22:45 /mnt/d/open-soc-ai-labs-vortex/third_party/ramulator/libramulator.so
+== done 2026-12-13T22:45:45+08:00 ==

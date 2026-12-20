@@ -1,0 +1,4 @@
+Vp3_dma_operator_actcache_pow2___024root__DepSet_had6dc17f__1.o: \
+ Vp3_dma_operator_actcache_pow2___024root__DepSet_had6dc17f__1.cpp \
+ Vp3_dma_operator_actcache_pow2__pch.h \
+ Vp3_dma_operator_actcache_pow2___024root.h

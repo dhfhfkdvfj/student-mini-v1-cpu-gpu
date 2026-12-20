@@ -1,0 +1,18 @@
+{
+ "student_mini_scalar.c": {
+  "bytes": 6224,
+  "sha256": "f2a3e9aebd71e89845842776f75cdd9bd1904219f27c45a13a1d87588d3202f9"
+ },
+ "operator_scalar.c": {
+  "bytes": 8602,
+  "sha256": "0033aeca594b264570c6d4ddfd03d11bb4c3c69e7d3b6238970a4120c065c910"
+ },
+ "results.json": {
+  "bytes": 19315656,
+  "sha256": "5715e02dcf7bffc259d839f0ab143d9e0b96aebb7bcfa3a6e4bad61a412c975b"
+ },
+ "console.log": {
+  "bytes": 226704,
+  "sha256": "1408fb03a4d34e7c4de01915979812077e5addb5fb750e48d4a75b6f4a50f979"
+ }
+}

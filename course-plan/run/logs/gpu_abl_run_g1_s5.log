@@ -1,0 +1,12 @@
+{"ordinal": 50, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 96784, "instructions": 8903, "seconds": 2.5902850160000526}
+{"ordinal": 130, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 125586, "instructions": 11838, "seconds": 2.8334458619999623}
+{"ordinal": 210, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 113924, "instructions": 10598, "seconds": 2.63383950299999}
+{"ordinal": 290, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 26364, "instructions": 1801, "seconds": 1.8404524569998557}
+{"ordinal": 370, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 167399, "instructions": 16286, "seconds": 4.708418316999996}
+{"ordinal": 450, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 84936, "instructions": 7559, "seconds": 4.856054889999996}
+{"ordinal": 530, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 131861, "instructions": 12487, "seconds": 2.793967079999902}
+{"ordinal": 610, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 26557, "instructions": 1814, "seconds": 3.7968461609998485}
+{"ordinal": 690, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 272098, "instructions": 26238, "seconds": 4.750016306999896}
+{"ordinal": 770, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 25382, "instructions": 1727, "seconds": 1.7267525659999592}
+{"ordinal": 850, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 272539, "instructions": 26276, "seconds": 5.4491233990002}
+{"ordinal": 930, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 26434, "instructions": 1802, "seconds": 1.979041233000089}

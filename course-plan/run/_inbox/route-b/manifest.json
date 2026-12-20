@@ -1,0 +1,442 @@
+{
+  "status": "FINAL",
+  "route": "B",
+  "created_at": "2026-12-07T14:04:18.932595+00:00",
+  "files": [
+    {
+      "path": "candidate/cpu/bios.bin",
+      "bytes": 50360,
+      "sha256": "767af7d7568927d8ef0106c821d532d5daafe5224f95fbe0f0dee955bf315caf"
+    },
+    {
+      "path": "candidate/cpu/sim_rom.init",
+      "bytes": 113310,
+      "sha256": "af0fda364d796c11b683e213ce35091168c4ea216595dae2abcb90c3be06f3d8"
+    },
+    {
+      "path": "candidate/cpu/student_mini_cpu_rom_bank_11.v",
+      "bytes": 14945,
+      "sha256": "94e1bd7f2f60014a6fa49fc89d247e5f9f81c11bb806621714e76dc0ea2d0004"
+    },
+    {
+      "path": "candidate/gpu/Makefile",
+      "bytes": 1196,
+      "sha256": "af6ce382cf8606d9ee7ad1f9d13d497d1b88f3e51d82de35d6aedf91e571e432"
+    },
+    {
+      "path": "candidate/gpu/common.h",
+      "bytes": 53,
+      "sha256": "8bb8b12f7e074cc031f208550fafd798a4995dcd7d82d0cbc3f61ec280e5944c"
+    },
+    {
+      "path": "candidate/gpu/device_compat.cc",
+      "bytes": 840,
+      "sha256": "bd9321e71ddad2c6932558fa5f22dac4d4ed3b88c3e03e64481d958099e23761"
+    },
+    {
+      "path": "candidate/gpu/student_mini.cu",
+      "bytes": 16935,
+      "sha256": "78b03e2fa735af45273a263f1bb4fe88e761cc0bd76b0e360147824d675607cd"
+    },
+    {
+      "path": "student-mini-v1-cpu-gpu.zip",
+      "bytes": 620846553,
+      "sha256": "6505f1404d957572ab6bc5b82b030d2f87064555fe61405ef2b380a0cc8ab538"
+    },
+    {
+      "path": "verify-route-b-submission.py",
+      "bytes": 4324,
+      "sha256": "0af1ec7b6105d12c6db2caa714cc5651282839b44d4256937efc8031805fd7e1"
+    },
+    {
+      "path": "work/cpu-gpu/REPORT.md",
+      "bytes": 5343,
+      "sha256": "1ec125ea8b441169d1f7dbafa2d434667c82f3d67d97a9b9efe8625f2269c507"
+    },
+    {
+      "path": "work/cpu-gpu/REPRODUCTION.md",
+      "bytes": 10180,
+      "sha256": "c97053b6b4ee56d11113ebe126deed045d7e6c77b6df321739fad42178886abf"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/p3-cpu-compact-area.json",
+      "bytes": 2724,
+      "sha256": "1589b4006b472e81a731f122b2e0121d3912e442b6f45f4a314c6899220afc45"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/p3-cpu-compact-nano-r1.json",
+      "bytes": 13149,
+      "sha256": "65ddd9b58c6e86319f1e3b238e7ba901ece2a8aa89dd2b0fb07d35b3b5698cb7"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/p3-cpu-compact-sqrt5-r1.json",
+      "bytes": 1411,
+      "sha256": "eede88081cb82da33ebbd9a65971f275ef0f87b7f69f4367407d94cd38488c2f"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/p3-cpu-compact-vectorless-power-r2.json",
+      "bytes": 64561,
+      "sha256": "88e68ef6527e4e9e66dac59f8ef0bb88f6850dec482df27f4a3ae9a8e914e2e7"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/p3-cpu-rom11-final-zero-status.json",
+      "bytes": 2996,
+      "sha256": "18b15f5721980a0eb6b369809b76c424974179042f680f14ab1a7610866e24af"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/p3-fast-rounding-gpu-ablation-q511-r3.json",
+      "bytes": 203262,
+      "sha256": "432a70230a14d19af6c68329375202d1a6c6d1f77a3b365be7256cb282b7212b"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/p3-fast-rounding-gpu-ablation-rq8-r3.json",
+      "bytes": 203275,
+      "sha256": "a16b7b0b784eedc5ae165ed39061830e3a4fea64b213b4956e4d681c542b19c6"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/p3-fast-rounding-gpu-full-r1.json",
+      "bytes": 202251,
+      "sha256": "8b40e287563ba420a3035fae654603fd40659bd42a1fe8665f877854fe3628d4"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/p3-fast-rounding-gpu-protocol-r1.json",
+      "bytes": 110021,
+      "sha256": "4db8406fb68aac8ef45012259ea943b2884191b5051de2c10cfbbedcc9557c7e"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/p3-fast-rounding-gpu-stimulus-r1.json",
+      "bytes": 504576,
+      "sha256": "589b83ad04ec124c0d047aacbdb88f74367aba4007368137849c25135c7e566d"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/p3-gpu-dcache-class4.json",
+      "bytes": 23009,
+      "sha256": "39d664efe47d942a225469a04683175e3640173750044855ef8d4fee3a5991df"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/p3-gpu-nano-fast-rounding-r2.json",
+      "bytes": 10676,
+      "sha256": "e91e43a2477f153ed35fde5a57b6b3a6507af35bce20f819ecba32102ac9157b"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/p3-gpu-rounding-ablation-comparison.json",
+      "bytes": 3768,
+      "sha256": "d24be0af0dbacc29a58a89514b2c2aae5052a97f0993a479d3bb894745aca5d8"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/p3-gpu-software-operator-verified.json",
+      "bytes": 261137,
+      "sha256": "739e37a805a4083b53345997e0bc50ddc609d7e9a74af8e9cb6cdb05aede59cb"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/p3-gpu-software-power-activity-r1.json",
+      "bytes": 51656,
+      "sha256": "95af935d859874ea20849899e12be6713059f389354e1dc584bd3afd892bf6cb"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/p3-gpu-software-power-r2.json",
+      "bytes": 165632,
+      "sha256": "aa68f52de42a7e2573b80f1ff278178144efdf454e3b966254135350752c76a4"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/p3-gpu-software-sqrt5-r1.json",
+      "bytes": 3589,
+      "sha256": "632dc7a049bb495dae0cca522101d456dac559a068a9577e32c868ad7f9c3027"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/p3-rq8-fixed-rom-compact.json",
+      "bytes": 213178,
+      "sha256": "5338e37151882b9e3df114ed9fc530ef961d83ae6e5915739f01e2c180ad1c5f"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/report-02-nano-13-questions-verification.json",
+      "bytes": 33574,
+      "sha256": "56b7581572c046124af1f01171aca5bf98bf621c24ece05593981ec52610733c"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/report-11-17-gap-audit.json",
+      "bytes": 5312,
+      "sha256": "00cfd6fbdbd28664fcb00b5f514d3ae6db00fb3c6ad9112251d454cc1304b55d"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/route-b-candidate-assessment.json",
+      "bytes": 10301,
+      "sha256": "74da30c66c280d34932312d43b6eea076bf5c26f8d2a071f864068a073cfaf5d"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/teacher-cpu-gate-protocol-p3eco-r5.json",
+      "bytes": 209494,
+      "sha256": "511f0c710246d548b3bd5ea6bbb199bc16029faf470a74c9e7a336a0167b00a7"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/teacher-cpu-postopt-gate-p3eco-r5.json",
+      "bytes": 1076022,
+      "sha256": "f53ec10a8861cd9f278430102cf4426aa96cf49b719c8e4e31a807ceacb8acf9"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/teacher-cpu-preopt-gate-full.json",
+      "bytes": 938640,
+      "sha256": "32f23dcdbad604456e0f9ef87c13170b23c1957479aa7c6cc29c502e3559a211"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/teacher-gpu-gate-full-r2.json",
+      "bytes": 1239056,
+      "sha256": "e42550c9befe6eb1e137ff814932924dd1990fe9ab0950afe00720b895144e2e"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/teacher-gpu-gate-p3-software-r1.json",
+      "bytes": 1245745,
+      "sha256": "1516b6d379d025899a713d400826158c6dc07d9d6bbc07cbbc98e8cefa461492"
+    },
+    {
+      "path": "work/cpu-gpu/json-logs/teacher-preopt-local-rtl.json",
+      "bytes": 2257357,
+      "sha256": "e0df3e492460609ac53bc671373e3b251b075b9b3385cc531bfe3663be47601d"
+    },
+    {
+      "path": "work/cpu-gpu/results/cpu-combined-baseline/completion.json",
+      "bytes": 55886,
+      "sha256": "2f0c454858da6747c4b50a31fc2e97cd4ef5a18099771531262561cecb29fa8c"
+    },
+    {
+      "path": "work/cpu-gpu/results/cpu-combined-baseline/inputs.json",
+      "bytes": 55000,
+      "sha256": "7c834ce627b629934fe9bc5b271a25261f674337f9c2741342c85f22548844d1"
+    },
+    {
+      "path": "work/cpu-gpu/results/cpu-combined-baseline/loader.bin",
+      "bytes": 3002736,
+      "sha256": "33207b9be139141a4d536ef9b4ece5033b352c361b89f8ed8c328c6402a6aaf7"
+    },
+    {
+      "path": "work/cpu-gpu/results/cpu-combined-baseline/soc/gateware/sim.v",
+      "bytes": 605873,
+      "sha256": "1c623f6409b9a8471480cbfedddc1a6ccf1c64f7bf5f74f8303727f5ee17fe2b"
+    },
+    {
+      "path": "work/cpu-gpu/results/cpu-combined-baseline/soc/gateware/sim_mem_1.init",
+      "bytes": 1554432,
+      "sha256": "aa0e61756f9f061f0f3e136bcbdeabe3234fc7b5fb1ffd6889568a094e4b642d"
+    },
+    {
+      "path": "work/cpu-gpu/results/cpu-combined-baseline/soc/gateware/sim_mem_2.init",
+      "bytes": 1554432,
+      "sha256": "b5a62116545f906db3d346047458262bcd948dee694826418a1fe0bf2430698a"
+    },
+    {
+      "path": "work/cpu-gpu/results/cpu-combined-baseline/soc/gateware/sim_mem_3.init",
+      "bytes": 1546776,
+      "sha256": "4a59e84705edaae43fa5d9502262fee3155e15b495e3d6bd33a3abd680569258"
+    },
+    {
+      "path": "work/cpu-gpu/results/cpu-combined-baseline/soc/gateware/sim_mem_4.init",
+      "bytes": 1537536,
+      "sha256": "3ed809603caccaa90dc6a402fe4addf667c9b95cb5ae3735a97a623064e73787"
+    },
+    {
+      "path": "work/cpu-gpu/results/cpu-combined-baseline/soc/gateware/sim_rom.init",
+      "bytes": 113310,
+      "sha256": "09ea66cff67c1f9ce34359e560997775c955ca5f0ad34de10955c82a2d17a81f"
+    },
+    {
+      "path": "work/cpu-gpu/results/cpu-combined-baseline/soc/software/bios/bios.bin",
+      "bytes": 50360,
+      "sha256": "2904dba4247105f84ecd73e10de688c4b1bf5607f8fdce84a025d7d66cf31e97"
+    },
+    {
+      "path": "work/cpu-gpu/results/p3-cpu-compact-sqrt5-r1/compile.log",
+      "bytes": 1091919,
+      "sha256": "45bf3a3c8b08e91421462bbf1878381e9188aa0b8aa9b1daa3fed81bb11af9af"
+    },
+    {
+      "path": "work/cpu-gpu/results/p3-cpu-compact-sqrt5-r1/console-filtered.json",
+      "bytes": 264,
+      "sha256": "0f524b28557824c8800c539600a5e5a85d4fa19e3b1212656e8323d9d8afd7fa"
+    },
+    {
+      "path": "work/cpu-gpu/results/p3-cpu-compact-sqrt5-r1/console-filtered.log",
+      "bytes": 227517,
+      "sha256": "b7a3e4f6d0a03b99fc18d456af68c83cbd7295f7822681bd9527904103328879"
+    },
+    {
+      "path": "work/cpu-gpu/results/p3-gpu-software-sqrt5-r1/console.log",
+      "bytes": 19327,
+      "sha256": "d96f206d9967ec897483d86b322b3c105b856fbf990937a4a4e0d19d02145614"
+    },
+    {
+      "path": "work/cpu-gpu/results/p3-gpu-software-sqrt5-r1/gatesim.json",
+      "bytes": 421,
+      "sha256": "00ce26aabe74605abc8a99fc397db81c1a1ccb6ecc283742875c2d04a7d3ab89"
+    },
+    {
+      "path": "work/cpu-gpu/results/p3-gpu-software-sqrt5-r1/gatesim.log",
+      "bytes": 64,
+      "sha256": "c4ef71c3d4006facea3ab2fe80b54d1f9835d950d8ae20949fb3d58abd18b321"
+    },
+    {
+      "path": "work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/selected-p3eco-r5.json",
+      "bytes": 286,
+      "sha256": "b7ed8e02e61cee9786cf001622c659f2553fc72c5f32956c6b681f941f7f1e8e"
+    },
+    {
+      "path": "work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/6_final.def",
+      "bytes": 346994196,
+      "sha256": "255dfb686ab3dac88cacb2effdb99915008aeab1fb7210d06ac1240ea372fd42"
+    },
+    {
+      "path": "work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/candidate-exact-rom11.lef",
+      "bytes": 6787043,
+      "sha256": "97a798c7ffed5152c2c20738f6a71bd61788ac1eb20dfee6d84a2730c5dc0064"
+    },
+    {
+      "path": "work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/candidate-rom11.lef",
+      "bytes": 7677,
+      "sha256": "924328150da10c05f6fc56a9622ae090a3b5d53f1c4dbff56d6941ae99b1a09b"
+    },
+    {
+      "path": "work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/candidate-rom11.lib",
+      "bytes": 38274,
+      "sha256": "b4fd8238aad75daad4a81989f79e3cb514f8998bfed96af599e3a3eabd5f09a4"
+    },
+    {
+      "path": "work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/completion.json",
+      "bytes": 21974,
+      "sha256": "5aec7b1b6bc0cb1ea2627161d337a9ceba72e96588c12d8d0e8fd24ce903358e"
+    },
+    {
+      "path": "work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/candidate-bank-11.v",
+      "bytes": 14945,
+      "sha256": "94e1bd7f2f60014a6fa49fc89d247e5f9f81c11bb806621714e76dc0ea2d0004"
+    },
+    {
+      "path": "work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/candidate.def",
+      "bytes": 5004572,
+      "sha256": "68c186bd1203bc92d14d2aa7d6d0f1455e6f555071c96bdc6c43b7e06e4dbec0"
+    },
+    {
+      "path": "work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/candidate.odb",
+      "bytes": 8662974,
+      "sha256": "d7eac8aee05203bf2c14080f51c6cbb62ad4a6da629df4cfd4b4bfa62740b88f"
+    },
+    {
+      "path": "work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/candidate.spef",
+      "bytes": 5635155,
+      "sha256": "aae94581661d18e7ca01b43c240a2f2013fbb5a28d008324ef6249d03973c3f6"
+    },
+    {
+      "path": "work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/candidate.v",
+      "bytes": 298003,
+      "sha256": "78bf5239bc428436fc4c183ddc14a62f77a10383ce3fabe5c671aa4a1246d472"
+    },
+    {
+      "path": "work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/completion.json",
+      "bytes": 2849,
+      "sha256": "08a34e035b7d2d07c1003938ca2e2748808bd8b8dbceee9e9c16980cd3652ae2"
+    },
+    {
+      "path": "work/cpu-gpu/src/integration/litex/student_mini_rq8_replacement.c",
+      "bytes": 1269,
+      "sha256": "0ae6c4e1f376f1de92c79633346abe3693e6703fd5e1db66071dacdee051d8ea"
+    },
+    {
+      "path": "work/cpu-gpu/src/software/include/student_mini_fast_rounding.h",
+      "bytes": 1252,
+      "sha256": "f4ec7e1eeeef871cdb35745c0fe5bbe3f4ec5889501ccc938aa0f4ccdbce8555"
+    },
+    {
+      "path": "work/environment/assess-route-b.py",
+      "bytes": 9094,
+      "sha256": "22c9c5750b201061cc1e4bc6d1dc7e4c4ef8c22f1a2d061a564f1ecff11cd8dd"
+    },
+    {
+      "path": "work/environment/capture-p3-gpu-power-saif.py",
+      "bytes": 5488,
+      "sha256": "68b43fb16957c2bf489770b7f1397c02156d1661103f3031097dab586fbeddd2"
+    },
+    {
+      "path": "work/environment/check-p3-cpu-top-timing.py",
+      "bytes": 13172,
+      "sha256": "3d2e59dc5ebc9bbdcd517719ac49caed65a6dcf7b81bf75436d276def0cd061f"
+    },
+    {
+      "path": "work/environment/gpu-env.sh",
+      "bytes": 407,
+      "sha256": "9e6f071839903e79d063c96741621f43d94b61e6d3494b8790ae9be02cfafbd8"
+    },
+    {
+      "path": "work/environment/measure-p3-cpu-compact-area.py",
+      "bytes": 5700,
+      "sha256": "43794844f2494b298b3d00e376b4f0ce2ef437acf69867c1b75ea28aa32ed3f4"
+    },
+    {
+      "path": "work/environment/measure-p3-cpu-vectorless-power.py",
+      "bytes": 7240,
+      "sha256": "c2848856e9c4fa11fdd0aab0ca6be6ae89a020720527333b34867a2104c026a9"
+    },
+    {
+      "path": "work/environment/measure-p3-gpu-dcache.py",
+      "bytes": 4016,
+      "sha256": "9dc21ef1652ad3ac95a1bc4c7de59de009bcdf308e02238f559e24bcd7352b67"
+    },
+    {
+      "path": "work/environment/measure-p3-gpu-nano.py",
+      "bytes": 6881,
+      "sha256": "476cf813a4d2e65965689cbbd43679a7d0410a83847bd5ea4f01f0ccf592c821"
+    },
+    {
+      "path": "work/environment/measure-p3-gpu-saif-power.py",
+      "bytes": 10374,
+      "sha256": "8cd055d06ca4bfd6c0159a602fde64762e1cb1f7289a7f88783108f021b651d3"
+    },
+    {
+      "path": "work/environment/measure-recovered-gpu-nano-tokens.py",
+      "bytes": 12763,
+      "sha256": "792b7ce35d70520bdc4076898b461466c56562f2e6a5bc97ce4951b6f4033952"
+    },
+    {
+      "path": "work/environment/replay-p3-cpu-sqrt5.py",
+      "bytes": 4991,
+      "sha256": "2aeeba93ff27407fdb3e98c3ed86cd5b3cd126f568043b33d880484a2f2ad4fd"
+    },
+    {
+      "path": "work/environment/replay-p3-gpu-sqrt5.py",
+      "bytes": 6111,
+      "sha256": "927d75a0a2e82c14fc03091d7458296f27ae5c8300751458b4f421b252d33782"
+    },
+    {
+      "path": "work/environment/replay-teacher-gpu-baseline.py",
+      "bytes": 12110,
+      "sha256": "472a68f9f5e380f22ec218f35d981dcbc3088b946cf1db3e15471ea6d89c1744"
+    },
+    {
+      "path": "work/environment/run-p3-cpu-compact-nano.py",
+      "bytes": 7305,
+      "sha256": "67fec21aa61854602278466df4a136ca63f532dc2f4d40d171520c6009b8bc5e"
+    },
+    {
+      "path": "work/environment/run-p3-fast-rounding.py",
+      "bytes": 16316,
+      "sha256": "76fc0e372ec98ab56e46fcbc471316ce9dba207290456d04b49ff95209cfb0b2"
+    },
+    {
+      "path": "work/environment/run-p3-gpu-rounding-ablation.py",
+      "bytes": 3162,
+      "sha256": "2dd5279544d66db26da2db2b7b056a6d1310aa4f99306ce57da80364be8f4778"
+    },
+    {
+      "path": "work/environment/run-p3-rq8-fixed-rom.py",
+      "bytes": 10375,
+      "sha256": "b87ad746861b3af7338703a340e9fb58c8fc33429cf3783529ed6034fc542636"
+    },
+    {
+      "path": "work/environment/run-teacher-cpu-gates.py",
+      "bytes": 20847,
+      "sha256": "1b945216c677a0436bbf24a1b2f6fa099912bfb126d01c7b36b093b9a124055b"
+    },
+    {
+      "path": "work/environment/summarize-p3-gpu-rounding-ablation.py",
+      "bytes": 3706,
+      "sha256": "b2cd45fefa530b4ede5737becbee91555e544f35b34e8a79d493cd8f5e78bdd6"
+    }
+  ]
+}

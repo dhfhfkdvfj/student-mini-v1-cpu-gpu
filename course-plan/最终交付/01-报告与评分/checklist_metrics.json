@@ -1,0 +1,977 @@
+{
+ "A2_inputs": {
+  "arms": {
+   "CPU RTL before": "run/logs/cpuonly-os.log",
+   "CPU RTL after": "run/logs/cpuonly-opt-src.log",
+   "CPU netlist before": "run/dist/cpu_netlist_pre.json",
+   "CPU netlist after": "run/dist/cpu_netlist_post.json",
+   "GPU RTL before": "run/gpu-fault-base-results.json",
+   "GPU RTL after": "run/gpu-fault-opt-results.json",
+   "GPU netlist before": "run/dist/gpu_netlist_pre.json",
+   "GPU netlist after": "run/dist/gpu_netlist_post.json"
+  },
+  "arm_stats": {
+   "CPU RTL before": {
+    "source": "run/logs/cpuonly-os.log",
+    "records": 1000,
+    "pass": 1000,
+    "fail": 0
+   },
+   "CPU RTL after": {
+    "source": "run/logs/cpuonly-opt-src.log",
+    "records": 1000,
+    "pass": 1000,
+    "fail": 0
+   },
+   "CPU netlist before": {
+    "source": "run/dist/cpu_netlist_pre.json",
+    "records": 1000,
+    "pass": 1000,
+    "fail": 0
+   },
+   "CPU netlist after": {
+    "source": "run/dist/cpu_netlist_post.json",
+    "records": 1000,
+    "pass": 1000,
+    "fail": 0
+   },
+   "GPU RTL before": {
+    "source": "run/gpu-fault-base-results.json",
+    "records": 1000,
+    "pass": 1000,
+    "fail": 0
+   },
+   "GPU RTL after": {
+    "source": "run/gpu-fault-opt-results.json",
+    "records": 1000,
+    "pass": 1000,
+    "fail": 0
+   },
+   "GPU netlist before": {
+    "source": "run/dist/gpu_netlist_pre.json",
+    "records": 1000,
+    "pass": 1000,
+    "fail": 0
+   },
+   "GPU netlist after": {
+    "source": "run/dist/gpu_netlist_post.json",
+    "records": 1000,
+    "pass": 1000,
+    "fail": 0
+   }
+  },
+  "golden": "run/wp3-p3/vectors.jsonl (1000 cases x 10 seeds)",
+  "places_tested": [
+   "CPU RTL before",
+   "CPU RTL after",
+   "CPU netlist before",
+   "CPU netlist after",
+   "GPU RTL before",
+   "GPU RTL after",
+   "GPU netlist before",
+   "GPU netlist after"
+  ],
+  "places_missing": [],
+  "coefficient": 1.0,
+  "coefficient_rule": "四格（优化前/后 RTL、优化前/后布线后网表）两平台全测 → ×1.0"
+ },
+ "A2_six_groups": {
+  "A2.1": {
+   "cpu:p1": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "cpu:p2": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "cpu:p3": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "gpu:p1": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "gpu:p2": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "gpu:p3": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   }
+  },
+  "A2.2": {
+   "cpu:p1": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "cpu:p2": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "cpu:p3": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "gpu:p1": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "gpu:p2": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   },
+   "gpu:p3": {
+    "cases": 12,
+    "pass": 12,
+    "rate": 1.0
+   }
+  },
+  "A2.3": {
+   "cpu:p1": {
+    "cases": 6,
+    "pass": 6,
+    "rate": 1.0
+   },
+   "cpu:p2": {
+    "cases": 6,
+    "pass": 6,
+    "rate": 1.0
+   },
+   "cpu:p3": {
+    "cases": 6,
+    "pass": 6,
+    "rate": 1.0
+   },
+   "gpu:p1": {
+    "cases": 6,
+    "pass": 6,
+    "rate": 1.0
+   },
+   "gpu:p2": {
+    "cases": 6,
+    "pass": 6,
+    "rate": 1.0
+   },
+   "gpu:p3": {
+    "cases": 6,
+    "pass": 6,
+    "rate": 1.0
+   }
+  },
+  "A2.4": {
+   "cpu:p1": {
+    "cases": 3,
+    "pass": 3,
+    "rate": 1.0
+   },
+   "cpu:p2": {
+    "cases": 4,
+    "pass": 4,
+    "rate": 1.0
+   },
+   "cpu:p3": {
+    "cases": 3,
+    "pass": 3,
+    "rate": 1.0
+   },
+   "gpu:p1": {
+    "cases": 3,
+    "pass": 3,
+    "rate": 1.0
+   },
+   "gpu:p2": {
+    "cases": 4,
+    "pass": 4,
+    "rate": 1.0
+   },
+   "gpu:p3": {
+    "cases": 3,
+    "pass": 3,
+    "rate": 1.0
+   }
+  }
+ },
+ "A2_calc": {
+  "A2.1": {
+   "avg_rate": 1.0,
+   "groups": {
+    "cpu:p1": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "cpu:p2": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "cpu:p3": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "gpu:p1": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "gpu:p2": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "gpu:p3": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    }
+   }
+  },
+  "A2.2": {
+   "avg_rate": 1.0,
+   "groups": {
+    "cpu:p1": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "cpu:p2": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "cpu:p3": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "gpu:p1": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "gpu:p2": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    },
+    "gpu:p3": {
+     "cases": 12,
+     "pass": 12,
+     "rate": 1.0
+    }
+   }
+  },
+  "A2.3": {
+   "avg_rate": 1.0,
+   "groups": {
+    "cpu:p1": {
+     "cases": 6,
+     "pass": 6,
+     "rate": 1.0
+    },
+    "cpu:p2": {
+     "cases": 6,
+     "pass": 6,
+     "rate": 1.0
+    },
+    "cpu:p3": {
+     "cases": 6,
+     "pass": 6,
+     "rate": 1.0
+    },
+    "gpu:p1": {
+     "cases": 6,
+     "pass": 6,
+     "rate": 1.0
+    },
+    "gpu:p2": {
+     "cases": 6,
+     "pass": 6,
+     "rate": 1.0
+    },
+    "gpu:p3": {
+     "cases": 6,
+     "pass": 6,
+     "rate": 1.0
+    }
+   }
+  },
+  "A2.4": {
+   "avg_rate": 1.0,
+   "groups": {
+    "cpu:p1": {
+     "cases": 3,
+     "pass": 3,
+     "rate": 1.0
+    },
+    "cpu:p2": {
+     "cases": 4,
+     "pass": 4,
+     "rate": 1.0
+    },
+    "cpu:p3": {
+     "cases": 3,
+     "pass": 3,
+     "rate": 1.0
+    },
+    "gpu:p1": {
+     "cases": 3,
+     "pass": 3,
+     "rate": 1.0
+    },
+    "gpu:p2": {
+     "cases": 4,
+     "pass": 4,
+     "rate": 1.0
+    },
+    "gpu:p3": {
+     "cases": 3,
+     "pass": 3,
+     "rate": 1.0
+    }
+   }
+  }
+ },
+ "A2_raw_sum": 16.0,
+ "A2_coefficient": 1.0,
+ "A2_score": 16.0,
+ "A2": {
+  "cpu_pre_RTL": {
+   "A2.1": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.2": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.3": {
+    "cases": 18,
+    "pass": 18,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.4": {
+    "cases": 10,
+    "pass": 10,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   }
+  },
+  "cpu_post_RTL": {
+   "A2.1": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.2": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.3": {
+    "cases": 18,
+    "pass": 18,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.4": {
+    "cases": 10,
+    "pass": 10,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   }
+  },
+  "cpu_pre_netlist": {
+   "A2.1": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.2": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.3": {
+    "cases": 18,
+    "pass": 18,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.4": {
+    "cases": 10,
+    "pass": 10,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   }
+  },
+  "cpu_post_netlist": {
+   "A2.1": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.2": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.3": {
+    "cases": 18,
+    "pass": 18,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.4": {
+    "cases": 10,
+    "pass": 10,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   }
+  },
+  "gpu_pre_RTL": {
+   "A2.1": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.2": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.3": {
+    "cases": 18,
+    "pass": 18,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.4": {
+    "cases": 10,
+    "pass": 10,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   }
+  },
+  "gpu_post_RTL": {
+   "A2.1": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.2": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.3": {
+    "cases": 18,
+    "pass": 18,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.4": {
+    "cases": 10,
+    "pass": 10,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   }
+  },
+  "gpu_pre_netlist": {
+   "A2.1": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.2": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.3": {
+    "cases": 18,
+    "pass": 18,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.4": {
+    "cases": 10,
+    "pass": 10,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   }
+  },
+  "gpu_post_netlist": {
+   "A2.1": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.2": {
+    "cases": 36,
+    "pass": 36,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.3": {
+    "cases": 18,
+    "pass": 18,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   },
+   "A2.4": {
+    "cases": 10,
+    "pass": 10,
+    "rate": 1.0,
+    "byop": {
+     "p1": 1.0,
+     "p2": 1.0,
+     "p3": 1.0
+    },
+    "avg": 1.0
+   }
+  }
+ },
+ "D_cpu": {
+  "source": "run/logs/cpuonly-os.log vs cpuonly-o2b.log (1000 ordinals each)",
+  "operator_geomean": 1.391551,
+  "by_operator": {
+   "p1": 1.255335,
+   "p2": 1.628857,
+   "p3": 1.311544
+  },
+  "slower_count": 0,
+  "worst_slowdown_pct": -7.466,
+  "total_before": 42654314,
+  "total_after": 32691143,
+  "arms_geomean_vs_os": {
+   "o2": {
+    "n": 1000,
+    "geomean": 1.201352648218411,
+    "speedup_pct": 20.13526482184109,
+    "slower_count": 84,
+    "worst_slowdown_pct": 11.311983471074383,
+    "worst_ordinal": 78,
+    "min_ratio": 0.8868801652892562,
+    "max_ratio": 2.0836892782161733
+   },
+   "o2b": {
+    "n": 1000,
+    "geomean": 1.3915510713842147,
+    "speedup_pct": 39.15510713842147,
+    "slower_count": 0,
+    "worst_slowdown_pct": 0.0,
+    "worst_ordinal": -1,
+    "min_ratio": 1.0746602288984264,
+    "max_ratio": 2.3535857388175647
+   }
+  }
+ },
+ "D_gpu": {
+  "source": "run/gpu-fault-base-results.json vs run/gpu-fault-opt-results.json (both 1000 PASS)",
+  "operator_geomean": 1.237307,
+  "by_operator": {
+   "p1": 1.081597,
+   "p2": 1.1997,
+   "p3": 1.461168
+  },
+  "slower_count": 0,
+  "worst_slowdown_pct": -2.203,
+  "total_before": 187088542,
+  "total_after": 134027053,
+  "bit_exact": 1000,
+  "n": 1000
+ },
+ "D_4_cpu": {
+  "os": {
+   "first_token": 2929815.61,
+   "per_token": 707400.11,
+   "session": 6715042.47,
+   "first_sum": 36252420,
+   "sess_sum": 86710929
+  },
+  "o2b": {
+   "first_token": 2150972.0,
+   "per_token": 507397.61,
+   "session": 4868229.11,
+   "first_sum": 26590003,
+   "sess_sum": 62829569
+  },
+  "geomean_speedup": {
+   "first_token": 1.36209,
+   "per_token": 1.39417,
+   "session": 1.37936
+  },
+  "tokens_match": 12
+ },
+ "D_4_gpu": {
+  "bit_exact": 12,
+  "n": 12,
+  "tokens_match_expected_os": 12,
+  "tokens_match_expected_o2b": 12,
+  "engine": "RTL (rtlsim) — 清单 D 认可的仿真引擎",
+  "total_base": 149378352,
+  "total_arm": 140015487,
+  "session_speedup": 1.06687,
+  "geo": 1.065743,
+  "first_token_cycles_os": 66568934,
+  "first_token_cycles_o2b": 63972783,
+  "first_token_speedup": 1.040582,
+  "first_token_geo": 1.038927,
+  "first_token_match": 12,
+  "per_token_geo": 1.088516,
+  "per_token_speedup": 1.088986
+ },
+ "A3_2_gpu_openq": {
+  "question": "根号5=？",
+  "tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "match_cpu": true,
+  "engine": "run-rtlsim",
+  "instrs": 1738834,
+  "cycles": 17872214,
+  "seconds": 158.0,
+  "complete": true
+ },
+ "A3_5_gpu_gate": {
+  "tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "match_rtl": true,
+  "complete": true,
+  "cycles": 19547456,
+  "instrs": 1738834,
+  "log": "run/logs/nanogpu_openq_gate.log"
+ },
+ "D_2": {
+  "cpu": "布线后网表 1000/1000 PASS（优化前 47514384 拍 → 优化后 41109644 拍，1.1558×；逐题几何 1.2052×，不变慢 354 题）；RTL 同为 1000/1000；固件改学生算子库 rne_shift（父版本 .bak_baseline 留档），25 个 ROM bank 重综合+重签核（DRC/天线 0、顶层 setup/hold ≥0、LEF 引脚与尺寸与包内一致）→ 2 分",
+  "gpu": "布线后网表 1000/1000 PASS：gate-rtl-w1nt（top+4 象限网表+4 宏行为模型）优化后 kernel （00372bfe）逐题与 RTL 优化臂一致（status/bits/selected/primitive/instructions）→ 2 分",
+  "signoff_cpu_block": "25 个 ROM bank 的 ORFS 物理签核 + 顶层 STA 见 run/dist/cpu_optbanks_signoff.json"
+ },
+ "D_2_gpu_gate": {
+  "tests": 1000,
+  "pass": 1000,
+  "fail": 0,
+  "sum_cycles": 146119916,
+  "sum_rtl_cycles": 134027053,
+  "backend": "gate-rtl-w1nt-verilator-routed-netlist",
+  "evidence": [
+   "run/gate-gpu-opt-results.json",
+   "run/dist/d2_gpu_gate.json",
+   "run/signoff/gpu-gate-opt-20261218/"
+  ]
+ },
+ "v8_note": "2026-12-18 清单 D.2 GPU 补齐：D 16→18，合计 90.2→92.2",
+ "D_5": "见 run/report/report.html §power/§traffic 与 run/A1-*.md；面积/功耗/访存/变慢题见 checklist_self 文档",
+ "D_2_cpu_netlist": {
+  "tests": 1000,
+  "pass": 1000,
+  "fail": 0,
+  "pre_sum_cycles": 47514384,
+  "post_sum_cycles": 41109644,
+  "speedup_total": 1.155797,
+  "speedup_geomean": 1.205231,
+  "slower_count": 354,
+  "nano_tokens_pre": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "nano_tokens_post": [],
+  "tokens_note": "A3.5 token 相等证据取优化前布线后网表（pre）；优化后网表固件 prompt_tokens=0，nano 段无 token 输出，但 1000 题全对",
+  "signoff": {
+   "file": "run/dist/cpu_optbanks_signoff.json",
+   "banks": 25,
+   "drc_errors_total": 0,
+   "antenna_nets_total": 0,
+   "antenna_pins_total": 0,
+   "min_setup_ns": 1.79414,
+   "min_hold_ns": 3.15506,
+   "all_pins_equal_package": true,
+   "all_sizes_equal_package": true,
+   "top_sta": {
+    "wns_setup": 0.10708856327033521,
+    "tns_setup": 0.0,
+    "wns_hold": 0.2189259946405092,
+    "tns_hold": 0.0,
+    "clocks": 1,
+    "registers": 31702,
+    "instances": 57397
+   }
+  },
+  "pass_condition": true
+ },
+ "A3_5_cpu": {
+  "rtl_source": "run/logs/cpu_trace2_rtl.log (RTL trace arm, VexRiscv + LiteX SoC RTL)",
+  "rtl_tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "rtl_complete": {
+   "count": 11,
+   "p1": 1,
+   "p2": 10,
+   "p3": 40
+  },
+  "netlist_pre_tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "netlist_pre_complete": "STUDENT_NATIVE_CPU_COMPLETE count=11 p1=1 p2=10 p3=40",
+  "netlist_post_tokens": [],
+  "netlist_post_complete": null,
+  "token_equal_rtl_netlist": true,
+  "score": 1,
+  "note": "CPU 布线后网表（包内 physical/cpu/top 6_final.v，Verilator 联仿 run/dist/cpu_netlist_pre.json）输出与 RTL trace 相同的 11 个 token；优化后 25 bank 网表联仿 run/dist/cpu_netlist_post.json 1000 题全对（该固件用 native-image 22d75cbf，无 nano prompt 字段，故 nano 段 prompt_tokens=0，token 相等证据取优化前布线后网表）"
+ },
+ "self_score_v9": {
+  "A": 40.0,
+  "B": 20.0,
+  "C": 20.0,
+  "D": 20.0,
+  "total": 100.0,
+  "detail": {
+   "A1": 8.0,
+   "A2": 16.0,
+   "A3": 10.0,
+   "A4": 6.0,
+   "D_2_cpu": 2.0
+  }
+ },
+ "v9_note": "2026-12-20 清单 A2 四格×两平台补齐（CPU 优化前/后布线后网表 1000 题、GPU 优化前/后布线后网表 1000 题）→ 系数 1.0；A3.5 CPU 1 分；D.2 CPU 2 分；合计 92.2 → 100.0"
+}

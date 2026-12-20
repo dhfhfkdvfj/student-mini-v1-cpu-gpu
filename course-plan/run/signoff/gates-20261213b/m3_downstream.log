@@ -1,0 +1,122 @@
+=== M3 start 12:33:10 ===
+-rw-r--r-- 1 h18 h18 3148 Dec 13 12:33 /home/h18/orfs/flow/results/sky130hd/sim/base/5_2_route.sdc
+=== BEGIN fillcell 12:33:11 ===
+/home/h18/orfs/flow/scripts/flow.sh 5_3_fillcell fillcell
+Running fillcell.tcl, stage 5_3_fillcell
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/5_2_route.odb
+Took 5 seconds: read_db ./results/sky130hd/sim/base/5_2_route.odb
+read_sdc ./results/sky130hd/sim/base/5_2_route.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+filler_placement "sky130_fd_sc_hd__fill_1 sky130_fd_sc_hd__fill_2 sky130_fd_sc_hd__fill_4 sky130_fd_sc_hd__fill_8"
+[INFO DPL-0001] Placed 4195198 filler instances.
+Took 21 seconds: filler_placement "sky130_fd_sc_hd__fill_1 sky130_fd_sc_hd__fill_2 sky130_fd_sc_hd__fill_4 sky130_fd_sc_hd__fill_8"
+Design area 8518075 um^2 22% utilization.
+write_sdc -no_timestamp ./results/sky130hd/sim/base/5_3_fillcell.sdc
+write_db ./results/sky130hd/sim/base/5_3_fillcell.odb
+Took 15 seconds: write_db ./results/sky130hd/sim/base/5_3_fillcell.odb
+Elapsed time: 1:06.55[h:]min:sec. CPU time: user 50.25 sys 16.18 (99%). Peak memory: 7733996KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+5_3_fillcell           .odb         66       66     1.00     7552 51d15cca05
+5_3_fillcell           .sdc                                       d9c1c79ffe
+=== END fillcell rc=0 12:34:21 ===
+=== BEGIN copy5 12:34:21 ===
+cp ./results/sky130hd/sim/base/5_3_fillcell.sdc ./results/sky130hd/sim/base/5_route.sdc
+cp ./results/sky130hd/sim/base/5_3_fillcell.odb ./results/sky130hd/sim/base/5_route.odb
+=== END copy5 rc=0 12:34:29 ===
+=== BEGIN fill1 12:34:29 ===
+/home/h18/orfs/flow/scripts/flow.sh 6_1_fill density_fill
+Running density_fill.tcl, stage 6_1_fill
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/5_route.odb
+Took 23 seconds: read_db ./results/sky130hd/sim/base/5_route.odb
+read_sdc ./results/sky130hd/sim/base/5_route.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+exec cp ./results/sky130hd/sim/base/5_route.sdc ./results/sky130hd/sim/base/6_1_fill.sdc
+exec cp ./results/sky130hd/sim/base/5_route.odb ./results/sky130hd/sim/base/6_1_fill.odb
+Took 11 seconds: exec cp ./results/sky130hd/sim/base/5_route.odb ./results/sky130hd/sim/base/6_1_fill.odb
+Elapsed time: 0:36.08[h:]min:sec. CPU time: user 14.51 sys 21.51 (99%). Peak memory: 4629040KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+6_1_fill               .odb         36       36     1.00     4520 51d15cca05
+6_1_fill               .sdc                                       d9c1c79ffe
+=== END fill1 rc=0 12:35:07 ===
+=== BEGIN report 12:35:07 ===
+/home/h18/orfs/flow/scripts/flow.sh 6_report final_report
+Running final_report.tcl, stage 6_report
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/6_1_fill.odb
+Took 21 seconds: read_db ./results/sky130hd/sim/base/6_1_fill.odb
+read_sdc ./results/sky130hd/sim/base/6_1_fill.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+write_sdc -no_timestamp ./results/sky130hd/sim/base/6_final.sdc
+write_db ./results/sky130hd/sim/base/6_final.odb
+Took 11 seconds: write_db ./results/sky130hd/sim/base/6_final.odb
+Deleted 0 routing obstructions
+Warning: master sky130_ef_sc_hd__decap_12 has signal pins but no liberty cell
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file /home/h18/orfs/flow/platforms/sky130hd/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation sim (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 2427116 rc segments
+[INFO RCX-0439] Coupling Cap extraction sim ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 7% of 5187885 wires extracted
+[INFO RCX-0442] 12% of 5187885 wires extracted
+[INFO RCX-0442] 17% of 5187885 wires extracted
+[INFO RCX-0442] 27% of 5187885 wires extracted
+[INFO RCX-0442] 32% of 5187885 wires extracted
+[INFO RCX-0442] 38% of 5187885 wires extracted
+[INFO RCX-0442] 44% of 5187885 wires extracted
+[INFO RCX-0442] 50% of 5187885 wires extracted
+[INFO RCX-0442] 54% of 5187885 wires extracted
+[INFO RCX-0442] 61% of 5187885 wires extracted
+[INFO RCX-0442] 65% of 5187885 wires extracted
+[INFO RCX-0442] 72% of 5187885 wires extracted
+[INFO RCX-0442] 78% of 5187885 wires extracted
+[INFO RCX-0442] 86% of 5187885 wires extracted
+[INFO RCX-0442] 92% of 5187885 wires extracted
+[INFO RCX-0442] 97% of 5187885 wires extracted
+[INFO RCX-0442] 100% of 5187885 wires extracted
+[INFO RCX-0045] Extract 532842 nets, 2959208 rsegs, 2959208 caps, 4654245 ccs
+[INFO RCX-0042] 100000 nets finished
+[INFO RCX-0042] 200000 nets finished
+[INFO RCX-0042] 300000 nets finished
+[INFO RCX-0042] 400000 nets finished
+[INFO RCX-0042] 500000 nets finished
+[INFO RCX-0443] 532842 nets finished
+IR drop analysis for power nets is skipped because PWR_NETS_VOLTAGES is undefined
+IR drop analysis for ground nets is skipped because GND_NETS_VOLTAGES is undefined
+Cell type report:                         Count          Area
+  Fill cell                             4195198   29574834.61
+  Tap cell                               507537     635030.29
+  Clock buffer                            26871     576969.61
+  Timing Repair Buffer                    98125     860431.47
+  Inverter                                 7877      29688.47
+  Clock inverter                           5004      35600.39
+  Sequential cell                        133879    3930010.44
+  Multi-Input combinational cell         230281    2450343.82
+  Total                                 5204772   38092909.12
+Report metrics stage 6, finish...
+
+==========================================================================
+finish report_design_area
+--------------------------------------------------------------------------
+Design area 8518075 um^2 22% utilization.
+Elapsed time: 49:20.50[h:]min:sec. CPU time: user 5366.35 sys 74.89 (183%). Peak memory: 9223576KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+6_report                          2960     5441     1.84     9007 N/A
+=== END report rc=0 13:24:29 ===
+tns max -90519.54
+wns max -25.57
+worst slack max -25.57
+Total                  1.01e+00   2.88e-01   3.16e-06   1.30e+00 100.0%
+                          77.9%      22.1%       0.0%
+-rw-r--r-- 1 h18 h18 2366812837 Dec 13 12:36 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.odb
+-rw-r--r-- 1 h18 h18 81573763 Dec 13 12:36 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.v
+-rw-r--r-- 1 h18 h18 3148 Dec 13 12:35 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.sdc
+-rw-r--r-- 1 h18 h18 732615011 Dec 13 12:37 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.spef
+-rw-r--r-- 1 h18 h18 1149674621 Dec 13 12:36 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.def
+=== M3 DONE 13:24:29 ===

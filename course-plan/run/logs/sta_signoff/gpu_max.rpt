@@ -1,0 +1,202 @@
+Startpoint: vortex_physical_top_q2_inst
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: vortex_physical_top_q2_inst
+          (positive level-sensitive latch clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   1.4667    1.4667   clock network delay (propagated)
+   0.0000    1.4667 ^ vortex_physical_top_q2_inst/clk_i (vortex_physical_top_q2)
+   4.7096    6.1763 ^ vortex_physical_top_q2_inst/part__054304_ (vortex_physical_top_q2)
+   0.4488    6.6251 ^ vortex_physical_top_q3_inst/part_net113625 (vortex_physical_top_q3)
+   0.2873    6.9124 ^ place87/X (sky130_fd_sc_hd__buf_12)
+   0.0174    6.9298 ^ vortex_physical_top_q2_inst/part_net113625 (vortex_physical_top_q2)
+             6.9298   data arrival time
+
+   5.0000    5.0000   clock core_clock (fall edge)
+   1.4010    6.4010   clock network delay (propagated)
+   0.0000    6.4010   clock reconvergence pessimism
+             6.4010 v vortex_physical_top_q2_inst/clk_i (vortex_physical_top_q2)
+   0.4873    6.8883   time borrowed from endpoint
+             6.8883   data required time
+-------------------------------------------------------------
+             6.8883   data required time
+            -6.9298   data arrival time
+-------------------------------------------------------------
+            -0.0415   slack (VIOLATED)
+
+Time Borrowing Information
+----------------------------------------------
+core_clock nominal pulse width          5.0000
+clock latency difference                0.0657
+library setup time                     -4.5784
+----------------------------------------------
+max time borrow                         0.4873
+actual time borrow                      0.4873
+----------------------------------------------
+
+
+Startpoint: vortex_physical_top_q3_inst
+            (falling edge-triggered flip-flop clocked by core_clock)
+Endpoint: vortex_physical_top_q2_inst
+          (positive level-sensitive latch clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   5.0000    5.0000   clock core_clock (fall edge)
+   1.3810    6.3810   clock network delay (propagated)
+   0.0000    6.3810 v vortex_physical_top_q3_inst/clk_i (vortex_physical_top_q3)
+   4.9777   11.3588 ^ vortex_physical_top_q3_inst/part_net116155 (vortex_physical_top_q3)
+   0.0008   11.3596 ^ vortex_physical_top_q2_inst/part_net116155 (vortex_physical_top_q2)
+            11.3596   data arrival time
+
+   5.0000    5.0000   clock core_clock (fall edge)
+   1.4010    6.4010   clock network delay (propagated)
+   0.0000    6.4010   clock reconvergence pessimism
+             6.4010 v vortex_physical_top_q2_inst/clk_i (vortex_physical_top_q2)
+   4.9585   11.3596   time borrowed from endpoint
+            11.3596   data required time
+-------------------------------------------------------------
+            11.3596   data required time
+           -11.3596   data arrival time
+-------------------------------------------------------------
+             0.0000   slack (MET)
+
+Time Borrowing Information
+----------------------------------------------
+core_clock nominal pulse width          5.0000
+clock latency difference                0.0657
+library setup time                      1.6013
+----------------------------------------------
+max time borrow                         6.6669
+actual time borrow                      4.9585
+----------------------------------------------
+
+
+Startpoint: vortex_physical_top_q3_inst
+            (falling edge-triggered flip-flop clocked by core_clock)
+Endpoint: vortex_physical_top_q2_inst
+          (positive level-sensitive latch clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   5.0000    5.0000   clock core_clock (fall edge)
+   1.3810    6.3810   clock network delay (propagated)
+   0.0000    6.3810 v vortex_physical_top_q3_inst/clk_i (vortex_physical_top_q3)
+   4.8859   11.2670 ^ vortex_physical_top_q3_inst/part_net116949 (vortex_physical_top_q3)
+   0.0008   11.2678 ^ vortex_physical_top_q2_inst/part_net116949 (vortex_physical_top_q2)
+            11.2678   data arrival time
+
+   5.0000    5.0000   clock core_clock (fall edge)
+   1.4010    6.4010   clock network delay (propagated)
+   0.0000    6.4010   clock reconvergence pessimism
+             6.4010 v vortex_physical_top_q2_inst/clk_i (vortex_physical_top_q2)
+   4.8667   11.2678   time borrowed from endpoint
+            11.2678   data required time
+-------------------------------------------------------------
+            11.2678   data required time
+           -11.2678   data arrival time
+-------------------------------------------------------------
+             0.0000   slack (MET)
+
+Time Borrowing Information
+----------------------------------------------
+core_clock nominal pulse width          5.0000
+clock latency difference                0.0657
+library setup time                      1.5719
+----------------------------------------------
+max time borrow                         6.6376
+actual time borrow                      4.8667
+----------------------------------------------
+
+
+Startpoint: vortex_physical_top_q0_inst
+            (positive level-sensitive latch clocked by core_clock)
+Endpoint: busy_o (output port clocked by io_clock)
+Path Group: io_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   1.7405    1.7405   clock network delay (propagated)
+   4.6691    6.4096   time given to startpoint
+   0.0000    6.4096 v vortex_physical_top_q0_inst/part_net117415 (vortex_physical_top_q0)
+   3.3291    9.7387 v vortex_physical_top_q0_inst/busy_o (vortex_physical_top_q0)
+   0.0001    9.7387 v busy_o (out)
+             9.7387   data arrival time
+
+  10.0000   10.0000   clock io_clock (rise edge)
+   4.5000   14.5000   clock network delay (ideal)
+   0.0000   14.5000   clock reconvergence pessimism
+  -0.5000   14.0000   output external delay
+            14.0000   data required time
+-------------------------------------------------------------
+            14.0000   data required time
+            -9.7387   data arrival time
+-------------------------------------------------------------
+             4.2613   slack (MET)
+
+
+Startpoint: vortex_physical_top_q0_inst
+            (positive level-sensitive latch clocked by core_clock)
+Endpoint: host_cmd_ready_o (output port clocked by io_clock)
+Path Group: io_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   1.7405    1.7405   clock network delay (propagated)
+   4.6691    6.4096   time given to startpoint
+   0.0000    6.4096 v vortex_physical_top_q0_inst/part_net117415 (vortex_physical_top_q0)
+   3.1473    9.5568 ^ vortex_physical_top_q0_inst/host_cmd_ready_o (vortex_physical_top_q0)
+   0.0001    9.5569 ^ host_cmd_ready_o (out)
+             9.5569   data arrival time
+
+  10.0000   10.0000   clock io_clock (rise edge)
+   4.5000   14.5000   clock network delay (ideal)
+   0.0000   14.5000   clock reconvergence pessimism
+  -0.5000   14.0000   output external delay
+            14.0000   data required time
+-------------------------------------------------------------
+            14.0000   data required time
+            -9.5569   data arrival time
+-------------------------------------------------------------
+             4.4431   slack (MET)
+
+
+Startpoint: vortex_physical_top_q0_inst
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: mem_rsp_ready_o[0] (output port clocked by io_clock)
+Path Group: io_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   1.7405    1.7405   clock network delay (propagated)
+   0.0000    1.7405 ^ vortex_physical_top_q0_inst/clk_i (vortex_physical_top_q0)
+   6.0861    7.8265 v vortex_physical_top_q0_inst/mem_rsp_ready_o[0] (vortex_physical_top_q0)
+   0.0000    7.8266 v mem_rsp_ready_o[0] (out)
+             7.8266   data arrival time
+
+  10.0000   10.0000   clock io_clock (rise edge)
+   4.5000   14.5000   clock network delay (ideal)
+   0.0000   14.5000   clock reconvergence pessimism
+  -0.5000   14.0000   output external delay
+            14.0000   data required time
+-------------------------------------------------------------
+            14.0000   data required time
+            -7.8266   data arrival time
+-------------------------------------------------------------
+             6.1734   slack (MET)
+
+

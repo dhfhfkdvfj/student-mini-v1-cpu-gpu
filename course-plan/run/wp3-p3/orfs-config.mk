@@ -1,0 +1,10 @@
+export DESIGN_NICKNAME = p3_actcache
+export DESIGN_NAME = p3_dma_operator_actcache_pow2
+export PLATFORM = sky130hd
+export VERILOG_FILES = /mnt/c/1/course-plan/run/wp3-p3/rtl10ns/p3_dma_operator_actcache_pow2.sv /mnt/c/1/course-plan/run/wp3-p3/rtl10ns/p3_expert_row_b0_pow2.sv /mnt/c/1/course-plan/run/wp3-p3/rtl10ns/fp32_pow2_mul.sv /mnt/c/1/course-plan/run/wp3-p3/rtl10ns/fp32_pow2_times_fp32.sv /mnt/c/1/course-plan/run/wp3-p3/rtl10ns/int32_scale_to_q5_11_pow2_pipe.sv /mnt/c/1/course-plan/run/wp3-p3/rtl10ns/q22_requantize_int8_pow2_pipe.sv /mnt/c/1/course-plan/run/wp3-p3/rtl10ns/int32_times_fp32_to_bf16_pow2.sv /mnt/c/1/course-plan/run/wp3-p3/rtl10ns/int32_times_fp32_to_bf16_pow2_pipe.sv /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/silu_q11.sv
+export SDC_FILE = /home/h18/orfs/flow/designs/sky130hd/p3_actcache/constraint.sdc
+export CLOCK_PERIOD = 10.0
+export DIE_AREA = 0 0 1000 1000
+export CORE_AREA = 20 20 980 980
+export PLACE_DENSITY = 0.30
+export GLOBAL_PLACEMENT_ARGS = -routability_driven

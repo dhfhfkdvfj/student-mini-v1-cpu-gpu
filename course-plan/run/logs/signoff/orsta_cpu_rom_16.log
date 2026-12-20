@@ -1,0 +1,2275 @@
+OpenROAD bazel-nostamp 
+Features included (+) or not (-): -GPU -GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_ef_sc_hd__fakediode_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0186] macro sky130_ef_sc_hd__fill_8 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0186] macro sky130_ef_sc_hd__fill_12 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a2bb2o_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a2bb2o_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a2bb2o_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a2bb2oi_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a2bb2oi_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a2bb2oi_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a21bo_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a21bo_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a21bo_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a21boi_0 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a21boi_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a21boi_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a21boi_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a21o_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a21o_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a21o_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a21oi_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a21oi_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a21oi_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a22o_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a22o_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a22o_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a22oi_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a22oi_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a22oi_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a31o_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a31o_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a31o_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a31oi_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a31oi_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a31oi_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a32o_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a32o_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a32o_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a32oi_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a32oi_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a32oi_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a41o_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a41o_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a41o_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a41oi_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a41oi_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a41oi_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a211o_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a211o_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a211o_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a211oi_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a211oi_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a211oi_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a221o_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a221o_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a221o_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a221oi_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a221oi_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a221oi_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a222oi_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a311o_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a311o_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a311o_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a311oi_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a311oi_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a311oi_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a2111o_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a2111o_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a2111o_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a2111oi_0 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a2111oi_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a2111oi_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__a2111oi_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and2_0 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and2_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and2_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and2_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and2b_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and2b_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and2b_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and3_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and3_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and3_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and3b_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and3b_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and3b_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and4_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and4_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and4_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and4b_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and4b_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and4b_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and4bb_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and4bb_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__and4bb_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__buf_1 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__buf_2 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__buf_4 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__buf_6 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__buf_8 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__buf_12 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__buf_16 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__bufbuf_8 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__bufbuf_16 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (pwell) referenced
+[WARNING ODB-0176] error: undefined layer (nwell) referenced
+[WARNING ODB-0176] error: undefined layer (met1) referenced
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0186] macro sky130_fd_sc_hd__bufinv_8 references unknown site unithd
+[WARNING ODB-0176] error: undefined layer (li1) referenced
+[WARNING ODB-0176] message limit (1000) reached. This message will no longer print.
+[WARNING ODB-0186] macro sky130_fd_sc_hd__bufinv_16 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkbuf_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkbuf_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkbuf_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkbuf_8 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkbuf_16 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkdlybuf4s15_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkdlybuf4s15_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkdlybuf4s18_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkdlybuf4s18_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkdlybuf4s25_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkdlybuf4s25_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkdlybuf4s50_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkdlybuf4s50_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkinv_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkinv_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkinv_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkinv_8 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkinv_16 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkinvlp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__clkinvlp_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__conb_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__decap_3 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__decap_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__decap_6 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__decap_8 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__decap_12 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dfbbn_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dfbbn_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dfbbp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dfrbp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dfrbp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dfrtn_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dfrtp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dfrtp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dfrtp_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dfsbp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dfsbp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dfstp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dfstp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dfstp_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dfxbp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dfxbp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dfxtp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dfxtp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dfxtp_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__diode_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlclkp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlclkp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlclkp_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlrbn_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlrbn_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlrbp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlrbp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlrtn_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlrtn_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlrtn_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlrtp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlrtp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlrtp_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlxbn_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlxbn_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlxbp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlxtn_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlxtn_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlxtn_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlxtp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlygate4sd1_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlygate4sd2_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlygate4sd3_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlymetal6s2s_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlymetal6s4s_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__dlymetal6s6s_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__ebufn_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__ebufn_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__ebufn_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__ebufn_8 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__edfxbp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__edfxtp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__einvn_0 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__einvn_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__einvn_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__einvn_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__einvn_8 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__einvp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__einvp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__einvp_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__einvp_8 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__fa_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__fa_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__fa_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__fah_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__fahcin_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__fahcon_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__fill_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__fill_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__fill_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__fill_8 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__ha_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__ha_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__ha_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__inv_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__inv_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__inv_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__inv_6 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__inv_8 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__inv_12 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__inv_16 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_bleeder_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_clkbufkapwr_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_clkbufkapwr_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_clkbufkapwr_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_clkbufkapwr_8 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_clkbufkapwr_16 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_clkinvkapwr_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_clkinvkapwr_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_clkinvkapwr_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_clkinvkapwr_8 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_clkinvkapwr_16 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_decapkapwr_3 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_decapkapwr_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_decapkapwr_6 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_decapkapwr_8 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_decapkapwr_12 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_inputiso0n_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_inputiso0p_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_inputiso1n_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_inputiso1p_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_inputisolatch_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_isobufsrc_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_isobufsrc_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_isobufsrc_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_isobufsrc_8 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_isobufsrc_16 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_isobufsrckapwr_16 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__macro_sparecell references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__maj3_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__maj3_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__maj3_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__mux2_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__mux2_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__mux2_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__mux2_8 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__mux2i_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__mux2i_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__mux2i_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__mux4_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__mux4_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__mux4_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand2_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand2_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand2_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand2_8 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand2b_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand2b_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand2b_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand3_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand3_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand3_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand3b_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand3b_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand3b_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand4_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand4_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand4_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand4b_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand4b_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand4b_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand4bb_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand4bb_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nand4bb_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor2_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor2_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor2_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor2_8 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor2b_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor2b_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor2b_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor3_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor3_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor3_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor3b_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor3b_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor3b_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor4_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor4_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor4_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor4b_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor4b_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor4b_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor4bb_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor4bb_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__nor4bb_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o2bb2a_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o2bb2a_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o2bb2a_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o2bb2ai_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o2bb2ai_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o2bb2ai_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o21a_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o21a_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o21a_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o21ai_0 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o21ai_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o21ai_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o21ai_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o21ba_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o21ba_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o21ba_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o21bai_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o21bai_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o21bai_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o22a_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o22a_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o22a_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o22ai_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o22ai_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o22ai_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o31a_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o31a_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o31a_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o31ai_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o31ai_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o31ai_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o32a_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o32a_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o32a_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o32ai_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o32ai_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o32ai_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o41a_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o41a_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o41a_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o41ai_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o41ai_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o41ai_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o211a_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o211a_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o211a_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o211ai_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o211ai_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o211ai_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o221a_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o221a_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o221a_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o221ai_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o221ai_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o221ai_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o311a_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o311a_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o311a_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o311ai_0 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o311ai_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o311ai_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o311ai_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o2111a_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o2111a_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o2111a_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o2111ai_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o2111ai_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__o2111ai_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or2_0 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or2_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or2_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or2_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or2b_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or2b_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or2b_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or3_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or3_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or3_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or3b_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or3b_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or3b_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or4_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or4_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or4_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or4b_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or4b_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or4b_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or4bb_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or4bb_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__or4bb_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__probe_p_8 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__probec_p_8 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdfbbn_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdfbbn_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdfbbp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdfrbp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdfrbp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdfrtn_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdfrtp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdfrtp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdfrtp_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdfsbp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdfsbp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdfstp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdfstp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdfstp_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdfxbp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdfxbp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdfxtp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdfxtp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdfxtp_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdlclkp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdlclkp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sdlclkp_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sedfxbp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sedfxbp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sedfxtp_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sedfxtp_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__sedfxtp_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__tap_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__tap_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__tapvgnd2_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__tapvgnd_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__tapvpwrvgnd_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__xnor2_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__xnor2_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__xnor2_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__xnor3_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__xnor3_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__xnor3_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__xor2_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__xor2_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__xor2_4 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__xor3_1 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__xor3_2 references unknown site unithd
+[WARNING ODB-0186] macro sky130_fd_sc_hd__xor3_4 references unknown site unithd
+[INFO ODB-0227] LEF file: /home/h18/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 15319, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 15378, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 15820, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 16161, net ANTENNA_33 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 16224, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 16225, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 17511, net ANTENNA_40 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 17521, net ANTENNA_39 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 17624, instance ANTENNA_1:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 17632, net ANTENNA_1 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 17708, net ANTENNA_1 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 17841, net ANTENNA_42 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 21201, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 21221, net ANTENNA_10 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 21306, instance ANTENNA_2:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 21315, net ANTENNA_2 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 21358, net ANTENNA_2 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 21359, net ANTENNA_2 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 21360, net ANTENNA_2 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 21480, net ANTENNA_2 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 21853, net ANTENNA_45 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 22814, net ANTENNA_8 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 23133, net ANTENNA_47 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 23338, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 23372, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 23421, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 23924, net ANTENNA_17 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 24436, net ANTENNA_15 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 24685, instance ANTENNA_3:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 24693, net ANTENNA_3 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 24717, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 24728, net ANTENNA_3 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 24729, net ANTENNA_3 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 24730, net ANTENNA_3 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 24731, net ANTENNA_3 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 24732, net ANTENNA_3 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 24733, net ANTENNA_3 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 24734, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 24784, net ANTENNA_3 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 24834, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 25485, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 25768, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 26531, net ANTENNA_51 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 27377, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 28213, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 28480, net ANTENNA_34 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 29134, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 29335, net ANTENNA_44 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 29600, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 29820, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 30131, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 30631, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 31605, net ANTENNA_6 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 31745, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 32007, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 32210, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 32466, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 32528, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 32747, net ANTENNA_48 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 33163, instance ANTENNA_5:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 33164, instance ANTENNA_4:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 33165, instance ANTENNA_6:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33173, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33174, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33175, net ANTENNA_6 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33187, net ANTENNA_6 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33188, net ANTENNA_6 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33189, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33190, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33191, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33192, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33193, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33194, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33195, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33196, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33197, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33198, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33199, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33200, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33201, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33202, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33203, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33204, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33205, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33206, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33207, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33208, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33209, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33210, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33233, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33235, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33236, net ANTENNA_6 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33238, net ANTENNA_6 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33246, net ANTENNA_6 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33248, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33249, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33250, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33251, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33430, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33524, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 33526, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 35735, net ANTENNA_30 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 35911, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 36237, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 36459, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 36493, net ANTENNA_16 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 36854, net ANTENNA_3 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 37363, net ANTENNA_15 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 38614, instance ANTENNA_7:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38619, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38624, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38625, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38626, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38627, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38628, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38629, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38630, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38631, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38632, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38633, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38634, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38635, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38636, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38637, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38638, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38639, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38640, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38657, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38660, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38661, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38662, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38663, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38666, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 38667, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 39636, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 39640, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 39718, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 40660, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 43671, net ANTENNA_13 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 43897, instance ANTENNA_8:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 43902, net ANTENNA_8 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 43939, net ANTENNA_8 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 43955, net ANTENNA_8 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 45450, net ANTENNA_2 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 45782, net ANTENNA_3 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 46738, net ANTENNA_27 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 47607, instance ANTENNA_9:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 47612, net ANTENNA_9 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 47647, net ANTENNA_9 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 47993, instance ANTENNA_11:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 47994, instance ANTENNA_10:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 48002, net ANTENNA_11 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 48003, net ANTENNA_10 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 48023, net ANTENNA_10 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 48024, net ANTENNA_10 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 48025, net ANTENNA_10 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 48026, net ANTENNA_10 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 48071, net ANTENNA_10 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 48086, net ANTENNA_10 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 48087, net ANTENNA_11 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 48089, net ANTENNA_10 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 48107, instance ANTENNA_12:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 48112, net ANTENNA_12 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 48150, net ANTENNA_12 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 48501, net ANTENNA_22 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 48707, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 49563, net ANTENNA_10 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 49717, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 49884, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 49928, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 50062, net ANTENNA_22 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 50077, net ANTENNA_10 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 51235, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 52774, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 52782, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 54181, net ANTENNA_23 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 54853, net ANTENNA_5 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 55333, instance ANTENNA_13:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55338, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55342, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55343, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55344, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55345, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55346, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55347, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55348, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55349, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55350, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55351, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55352, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55353, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55354, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55355, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55356, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55357, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55358, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55359, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55360, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55361, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55362, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55382, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55383, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55384, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55390, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55392, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55393, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55398, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 55399, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 56082, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 56109, net ANTENNA_30 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 56126, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 56514, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 56780, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 57279, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 57280, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 57281, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58378, net ANTENNA_15 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 58653, instance ANTENNA_14:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58658, net ANTENNA_14 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58707, net ANTENNA_14 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58708, net ANTENNA_14 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 58778, instance ANTENNA_15:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58783, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58787, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58788, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58789, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58790, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58791, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58792, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58793, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58794, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58804, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58805, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58806, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58810, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58811, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58812, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58813, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58814, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58815, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58819, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 58820, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 59199, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 59551, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 59717, net ANTENNA_23 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 60128, net ANTENNA_25 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 61110, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 61238, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 61252, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 63253, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64316, net ANTENNA_3 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 64431, instance ANTENNA_19:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 64432, instance ANTENNA_18:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64442, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64443, net ANTENNA_18 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64461, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64462, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64463, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64464, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64465, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64466, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64467, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64468, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64469, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64470, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64550, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64555, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64562, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64609, net ANTENNA_18 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64610, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64611, net ANTENNA_18 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64612, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 64795, net ANTENNA_3 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 65553, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 65932, net ANTENNA_38 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 66373, instance ANTENNA_27:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66388, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66417, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66418, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66419, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66420, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66421, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66422, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66423, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66424, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66425, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66510, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66511, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66512, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66532, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66539, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66542, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66545, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66549, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66600, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 66605, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 67192, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 67648, net ANTENNA_6 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 68867, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 69399, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 69400, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 69401, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 69482, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 69901, net ANTENNA_47 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 70205, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 70427, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 70627, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 70654, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 71062, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 72233, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 73251, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 73497, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 73632, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 73755, net ANTENNA_51 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 74486, net ANTENNA_24 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 74695, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 75062, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 75063, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 75195, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 75196, net ANTENNA_27 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 75549, instance ANTENNA_34:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 75554, instance ANTENNA_35:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 75561, net ANTENNA_34 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 75566, net ANTENNA_35 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 75580, net ANTENNA_35 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 75581, net ANTENNA_34 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 75621, net ANTENNA_34 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 75690, net ANTENNA_34 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 75751, net ANTENNA_35 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 75761, net ANTENNA_35 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 75774, net ANTENNA_34 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 75851, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 75853, net ANTENNA_5 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 76778, instance ANTENNA_36:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 76780, instance ANTENNA_37:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76788, net ANTENNA_36 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76790, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76799, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76800, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76801, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76802, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76803, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76804, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76814, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76815, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76816, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76817, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76819, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76820, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76833, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76840, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76847, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76848, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76849, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76862, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76863, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76865, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76870, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76871, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76872, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76878, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76882, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76895, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76901, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76914, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76919, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76936, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76942, net ANTENNA_36 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 76946, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 77647, net ANTENNA_5 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 78442, instance ANTENNA_39:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 78444, instance ANTENNA_40:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78453, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78455, net ANTENNA_40 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78480, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78483, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78489, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78490, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78494, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78507, net ANTENNA_40 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78509, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78513, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78515, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78516, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78521, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78523, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78532, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78533, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78534, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78535, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78547, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78549, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78552, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78556, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78557, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78559, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78564, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78569, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78570, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78597, net ANTENNA_40 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78599, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 78600, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 79479, net ANTENNA_37 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 79734, instance ANTENNA_41:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 79735, instance ANTENNA_42:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 79750, net ANTENNA_41 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 79751, net ANTENNA_42 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 79784, net ANTENNA_42 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 79822, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 79823, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 79898, net ANTENNA_42 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 79899, net ANTENNA_42 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 79932, net ANTENNA_42 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 79972, net ANTENNA_42 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 79974, net ANTENNA_41 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 79993, net ANTENNA_42 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 80119, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 82177, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 82178, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 82452, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 83439, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 83785, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 83878, net ANTENNA_50 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 83937, net ANTENNA_50 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 84387, instance ANTENNA_53:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 84401, net ANTENNA_53 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 84458, net ANTENNA_47 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 84459, net ANTENNA_44 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 84693, net ANTENNA_53 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 84849, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 85138, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 85468, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 86281, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 86935, net ANTENNA_25 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 87547, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 87548, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 87549, net ANTENNA_7 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 87590, instance ANTENNA_43:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 87595, net ANTENNA_43 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 87623, net ANTENNA_43 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 87624, net ANTENNA_43 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 88047, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 88357, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 88358, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 88658, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 88856, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 88861, net ANTENNA_39 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 89028, instance ANTENNA_48:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89044, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89078, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89079, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89080, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89081, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89082, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89083, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89084, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89085, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89086, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89087, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89088, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89089, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89090, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89207, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89212, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89263, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89285, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89298, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89315, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89317, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89333, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89368, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89375, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89400, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89425, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89456, net ANTENNA_48 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 89493, instance ANTENNA_50:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 89494, instance ANTENNA_31:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 89495, instance ANTENNA_49:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89503, net ANTENNA_50 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89504, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89505, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89518, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89519, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89520, net ANTENNA_50 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89521, net ANTENNA_50 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89522, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89523, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89524, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89525, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89562, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89563, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89564, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89569, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89583, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89585, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89595, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89618, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89631, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89636, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89637, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89639, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89641, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89657, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89667, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89670, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89672, net ANTENNA_50 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89675, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89676, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 89907, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90440, net ANTENNA_15 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 90494, instance ANTENNA_21:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 90495, instance ANTENNA_44:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 90497, instance ANTENNA_22:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 90499, instance ANTENNA_23:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90506, net ANTENNA_21 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90507, net ANTENNA_44 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90509, net ANTENNA_22 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90511, net ANTENNA_23 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90522, net ANTENNA_44 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90523, net ANTENNA_44 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90524, net ANTENNA_44 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90525, net ANTENNA_44 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90526, net ANTENNA_44 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90527, net ANTENNA_44 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90528, net ANTENNA_22 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90529, net ANTENNA_22 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90596, net ANTENNA_47 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90597, net ANTENNA_22 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90598, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90602, net ANTENNA_23 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90603, net ANTENNA_23 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90611, net ANTENNA_44 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90619, net ANTENNA_22 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90627, net ANTENNA_44 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90641, net ANTENNA_23 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90646, net ANTENNA_22 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90648, net ANTENNA_44 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90649, net ANTENNA_21 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90650, net ANTENNA_44 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90651, net ANTENNA_21 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90892, net ANTENNA_42 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90897, net ANTENNA_42 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 90944, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 91994, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 92024, net ANTENNA_19 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 92228, instance ANTENNA_24:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 92230, instance ANTENNA_26:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 92231, instance ANTENNA_25:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 92239, net ANTENNA_24 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 92241, net ANTENNA_26 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 92242, net ANTENNA_25 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 92270, net ANTENNA_25 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 92271, net ANTENNA_25 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 92272, net ANTENNA_24 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 92343, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 92357, net ANTENNA_25 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 92368, net ANTENNA_25 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 92389, net ANTENNA_25 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 92392, net ANTENNA_26 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 92396, net ANTENNA_24 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 92399, net ANTENNA_25 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 93324, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 93568, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 93978, net ANTENNA_17 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 94712, net ANTENNA_10 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 94723, net ANTENNA_6 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95228, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95235, net ANTENNA_19 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 95485, instance ANTENNA_29:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 95487, instance ANTENNA_30:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 95488, instance ANTENNA_28:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95496, net ANTENNA_29 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95498, net ANTENNA_30 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95499, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95512, net ANTENNA_30 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95513, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95514, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95515, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95516, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95517, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95553, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95554, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95565, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95568, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95569, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95570, net ANTENNA_30 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95571, net ANTENNA_30 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95573, net ANTENNA_30 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95580, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95581, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95583, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95590, net ANTENNA_30 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95597, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95601, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95602, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95634, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95637, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95643, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95650, net ANTENNA_30 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95652, net ANTENNA_29 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95656, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95762, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95763, net ANTENNA_7 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 95812, instance ANTENNA_20:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95819, net ANTENNA_20 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95865, net ANTENNA_20 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 95894, net ANTENNA_20 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 96123, net ANTENNA_47 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 96321, instance ANTENNA_32:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 96323, instance ANTENNA_33:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 96334, net ANTENNA_32 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 96336, net ANTENNA_33 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 96433, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 96442, net ANTENNA_33 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 96444, net ANTENNA_33 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 96529, net ANTENNA_33 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 96532, net ANTENNA_32 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 97372, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 97730, net ANTENNA_47 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 98321, net ANTENNA_27 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 98522, instance ANTENNA_51:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 98539, net ANTENNA_51 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 98571, net ANTENNA_51 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 98572, net ANTENNA_51 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 98624, net ANTENNA_51 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 98657, net ANTENNA_51 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 98739, net ANTENNA_51 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 98787, net ANTENNA_51 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 98815, net ANTENNA_51 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 98816, net ANTENNA_51 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 98995, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 99027, net ANTENNA_45 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 99028, net ANTENNA_45 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 100269, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 100270, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 100733, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 100828, net ANTENNA_46 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 101258, net ANTENNA_51 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 101490, net ANTENNA_39 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 101749, instance ANTENNA_16:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 101751, instance ANTENNA_17:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 101758, net ANTENNA_16 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 101760, net ANTENNA_17 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 101769, net ANTENNA_17 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 101771, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 101814, net ANTENNA_16 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 101827, net ANTENNA_17 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 101849, net ANTENNA_16 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 101859, net ANTENNA_17 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 101862, net ANTENNA_16 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 102341, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 102506, net ANTENNA_42 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 103262, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 103567, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 103650, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 103685, net ANTENNA_49 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 103980, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 103981, net ANTENNA_22 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 104655, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 104656, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 105326, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 105755, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 106391, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 106734, net ANTENNA_46 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 106738, net ANTENNA_44 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 107367, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 107561, net ANTENNA_51 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 107564, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 108568, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 108935, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 108936, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 108937, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 108938, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 109332, net ANTENNA_33 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 109712, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 109993, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 109997, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 109998, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 109999, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 110398, net ANTENNA_25 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 110604, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 110605, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 110618, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 111780, net ANTENNA_10 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 112105, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 112521, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 112522, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 113885, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 113932, net ANTENNA_38 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 113945, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 114001, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 114425, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 114500, net ANTENNA_3 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 114732, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 115593, net ANTENNA_35 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 115604, net ANTENNA_7 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 116462, instance ANTENNA_38:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 116480, net ANTENNA_38 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 116553, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 116554, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 116686, net ANTENNA_38 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 116706, net ANTENNA_38 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 116776, net ANTENNA_38 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 116796, net ANTENNA_38 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 116849, net ANTENNA_30 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 116934, net ANTENNA_44 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 117062, net ANTENNA_22 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 117966, instance ANTENNA_46:DIODE not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 117972, instance ANTENNA_47:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 117985, net ANTENNA_46 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 117991, net ANTENNA_47 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 118037, net ANTENNA_47 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 118038, net ANTENNA_47 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 118039, net ANTENNA_47 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 118040, net ANTENNA_47 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 118041, net ANTENNA_47 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 118042, net ANTENNA_47 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 118043, net ANTENNA_46 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 118044, net ANTENNA_46 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 118045, net ANTENNA_46 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 118244, net ANTENNA_46 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 118277, net ANTENNA_47 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 118325, net ANTENNA_47 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 118348, net ANTENNA_47 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 118357, net ANTENNA_46 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 118360, net ANTENNA_47 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 118361, net ANTENNA_46 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 118845, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 118846, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 119191, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 119243, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 119372, net ANTENNA_6 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 120203, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 120659, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 120683, net ANTENNA_30 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 121109, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 121331, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 121426, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 122124, net ANTENNA_2 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 122583, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 123084, net ANTENNA_25 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 123926, net ANTENNA_2 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 125391, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 125392, net ANTENNA_5 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 126027, instance ANTENNA_52:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 126042, net ANTENNA_52 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 126128, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 126129, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 126307, net ANTENNA_52 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 127664, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 128273, net ANTENNA_16 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 128615, net ANTENNA_46 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 128763, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 129294, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 129330, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 129340, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 129352, net ANTENNA_47 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 129377, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 129625, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 129659, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 129885, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 130937, net ANTENNA_44 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 130947, net ANTENNA_19 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 132390, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 132445, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 132474, net ANTENNA_20 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 132724, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 135431, net ANTENNA_37 not found.
+[WARNING STA-1648] /home/h18/sta-tmp/6_final.spef_3329 line 135560, instance ANTENNA_45:DIODE not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 135573, net ANTENNA_45 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 135601, net ANTENNA_45 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 135602, net ANTENNA_45 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 135777, net ANTENNA_45 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 135824, net ANTENNA_45 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 135826, net ANTENNA_45 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 135849, net ANTENNA_45 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 135857, net ANTENNA_45 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 137153, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 137885, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 137886, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 139390, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 139394, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 139645, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 139646, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 139953, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 140025, net ANTENNA_34 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 141465, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 142149, net ANTENNA_51 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 142320, net ANTENNA_13 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 144953, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 144957, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 145509, net ANTENNA_28 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 145598, net ANTENNA_45 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 145603, net ANTENNA_44 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 145632, net ANTENNA_45 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 146338, net ANTENNA_30 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 146359, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 148729, net ANTENNA_27 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 148750, net ANTENNA_15 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 148757, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 151205, net ANTENNA_46 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 152372, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 152901, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 153228, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 154175, net ANTENNA_48 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 154189, net ANTENNA_34 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 155160, net ANTENNA_35 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 155200, net ANTENNA_47 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 155877, net ANTENNA_39 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 156191, net ANTENNA_37 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 156363, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 156364, net ANTENNA_7 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 156938, net ANTENNA_31 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 158940, net ANTENNA_3 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 160284, net ANTENNA_51 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 162331, net ANTENNA_44 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 162355, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 162783, net ANTENNA_4 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 163156, net ANTENNA_44 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 164417, net ANTENNA_5 not found.
+[WARNING STA-1650] /home/h18/sta-tmp/6_final.spef_3329 line 164418, net ANTENNA_4 not found.
+MEASURE wns_setup 2.2698874533581415
+MEASURE tns_setup 0.0
+MEASURE wns_hold 3.202162181606069
+MEASURE tns_hold 0.0
+MEASURE clocks 1
+MEASURE registers 30
+MEASURE instances 2437

@@ -1,0 +1,44 @@
+{
+ "kind": "cpu-p3-accelerator-projection",
+ "baseline_records": 1000,
+ "baseline_cycles": 42654447,
+ "baseline_by_operator": {
+  "p1": 6652053,
+  "p2": 11282879,
+  "p3": 24719515
+ },
+ "p3_cases": 330,
+ "p3_scalar_cycles": 24719515,
+ "p3_accel_cycles": 1603100,
+ "p3_operator_speedup": 15.419820971867008,
+ "p3_bit_exact": 330,
+ "p3_bit_exact_total": 330,
+ "projections": [
+  {
+   "overhead_per_case": 0,
+   "projected_total": 19538032,
+   "speedup": 2.1831
+  },
+  {
+   "overhead_per_case": 200,
+   "projected_total": 19604032,
+   "speedup": 2.1758
+  },
+  {
+   "overhead_per_case": 500,
+   "projected_total": 19703032,
+   "speedup": 2.1649
+  },
+  {
+   "overhead_per_case": 1000,
+   "projected_total": 19868032,
+   "speedup": 2.1469
+  },
+  {
+   "overhead_per_case": 2000,
+   "projected_total": 20198032,
+   "speedup": 2.1118
+  }
+ ],
+ "note": "accelerator cycles are RTL-measured per command; CPU-side descriptor setup and polling are modelled as a fixed per-case overhead sweep"
+}

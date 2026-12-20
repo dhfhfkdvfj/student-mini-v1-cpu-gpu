@@ -1,0 +1,41 @@
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 24093, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 30970, instance ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 30981, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 31010, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 31011, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 31012, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 31013, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 31014, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 31015, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 31016, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 31096, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 31117, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 36863, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 44974, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 49560, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 55133, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 55550, instance ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 55560, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 55670, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 56781, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 75961, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_4975 line 75962, net ANTENNA_1 not found.
+MEASURE wns_setup 3.0586352094585676
+MEASURE tns_setup 0.0
+MEASURE wns_hold 3.138754234251958
+MEASURE tns_hold 0.0
+MEASURE clocks 1
+MEASURE registers 31
+MEASURE instances 1346
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power
+----------------------------------------------------------------
+Sequential             1.30e-04   3.30e-06   2.62e-10   1.34e-04  16.2%
+Combinational          2.22e-04   4.69e-04   2.56e-09   6.92e-04  83.8%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  3.53e-04   4.73e-04   2.82e-09   8.25e-04 100.0%
+                          42.7%      57.3%       0.0%
+No paths found.
+No paths found.

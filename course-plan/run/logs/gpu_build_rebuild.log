@@ -1,0 +1,88 @@
+== start 2026-12-13T22:00:57+08:00 ==
+{"work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/2ec6091ec37129af6024c252f0509b96b466d536f2248a3edd3fe7a95a186f59", "status": "HOLD", "reason": "RuntimeError: compile failed (2)"}
+
+real	1m26.796s
+user	0m12.817s
+sys	0m12.532s
+== rc=1 2026-12-13T22:02:23+08:00 ==
+== start 2026-12-13T22:03:29+08:00 ==
+Traceback (most recent call last):
+  File "/home/h18/course/student-mini-v1-cpu-gpu/sources/grading_tools/run_gpu_platform_rtl.py", line 404, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/home/h18/course/student-mini-v1-cpu-gpu/sources/grading_tools/run_gpu_platform_rtl.py", line 400, in main
+    return dict(build=build, run=run, assemble=assemble)[args.phase](args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/h18/course/student-mini-v1-cpu-gpu/sources/grading_tools/run_gpu_platform_rtl.py", line 127, in build
+    overlay_directory(SOURCE, overlay, {'sim', 'configure'})
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/h18/course/student-mini-v1-cpu-gpu/sources/scripts/run_student_mini_gpu_physical_replay.py", line 29, in overlay_directory
+    target.mkdir()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/pathlib/__init__.py", line 1012, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileExistsError: [Errno 17] File exists: '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/2ec6091ec37129af6024c252f0509b96b466d536f2248a3edd3fe7a95a186f59/source'
+
+real	0m8.799s
+user	0m0.308s
+sys	0m1.055s
+== rc=1 2026-12-13T22:03:38+08:00 ==
+== start 2026-12-13T22:05:49+08:00 ==
+{"work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/2ec6091ec37129af6024c252f0509b96b466d536f2248a3edd3fe7a95a186f59", "status": "HOLD", "reason": "RuntimeError: compile failed (2)"}
+
+real	1m26.116s
+user	0m13.025s
+sys	0m12.273s
+== rc=1 2026-12-13T22:07:15+08:00 ==
+== start 2026-12-13T22:08:29+08:00 ==
+{"work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/2ec6091ec37129af6024c252f0509b96b466d536f2248a3edd3fe7a95a186f59", "status": "HOLD", "reason": "RuntimeError: library failed (2)"}
+
+real	1m31.884s
+user	0m15.074s
+sys	0m13.220s
+== rc=1 2026-12-13T22:10:01+08:00 ==
+== start 2026-12-13T22:16:49+08:00 ==
+{"work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/fdcd8f689ff70f32362bddb887b587d7ef8921b2c508faab73905d29743533db", "status": "HOLD", "reason": "RuntimeError: library failed (2)"}
+
+real	1m29.308s
+user	0m37.225s
+sys	0m19.582s
+== rc=1 2026-12-13T22:18:18+08:00 ==
+== start 2026-12-13T22:28:24+08:00 ==
+Traceback (most recent call last):
+  File "/home/h18/course/student-mini-v1-cpu-gpu/sources/grading_tools/run_gpu_platform_rtl.py", line 404, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/home/h18/course/student-mini-v1-cpu-gpu/sources/grading_tools/run_gpu_platform_rtl.py", line 400, in main
+    return dict(build=build, run=run, assemble=assemble)[args.phase](args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/h18/course/student-mini-v1-cpu-gpu/sources/grading_tools/run_gpu_platform_rtl.py", line 127, in build
+    overlay_directory(SOURCE, overlay, {'sim', 'configure'})
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/h18/course/student-mini-v1-cpu-gpu/sources/scripts/run_student_mini_gpu_physical_replay.py", line 29, in overlay_directory
+    target.mkdir()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/pathlib/__init__.py", line 1012, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileExistsError: [Errno 17] File exists: '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/fdcd8f689ff70f32362bddb887b587d7ef8921b2c508faab73905d29743533db/source'
+
+real	0m9.924s
+user	0m0.438s
+sys	0m1.422s
+== rc=1 2026-12-13T22:28:34+08:00 ==
+== start 2026-12-13T22:32:36+08:00 ==
+{"work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/fdcd8f689ff70f32362bddb887b587d7ef8921b2c508faab73905d29743533db", "status": "HOLD", "reason": "RuntimeError: library failed (2)"}
+
+real	2m24.853s
+user	1m35.128s
+sys	0m28.054s
+== rc=1 2026-12-13T22:35:00+08:00 ==
+== start 2026-12-13T22:45:48+08:00 ==
+{"work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/fdcd8f689ff70f32362bddb887b587d7ef8921b2c508faab73905d29743533db", "status": "GPU_PLATFORM_RTL_BUILD_STAGE_PASS", "reason": "Mapped core + bus-fault adapters built; run shards next"}
+
+real	1m44.070s
+user	0m21.247s
+sys	0m15.560s
+== rc=0 2026-12-13T22:47:32+08:00 ==

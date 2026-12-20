@@ -1,0 +1,25 @@
+== p3_dma_operator_actcache.sv location ==
+/mnt/c/1/course-plan/run/wp3-p3/p3_dma_operator_actcache.sv
+/mnt/c/1/course-plan/证据包/wp3-p3/p3_dma_operator_actcache.sv
+-rwxrwxrwx 1 h18 h18 18623 Dec  9 00:29 /mnt/c/1/course-plan/run/wp3-p3/p3_dma_operator_actcache.sv
+d4d7b4211419917ea14e7459c8e228b65c24976aefd95a91e39f7f087ba2e22d  /mnt/c/1/course-plan/run/wp3-p3/p3_dma_operator_actcache.sv
+-rwxrwxrwx 1 h18 h18 18623 Dec  9 18:38 /mnt/c/1/course-plan/证据包/wp3-p3/p3_dma_operator_actcache.sv
+d4d7b4211419917ea14e7459c8e228b65c24976aefd95a91e39f7f087ba2e22d  /mnt/c/1/course-plan/证据包/wp3-p3/p3_dma_operator_actcache.sv
+
+== tool binaries ==
+e1f9f55d16f4645d6bf115ee5074df03880855329794d262fa5b5886aeed9261  /opt/ord/bin/openroad
+017aa5eee7f700a4c473f286533271d2339eff295c5146335847cda6ee8fb6ff  /opt/or/bin/sta
+-rwxrwxr-x 2 root root   5403368 Mar 27  2022 /opt/or/bin/sta
+-rwxr-xr-x 1 root root 120672136 Dec  9 11:51 /opt/ord/bin/openroad
+
+== nano model (ptq.npz) ==
+path=/mnt/c/1/student-mini-v1-cpu-gpu/sources/build/student-mini/native-nano/876398eac822028468e275044f350988a847429d5c3a2f3aed2be1e74ca47572/ptq.npz
+-rwxrwxrwx 1 h18 h18 15483 Oct 14 22:24 /mnt/c/1/student-mini-v1-cpu-gpu/sources/build/student-mini/native-nano/876398eac822028468e275044f350988a847429d5c3a2f3aed2be1e74ca47572/ptq.npz
+809472c0b65cab930dbf05254f23bf6dd4a13f3b6b6ee76f08e4c086a9446b74  /mnt/c/1/student-mini-v1-cpu-gpu/sources/build/student-mini/native-nano/876398eac822028468e275044f350988a847429d5c3a2f3aed2be1e74ca47572/ptq.npz
+-- model-card head --
+keys: ['status', 'mismatches', 'holds', 'candidate', 'deployment', 'backends', 'model_shape', 'parameters', 'quantization', 'calibration', 'tokenizer', 'training', 'image', 'method']
+quantization = {"method": "FP32 per-tensor max-abs / 127, floor 2^-16; FP32 division then RNE INT8; no calibration-set fitting", "runtime_semantics": "student-mini-native-int8-bf16-v1", "parent_checkpoint_sha256": "fe4dbb648631a17404dfc12e0e5dd465805a8ad41f38bc5e0bd1350ba8b982b4"}
+parameters = {"total": 11344, "candidate_json": 11344, "classes": {"embedding": {"tensors": 1, "elements": 4096, "bytes": 4096}, "lm_head": {"tensors": 1, "elements": 4096, "bytes": 4096}, "norm": {"tensors": 3, "elements": 48, "bytes": 48}, "attention (MLA + indexer)": {"tensors": 7, "elements": 768, "bytes": 768}, "router": {"tensors": 1, "elements": 32, "bytes": 32}, "routed-expert FFN": {"tensors": 3, "ele
+-- sessions summary --
+<class 'dict'> ['cpu', 'gpu']
+{"cpu": {"sessions": [{"index": 0, "question": "你好呀", "domain": "greeting", "expected_tokens": [23, 52, 109, 4], "expected_text": "你好！", "status": "PASS", "session": "/mnt/c/Users/admin/Downloads/open-soc-ai-labs/grading/evidence/student-mini-v1/selected-native-sessions/edace079a4dbc7bd367b1d9244e8e924d40e2b3c5f30770d8e5df537dfbafd31/session.json", "session_sha256": "bf718284daa7a9a3a775fc004e7a198c62550b8b8346768ee74501e8334bc9e9", "session_status": "NUMERICAL_SESSION_STAGE_PASS", "tokens": [23, 52, 109, 4], "token_sha256": "f8b585f700fd9a17e7e8953c879d745c6aab60df3ef69c2a3f5cbf36362efbd7", "backend": "vexriscv-rtl"}, {"index": 1, "question": "早上好", "domain": "greeting", "expected_tokens": [23, 52, 109, 4], "expected_text": "你好！", "status": "PASS", "session": "/mnt/c/Users/admin/Downloads

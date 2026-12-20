@@ -1,0 +1,22 @@
+{
+ "name": "gpu_quad_q0",
+ "rc": 0,
+ "seconds": 140.7,
+ "top": "vortex_physical_top_q0",
+ "netlist": "/home/h18/course/student-mini-v1-cpu-gpu/physical/gpu/vortex_physical_top_q0/6_final.v.gz",
+ "sdc": "/home/h18/course/student-mini-v1-cpu-gpu/physical/gpu/vortex_physical_top_q0/6_final.sdc",
+ "spef": "/home/h18/course/student-mini-v1-cpu-gpu/physical/gpu/vortex_physical_top_q0/6_final.spef.gz",
+ "n_libs": 1,
+ "log": "/mnt/c/1/course-plan/run/logs/signoff/sta_gpu_quad_q0.log",
+ "tcl": "/mnt/c/1/course-plan/run/logs/signoff/sta_gpu_quad_q0.tcl",
+ "wns_setup": -0.11360246398464162,
+ "tns_setup": -0.7955427652925177,
+ "wns_hold": 0.2203035594084243,
+ "tns_hold": 0.0,
+ "clocks": 2.0,
+ "registers": 81608.0,
+ "instances": 146467.0,
+ "power_total_w": "8.77e-07",
+ "errors": [],
+ "warnings_n": 116933
+}

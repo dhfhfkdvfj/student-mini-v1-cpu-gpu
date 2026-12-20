@@ -1,0 +1,25 @@
+{
+ "net": "net7307",
+ "spef_id": "*29879",
+ "dnet_cap_pf": 0.148078,
+ "n_res": 39,
+ "n_cap": 236,
+ "ground": {
+  "max_ps": 13.940789090580061,
+  "max_node": "up_cache_data_q\\[79\\]\\$_DFFE_PP_:D",
+  "cap_sum_pf": 0.0765881035,
+  "nodes": 40
+ },
+ "half": {
+  "max_ps": 19.571674440039423,
+  "max_node": "up_cache_data_q\\[79\\]\\$_DFFE_PP_:D",
+  "cap_sum_pf": 0.14807752912,
+  "nodes": 40
+ },
+ "worst": {
+  "max_ps": 16.1092955889069,
+  "max_node": "up_cache_data_q\\[79\\]\\$_DFFE_PP_:D",
+  "cap_sum_pf": 0.14807752912,
+  "nodes": 40
+ }
+}

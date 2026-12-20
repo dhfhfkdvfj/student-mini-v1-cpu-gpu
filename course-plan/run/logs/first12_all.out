@@ -1,0 +1,27 @@
+skip 0
+os 1 早上好 first= 23 match= True cyc= 4266194 sec= 56.1
+os 2 嗨 first= 23 match= True cyc= 2904305 sec= 174.1
+os 3 你叫什么 first= 67 match= True cyc= 4940682 sec= 179.4
+os 4 你是谁呀 first= 67 match= True cyc= 4931021 sec= 172.1
+os 5 介绍自己 first= 67 match= True cyc= 4930085 sec= 115.5
+os 6 今天天气怎么样？ first= 67 match= True cyc= 7663534 sec= 136.6
+os 7 今天会下雨吗？ first= 67 match= True cyc= 7129183 sec= 114.0
+os 8 现在冷不冷？ first= 67 match= True cyc= 6286675 sec= 48.6
+os 9 一加一等于几？ first= 92 match= True cyc= 7146811 sec= 52.5
+os 10 1+1是多少？ first= 92 match= True cyc= 7162229 sec= 51.6
+os 11 一加一？ first= 92 match= True cyc= 4933374 sec= 37.4
+TOTAL os 66568934
+o2b 0 你好呀 first= 23 match= True cyc= 4117762 sec= 31.9
+o2b 1 早上好 first= 23 match= True cyc= 4109107 sec= 32.0
+o2b 2 嗨 first= 23 match= True cyc= 2825165 sec= 23.9
+o2b 3 你叫什么 first= 67 match= True cyc= 4788596 sec= 36.2
+o2b 4 你是谁呀 first= 67 match= True cyc= 4778687 sec= 36.2
+o2b 5 介绍自己 first= 67 match= True cyc= 4777335 sec= 36.2
+o2b 6 今天天气怎么样？ first= 67 match= True cyc= 7454483 sec= 53.5
+o2b 7 今天会下雨吗？ first= 67 match= True cyc= 6729211 sec= 48.8
+o2b 8 现在冷不冷？ first= 67 match= True cyc= 6101799 sec= 45.0
+o2b 9 一加一等于几？ first= 92 match= True cyc= 6746938 sec= 49.1
+o2b 10 1+1是多少？ first= 92 match= True cyc= 6762216 sec= 49.5
+o2b 11 一加一？ first= 92 match= True cyc= 4781484 sec= 36.5
+TOTAL o2b 63972783
+FIRST12_ALL_DONE

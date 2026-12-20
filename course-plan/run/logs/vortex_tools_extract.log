@@ -1,0 +1,37 @@
+/mnt/c/1/course-plan/run/sh/vortex_tools_extract.sh: line 27: base: unbound variable
+-- bzip2 -t llvm-vortex (108958027 B)
+-- extract llvm-vortex
+   -> /home/h18/course/vortex-tools/llvm-vortex: bin include lib libexec 
+-- bzip2 -t riscv32-gnu-toolchain (535298801 B)
+-- extract riscv32-gnu-toolchain
+   -> /home/h18/course/vortex-tools/riscv32-gnu-toolchain: bin include lib libexec 
+-- bzip2 -t verilator (113881095 B)
+-- extract verilator
+   -> /home/h18/course/vortex-tools/verilator: bin share 
+-- bzip2 -t pocl
+-- extract pocl
+   -> /home/h18/course/vortex-tools/pocl: bin etc lib share 
+-- bzip2 -t libc32
+-- extract libc32
+   -> /home/h18/course/vortex-tools/libc32: bin include lib 
+-- bzip2 -t libcrt32
+-- extract libcrt32
+   -> /home/h18/course/vortex-tools/libcrt32: lib 
+-- bzip2 -t chipstar
+-- extract chipstar
+   -> /home/h18/course/vortex-tools/chipstar: bin cmake include lib 
+== tree ==
+total 28
+drwxr-xr-x 7 h18 h18 4096 Jun 22 15:53 chipstar
+drwxr-xr-x 5 h18 h18 4096 Nov 27 06:31 libc32
+drwxr-xr-x 3 h18 h18 4096 Nov 27 06:34 libcrt32
+drwxr-xr-x 7 h18 h18 4096 Nov 27 05:43 llvm-vortex
+drwxr-xr-x 6 h18 h18 4096 Nov 28 21:38 pocl
+drwxr-xr-x 8 h18 h18 4096 Mar 31  2024 riscv32-gnu-toolchain
+drwxr-xr-x 4 h18 h18 4096 Sep 21 20:17 verilator
+== link ==
+lrwxrwxrwx 1 h18 h18 29 Dec 13 21:57 /mnt/d/open-soc-ai-labs-vortex-tools -> /home/h18/course/vortex-tools
+clang version 20.1.8 (https://github.com/vortexgpgpu/llvm.git a0df07abbec2fd58d9f38ffc9902d2a97da8c6f6)
+Target: x86_64-unknown-linux-gnu
+riscv32-unknown-elf-gcc (g2ee5e430018-dirty) 12.2.0
+Verilator 5.050 2026-07-01 rev v5.050

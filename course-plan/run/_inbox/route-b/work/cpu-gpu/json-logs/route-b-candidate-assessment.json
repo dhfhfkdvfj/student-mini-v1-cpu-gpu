@@ -1,0 +1,275 @@
+{
+  "status": "MEASURED_SELF_ASSESSMENT",
+  "frozen_correctness_total": 8000,
+  "operator_correctness_16pt_evidence": 16,
+  "decision": {
+    "cpu": {
+      "status": "PROMOTE_LOCAL",
+      "parent": "teacher-cpu-preopt-gate-full",
+      "parent_sha256": "32f23dcdbad604456e0f9ef87c13170b23c1957479aa7c6cc29c502e3559a211",
+      "candidate": "teacher-cpu-postopt-gate-p3eco-r5",
+      "candidate_sha256": "f53ec10a8861cd9f278430102cf4426aa96cf49b719c8e4e31a807ceacb8acf9",
+      "gates": {
+        "all_rtl_and_gate_correct": true,
+        "no_rtl_case_over_5pct_regression": true,
+        "direct_parent_hash_match": true,
+        "nano_tokens_12_of_12": true,
+        "physical": true,
+        "power": true,
+        "gate_operator_regressions": true,
+        "operator_total_time_reduction_at_least_5pct": true
+      },
+      "open_question_gate_status": "PASS",
+      "pending": []
+    },
+    "gpu": {
+      "status": "PROMOTE_LOCAL",
+      "parent": "teacher-gpu-gate-full-r2",
+      "parent_sha256": "e42550c9befe6eb1e137ff814932924dd1990fe9ab0950afe00720b895144e2e",
+      "candidate": "teacher-gpu-gate-p3-software-r1",
+      "candidate_sha256": "1516b6d379d025899a713d400826158c6dc07d9d6bbc07cbbc98e8cefa461492",
+      "gates": {
+        "all_rtl_and_gate_correct": true,
+        "no_rtl_case_over_5pct_regression": true,
+        "direct_parent_hash_match": true,
+        "nano_tokens_12_of_12": true,
+        "physical": true,
+        "power": true,
+        "gate_operator_regressions": true,
+        "operator_total_time_reduction_at_least_5pct": true
+      },
+      "open_question_gate_status": "PASS",
+      "pending": []
+    }
+  },
+  "measured_metrics": {
+    "cpu": {
+      "operator": {
+        "P1": {
+          "count": 330,
+          "geometric_speedup": 1.0000023192265588,
+          "weighted_speedup_available": false,
+          "summed_cycle_reduction": 2.5766939388827126e-06,
+          "equal_weight_example_points": 0
+        },
+        "P2": {
+          "count": 340,
+          "geometric_speedup": 0.9999998058227958,
+          "weighted_speedup_available": false,
+          "summed_cycle_reduction": -7.892391347130712e-07,
+          "equal_weight_example_points": 0
+        },
+        "P3": {
+          "count": 330,
+          "geometric_speedup": 1.1478388712552212,
+          "weighted_speedup_available": false,
+          "summed_cycle_reduction": 0.16574877301942859,
+          "equal_weight_example_points": 2
+        },
+        "all": {
+          "count": 1000,
+          "geometric_speedup": 1.0465524769894443,
+          "weighted_speedup_available": false,
+          "summed_cycle_reduction": 0.08967661612654254,
+          "equal_weight_example_points": 1
+        }
+      },
+      "nano": {
+        "TTFT": {
+          "count": 12,
+          "geometric_speedup": 1.0425278284517925,
+          "weighted_speedup_available": false,
+          "summed_cycle_reduction": 0.040981512900473804,
+          "equal_weight_example_points": 1,
+          "geometric_time_reduction": 0.04079299112326673,
+          "provisional_time_reduction_points": 1
+        },
+        "TPOT": {
+          "count": 12,
+          "geometric_speedup": 1.0225816425253431,
+          "weighted_speedup_available": false,
+          "summed_cycle_reduction": 0.021944561514181227,
+          "equal_weight_example_points": 1,
+          "geometric_time_reduction": 0.02208297272927373,
+          "provisional_time_reduction_points": 1
+        },
+        "E2E": {
+          "count": 12,
+          "geometric_speedup": 1.0312508032325909,
+          "weighted_speedup_available": false,
+          "summed_cycle_reduction": 0.029470715934536873,
+          "equal_weight_example_points": 1,
+          "geometric_time_reduction": 0.03030378559185709,
+          "provisional_time_reduction_points": 1
+        }
+      },
+      "nano_scope": "CPU closed-loop RTL"
+    },
+    "gpu": {
+      "operator": {
+        "P1": {
+          "count": 330,
+          "geometric_speedup": 1.0241449656584596,
+          "weighted_speedup_available": false,
+          "summed_cycle_reduction": 0.02749448238551211,
+          "equal_weight_example_points": 1
+        },
+        "P2": {
+          "count": 340,
+          "geometric_speedup": 1.0460021315546992,
+          "weighted_speedup_available": false,
+          "summed_cycle_reduction": 0.053977285000925246,
+          "equal_weight_example_points": 1
+        },
+        "P3": {
+          "count": 330,
+          "geometric_speedup": 1.8369088201485504,
+          "weighted_speedup_available": false,
+          "summed_cycle_reduction": 0.5389359066626772,
+          "equal_weight_example_points": 3
+        },
+        "all": {
+          "count": 1000,
+          "geometric_speedup": 1.2508615840730022,
+          "weighted_speedup_available": false,
+          "summed_cycle_reduction": 0.31475249950513984,
+          "equal_weight_example_points": 3
+        }
+      },
+      "nano": {
+        "TTFT": {
+          "count": 12,
+          "geometric_speedup": 1.5116959555270302,
+          "weighted_speedup_available": false,
+          "summed_cycle_reduction": 0.3406507926855501,
+          "equal_weight_example_points": 2,
+          "geometric_time_reduction": 0.33849131742145533,
+          "provisional_time_reduction_points": 2
+        },
+        "TPOT": {
+          "count": 12,
+          "geometric_speedup": 1.3097432220959466,
+          "weighted_speedup_available": false,
+          "summed_cycle_reduction": 0.23640216063305053,
+          "equal_weight_example_points": 2,
+          "geometric_time_reduction": 0.23649156328541476,
+          "provisional_time_reduction_points": 2
+        },
+        "E2E": {
+          "count": 12,
+          "geometric_speedup": 1.396118168120329,
+          "weighted_speedup_available": false,
+          "summed_cycle_reduction": 0.28185161823867744,
+          "equal_weight_example_points": 2,
+          "geometric_time_reduction": 0.2837282524971685,
+          "provisional_time_reduction_points": 2
+        }
+      },
+      "nano_scope": "GPU device generation including observer overhead"
+    }
+  },
+  "cpu_gate_traffic": {
+    "P1": {
+      "instructions": {
+        "baseline": 4118837,
+        "candidate": 4118837
+      },
+      "ibus_bytes": {
+        "baseline": 2763328,
+        "candidate": 2763328
+      },
+      "dbus_bytes": {
+        "baseline": 1255966,
+        "candidate": 1255966
+      },
+      "dma_bytes": {
+        "baseline": 160,
+        "candidate": 160
+      }
+    },
+    "P2": {
+      "instructions": {
+        "baseline": 6596550,
+        "candidate": 6596550
+      },
+      "ibus_bytes": {
+        "baseline": 4799360,
+        "candidate": 4799360
+      },
+      "dbus_bytes": {
+        "baseline": 2745900,
+        "candidate": 2745900
+      },
+      "dma_bytes": {
+        "baseline": 160,
+        "candidate": 160
+      }
+    },
+    "P3": {
+      "instructions": {
+        "baseline": 12291568,
+        "candidate": 11553183
+      },
+      "ibus_bytes": {
+        "baseline": 7725184,
+        "candidate": 4146976
+      },
+      "dbus_bytes": {
+        "baseline": 3342900,
+        "candidate": 2708596
+      },
+      "dma_bytes": {
+        "baseline": 160,
+        "candidate": 160
+      }
+    }
+  },
+  "gpu_dcache_class4_30_cases": {
+    "P1": {
+      "cases": 10,
+      "baseline_requests": 8664,
+      "candidate_requests": 8744,
+      "relative_change": 0.009233610341643494
+    },
+    "P2": {
+      "cases": 10,
+      "baseline_requests": 8620,
+      "candidate_requests": 8700,
+      "relative_change": 0.009280742459396807
+    },
+    "P3": {
+      "cases": 10,
+      "baseline_requests": 25082,
+      "candidate_requests": 23067,
+      "relative_change": -0.08033649629216166
+    }
+  },
+  "package_bindings": {
+    "sources/grading/student-mini/rubric.json": "cec54dce462d1fc81fac2325e11acec4166008a701577dd867f4e1db5dde885d",
+    "SPEC.json": "d7b8ee7fb1d1f985ab144c9b0207a226d3e4d5b3cef52f9d7924707dfe579e20",
+    "data/golden/vectors.jsonl": "b96fc48dc57b6792203c39682dc08c51c65187f03c2e8f54444f32892858b974",
+    "MANIFEST.sha256": "d2933d075e7a0c32c166605b6958130eb9398a72896fcd53c45ddf02b3bffd8b"
+  },
+  "evidence_sha256": {
+    "report-11-17-gap-audit": "00cfd6fbdbd28664fcb00b5f514d3ae6db00fb3c6ad9112251d454cc1304b55d",
+    "teacher-cpu-preopt-gate-full": "32f23dcdbad604456e0f9ef87c13170b23c1957479aa7c6cc29c502e3559a211",
+    "teacher-cpu-postopt-gate-p3eco-r5": "f53ec10a8861cd9f278430102cf4426aa96cf49b719c8e4e31a807ceacb8acf9",
+    "p3-rq8-fixed-rom-compact": "5338e37151882b9e3df114ed9fc530ef961d83ae6e5915739f01e2c180ad1c5f",
+    "p3-cpu-rom11-final-zero-status": "18b15f5721980a0eb6b369809b76c424974179042f680f14ab1a7610866e24af",
+    "p3-cpu-compact-area": "1589b4006b472e81a731f122b2e0121d3912e442b6f45f4a314c6899220afc45",
+    "p3-cpu-compact-vectorless-power-r2": "88e68ef6527e4e9e66dac59f8ef0bb88f6850dec482df27f4a3ae9a8e914e2e7",
+    "teacher-gpu-gate-full-r2": "e42550c9befe6eb1e137ff814932924dd1990fe9ab0950afe00720b895144e2e",
+    "teacher-gpu-gate-p3-software-r1": "1516b6d379d025899a713d400826158c6dc07d9d6bbc07cbbc98e8cefa461492",
+    "p3-gpu-software-operator-verified": "739e37a805a4083b53345997e0bc50ddc609d7e9a74af8e9cb6cdb05aede59cb",
+    "p3-fast-rounding-gpu-full-r1": "8b40e287563ba420a3035fae654603fd40659bd42a1fe8665f877854fe3628d4",
+    "p3-gpu-software-power-r2": "aa68f52de42a7e2573b80f1ff278178144efdf454e3b966254135350752c76a4",
+    "p3-gpu-dcache-class4": "39d664efe47d942a225469a04683175e3640173750044855ef8d4fee3a5991df",
+    "p3-gpu-rounding-ablation-comparison": "d24be0af0dbacc29a58a89514b2c2aae5052a97f0993a479d3bb894745aca5d8",
+    "teacher-preopt-local-rtl": "e0df3e492460609ac53bc671373e3b251b075b9b3385cc531bfe3663be47601d",
+    "p3-cpu-compact-nano-r1": "65ddd9b58c6e86319f1e3b238e7ba901ece2a8aa89dd2b0fb07d35b3b5698cb7",
+    "p3-gpu-nano-fast-rounding-r2": "e91e43a2477f153ed35fde5a57b6b3a6507af35bce20f819ecba32102ac9157b"
+  },
+  "weighting_note": "逐题求“优化前周期 ÷ 优化后周期”，1000 题等权几何平均（包里没有给出用例权重）",
+  "report_sha256": "d1fe153321bdfc297a0e03f588d846e23420f237134b9abd8e179e3ec50e09c0",
+  "grading_note": "Equal weighting follows the published report. A different separately supplied official board could change score bands. No unaudited total grade."
+}

@@ -1,0 +1,118 @@
+== start 15:22:45
+OpenROAD bazel-nostamp 
+Features included (+) or not (-): -GPU -GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /home/h18/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /home/h18/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+== STEP=r3_db_read
+[INFO ANT-0002] Found 14 net violations.
+[INFO ANT-0001] Found 18 pin violations.
+== STEP=r3_ant_before_done
+[WARNING GRT-0309] Timing is not available, setting critical nets percentage to 0.
+[WARNING GRT-0121] repair_antennas should perform only one iteration when the routing source is detailed routing.
+[INFO GRT-0012] Found 14 antenna violations.
+[INFO DPL-0009] Utilization: 22.4%
+[INFO DPL-0501] Legalized with 49 moves: displacement total 272.7 u, max 11.9 u; HPWL 30183623.6 -> 30183635.1 u (+0.0 %).
+[INFO DPL-0500] Runtime: 11.15s
+[INFO GRT-0015] Inserted 68 diodes.
+[WARNING GRT-0128] Incremental global routing finished with congestion. Check the congestion regions in the DRC Viewer.
+[INFO GRT-0012] Found 6 antenna violations.
+[INFO GRT-0302] Inserted 4 jumpers for 4 nets.
+[INFO GRT-0012] Found 3 antenna violations.
+[INFO DPL-0009] Utilization: 22.4%
+[INFO DPL-0501] Legalized with 461 moves: displacement total 166.5 u, max 9.6 u; HPWL 30183647.8 -> 30183660.3 u (+0.0 %).
+[INFO DPL-0500] Runtime: 10.61s
+[INFO GRT-0015] Inserted 26 diodes.
+[WARNING GRT-0128] Incremental global routing finished with congestion. Check the congestion regions in the DRC Viewer.
+[INFO GRT-0012] Found 1 antenna violations.
+[INFO GRT-0302] Inserted 0 jumpers for 0 nets.
+[INFO GRT-0012] Found 1 antenna violations.
+[INFO DPL-0009] Utilization: 22.4%
+[INFO DPL-0501] Legalized with 185 moves: displacement total 86.9 u, max 13.2 u; HPWL 30183660.3 -> 30183669.4 u (+0.0 %).
+[INFO DPL-0500] Runtime: 17.20s
+[INFO GRT-0015] Inserted 11 diodes.
+[WARNING GRT-0128] Incremental global routing finished with congestion. Check the congestion regions in the DRC Viewer.
+[INFO GRT-0012] Found 1 antenna violations.
+[INFO GRT-0302] Inserted 0 jumpers for 0 nets.
+[INFO GRT-0012] Found 1 antenna violations.
+[INFO DPL-0009] Utilization: 22.4%
+[INFO DPL-0501] Legalized with 190 moves: displacement total 87.9 u, max 14.2 u; HPWL 30183669.4 -> 30183669.4 u (+0.0 %).
+[INFO DPL-0500] Runtime: 13.15s
+[INFO GRT-0015] Inserted 9 diodes.
+[WARNING GRT-0128] Incremental global routing finished with congestion. Check the congestion regions in the DRC Viewer.
+[INFO GRT-0012] Found 0 antenna violations.
+== STEP=r3_repair_done
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+== STEP=r3_ant_after_repair_done
+== STEP=r3_fixed_written
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0168] Init region query.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 23520967.
+[INFO DRT-0033] mcon shape region query size = 15540885.
+[INFO DRT-0033] met1 shape region query size = 5510636.
+[INFO DRT-0033] via shape region query size = 2579220.
+[INFO DRT-0033] met2 shape region query size = 1547552.
+[INFO DRT-0033] via2 shape region query size = 2063376.
+[INFO DRT-0033] met3 shape region query size = 1547534.
+[INFO DRT-0033] via3 shape region query size = 2063376.
+[INFO DRT-0033] met4 shape region query size = 619448.
+[INFO DRT-0033] via4 shape region query size = 103121.
+[INFO DRT-0033] met5 shape region query size = 103975.
+[INFO DRT-0156] guideIn read 100000 guides.
+[INFO DRT-0156] guideIn read 200000 guides.
+[INFO DRT-0156] guideIn read 300000 guides.
+[INFO DRT-0156] guideIn read 400000 guides.
+[INFO DRT-0156] guideIn read 500000 guides.
+[INFO DRT-0156] guideIn read 600000 guides.
+[INFO DRT-0156] guideIn read 700000 guides.
+[INFO DRT-0156] guideIn read 800000 guides.
+[INFO DRT-0156] guideIn read 900000 guides.
+[INFO DRT-0156] guideIn read 1000000 guides.
+[INFO DRT-0156] guideIn read 2000000 guides.
+[INFO DRT-0156] guideIn read 3000000 guides.
+[INFO DRT-0156] guideIn read 4000000 guides.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] FR_VIA guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 1555590.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 1562415.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 852399.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 69143.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 23151.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 63.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0501] Runtime: 4306.70s
+== STEP=r3_route_done
+[INFO ANT-0002] Found 3 net violations.
+[INFO ANT-0001] Found 3 pin violations.
+== STEP=r3_ant_after_route_done
+Design area 8542691 um^2 22% utilization.
+== STEP=r3_db_written
+== done 16:40:28

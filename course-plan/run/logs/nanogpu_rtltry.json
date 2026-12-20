@@ -1,0 +1,38 @@
+{
+ "question": "根号5=？",
+ "target": "run-rtlsim",
+ "tokens": [
+  67,
+  69,
+  84,
+  97,
+  90,
+  56,
+  71,
+  51,
+  82,
+  8,
+  4
+ ],
+ "expected_cpu": [
+  67,
+  69,
+  84,
+  97,
+  90,
+  56,
+  71,
+  51,
+  82,
+  8,
+  4
+ ],
+ "match_cpu": true,
+ "rc": 0,
+ "complete": true,
+ "instrs": 1738834,
+ "cycles": 17872214,
+ "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-rtl/openq1",
+ "seconds": 158.0,
+ "tail": "gpu/sources/build/student-mini/gpu-platform-rtl/045ca93435583a1303606e7c3560ad8c5a227fdb43e70d55b439e9c681a95650/source/third_party/ramulator/ext/spdlog/include/spdlog/fmt/bundled/core.h:1735:15: warning: possibly dangling reference to a temporary [-Wdangling-reference]\n 1735 |   const auto& arg = arg_mapper<Context>().map(FMT_FORWARD(val));\n      |               ^~~\n/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/045ca93435583a1303606e7c3560ad8c5a227fdb43e70d55b439e9c681a95650/source/third_party/ramulator/ext/spdlog/include/spdlog/fmt/bundled/core.h:1735:21: note: ‘fmt::v9::detail::arg_mapper<fmt::v9::basic_format_context<fmt::v9::appender, char> >’ temporary created here\n 1735 |   const auto& arg = arg_mapper<Context>().map(FMT_FORWARD(val));\n      |                     ^~~~~~~~~~~~~~~~~~~~~\nCHIP info [TID 731] [1797272551.948532343] : CHIP_PLATFORM=0\nCHIP info [TID 731] [1797272551.948608127] : CHIP_DEVICE_TYPE=gpu\nCHIP info [TID 731] [1797272551.948611203] : CHIP_DEVICE=0\nCHIP info [TID 731] [1797272551.948631050] : CHIP_BE=default\nCHIP info [TID 731] [1797272551.948634667] : CHIP_DUMP_SPIRV=off\nCHIP info [TID 731] [1797272551.948635599] : CHIP_RTC_SAVE_TEMPS=off\nCHIP info [TID 731] [1797272551.948637483] : CHIP_JIT_FLAGS_OVERRIDE=\nCHIP info [TID 731] [1797272551.948638384] : CHIP_L0_COLLECT_EVENTS_TIMEOUT=0\nCHIP info [TID 731] [1797272551.948640769] : CHIP_L0_EVENT_TIMEOUT=0\nCHIP info [TID 731] [1797272551.948641650] : CHIP_SKIP_UNINIT=off\nCHIP info [TID 731] [1797272551.948642472] : CHIP_LAZY_JIT=on\nCHIP info [TID 731] [1797272551.948643133] : CHIP_OCL_DISABLE_QUEUE_PROFILING=off\nCHIP info [TID 731] [1797272551.948643835] : CHIP_OCL_USE_ALLOC_STRATEGY=off\nCHIP info [TID 731] [1797272551.948644586] : CHIP_MODULE_CACHE_DIR=/home/h18/.cache/chipStar\nCHIP info [TID 731] [1797272551.948645287] : CHIP_DUMP_PROCESSED_SPIRV=off\nCHIP debug [TID 731] [1797272551.948768040] : CHIPDriver Initialize\nCHIP debug [TID 731] [1797272551.948787106] : CHIPBE=default... trying OpenCL Backend\nCHIP info [TID 731] [1797272552.209950497] : OpenCL Devices of type gpu with SPIR-V_1 support across all platforms:\nPlatform 0: Vortex OpenGPU  is supported.\n\nCHIP warning [TID 731] [1797272552.211667976] : The device might not support subgroup size 32, warp-size sensitive kernels might not work correctly.\nwarning: overriding the module target triple with riscv32-unknown-unknown-elf [-Woverride-module]\n1 warning generated.\nCHIP info [TID 731] [1797272553.930233029] : clProgramBuild took 1.70589 seconds\nCHIP info [TID 731] [1797272553.930355341] : Loaded from cache, kernel compilation took 1.7112 seconds\nCHIP info [TID 731] [1797272553.930366622] : Module compilation took 1711210 microseconds\nCHIP info [TID 731] [1797272553.930395257] : initDeviceHeap() device_heap: 0x0\nCHIP info [TID 731] [1797272553.930423620] : initDeviceHeap() allocated init_device_heap_ptr: 0x10880\nCHIP debug [TID 731] [1797272670.864272774] : Uninitializing CHIP...\n"
+}

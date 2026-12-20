@@ -1,0 +1,63 @@
+make: Entering directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-first/os/821a09eca15d60b77d4e94742fc29e140d7068c4e86d1882146d5b0f2c47484d'
+CONFIGS="-DVX_CFG_FPU_TYPE=STD -DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=2 -DVX_CFG_NUM_THREADS=4"   make -C /home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-first/os/821a09eca15d60b77d4e94742fc29e140d7068c4e86d1882146d5b0f2c47484d/vortex-build/sw/runtime/stub DESTDIR=/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-first/os/821a09eca15d60b77d4e94742fc29e140d7068c4e86d1882146d5b0f2c47484d/vortex-build/sw/runtime
+make[1]: Entering directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/045ca93435583a1303606e7c3560ad8c5a227fdb43e70d55b439e9c681a95650/vortex-build/sw/runtime/stub'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/045ca93435583a1303606e7c3560ad8c5a227fdb43e70d55b439e9c681a95650/vortex-build/sw/runtime/stub'
+CONFIGS="-DVX_CFG_FPU_TYPE=STD -DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=2 -DVX_CFG_NUM_THREADS=4"   make -C /home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-first/os/821a09eca15d60b77d4e94742fc29e140d7068c4e86d1882146d5b0f2c47484d/vortex-build/sw/runtime/rtlsim DESTDIR=/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-first/os/821a09eca15d60b77d4e94742fc29e140d7068c4e86d1882146d5b0f2c47484d/vortex-build/sw/runtime
+make[1]: Entering directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/045ca93435583a1303606e7c3560ad8c5a227fdb43e70d55b439e9c681a95650/vortex-build/sw/runtime/rtlsim'
+DESTDIR=/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-first/os/821a09eca15d60b77d4e94742fc29e140d7068c4e86d1882146d5b0f2c47484d/vortex-build/sw/runtime make -C /home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/045ca93435583a1303606e7c3560ad8c5a227fdb43e70d55b439e9c681a95650/vortex-build/sim/rtlsim /home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-first/os/821a09eca15d60b77d4e94742fc29e140d7068c4e86d1882146d5b0f2c47484d/vortex-build/sw/runtime/librtlsim.so
+make[2]: Entering directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/045ca93435583a1303606e7c3560ad8c5a227fdb43e70d55b439e9c681a95650/vortex-build/sim/rtlsim'
+make[2]: Leaving directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/045ca93435583a1303606e7c3560ad8c5a227fdb43e70d55b439e9c681a95650/vortex-build/sim/rtlsim'
+make[1]: Leaving directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/045ca93435583a1303606e7c3560ad8c5a227fdb43e70d55b439e9c681a95650/vortex-build/sw/runtime/rtlsim'
+OCL_ICD_VENDORS=/mnt/d/open-soc-ai-labs-vortex-tools/pocl/etc/OpenCL/vendors LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu:/mnt/d/open-soc-ai-labs-vortex-tools/chipstar/lib:/mnt/d/open-soc-ai-labs-vortex-tools/pocl/lib:/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-first/os/821a09eca15d60b77d4e94742fc29e140d7068c4e86d1882146d5b0f2c47484d/vortex-build/sw/runtime:/mnt/d/open-soc-ai-labs-vortex-tools/llvm-vortex/lib: POCL_IGNORE_CL_STD=1 POCL_VORTEX_XLEN=32 LLVM_PREFIX=/mnt/d/open-soc-ai-labs-vortex-tools/llvm-vortex POCL_PATH_LLVM_SPIRV=/mnt/d/open-soc-ai-labs-vortex-tools/llvm-vortex/bin/llvm-spirv POCL_VORTEX_BINTOOL="OBJCOPY=/mnt/d/open-soc-ai-labs-vortex-tools/llvm-vortex/bin/llvm-objcopy /home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/045ca93435583a1303606e7c3560ad8c5a227fdb43e70d55b439e9c681a95650/source/sw/kernel/scripts/vxbin.py" POCL_VORTEX_CFLAGS="-O2 -ffp-contract=off -I/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-first/os/821a09eca15d60b77d4e94742fc29e140d7068c4e86d1882146d5b0f2c47484d/vortex-build/sw --target=riscv32-unknown-elf -O3 -mcmodel=medany --sysroot=/mnt/d/open-soc-ai-labs-vortex-tools/riscv32-gnu-toolchain/riscv32-unknown-elf --gcc-toolchain=/mnt/d/open-soc-ai-labs-vortex-tools/riscv32-gnu-toolchain -fno-rtti -fno-exceptions -nostartfiles -nostdlib -fdata-sections -ffunction-sections -I/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-first/os/821a09eca15d60b77d4e94742fc29e140d7068c4e86d1882146d5b0f2c47484d/vortex-build/sw -I/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-first/os/821a09eca15d60b77d4e94742fc29e140d7068c4e86d1882146d5b0f2c47484d/vortex-build/hw -I/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/045ca93435583a1303606e7c3560ad8c5a227fdb43e70d55b439e9c681a95650/source/sw/kernel/include -DVX_CFG_XLEN=32 -DVX_CFG_XLEN_32 -DNDEBUG -D__VORTEX__ -Xclang -target-feature -Xclang +xvortex -Xclang -target-feature -Xclang +zicond -mllvm -disable-loop-idiom-all -march=rv32imaf -mabi=ilp32f" POCL_VORTEX_LDFLAGS="/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-first/os/821a09eca15d60b77d4e94742fc29e140d7068c4e86d1882146d5b0f2c47484d/device_compat.o -fuse-ld=lld -Wl,-z,norelro -Wl,-Bstatic,--gc-sections,-T/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/045ca93435583a1303606e7c3560ad8c5a227fdb43e70d55b439e9c681a95650/source/sw/kernel/scripts/link32.ld,--defsym=STARTUP_ADDR=0x80000000 /home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-first/os/821a09eca15d60b77d4e94742fc29e140d7068c4e86d1882146d5b0f2c47484d/kernel_compat/libvortex2.a -L/mnt/d/open-soc-ai-labs-vortex-tools/libc32/lib -lm -lc /mnt/d/open-soc-ai-labs-vortex-tools/libcrt32/lib/baremetal/libclang_rt.builtins-riscv32.a" VORTEX_DRIVER=rtlsim ./native_nano /home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image/b0bab077a72fc61dafdd9f4d42532676cecf8fa128819ad8068378475c93eb95/image.bin
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+[VXDRV] Warning: CP has not retired a command in 10s.
+[VXDRV]   Q_SEQNUM=255 target=256 CP_CTRL=0x00000001 CP_STATUS=0x00000001 Q_ERROR=0x00000000
+[VXDRV]   RING_BASE=0x000063a836ff55c0 HEAD_ADDR=0x000063a837005680 CMPL_ADDR=0x000063a837005780
+[VXDRV]   RING_SIZE_LOG2=16 Q_CONTROL=0x00000001 Q_TAIL=0x0000000000004000
+[VXDRV]   The ring was accepted but nothing is executing. Set VORTEX_CP_POLL_TIMEOUT_S=<sec> to abort instead of spinning.
+STUDENT_GPU_DEVICE_STATUS fault=0 busy=0
+STUDENT_NATIVE_GPU status=0 count=1
+STUDENT_NATIVE_TOKEN step=0 token=67 hidden=bf56,3fab,bfe0,c05a,bee5,bf52,bf47,3fd8,3c96,bff6,bfc8,3edb,3ff6,c008,bff7,bf2c logits=c01b,c000,c007,c018,c056,c02d,c051,c004,40af,c02d,c063,c04b,c04a,c05b,c008,3f21,c06a,c02f,c066,c02e,c009,c03e,c03e,3fd6,c03a,c039,c006,c05d,c054,c025,4029,bfd3,c043,c023,c03d,c02c,c02b,c067,c023,c023,c05a,c042,c088,c078,c016,c034,c059,c048,c06e,c072,c005,c085,4049,c06f,bffa,c024,3ecf,c046,4077,c033,c01b,c06c,c026,c039,c048,c04c,c043,4128,bfbd,bf52,bffb,3f91,c049,c06b,c018,c02f,c030,c03c,c025,c02a,c02b,c082,3f7b,c044,bf8c,c01e,c04f,c04f,c03a,c02e,4004,c03e,3f0f,c02e,c02a,c064,c04d,3f8f,c045,c03c,c03b,c023,c03c,c002,c020,c042,c01c,c076,c027,bfe3,c02f,c075,c015,c02b,c036,c086,c01a,c002,c017,c061,c019,bff4,c050,c017,c00a,c025,c062,c019,c059,c05f,c03c,c015,c04f,c068,c049,c050,c042,c00d,c01b,c067,c03e,c02f,c065,c02f,c07a,c061,c06e,c038,c023,c00c,c06c,c017,c027,c006,c028,c02c,c03c,bfef,c044,bff8,c01a,c02f,c043,c00f,c01c,c038,c067,c062,c01c,c04e,c034,c027,c024,c028,c002,c01c,c083,c063,c054,c037,c032,c063,c072,c033,c005,c053,bffb,c05b,c065,c014,c034,c044,c01c,c02b,c02f,c051,c041,c04d,c032,c02c,c03d,c018,c04e,c037,c05f,c02b,c037,c04f,c02d,c06c,bfe9,c031,c03a,c023,c044,c04b,c00a,c031,c040,c02a,c039,c056,c019,c02a,c070,c07f,c061,c026,c049,c01c,c089,c05e,c05f,c022,c03d,c03d,c03d,c00b,c020,c011,c048,c060,c02e,c01a,c03d,c046,bff2,c082,c042,bfc3,c037,c05a,c064,c001,c01e,c03b
+STUDENT_NATIVE_GPU_COMPLETE count=1 p1=1 p2=0 p3=14
+PERF: instrs=480884, cycles=4931021, IPC=0.098
+make: Leaving directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-first/os/821a09eca15d60b77d4e94742fc29e140d7068c4e86d1882146d5b0f2c47484d'
+Makefile:21: warning: overriding recipe for target '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-first/os/821a09eca15d60b77d4e94742fc29e140d7068c4e86d1882146d5b0f2c47484d/kernel_compat/libvortex2.a'
+/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/045ca93435583a1303606e7c3560ad8c5a227fdb43e70d55b439e9c681a95650/source/tests/hip/common.mk:130: warning: ignoring old recipe for target '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu-first/os/821a09eca15d60b77d4e94742fc29e140d7068c4e86d1882146d5b0f2c47484d/kernel_compat/libvortex2.a'
+CHIP info [TID 35840] [1797275476.173148945] : CHIP_PLATFORM=0
+CHIP info [TID 35840] [1797275476.173254756] : CHIP_DEVICE_TYPE=gpu
+CHIP info [TID 35840] [1797275476.173256920] : CHIP_DEVICE=0
+CHIP info [TID 35840] [1797275476.173260266] : CHIP_BE=default
+CHIP info [TID 35840] [1797275476.173262731] : CHIP_DUMP_SPIRV=off
+CHIP info [TID 35840] [1797275476.173263743] : CHIP_RTC_SAVE_TEMPS=off
+CHIP info [TID 35840] [1797275476.173266218] : CHIP_JIT_FLAGS_OVERRIDE=
+CHIP info [TID 35840] [1797275476.173267350] : CHIP_L0_COLLECT_EVENTS_TIMEOUT=0
+CHIP info [TID 35840] [1797275476.173271127] : CHIP_L0_EVENT_TIMEOUT=0
+CHIP info [TID 35840] [1797275476.173272249] : CHIP_SKIP_UNINIT=off
+CHIP info [TID 35840] [1797275476.173273371] : CHIP_LAZY_JIT=on
+CHIP info [TID 35840] [1797275476.173274573] : CHIP_OCL_DISABLE_QUEUE_PROFILING=off
+CHIP info [TID 35840] [1797275476.173275655] : CHIP_OCL_USE_ALLOC_STRATEGY=off
+CHIP info [TID 35840] [1797275476.173276998] : CHIP_MODULE_CACHE_DIR=/home/h18/.cache/chipStar
+CHIP info [TID 35840] [1797275476.173278781] : CHIP_DUMP_PROCESSED_SPIRV=off
+CHIP debug [TID 35840] [1797275476.173449646] : CHIPDriver Initialize
+CHIP debug [TID 35840] [1797275476.173455647] : CHIPBE=default... trying OpenCL Backend
+CHIP info [TID 35840] [1797275476.300246771] : OpenCL Devices of type gpu with SPIR-V_1 support across all platforms:
+Platform 0: Vortex OpenGPU  is supported.
+
+CHIP warning [TID 35840] [1797275476.301316992] : The device might not support subgroup size 32, warp-size sensitive kernels might not work correctly.
+warning: overriding the module target triple with riscv32-unknown-unknown-elf [-Woverride-module]
+1 warning generated.
+CHIP info [TID 35840] [1797275477.781407728] : clProgramBuild took 1.43197 seconds
+CHIP info [TID 35840] [1797275477.781520061] : Loaded from cache, kernel compilation took 1.44646 seconds
+CHIP info [TID 35840] [1797275477.781530471] : Module compilation took 1446474 microseconds
+CHIP info [TID 35840] [1797275477.781554066] : initDeviceHeap() device_heap: 0x0
+CHIP info [TID 35840] [1797275477.781566479] : initDeviceHeap() allocated init_device_heap_ptr: 0x10880
+CHIP debug [TID 35840] [1797275518.618704126] : Uninitializing CHIP...

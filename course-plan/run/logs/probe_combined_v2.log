@@ -1,0 +1,853 @@
+======== completion.json
+{
+  "status": "HOLD",
+  "formal_baseline": false,
+  "accepted_nano_session": false,
+  "bindings": {
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/scripts/run_student_mini_combined_cpu_v2.py": "437636b8f7029b1dbc265fae4348fd840ee9ff27f4f4b0af6f5895797e8f78bb",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image-local/manifest.json": "5b20bf6d604ef01fa2ec246efdd446c6580a734cd28383d65beb3e751db4bef9",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image-local/image.bin": "2b9df4e33f76f4b72ebf4898ed5fab4bb4f126daa804f4c3ef1a18218100cae4",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image-local/student_mini_native_image.h": "4c5d254098e3cde7c7d16ba0d15f644390602ef2fc1f428c353d0c53e6814cf6",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/litex/soc.py": "a5febdd74d8c7f7603f973dfc40aaac019f0e5c7fee2db2d474d5fd7633e2265",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/litex/bios/Makefile": "b47564c5ad430b1d83a8b85174aa70e9d9aa1129f85584a00a1873f09315093f",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/software/student_mini_native_nano.c": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/software/operator_scalar.c": "0033aeca594b264570c6d4ddfd03d11bb4c3c69e7d3b6238970a4120c065c910",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/vexriscv-profiles/VexRiscv_Full_4k.v": "1ee38dc4b0f3a2ce08de9df1f8e2bb8fceb628a89adb7f624f38ae44cebe9fcc",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/litex/native_nano_bios/student_mini_native_session.c": "ba182e227fbacbbad8d71916c78e67191f954b925e010264e4d65d79b27518ce",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/litex/native_nano_bios/Makefile": "65e54b7408f6c071b9c981b97b1435c43e300b87020793afb5d275d48121b439",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/litex/combined_mini_bios/Makefile": "07aa1a70089c588223ed1731aa3261e566bd746cce95f967c4358bb65072563f",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/litex/combined_mini_bios/student_mini_native_entry.c": "59574a4a6ba9c5588eef7b2c77161f45e66edb881b2a37efd3b6543816cb7686",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/litex/combined_mini_bios/student_mini_baseline_entry.c": "c0141b5aa35ee29cd96bc7477744f2d6fb91b7bc11d189a4f45585699663a2e3",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/litex/combined_mini_bios_v2/student_mini_native_entry_v2.c": "9fe7699de953a04cff062987895b2c7856e1f471256d73f7f1fda91bebd62791",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/litex/combined_mini_bios_v2/Makefile": "f439490d30582066e01fb77975a8bcde3e4e1066d42c1d665f83ce974ccea756",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/litex/combined_mini_bios_v2/student_mini_native_session_v2.c": "0a586cb14cb4f20936bd1937f2d158e1d2420c22aeae371dc258944676bc9024",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/input-images/8527e6cb5b1650c9424e281b77ed60a66d039e7e3b92eb6b86cba62cf8c11238/manifest.json": "595eb6775172915f50f30803d1413d987d8167c9b8ff43fb068e3420954ce7a6",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/input-images/8527e6cb5b1650c9424e281b77ed60a66d039e7e3b92eb6b86cba62cf8c11238/inputs.bin": "baafeaeb6b75e03a6df72a6841d043140154d74bfcbede6011eaf69948c83bf6",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/litex/bios/student_mini_session.c": "1639f038ba677172bea4e7666664d611df754b2ab1df10a6bf91b91080b8bd10",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/software/student_mini_scalar.c": "9df7244eb3077dca32dec59da773c26f8df2efc1824530144435ab6c0098e37f",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/software/include/accelerator_litex.h": "85b7f5e0a441428a405bf0c910c0ab8110ab6e065ed55e74ac3a84ae9eb9f3fe",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/software/include/platform_case_table_generated.h": "9cbd1fc7926a2589f8c79b6233b57348698eae11c25a843ba0e6c459a6e667f3",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/software/include/platform_numeric_runtime.h": "aaa31f53d7cf699e0fdd30db86d3c4d1f266e81fce164efcb54564d3aedf8c50",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/software/include/platform_mutation_runtime.h": "f19a3ec180af67f710308dbd8aa8d3d1cdf2940d6f29f9c3ed994baf45565c2b",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/software/include/platform_case_runtime.h": "15175ac836ad0f1cc49a710d4cf7833e7b5618d8960038d10a8e0dce5b0fa74e",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/software/include/student_mini_native_nano.h": "cb75b7dca7032cfafcdd4c3b9c8f5073d1dc168a57595f1cfc569af20536de4e",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/software/include/accelerator.h": "21201d6c5f45a176738a501edd5f8b91d501026322af5ff422ecea7bdf128684",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/software/include/numeric_luts.h": "e1772efaff856eeccf195157bd7940fb965a9a7ffaac99cac4cb81c2db39da17",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/software/include/operator_scalar.h": "6c3ce54ea4d674e2bd0d5ed3355b06a2c54cfda8d1637ff1b45eb96d00c1d0df",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/software/include/student_mini_scalar.h": "293c697925faaafabc729fd580a202f718b0f8d48b94226b0d26ad1683f3a688",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fixed_divider_rne_round_pipeline.sv": "4883f85c6386a88d7858ce3aa3d4e200b8020d73504e5e0d491a6a13a790c226",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b16_p1_weighted_half_cut_top.sv": "58def5b3693ebecf20257fc00c855913715868224685f0c449dd380de4011e55",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b1_p2_output_cut_top.sv": "3e975231284e9cd22368623ecc9d01add2fcba4529487cbe58dce788e5339620",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b18_serial_product_accum_litex_top.sv": "151861b0456e5db7a47e843bd7f488d403f760d1953b191226df494ac958afcb",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b3_p3_requant_finalize_top.sv": "10c775e5bedaf593743c1c782cded278da8c9dd0b35e44f2e5df7c32b3dd6281",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_dma_operator_b0.sv": "b9ea5e1ec32f683bb3040f2ed6887a54501341ff0ddb2ebed491be792ae517ed",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/vortex_low_power_physical_top.sv": "e6a68cca7b3c0802350d23413b6491e408d996a5b14b5586ca2a47f94cc0b502",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne_pipeline.sv": "370a6dfb7be2273f39598cabcaffb509d0480508232d3c6c05768f85c5458590",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int8_dot_serial_operand_product_pipeline.sv": "952aa7a40dadf56ef88fc645dab1402b3a445bfffbc0fce598ddbaac5d8b2ac6",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_descriptor_engine.sv": "7b10ac5626ae2da580be2f972926957520badd02162cc856adfffa7e03ea6c54",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_split_kv_b4_divider_finalize.sv": "441e60099adf5bc6d81d113731142372fedfe989816183d874bd413ee9734411",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b14_page_token_base_cut_litex_top.sv": "065dc95f18311098667a84f51e9128d649d6d8d1765969fa3175e1b585327ab2",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step_sync_vector_round_cut_pipeline.sv": "4bf7799659a3033c246aa1ccea0fc6fc1ddeefb60a81dd8a9b6c7fbdd045ea5c",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_b2_bf16_pipeline_litex_top.sv": "6cb3a14939f84d751d989abc9c8224ba0e15b8e9108eed0af9d852f3c928f3db",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b4_p3_weight_base_precompute_top.sv": "691d58dce1d1783264c4d664402ca29f1ae3dfa057fcd1dd9ba41beeb162cfdf",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_b1_silu_litex_top.sv": "f21d1175dc86bc611dc45210bc621b1df9340abf86b42d8a9d65267ffa9a6760",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b8_radix8_online_product_litex_top.sv": "f804950787dc8ae17a4074a6fbf45977b1bb957addb5458b74468b4c93546433",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/vortex_trace_microarchitecture_top.sv": "f723e7d9fb88fbe7f98fa7942058d56423178fe438b4d91eb3b042c426cfe89e",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_b1_output_cut_litex_top.sv": "15a0f1f0eff3e9ac393629d2221d28109e1394ac25fc3f9470a725b5f4e9bb27",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/course_csr.sv": "11be8320df1fc30f4c50981339137c5ba8ba06fc800d8dfd86eb20d7df4ff748",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_b8_activation_row_base_litex_top.sv": "efc9adf1b1cc2a260206e57502d1e77be9d57f8db01fd9772630b1dd54d027eb",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_b5_exp_input_pipeline_litex_top.sv": "6948306dd56aa49dc869cb430daa056f4902b66e910644086f8b9105fa654b85",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/vortex_trace_low_power_top.sv": "84117c0ec1577ff1cf5cf1ff5a352d0f72bbae43c51c0ee9f03dd19648b68bd8",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b0_top.sv": "2073a7d1820f7cf97465c2f515390cd094262e9f89df2d5be0a554e3c71b13f6",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step_sync_vector_serial_accum_pipeline.sv": "3a6888d6c2795700dbae5669c4fd11ed3fd64e663aef1b247301101b80410f90",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/vortex_memory_adapter.sv": "a9194cff7a6ae984b834c21a8bb7fa75042d4c78458e14431da9914ff5003514",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv": "dc910d9031fb53e29177c11770d9ab31e727687252dae85d8186f14f4c41b1c6",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step_sync_radix8_pipeline.sv": "2456bc3497696712fb714c0250fb63b55bb185156cb0444c82c47abeef3cfcfa",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_runtime_foundation_top.sv": "b5c4509c8503e6065ea332d7c4976cbbf7784ae164f6b4a52390792e0e32888b",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b5_p2_exp_input_pipeline_top.sv": "a1c2704fe2cab604e583b1c5d4faf606880193865ae56a8cbd5d11351f225f63",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dma_operator_b13_beat_width_visible_compat.sv": "51e98d041a06e91f98016ec6dbc383a056a0551ec25061cff38a597e02171ac6",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/stable_topk.sv": "8cca46cf582ae08863a94209b2fbb56c984b53e5fe067cb728ca410784f69de7",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b2_p3_bf16_pipeline_top.sv": "813bd07e01be39136e9e123ce32a544f7f7c959c8ed931b2ea26c6df4ffb7a75",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step_sync_radix4_serial_accum_compat.sv": "237493608e92d2fc053de6e9d3bd9b555930388b530a650e9ae7ab12007dd6cf",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step_sync_vector_half_serial_accum_pipeline.sv": "e5bfcff8c523ebe60e72ed6c3f2de54c5cf94b69bf01926f1f60a3abef9891eb",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/softmax_merge_q.sv": "bc54abc0fceba8e530619a40102e523a558ef81109deaf4b7544ef005fbda63a",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_post_gemm_b0.sv": "45d52b9177cdbc076f86d5bb8e091c5bd8f3482a3311dbdf973a93ce32a479fa",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b22_vector_round_cut_litex_top.sv": "831423c02def35be4afdd1dd7e539f9c2ea217ec1f87592199395471d7efdc8a",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_radix16.sv": "4fcaeb5b0b66e45e76413b2371a135451ff33d9b3fc75b638ce1dbc84c796e09",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dma_operator_b12_visible_cut.sv": "5fc84f388b2835b25f93b4dcd9f6f71e461e367f0e510706247d6f5f336f2b06",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int8_dot_serial_pipelined.sv": "aa4e26fe33eb13c934cf47abd048edd169c1d6900c79fe4297fd7c4ac7ffbfb0",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/numeric_contract_top.sv": "9599d7d96eb0a3381d23000940d583beb2dc7b2f60ddb5a2550986bc3df9cbfc",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_dma_operator_b1c_serial_output.sv": "c3729aeafc651a88cc8f50dcc723379c520c697d93addc89fe7e8fe1775967b1",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dma_operator_b13_meta_validate_compat.sv": "57ef8478b4ab6b921f3376c2f6c532c2167ba1e5e59e7d9d27f2a3a3280d7e43",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv": "edffe7db1757c20539c12fda658aa5dd82351d78f7c8ce81167c3748196b9877",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_accelerator_dispatcher.sv": "5a2acd416574069911ded66540b62313a01ae46fcb40b138b693073fda18d234",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/student_mini_native_dma_bridge.sv": "2bec75369ddc5bf3c6f5a0fbafbda6d58bd4e2d71d5d2cd9f977a65a669e3f97",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_litex_b0_top.sv": "70ebd3c9af5d49e7c55ce221b3b251fb983d4491e4ecbbd74cbceff9af6ac262",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_finalize_compat.sv": "93c0bf1801d6e8a0e8d3672c5119f219a5b7de00054f77b92422131536b1ed56",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b24_grouped_topk_antenna_litex_top.sv": "9d21f601945503a42a5451f6ac8943e523b27ab5bd07318a2c8f8cbc201218d1",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b3_p2_product_pipeline_top.sv": "2aa5ca6cf2c2c7f1b1001d2170f8e896357c6473727f4823a2db135a6c0f8c2d",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b12_p3_output_row_base_top.sv": "eafc0a91919d473e0e3d3af19fca168c0267b16529a617f1195367ab2cf915ba",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b15_p1_radix4_online_product_top.sv": "a27c83c4cb8aa6903967bce980740c8fb9672cdff8da4103afc91a0e2ef47b93",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b1_requant_top.sv": "53b57111481f8ba688cf4ccb802111dfe6bcbf688cb70a267899c653a488c878",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_expert_row_b16_down_product_cut.sv": "eea958915ca14e3e395023cc824d21c0c542e97876fb1419505bb0799696f39f",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b2_bf16_pipeline_litex_top.sv": "ab2aad8c706c5b7865a7d965f729ef9d766e8cab5bb4426ed9443099810f79f7",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_split_kv_b3_serial_output.sv": "cc170f706ae3600efdab7578abac34066d1eb02a15762bb18550e523feb74b09",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_p1_low_power_litex_top.sv": "df941872384558ab117c72f72babe5bf5b88c0e53ac477854874b8f49177351b",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_b8_online_accumulate_cut_litex_top.sv": "159b2eca98f26de29e3010459954ecd9e8650177875a3318631f9e70ad65b494",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/vortex_trace_physical_top.sv": "f1d2342a3b54a1cd33ae4fb704fe475877251143109771dd97676246ee8d4ea8",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/vortex_banked_large_sram_wrappers.sv": "ec85edb5b99cbcdad47ec94edcd72446d47ab7925205a2b375d26a540cd3c528",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b1_p1_product_pipeline_top.sv": "d6bca6dd1a8ec6dc3902abb0a6368d90f3779889d5c2bd9b3720c65ffe77b146",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_serial_compat.sv": "8c404722ef62b0a88ee51f4518f41f9cb718628b32ad1885764fffd930d8212b",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/cpu_wishbone_litedram_adapter.sv": "35e6c1beb0fb431f0c3b360f5a56c6b1e0844ffcec7b37bfc9e5260db6d57605",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15_sync_input_pipeline.sv": "95bcda8572459831341d397cd6cf327cb18c6c708a24c489c3b5f30d8718bb81",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/dma_128_adapter.sv": "1bbd04c3a3b1ecdfeebf7121df9f3793901323e5d2f815377b9e8e055f6a6f4c",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_p1_low_power_litex_top.sv": "d091b74fc7ef19331ab2b336f771e0c352a1c6ea82e9d30d2164a03fa55aab1e",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step_sync_radix8_compat.sv": "738d911fa2e1282b8c1629b3e46e8468e5b2b5301ad23ca8cf518a04bc16befa",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_trace_litex_b0_top.sv": "f683492bfbaba57c7d214defb086a6c1a25563981f2901cff8e43c6803db5882",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_wishbone_csr_bridge.sv": "cd68949a826b3ecc29c10e108fe8e2fa7ca26f3eb6fb2079f75c52c9ae8246b5",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_b6_merge_product_pipeline_litex_top.sv": "b7519490f647bf45511e3d6bac5525e39426f913800049a0345e215df544d7bb",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_m1_dma_compute_overlap_litex_top.sv": "74db6286ebb03e92e4a38743a575b62497803cc265d5ed0290974926ce6c5870",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_dma_operator_b1_requant.sv": "8e6501c0176411dc119e34b0c21e3068ec2d5270cf8c61a522494cc04f2083a6",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_split_kv_b3_product_pipeline.sv": "c00a7cd499117f8c661f9ac0c4111e4de9b34913b2d163c475a63cfe1ca1f08c",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/sram_1rw_seam.sv": "e389a8db519cc8669351c0c192000985bd0b1c117a335ff4c57c7277d927f0f1",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dma_operator_b14_page_token_base_cut.sv": "459438eba3248dba50a425f49a24d37e0fe81d2033825d11e41eadf3d4d89a9c",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_m1_weight_stationary_trace_top.sv": "23d8b9232af4d141ec92b15cb173827354b83cdf6e039d2dae621a2d30ee8bf4",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fixed_divider_rne_step_cut_pipeline.sv": "e24e64c23dd3f2d0de7a26e14f3ff2afaa7935f108ceb39bdc06182c4ece3c4a",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/vortex_physical_top.sv": "866a1a68e7340d5cc6cbad6368597fcc6e3285b6403b673eef7d357964d6a763",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step_sync_vector_grouped_pipeline.sv": "a7ddc6ca57ce56fbe3a1df04b1b990e2a9929d7bea351de3be02c593f1521504",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_low_digit_compat.sv": "8ceff9917582b092040645d6cc384523bdfc8f92fd2459b3c98a311c106da166",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_b7_online_exp_output_litex_top.sv": "05ed428f84a153638705691e5630e6dbf639402ac9c22f7b07413a64c21481a8",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_dma_operator_b4_divider_finalize_compat.sv": "425c5042e16ed25640d06ade4110e1fb088b2b07059aa06cd1baa117d97b27fd",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b3_divider_finalize_litex_top.sv": "9d6d352d4b54806fb3835b259efeb36b39ecbd6934b0ec553a226d08a4388c9b",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_litex_b0_top.sv": "ac7bcf96be60d5a190449ec1d28caf0fc182576afc42085b98cddfaaf4383ca0",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b17_p1_divider_step_cut_top.sv": "8cf22a492c42ccf68137475807762d23115ad94fa9d80e25add2718e496c5752",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_serial.sv": "0d0ceb6a1992541093e90d7802ea5583d6eb32e76e8c68f81fdaefc3f4d1cd62",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b1_p2_serial_output_top.sv": "30bf2414345dab0dfc9224443a27e5bf4df0468ca34c90b1693b7ebba83c7f7f",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_dma_operator_b13_weight_cache.sv": "e8bfa3719c1aa829780ccd4bbac58d2d2fc97aee6a8371fcbf1b351296b87184",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b5_exp_input_pipeline_litex_top.sv": "735baa9aab707a5fd6a90f92897f89ee0f39d2533f52c16ab6905a083c885070",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_split_kv_b4_serial_output.sv": "e37418898476ddd020b7656cd0a3fc3efaefcb6110897b3b8c874a01b5031ffe",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b4_score_finalize_litex_top.sv": "350a3eda49d83d99ba07fa014ded1c5d9a47d353db28ad79afb0d7250397267f",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step_sync_radix4_half_compat.sv": "7fbd83e95cc4af70ed8876b31c74cd5a299a61378842aadc942e2b13754300ab",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/vortex_command_adapter.sv": "b6f5e100a52fd1c2de34b33e7454e24c0cfb2c5cd0722b9d57f87cd239015bb5",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_trace_operator_b0_last_page_cut.sv": "45971bf4d2ba5edf7735973dbd5018b797f5f13d87c767133d900cf28f5d3303",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step_sync_radix4_pipeline.sv": "0bc2726b86716612909536cbd39da1e5db361df72fef9b210ea2b2ab4ec23b82",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dma_operator_b14_page_token_base_compat.sv": "65fde26ead1e55553a19f2e4d0be7e97d5594d440e16f77c306c2ebb60d098cb",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_microarchitecture_top.sv": "613d3f564281b9fd1608db13957daf82dc1fb1753da423e5e96e89b4cb3ea281",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_b5_scale_finalize_litex_top.sv": "e5f39b76e4b36bdb0cb5509c04a7e82cc1d46574f6826e5255c3deeaa48e4f65",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_b14_requant_product_cut_litex_top.sv": "1a56c85db45e059dc7c1ea072fcc75b181dddc48b12a0e6c5572c007005a54ae",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_dma_operator_b15_row_product_cut.sv": "5950e294ead9088668c11c18b7a16fd230584c64a117bfe638bbed521f56284a",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b17_divider_step_cut_litex_top.sv": "569964d8bd190b22ab88b7dfcdf8afe0bd4e67e493a906b79b6c745b38829eaf",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_p1_low_power_trace_top.sv": "b72f3ca429c309be63652f480ccf2386922430b3cb082cb019e5d50330cab050",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_b4_divider_finalize_litex_top.sv": "931e03b5399522f51803860eb9c03209fa97f9d2acfbb5f33474a395017781d9",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_b3_product_pipeline_litex_top.sv": "28743258b1283f705ea5022ab1f076962d9950a75e3c96c637d1523596ca9b60",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_product_compat.sv": "4a8033f4fbc34fb3d3b6a1326c2007bcf45c704b4879d0ab271e61f047aa41df",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15_sync.sv": "357f130e56638f80ce33872d324d2bbbe6f80e6cac4ee8e78f05f8fe3e47cf05",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_dma_operator_b2_bf16_pipeline.sv": "231ac05e81bf20196720456fc3a70cef0f0e2f7465c4ede500693073626a7d8a",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/sram_1rw.sv": "f27beeb145019960ad61f7c07d4f63aa3f095e7ad6a5a887200fd54dc6d3176c",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/silu_q11.sv": "6bd9af1f535021b68c6de120245ee2b677427ad6b9bd079c8a448269388b8256",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b21_p1_vector_half_product_top.sv": "da3b0b472ff746764e59841f268382f68cb2282e769c5fb3833c754d97d0e88d",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step_sync_product_pipeline.sv": "9b859e0efb889db9b78d818eb50fa0a7925681d4d0e94d6d5fb68657ed4ff6ae",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b8_p1_radix8_top.sv": "448679d87ddc40d0ce7dbb53ae305e5285333fce933d1f305b8e85d193c920df",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/valid_payload_isolator.sv": "ef3f7ba0ce80d5699cfbbf237a21bff65b9986c33e7bd2180e96e39f2ea2bd65",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b25_grouped_softmax16_litex_top.sv": "65482f71508417cccebe7300931f668b4b03ee243fc3afc71864fb76ad01e4f4",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/paged_address_gen.sv": "df3771c8b0120e069030d97deb235a53ec32aa8a387122631031491e8cd71179",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/softmax_merge_q_radix16_canonical.sv": "9780dba3a1ebd760498789daedef31b059d248e79336f2c84ac21801461cb9dd",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_product_pipeline.sv": "bf98200948456bb62f19a8c9dbb97bbdf4ed9656e93060a3ff78eaa3d448381e",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_b12_output_row_base_litex_top.sv": "b44ddac924416f96654ce622a7a7616434766db43967e320b548fc3e23ead07f",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b23_grouped_topk_litex_top.sv": "03b8dfdfb75db50b303c4f5473835ab5251c457b98044bf24061a5558f4775ad",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int8_dot.sv": "5dea9160ab7907de8d8e005c0fbac04b7a11118d3397203e8147d9efa6d78ea4",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step_sync_radix4_half_pipeline.sv": "ed115ff1d47f9c493a54420dfc110f84625b33cedb35f820ebf4f5ad38cfd01e",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_m1_weight_stationary_litex_top.sv": "43a85c04c4b7fa3159c00838474fb93e8e1f0ad5c3278161817e87788310c1c2",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int8_dot_serial_operand_product_compat.sv": "375e97ca4574436a7f27d7d0883fc2a6581dbce4dce2e8b76ee009848bf9eea2",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_b1_requant_litex_top.sv": "9a5348af97b015890f910e667aed7b2331ac9c070377599bbaaeaaf7e1ddbc6f",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15.sv": "bf1c8f22b02e995638411ece8feab8db11b051aab93b8760706bf722515fd5f8",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/stable_topk_grouped_pipeline.sv": "ba828392675f8b47e86d0a1c8556eb5601606b892075851551ffacf6f7a1a4b3",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/dma_128_read_reuse_buffer.sv": "ea2f21f5da990cbd37c055575b06e011a527b98fb3bad1df3070291e9a6be693",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b19_ready_invariant_cut_litex_top.sv": "3e4034a3ec2521e2f18f8d60e72a183feecf62750fd6b3e5428e26cd0a89f0c0",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_trace_operator_b0.sv": "5fadf7e042c7e9aba53459d8eca63a9661b78a808441c67f6421e31311f0bf06",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/ppa_sram_command_guard.sv": "3ad76354ae8ade30d0dd554ee2346a9281d04ae954bec0bb2565debf34dcc42b",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_student_mini_top.sv": "41049be5d963033f35aba57f86eb41f937ef7e8f5ea9f02345635776f8fc4efb",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/silu_q11_sync.sv": "3c7a9ff4bc5f37b764cac49201ace55a3a181b4e1f1b10d186a5605e8c94de68",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step.sv": "6455e2462a026ecba50150b375ac64b0d4cbfdf8f0756504d30c7b238f4f76be",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15_sync_input_compat.sv": "05940511eca27789c4ad5f0689b8f95ca5635910be034d7230536d99d9a8d86a",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_b3_requant_finalize_litex_top.sv": "bcd7085a0b9f31f88bfa409a688f5619eb755e9cecaa901c957d9a00a9c36bc1",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step_sync_radix4_serial_accum_pipeline.sv": "d5180e7313ba4bf1b85590887e0a1f778bcb19a86535ae06edddbd36f5093a0e",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_b9_weight_row_base_litex_top.sv": "76e967468716a2c3c24f9cb6c8e027cbd413fccbf25988c444c8f3cc1f4a6e20",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_b10_requant_low_digit_cut_litex_top.sv": "b2e8831bd3bd85d19f3db133340997fda4f3956331d876e268e348f9dfbc2c09",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/split_merge_reorder_b0.sv": "337b5ff90e8d5bda881eb131be038eecf37308b68d921e44c8688a975afef396",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b6_online_accumulate_cut_litex_top.sv": "2a976cee6e5ac5e94906cace5490cba064b52b8e3e60672ac0c408fa405eb31e",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_finalize_pipeline.sv": "e73e4de178ea592d2d0ff3df3b8bf57c4a270c55698b96849b98a0162dcf3750",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b9_pipelined_dot_litex_top.sv": "efdcc741321a28d2c0592c14b575ecd53ef3eece8b0d4be97530af09e9b572c5",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_p1_low_power_litex_top.sv": "aa27bfad1ec1cb01aaad64ee4ea5870fb20d9c977462f28b1a0131e80222b902",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b2_bf16_pipeline.sv": "18eb351403557a0c15fdda139a9ce4ed3028cf7c72ccdad4b8e0a1666ed04516",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/cpu_low_power_physical_top.sv": "ae6a511964ceb9a5f67f2830d40c865448a92f2badced00287c02dc52b3e60e7",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_dma_operator_b3_product_pipeline.sv": "da375d0df461f990de2fae5c7102d8c377ca033d59481db1c72f7f81437d2b67",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_b13_weight_cache_litex_top.sv": "f75906523432f15719b41de6737639cfb4e6bd118926ca60519c79eced57788d",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv": "33440f70ab46280a0ac345a29d0aec5b0f84bae495f70d3a45157dc6faa859a6",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_dma_operator_b0.sv": "c8c8c143ddc4c0f41485c245b052583034b4ad5a16df7087fdfdefb89c7fec5e",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dma_operator_b1_product_pipeline.sv": "d6699da2a77e45de8647874b996e642b3f16df0a8dfe84fe3c865a5fb40627e6",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b21_vector_half_product_litex_top.sv": "7250f73ca1a502d33d43f4a3fb14f926182c9d51538e31891b74e2bdecc18cd1",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step_sync_exp_output_pipeline.sv": "155349bbfa3abb80a3878483f10b7df6798b0d938878b150f9556bf01c679b7c",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_b4_weight_base_precompute_litex_top.sv": "6cbe14afc7eab1b5aec047a09d22706f01f9f9c3b1509d18cb94a508bff4e614",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b13_beat_width_litex_top.sv": "364aca3fc55522e8dfe04219a6b1dfe9be1f4659f66212a1b9966606b12e2ee2",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fixed_divider_rne_finalize_pipeline.sv": "2c02998a77e5c244f4f43887748bfd0db3e514dcf87d3e997cbb5d4df8ac0cd7",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step_sync_accumulate_cut_compat.sv": "6cf03ba45935946b9e14d012751ac410d2204135d55c2e56017f1b87e0d6cb45",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/softmax_merge_q_sync.sv": "4e7fc8ea4623aa83fe00565f46b39a21898bd142fc139a4b1cb39d488e15c1be",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dma_operator_b2_bf16_pipeline.sv": "7bccd29170a0c42d8f6c9d05d58324f6ddb1ed9e9898d373714f7a2a054e7f23",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_trace_operator_b0.sv": "47f513c2945e021d7a0759d135e24bc98935c86dff04664e16eee2b321431b4b",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_expert_row_b0.sv": "806f35f05311ecc5459c3fc5451054db10cddffea9723e9e0f73d25938246ef7",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step_sync_exp_output_compat.sv": "6f1fc3262f665c761f50edea4514cef3e272cd491d180529c985ca35d9a7f76e",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b1_product_pipeline_litex_top.sv": "eca295623a888a6e95cf1121484cb497bdfdb2d218924e825b8831201a016314",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b23_p1_grouped_topk_top.sv": "522c4c58d2d6486fe35aebb4ff05ce3e41621e3fabced2cdb1e9aa8a59f853bd",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/perf_counters.sv": "56f4ed6106b0ff2315ea4705640a12e268aea7359837e69d43a900fc5199214b",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fixed_divider_rne.sv": "9ed24c9510668cd595a42c23b52e517606faa3f2fb4324e3c4ed6db9bc380bae",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b16_weighted_half_cut_litex_top.sv": "182327d679322fc11d6f7a3d5c3e340c8f7f669d6b9ed5088d8be625747153f3",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_split_kv_b1c_serial_output.sv": "c314da6e1335180ee97545066eb6b3681673dcd771e9962019441442bef1983d",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_finalize_pipeline.sv": "65c0d06567fd740108ba35b3f7e7b1794c8c5fbcf0a7db24b2984d0b8bf036a2",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b1_product_pipeline.sv": "c33393a496371d5bba0a178f5d07d78efa6be2452d31301982d169fa96b84eb4",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_litex_b0_top.sv": "83926c396ccef20a0b18eb544ef51753dc5384a6ab1b9377041846f67c99c8a5",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dma_operator_b13_beat_width.sv": "89af3c5223515a98aac712808a39f3ca0ef5b5de4358425d758ae27d6b75ee3f",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/bf16_rne.sv": "680788d66e721d198d42550a5989962ec09ffe8e2dfc5842081144ac40a94cc7",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_dma_operator_b4_divider_finalize.sv": "009df20cc33b724df4f6d5efaf49a8582e734e973594824d579eb0a531fa01b8",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_b16_down_product_cut_litex_top.sv": "175c984110a1f01aee7a4d716a9a0fb8e61dd6aaa8fe207e829f2f972b2dd3df",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipeline.sv": "c3001c266e5f254a472d80ab1675c965c9c674cb9a7ec24208f56d80715cd4ba",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b10_divider_round_cut_litex_top.sv": "94b6847e04e324b43d3d8889ea733a1296426c556fef0efc5d4527a776c1290e",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15_sync_banked.sv": "cf01d2bc4faa1d7e35e3835871fdee9240fe003b65c5030de63e96d913628ef2",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_split_kv_b0.sv": "037e26181840a50be9ca1c4082d8897cf6d4f4e6a6d7f6d05942deee02c957aa",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b12_visible_cut_litex_top.sv": "9a4a3c8a8db77a2929bd20147ec507f8d387acec99b234004cc5b07b526b6989",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b2_p1_bf16_pipeline_top.sv": "aa9c5467d389aca222958bbd07ef5c5bf89443b3ccefc306d61f77fb1eac23cb",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fixed_divider_rne_finalize_compat.sv": "7f7630e87f6189f889f59bdfa901a7c258b405daf3434ee6089a6590a0545956",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/burst_dma.sv": "a5228d62ebcdb8b36085e6aa0e777e722607a4cf0f043ce6edd8bec5a7ed8b83",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv": "c856f0d31a8a6616c802ef114db1409a8f7872cc081df777a0e8fc445bb6f8b2",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_expert_row_down_requant_cuts_compat.sv": "a2a14cf98fde572bca9df232665ce8118dc50d6feabfaf47561775bc7d970dd5",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b25_p1_grouped_softmax16_top.sv": "0f8c8b07aa0c5cf39a68f97e2b9d036af29d68515d645832924eab0dfcab1ab0",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/cpu_microarchitecture_physical_top.sv": "f69f21a7f9ed7e0ad7d1670378f9a300052b1da07382f0d55a495a5f99f06ec6",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_b7_activation_product_cut_litex_top.sv": "0e245c8821449138bb88222c509c6034f1a7e64f17fd62f7c444cf5772792529",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/cpu_vexriscv_physical_top.sv": "c69b87397b6cd97f0ea8af49d7bcdefe7c6d401d170045a803626a983fc6f982",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b15_radix4_online_product_litex_top.sv": "ca6a54611a83ca51090b2ae9fc8f230abdd8a072e9f6aa0cf6f111d36dda92a8",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fixed_divider_rne_round_compat.sv": "3dbb75170c7fab1c3685488fda5577b34fe02e84e85b68df0eaec956ba4d6a0e",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_dma_operator_b16_down_product_cut.sv": "b56287ef07550de536a5f0a5ef462b19fccf7caf1bab181a3d6a07bdd71c658b",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_split_kv_b1_output_cut.sv": "b8ff6316b400b0c7c6035735ba859236fcbefc8f922471da3d7c25c3c484a602",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int8_dot_serial_pipelined_compat.sv": "f5c539c00ae31314d44b25965e5d3fb7285af0c7529c6119d6586099840171d8",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_b6_combined_scale_pipeline_litex_top.sv": "07e7750c01eeb026972f639b8e50bdf3f46aade24c66c44e49055e941549fd25",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dma_operator_b13_meta_length_compat.sv": "3fde10da3a784af904ffa149bb743ccf9b5331c8de0fce19ab329333ed049423",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step_sync.sv": "46cbb5314eb2f51191708b4d9103f79bdfdcb14614618963f467d5a1f1c7d70c",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b24_p1_grouped_topk_antenna_top.sv": "3533428d8ae8f8d4a659d8450fc9b077416ee2cfbd599c543c939114b1bb9a20",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv": "c4e49ba186abac473b6a8feadbe2d25ee2886527af2d85514ece02f326e9822d",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_b11_dispatcher_counter8_litex_top.sv": "e145489cc40ba68487f7806c22d6642510b17e9f2bf346d09fbcf85ec8b8a56a",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16_pipeline_as_serial_compat.sv": "8e65800921403f44761a4a18d618dd9d4e47123bb3bf9ede66d25842bce4382f",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/vortex_microarchitecture_physical_top.sv": "57c0991c5031b0dec3830aba0442c1cadde690165c43bdf14062ffd638eaf445",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16_pipeline.sv": "9bf405f5c87af298c75eef817e6cd6bb69127ffc7daf62d2c31c4bdd4434dd90",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_trace_operator_b0.sv": "2124ff15194c524c8ef869a7cfcdffd926e3ead57afa0511f064b52f5f78d4df",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_serial.sv": "d80f5c05b1688192904bc535f6f946e9fe5ea050d307c55df3f37be638b63075",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_b1c_serial_output_litex_top.sv": "5c34f95d5af8dc72f955bed97b59d861e5d3cc30c569a91bc71d0765b2cc450c",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b20_shared_softmax_vector_litex_top.sv": "910cafa2c20a628b4b38269c562ccc5d257ca6a62e34cc6348b2a60071ec4dbe",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dma_operator_b13_beat_width_compat.sv": "01f2bff751b1c371bdc25cb947e445d9df6bbe749afec5eb509c6107149bce83",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16_serial_pipeline_compat.sv": "4708a7bd8731cd920abfc99bd253e2072684bacc52669e7f8107c467678b462f",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b7_p1_page_validate_top.sv": "23da80fb5dede34dfa794cacb78d2733bfd6cb1ddccc72edc4ee0e90f249c60e",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b4_p2_divider_finalize_top.sv": "c5083528a482eebed071f7758c1656cb52c5d8c4ebea8d3c3d944cb7270484a6",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16_serial.sv": "fd5c290f145aaad35ea7c7f2e68b1e6310cbbe9bff7e93e93882eb90fb4fc26a",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_accelerator_dispatcher_counter8.sv": "2b712f173cc5616eba909fd6a43dadc505c0aaf17e6566fba540206a386b42b3",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b11_meta_length_cut_litex_top.sv": "a9d4af65977c815ca0e9ff80176004f10f490497feff0cf9c843ca77d2aa00e7",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/cpu_local_sram_endpoint.sv": "da4b350a0e2917ded8f87a2cf62a0fcf3513bd5a2b3b14aa5943acb78e6e8246",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_native_dma_bridge.sv": "1a1c5df084a6b2098e6d4b9c40603481648a51ec515f87bb3327796143a29a68",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_student_mini_vector.sv": "ef23eba1ca5c5f448050394a915b0f316644e7ffcbb1d75ae06ceb1793be6a88",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/rv_pipeline.sv": "ceb22e85e9b5fe58adba096bee3911f1c876f1094ca1183379a699ea6f70b690",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b13_p3_weight_cache_top.sv": "ff62d06baa9714b39f46d6eb93e63694d1ce0bc2fcbef1e26c9b9e447b6a231a",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b8_p2_online_accumulate_cut_top.sv": "fb8e3a2a38acabe6ab004fb7b14c0d913783e4fa2bb6c5b1988a4111f6234146",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/stable_topk_serial_baseline.sv": "146f6e60ad7446fabedbfaa5c9954c67ca0d85556d8f306127510dc82cd75980",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_expert_row_b2_bf16_pipeline.sv": "e20aaebc222e00e8f6fa30a0f135e63a92323524b51c2276d96ee0bdb7e91ed8",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/softmax_merge_q_radix16.sv": "63f0302cbe5871832d6b517ff923778129fcc25dbcb122e41c16c83267f7bd2e",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step_sync_radix4_compat.sv": "1c4abc8b32d91f93cf4bdfc88c7026bcb7a8617fbd45382286d803a447946569",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv": "f52872d46d6c2c0bd9d3cc280dc118b77f3b2ff9d54a9da5ae3affc896b687c1",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_b7_page_validate_cut_litex_top.sv": "901ba3ec6e319f1b2c2fdbc7452c943ab94c69435bbeba7159bcc6570228398c",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int8_dot_serial.sv": "ea3f743603da1329a7090fe9b55e5d4799c76c232b89fad8a92e010af53436b0",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dma_operator_b0.sv": "c13c2e0ce44d132ad0323284ec1632faea1e622f5a9d898cdf55a59db2aa9c35",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fixed_divider_rne_step_cut_compat.sv": "3232a3294707f1e0eaf43fdd72831d38117bd572d73eb3927d444bdb3e291eea",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_finalize_pipeline_compat.sv": "b687ee112b6f52b5e77ecf9dfcab5d3b5587245768394bc31504c23f58a88117",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b16_p3_down_product_cut_top.sv": "294888822ee37bebedde0a6ca8efd281e38020dc13505d7704537d59729b6c18",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_b15_row_product_cut_litex_top.sv": "669161e9e8c5168b1cf9852cb3a2a1a272941e23aef48f296c3015b7f49ab226",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_expert_row_b1_requant.sv": "1dbf903a1cdb13db9499258aeb7a01403e7f9ed2e9cb68fe7de24b5c9466ee22",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_dma_operator_b1_output_cut.sv": "f20b72334d575e649ed2dd951a7a1aa05a4495802eef9a6be014d1d06d41af2b",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dma_operator_b13_meta_validate_cut.sv": "f0cfb426174332f139b0682d124613bab61805ce658b494ebb8dc1c0ce315981",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/exercises/05-integration/05.01-ibex-accelerator/solution/rtl/accelerator_shell.sv": "dd757adb90ef1324fed153d9e70ec804f27d155bd767750f36c3b150287a7c3d",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/common.mak": "d3d02df67535b1f8bdeac67becc33a23f61ccbbffa7913a41e50749ac0f68e6e",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/sfl.h": "70dddc30be28dfa0c71cde7c8a375c8dc4cad20f1f3248d9834ae89158b36861",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/command.h": "e1dd8f88a972e477d929cc36061c44644e8e5548ddacf4c27b6d8e08a3c00e4c",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/linker.ld": "d946330ca4ffc9550556e73d2097f2ba0641561278e4e4fad8892068ab50a7a3",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/Makefile": "59a3c5eae748471d22bf7dfc985d2c027207c85ba2114be6623cf89cebf4aa55",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/main.c": "07a58f40057501db397966e392f7711f960917f45ce8e43d54b18fa3c7ca7763",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/readline.c": "aca25e2a9224f249b252b912586b3933c3893dd3469895d9eecc0598ee00b0d3",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/helpers.c": "c02b70c0ecade3771e053bc39c75949d892fb37e9cf46af5334d49e7f1b708e6",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/boot.h": "d29d40a82fba8d3ca27085aef9cd9f4b57b199929ba1ba0ac05c4a1639a563f8",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/complete.c": "eaafdadc046c1dcec2027c700f56e53f6af92074abb6dbb537b7b891346e92b7",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/sim_debug.c": "a31bd6b004369605c95477702d1b46f5db387aa2b9bd799c3254cf499c37a20c",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/boot.c": "4fd5a9800aedc76235ec4d92d9875f7b9d72bcb8472d56bbbb39981499e45ab8",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/complete.h": "95c2d2f6a42100af76add0836fb5a076f01b69078f3932d9e772f1ab673da2ac",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/linker-zynqmp.ld": "2a35f562c9a97af3b261450b21ae0b5d7feb1b2ba2a97e35414eff087f81994d",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/init.h": "20ff39cdc09ede97b282d6472716bec2a8c0eb01d019ffb5c21e4779ffcf2996",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/readline_simple.c": "e56427182720391f1e33c3e807231f01a1b616f9defbf702a08dd4f66e70d8b4",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/readline.h": "d15571b6466c6006b2334bf27b81c49427e37b5afbda5751562493212e588def",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/sim_debug.h": "3aff539fe53775dce66f0038faf7711786daa307f0283e847e302fb8db94441a",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/linker-zynq.ld": "d942535578e82ed5f885b7a1812b0c51c8d996bfc634caed34f41b2654c83847",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/helpers.h": "6758602d0c0f40e9b51c8796c31ae11d6968870a1ae4673945da1ec56b2123a4",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/cmds/cmd_litedram.c": "58177232d6332ddc09eee015b3f493c1f04dee4101fc79014dda2f7698aa4031",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/cmds/cmd_litesdcard.c": "fbc4be83d7ba3ba9fb2319a84fc1ca4c70cdacdf42462fb314318195b96eaf84",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/cmds/cmd_litesata.c": "f655126489a62bb641406af3d579423d2272930443f250bad3e1c7c5991b6d4f",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/cmds/cmd_i2c.c": "5bf189b5cbbec5f86d5000c2839241233e8fb8db0369a438a00a90a2c842df85",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/cmds/cmd_mem.c": "5f91c2c09d6e2ea20d96d4df2d8f034d8bd9bb355db9f0f326a00998ebe2a463",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/cmds/cmd_boot.c": "38a7826d5ba5e512b9e3202accd4542399fc4cdf656dfb071e76aef8f440d3a4",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/cmds/cmd_spiflash.c": "012492c37e00d700f10798528cc9eafbf29d0a93e74970fdf9c6d274e0312dc2",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/cmds/cmd_liteeth.c": "fc07fe947d2d360b3e565cc60eb0e5105aedf02807682c6fae3a71e2adeba8fe",
+    "/home/h18/course/cpu-src/litex/litex/soc/software/bios/cmds/cmd_bios.c": "22ff41125966337e812c5be216305e73fcbdbd01e862065ea67afc9313d95e54",
+    "/home/soclab/tools/verilator-5.040/bin/verilator": "491c95e1a949a3df1f370c9d39318e159d08b246edf4363fb42d05ea88f74dbe",
+    "/home/soclab/tools/verilator-5.040/bin/verilator_bin": "0849ce5581a3633582f15b7a987cde617da2d675a8a423a79331dc25a11c55a6"
+  },
+  "target": "VexRiscv_Full_4k",
+  "target_run_complete": true,
+  "baseline_count": 1000,
+  "same_rom_baseline_and_nano": true,
+  "reason": "Actual target transcript collected; independent token/state join, quality, physical and release gates remain separate",
+  "elapsed_seconds": 89.51026914801332,
+  "artifacts": {
+    "console.log": "14e33e4fe71890ca4c3acf58950aab7068e9bce557a21076a871d917a1995b71",
+    "build.log": "c4ce2f3ea165c4ea1f90816c99e21e92aea0312c130b7223651b9d7110d5548e",
+    "loader.bin": "f3d0588f1b973209606e3e24639703951cc6a31800ee9e4acf7c27b66844f426",
+    "heartbeat.json": "6397fc33163191aef7dc545fa2f8d4f2ad1b17eb1dbe0c45b0149d218d50a794",
+    "inputs.json": "e3939e7d960d1b563762cbe958a6d81ffe8626f0c84c2ab969ac5e9efbac94b2",
+    "soc/software/bios/bios.bin": "b57d0e4ad2a74750843af1965ea8ab145977a63e2dcf41ee4b16f8b30af98aba",
+    "soc/gateware/obj_dir/Vsim": "769eee8eda0bf91d271a04c2129c75d98a6fbdb6bf1a28621b13caf577ae6820",
+    "soc/gateware/sim.v": "7e1dc7461cdc118e91086ca5f0e0624eca66db188f80772f4377c0deea315d5a",
+    "soc/csr.csv": "9cfed5386aa8c77f227c57187b2a6b124e9424e46c33586bb690934d2c79a242",
+    "soc/gateware/sim_mem_4.init": "3ed809603caccaa90dc6a402fe4addf667c9b95cb5ae3735a97a623064e73787",
+    "soc/gateware/sim_mem.init": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+    "soc/gateware/sim_mem_3.init": "98d026f7b049da8a36df8b8d1a087899a1652096d1158c9c543cf157355a5435",
+    "soc/gateware/sim_mem_2.init": "b5a62116545f906db3d346047458262bcd948dee694826418a1fe0bf2430698a",
+    "soc/gateware/sim_mem_1.init": "aa0e61756f9f061f0f3e136bcbdeabe3234fc7b5fb1ffd6889568a094e4b642d",
+    "soc/gateware/sim_sram.init": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "soc/gateware/sim_rom.init": "6ab0d0ed28490c5aa655a30a254832fcb26bac43ebf5287ba0aef8add539cecd",
+    "soc/gateware/build_sim.sh": "9f6add54a3600110e57be89c9ddd67a165866b978dbb0cb6617265fd64c5e5fb"
+  }
+}
+======== inputs.json head
+{
+  "bindings": {
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/scripts/run_student_mini_combined_cpu_v2.py": "437636b8f7029b1dbc265fae4348fd840ee9ff27f4f4b0af6f5895797e8f78bb",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image-local/manifest.json": "5b20bf6d604ef01fa2ec246efdd446c6580a734cd28383d65beb3e751db4bef9",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image-local/image.bin": "2b9df4e33f76f4b72ebf4898ed5fab4bb4f126daa804f4c3ef1a18218100cae4",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image-local/student_mini_native_image.h": "4c5d254098e3cde7c7d16ba0d15f644390602ef2fc1f428c353d0c53e6814cf6",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/litex/soc.py": "a5febdd74d8c7f7603f973dfc40aaac019f0e5c7fee2db2d474d5fd7633e2265",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/litex/bios/Makefile": "b47564c5ad430b1d83a8b85174aa70e9d9aa1129f85584a00a1873f09315093f",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/software/student_mini_native_nano.c": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/software/operator_scalar.c": "0033aeca594b264570c6d4ddfd03d11bb4c3c69e7d3b6238970a4120c065c910",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/vexriscv-profiles/VexRiscv_Full_4k.v": "1ee38dc4b0f3a2ce08de9df1f8e2bb8fceb628a89adb7f624f38ae44cebe9fcc",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/litex/native_nano_bios/student_mini_native_session.c": "ba182e227fbacbbad8d71916c78e67191f954b925e010264e4d65d79b27518ce",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/litex/native_nano_bios/Makefile": "65e54b7408f6c071b9c981b97b1435c43e300b87020793afb5d275d48121b439",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/litex/combined_mini_bios/Makefile": "07aa1a70089c588223ed1731aa3261e56
+======== console.log tail
+
+STUDENT_NATIVE_TOKEN step=5 token=56 elapsed_cycles=0:7344044 hidden=3f9f,bf96,bfc8,c006,3f7f,bfe1,bfb8,c008,3ffd,3fce,bf4a,be2b,bfe4,bf99,bf81,402a logits=bf5e,bdff,3d44,be9d,c092,3f29,3f00,beb0,3fdc,3ecc,bea0,bf3e,bdc9,be5a,3f0f,404c,4041,bf39,bf28,be96,bf2e,3e17,3cd6,be0b,3e51,bde7,3f54,3f00,3e98,3d14,3fd7,3efe,bcb6,3f0d,bf31,3edb,3e1b,3f2c,3e03,bf6a,bf19,3f00,3cef,bd1a,3f36,beb1,bf4b,be23,bf4b,3dc9,3f69,3ff5,c039,bf4b,bdb3,be0f,415f,bee3,c09d,bf27,3eb5,bf54,bf64,3ea1,3e54,bc9b,3e1b,3f53,bf02,3ff2,bf56,4008,be92,bf3e,3eb1,3e88,bae5,3f65,bf1b,bed1,bee0,be73,3e9a,bebd,c09c,3e82,bfc5,3e3f,ba8f,bdde,c047,3dde,405f,3e8a,3e9f,bde9,be32,3ff2,bf31,3eec,becf,3f4b,3dc9,bd24,3f27,3ef3,3dca,bf33,bebb,3dce,beef,bec8,3d77,be6b,be29,bf55,bf21,bd2c,bf01,3f1a,bf62,3dff,3ead,bf37,be04,3d56,3ecd,3e90,bfbd,bd13,bd3f,be26,beb9,bfc7,bf2d,3e9e,be83,3ef8,be40,bf26,3ee0,3d04,3edd,3db8,bece,be86,3e5a,be3f,bf0e,bf40,bf55,3f85,bf5e,3f3f,be4a,bf88,bd6a,3ee7,3f21,bcd3,3f2d,bf34,be6b,3eb0,bf84,bfcb,3d90,3f3c,bfb4,bc33,3e12,bf08,bd9e,be1f,3d8a,3f09,3f23,3e31,bd41,3d83,3c96,bf86,becf,bf5a,3e81,3e81,bf05,3e94,3f37,beeb,3e5a,beaf,3d96,3f74,3f1b,3f18,beed,bf51,bdac,3f55,3e01,3f35,bf8d,bf62,bf81,3e19,bf0e,bea7,bf04,bce3,bd3a,bf16,3ccf,bebc,3f12,bea4,3ec6,3e8b,3e29,befb,3e19,bec6,beba,3dbb,bf08,bf18,be1b,3e0f,bdca,3f15,3e30,bdcc,be82,3e3f,bf4a,3efd,3ece,be86,3eda,bede,be03,beaf,3e00,bdff,3e44,be99,bdbd,be37,be69,bc7a,3eb3,bedc,be5e,3e8a,bea5,3d81
+
+STUDENT_NATIVE_TOKEN step=6 token=71 elapsed_cycles=0:8129987 hidden=bfbd,3f96,bfbd,bf81,bf84,bea8,bfcf,3fb0,c032,3e10,3f97,4015,bf68,c025,3f8f,4005 logits=bebb,bff0,be90,bec0,3d99,bf3b,bfad,bebf,c018,bf8e,bf9d,bf6b,bee0,becf,3e94,3fc5,401d,3c98,bf7e,bf90,bfa5,bfc5,bf26,3f8d,bd3b,bf97,bf3c,bf32,bf0f,bf1f,3fcd,bef8,c005,bebd,bfd8,bee9,becf,bf7f,bef6,bf74,bf94,bf0f,bfb8,bf73,be89,bfef,bf9d,bfc8,bfc6,bf95,bd9f,3e26,4031,bf1d,bed2,bf2a,3fa9,bf83,4072,bd7b,bf65,bfc0,bf3d,bb6f,bf5d,be81,bec2,3fcc,c025,c0a2,bf7d,4159,bf42,c082,bed1,bf85,bf5f,bf30,3df5,bf64,bf31,bfc0,3fee,bf9e,c097,bf18,be71,be1c,bf8b,bf1d,c023,3e70,c02e,bf10,bf43,bf5e,bed7,404b,3db2,bf4f,be74,bf2e,bf7b,bf84,be11,bf8f,bea1,bf52,befb,4017,bf49,bf47,3d8a,bfbc,bf7d,bf0e,bfc1,be29,bf80,bf6e,bf29,bf03,bf66,bfd4,bf2f,bf4b,bfb0,bf8c,bf49,bf23,bf2a,bf67,bf56,bff1,befe,bf97,bf30,bf11,bf70,bf84,beb4,3dba,bfbc,bf06,bf73,be4b,bf58,bf6b,bf2a,bec4,bf5d,3d64,bfc1,bf1e,bf65,bf09,bfd2,bd7f,bf51,bf60,bf67,3d7d,bfca,bf10,bebc,bf1e,bf8a,bf10,bf2f,bf67,bfa3,be12,bf71,bfae,bee4,3e14,bfde,bed5,bcc8,be5a,bfb3,bfc4,bf99,bf63,bf28,bedc,bf87,bf60,bf89,bee9,bf73,bf71,be82,bdf5,bf58,bf81,bfa9,bf0e,bf72,bf27,bf1a,bf2c,bfb6,bec4,bf87,bee6,3e65,bfa6,beba,bfaa,be88,bfa4,bf53,be28,bf8e,bfa9,bf93,bf8c,bf7d,bfa8,bf41,bf66,be8e,bed0,c02e,bf73,beec,be96,bf69,bed4,bfd1,bfae,bf41,bedc,bfde,bf8c,bee7,3eb7,be19,bf17,bec3,bf3f,bf22,bf54,bfa3,bf74,bee0,bf3d,bf89,bf3b,bdb5,bf4b,bf86,bf1c,bf1c,beee
+
+STUDENT_NATIVE_TOKEN step=7 token=51 elapsed_cycles=0:8938627 hidden=3d59,c012,bef4,3ff9,402b,bf77,3f08,bf9f,c041,3ff3,be1c,3f85,4013,3ed7,3f3b,3f5f logits=c01f,c045,c054,c009,3fca,c05d,c047,c024,3f9e,c01d,c02c,c04d,c00a,c03d,c02d,bf6c,3ea9,c03a,c04d,c04d,bffb,c064,c030,bff5,c050,c00d,c05e,c068,c05d,c030,3fd6,c06f,c024,c016,c041,c00c,c024,c05a,c04d,bff2,c04a,c03f,c04b,c023,c07d,c047,c01f,c076,c010,c00a,c08b,413f,c078,c067,c05e,c044,bf05,c045,c078,c02c,c044,c04b,c028,c018,c047,c065,c071,c0a6,3f4b,3f5b,c005,bf5e,c04e,4011,c06b,c043,c07a,c02d,c002,c011,c029,c06a,4085,c036,be8e,c020,bfce,c053,bfdc,c015,3f3c,c051,3f1e,c013,bfe5,c01e,c05f,3fff,c05c,c015,c037,c018,c053,c02f,c056,c024,c024,c04d,c02c,4007,c055,c007,c01e,c038,c024,c022,c02d,c025,c003,c05f,c01e,bfeb,c07c,bfde,c013,c020,c044,c019,c06c,c068,c063,c03d,c060,c03f,c04b,c030,c045,c090,c025,c001,c06b,c020,c05e,c01c,c019,c01d,c00a,c05d,c004,c027,c026,c060,c032,c08a,c033,c02b,c049,c033,c05d,c052,c06c,c02d,c046,c02b,c040,c015,c02e,c024,c04d,c069,c078,c04b,c02e,c036,bffb,c05a,c02a,c003,c03b,c01f,c087,c083,c030,c05d,c048,c00a,c01c,c057,c034,bfd7,c014,c00e,c00f,c04b,c018,c052,c034,c052,c011,c03e,c04b,c091,c043,c00b,c003,c05c,c030,c04d,c024,c03f,c01d,c04d,c06c,c04c,c04c,c029,c014,c049,c024,c03a,c020,c023,c016,c08c,c035,c046,c050,c04a,c06d,c03e,c030,c04b,bfec,c030,c033,c027,c005,c02a,bff6,bff1,c073,c031,c06a,c067,c034,c04c,bfc6,c055,c052,c02e,c056,c043,c026,c011,c022,c01c
+
+STUDENT_NATIVE_TOKEN step=8 token=82 elapsed_cycles=0:9762876 hidden=bf4d,c013,c02f,bfda,3fcf,be08,4007,3fe3,bf06,3e54,3fe7,3fc3,3f97,3f92,bfe0,3f5a logits=c026,c010,c018,bfc1,c0c9,c061,c023,c004,3f79,c01f,c00b,bfad,c00a,bff4,c036,bf5b,bf9c,c03d,c00c,c001,bf99,c036,c022,be1e,c00c,bfea,c013,c008,c04f,c01e,be13,c014,c010,bfd5,bfd5,c00f,bffb,c01d,c00f,bfb8,c023,c064,c026,c009,c04c,c024,c009,c028,bfcc,c000,c01c,404a,bfd4,bfb8,c00a,c013,bf30,c000,3f46,c001,bfd3,c018,c018,c015,c03a,c034,c01c,3f9c,3fc6,3fc5,bfb9,3f8a,c023,3e52,c003,c03a,bf9a,c029,c007,c047,c01f,c023,413e,bfc8,c004,c02d,bfd6,c034,bffc,c024,3f96,c038,3fe0,c003,bfdb,c02c,c030,c059,c020,c011,c012,c012,c004,c025,c00b,c029,c016,c00a,bff6,3f89,c068,c005,bfef,c00e,bfd8,c00a,bffc,c009,bfdd,c006,bfad,bfae,c01a,bfc2,c00a,c003,c00f,bfe8,c01b,c035,bfe1,c045,c02c,bfde,c025,c00d,c00d,c02c,bfb3,bfcf,c00a,c00f,c017,bfe4,c00c,bfe0,bff8,c036,c013,bfe0,c006,c018,c02e,c04b,bfd3,bff9,c026,bfe0,c01e,bff4,c03a,c004,c01e,c029,bfbb,bf93,c017,bfe4,bfe3,c00c,c003,c00f,bfdf,c002,c015,c037,c028,c01e,c031,bfe7,c020,c014,bfd8,bfd1,c040,c00a,bfe5,c028,c018,c019,c009,c005,bfb3,c020,bfe4,c023,c006,bffc,bfd1,c020,c000,c01c,c00d,c019,bfe2,bffd,c02e,bfed,c027,bfd3,c024,bfb3,c00a,c033,c006,c00a,bff0,bfd4,bff0,c022,c000,c014,bfe3,c017,bfeb,c00e,bfe5,c006,c040,c003,c016,c021,bf94,c004,c029,c022,c001,bffc,c01a,bfd9,c01b,bffe,bfea,c01b,c022,c02c,bf5d,c03d,c04a,bfcf,c007,bfbe,c028,bffd,bfff,c01e
+
+STUDENT_NATIVE_TOKEN step=9 token=8 elapsed_cycles=0:10606885 hidden=3fc7,c03a,bd87,bf37,bf04,c022,3fd1,bfc9,3f21,bf93,bedc,3f86,3fc8,c028,bef4,bfd3 logits=c070,c062,c071,c086,407f,c090,c085,c074,4131,c069,c098,c083,c098,c096,c079,bf1c,c01a,c091,c09f,c068,c060,c080,c071,bfa2,c087,c055,c05d,c086,c08c,c09b,be96,c04e,c087,c01c,c073,c08b,c064,c086,c078,c060,c097,c0a1,c0b5,c087,c07c,c06e,c099,c088,c095,c082,c05a,3fb3,bf7b,c094,c042,c090,3fa2,c09f,c076,c09c,c042,c0a2,c083,c087,c07b,c0a1,c0a8,3e87,3f32,3e02,c052,c09b,c088,408d,c08b,c094,c04b,c041,c083,c091,c067,c0ae,3f9c,c06b,bf6d,c062,c0a6,c096,c05a,c090,bfa2,c0a5,bfcb,c072,c036,c095,c09b,c083,c099,c086,c096,c037,c067,c019,c03f,c088,c06f,c0aa,c08d,bf82,c081,c086,c073,c08b,c04b,c0b3,c086,c076,c04f,c077,c077,c033,c071,c065,c047,c07c,c099,c01f,c0b2,c091,c045,c07a,c08c,c09f,c096,c08d,c080,c05d,c00d,c088,c0a6,c08e,c06c,c083,c08a,c0af,c08a,c0a5,c05f,c07c,c088,c080,c090,c05f,c053,c088,c088,c042,c06e,c023,c070,c067,c09e,c03b,c094,c097,c0a4,c05e,c067,c08f,c075,c07e,c039,c08c,c091,c086,c081,c09e,c0b1,c05f,c066,c09f,c08b,c05f,c06d,c092,c066,c092,c070,c092,c081,c062,c05a,c061,c056,c05f,c081,c0a5,c05c,c04f,c0b0,c079,c092,c08a,c090,c064,c08d,c060,c088,c077,c06f,c088,c081,c091,c05a,c077,c038,c03a,c07b,c08f,c064,c093,c033,c074,c044,c0a0,c0ac,c08e,c08b,c07a,c09b,c0a7,c061,c056,c085,c059,c056,c074,c070,c065,c081,c088,c03d,c062,c05a,c08c,c026,c098,c095,c042,c066,c086,c081,c053,c08e,c051
+
+STUDENT_NATIVE_TOKEN step=10 token=4 elapsed_cycles=0:11471084 hidden=3f32,3e09,3fc1,401d,bfe7,3eea,3fe4,bff4,c026,3f82,bf9d,3fab,3f21,bfd9,3fbb,c013 logits=bfbe,bfe0,bfea,bfff,414b,bff1,c008,bfd6,402d,c000,bfee,c003,c006,c010,bff9,c030,3f39,bfe7,c003,bfed,bfcf,bfc7,bfef,3f5a,bfe1,bfd4,c001,c007,bfef,bffd,bf7b,bfb4,c002,bfd8,bfbf,c018,bfcd,c00a,bfcd,bff2,bfcf,c007,c020,c01e,bfe4,bfe3,c014,c00a,bff3,c016,bfec,4027,bf78,c00a,bfea,bfde,c0be,c015,bfaf,c008,bfba,bffb,bff4,bffe,c011,c017,c02a,c063,3fa9,c0c2,bfc5,c00e,c00d,3f96,c00b,bfcd,bffb,bfb3,bfb5,bfe9,bff4,c024,c086,bfd5,3fdb,bff0,bff0,bffd,c001,bfea,c082,bfee,c07d,bff4,bfce,bfd0,c011,4000,bffa,bfe5,bfde,bfc9,bff1,bf87,bfea,bfe4,bfe2,bff3,c009,bec4,bfc1,c002,c017,c005,bfda,c01b,bfbc,bfe4,bfb4,bfee,bffc,bfca,c001,bfd6,bfb6,bff0,c013,bf90,c018,c001,bfd8,bfa0,bff9,c003,bffe,c000,bff7,c001,bfb4,c00b,c025,c019,bff8,c005,c02a,c012,c010,c012,bfce,bfec,c014,c00d,bfb1,bfdb,bfd1,bfb6,c001,bfc8,bfe4,bfbd,bfc7,bfdd,bff7,bfae,c00d,bfce,c022,c001,bf9b,c01b,c00b,bfba,bfda,c00d,bffa,bfce,c019,c00b,c014,bff7,c011,c007,c00c,bfe8,bfc4,c00d,bfcd,bfff,bff6,bfc1,bfd2,bfe1,bfe5,c00b,bfee,bffb,bfe2,bffa,bfb7,bfbc,c049,c01e,bfed,bffa,bfe8,bff0,bfde,bfed,bffc,c00d,bfc8,bfee,c00f,c002,bff9,c00b,bff7,bfdc,c003,bfde,bfec,c018,bfe0,c014,bfb5,c011,c035,bffb,c00a,c00b,c01c,c01f,bfee,bfc9,bfc3,bfe7,bfec,bffc,bfde,bfd8,bfee,bfea,bff6,c008,bff2,c010,bfd1,c012,c006,bfc0,bfe3,c002,bfd0,bfc6,bffd,bfe4
+
+STUDENT_NATIVE_OPERATOR op=1 cycles=0:307038
+
+STUDENT_NATIVE_OPERATOR op=2 cycles=0:896678
+
+STUDENT_NATIVE_OPERATOR op=3 cycles=0:1899213
+
+STUDENT_NATIVE_CPU_COMPLETE count=11 p1=1 p2=10 p3=40
+======== sim_rom.init line count
+12496 /home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/combined-cpu-v2/6203247cf64b47341f28bb5db7b5cbef558bbc5114647fcb632a66d7ca4d76cc/soc/gateware/sim_rom.init
+======== native image manifest
+{
+  "segments": {
+    "weight.attention_ckv": {
+      "offset": 0,
+      "size": 128
+    },
+    "weight.attention_index_k": {
+      "offset": 128,
+      "size": 128
+    },
+    "weight.attention_index_q": {
+      "offset": 256,
+      "size": 128
+    },
+    "weight.attention_kpe": {
+      "offset": 384,
+      "size": 64
+    },
+    "weight.attention_norm": {
+      "offset": 448,
+      "size": 16
+    },
+    "weight.attention_out": {
+      "offset": 512,
+      "size": 128
+    },
+    "weight.attention_q_nope": {
+      "offset": 640,
+      "size": 128
+    },
+    "weight.attention_q_pe": {
+      "offset": 768,
+      "size": 64
+    },
+    "weight.down": {
+      "offset": 832,
+      "size": 512
+    },
+    "weight.embedding": {
+      "offset": 1344,
+      "size": 4096
+    },
+    "weight.final_norm": {
+      "offset": 5440,
+      "size": 16
+    },
+    "weight.gate": {
+      "offset": 5504,
+      "size": 512
+    },
+    "weight.lm_head": {
+      "offset": 6016,
+      "size": 4096
+    },
+    "weight.moe_norm": {
+      "offset": 10112,
+      "size": 16
+    },
+    "weight.router": {
+      "offset": 10176,
+      "size": 32
+    },
+    "weight.shared_down": {
+      "offset": 10240,
+      "size": 256
+    },
+    "weight.shared_gate": {
+      "offset": 10496,
+      "size": 256
+    },
+    "weight.shared_up": {
+      "offset": 10752,
+      "size": 256
+    },
+    "weight.up": {
+      "offset": 11008,
+      "size": 512
+    },
+    "rtl.p3.layer0.weights": {
+      "offset": 11520,
+      "size": 2304
+    },
+    "scales.fp32": {
+      "offset": 13824,
+      "size": 76
+    },
+    "tokenizer.offsets.u32": {
+      "offset": 13952,
+      "size": 1028
+    },
+    "tokenizer.bytes": {
+      "offset": 15040,
+      "size": 314
+    },
+    "user.utf8": {
+      "offset": 15360,
+      "size": 11
+    },
+    "prompt.tokens.u32": {
+      "offset": 15424,
+      "size": 32
+    },
+    "generated.tokens.u32": {
+      "offset": 15488,
+      "size": 48
+    },
+    "kv_cache.bf16": {
+      "offset": 15552,
+      "size": 2048
+    },
+    "descriptors": {
+      "offset": 17600,
+      "size": 256
+    },
+    "operator_scratch": {
+      "offset": 17856,
+      "size": 1048576
+    }
+  },
+  "scale_order": [
+    "attention_ckv",
+    "attention_index_k",
+    "attention_index_q",
+    "attention_kpe",
+    "attention_norm",
+    "attention_out",
+    "attention_q_nope",
+    "attention_q_pe",
+    "down",
+    "embedding",
+    "final_norm",
+    "gate",
+    "lm_head",
+    "moe_norm",
+    "router",
+    "shared_down",
+    "shared_gate",
+    "shared_up",
+    "up"
+  ],
+  "scale_index": {
+    "attention_ckv": 0,
+    "attention_index_k": 1,
+    "attention_index_q": 2,
+    "attention_kpe": 3,
+    "attention_norm": 4,
+    "attention_out": 5,
+    "attention_q_nope": 6,
+    "attention_q_pe": 7,
+    "down": 8,
+    "embedding": 9,
+    "final_norm": 10,
+    "gate": 11,
+    "lm_head": 12,
+    "moe_norm": 13,
+    "router": 14,
+    "shared_down": 15,
+    "shared_gate": 16,
+    "shared_up": 17,
+    "up": 18
+  },
+  "prompt_tokens": [
+    1,
+    2,
+    5,
+    5,
+    5,
+    5,
+    111,
+    3
+  ],
+  "question": "根号5=？",
+  "model_config": {
+    "name": "student-mini-v1",
+    "layers": 1,
+    "hidden": 16,
+    "heads": 1,
+    "kv_latent": 12,
+    "experts": 2,
+    "active_experts": 1,
+    "intermediate": 16,
+    "vocab": 256,
+    "context": 32,
+    "max_generated_tokens": 12,
+    "d_nope": 8,
+    "d_rope": 4,
+    "indexer_dim": 8,
+    "value_dim": 8
+  },
+  "max_generated_tokens": 12,
+  "tokenizer_special_tokens": {
+    "PAD": 0,
+    "BOS": 1,
+    "USER": 2,
+    "ASSISTANT": 3,
+    "EOS": 4,
+    "UNK": 5
+  },
+  "contains_expected_tokens": false,
+  "status": "DEVELOPMENT_ONLY",
+  "target_execution": false,
+  "formal_baseline": false,
+  "bindings": {
+    "build/student-mini/native-nano/876398eac822028468e275044f350988a847429d5c3a2f3aed2be1e74ca47572/candidate.json": "f7c5488c4a6958a58ef8c65ec8910c6ee1f29b12f1fdce6bd8fd17e7ba2869e7",
+    "build/student-mini/native-nano/876398eac822028468e275044f350988a847429d5c3a2f3aed2be1e74ca47572/inputs.json": "1907fbdd67992819acab34f0c0822556a06654fc567e341610b8c80be4ff9be1",
+    "build/student-mini/native-nano/876398eac822028468e275044f350988a847429d5c3a2f3aed2be1e74ca47572/ptq.npz": "809472c0b65cab930dbf05254f23bf6dd4a13f3b6b6ee76f08e4c086a9446b74",
+    "scripts/export_student_mini_native_image.py": "0b7d692367010b4b3b72e723f63917916cea9038b1b3c849a85e7ab05b0f5ed9"
+  },
+  "image_sha256": "ac09f07caeb1085ea267869a47dbe088da8f0420bc6711b8030da00e727cb6d3",
+  "size_bytes": 1066432,
+  "lineage": "ptq-reconstruction"
+}
+======== native image host-golden
+{
+  "kind": "host-reference-only-never-target-input",
+  "tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+  ],
+  "text": "我无法获知实时天气。",
+  "token_sha256": "420033bddbc7de6532338a433a8bd07d50a683ba8c4322245012e254dbe60aac",
+  "image_sha256": "ac09f07caeb1085ea267869a47dbe088da8f0420bc6711b8030da00e727cb6d3",
+  "manifest_sha256": "51ec66d2e4fa03d11b250ed612926ef86f029959ef17fdaa78f7c560f562d37d"
+}
+======== image header head
+// Generated input-only native Nano ABI. No expected token array.
+#ifndef STUDENT_MINI_NATIVE_IMAGE_H
+#define STUDENT_MINI_NATIVE_IMAGE_H
+#define COURSE_STUDENT_MINI_NATIVE_NANO 1
+#define COURSE_NANO_IMAGE_PRESENT 1
+#define COURSE_NANO_PREFILL_TOPK 4
+#define COURSE_NANO_PAGE_SIZE 4
+#define COURSE_NANO_MODEL_LAYERS 1u
+#define COURSE_NANO_MODEL_HIDDEN 16u
+#define COURSE_NANO_MODEL_HEADS 1u
+#define COURSE_NANO_MODEL_KV_LATENT 12u
+#define COURSE_NANO_MODEL_EXPERTS 2u
+#define COURSE_NANO_MODEL_ACTIVE_EXPERTS 1u
+#define COURSE_NANO_MODEL_INTERMEDIATE 16u
+#define COURSE_NANO_MODEL_VOCAB 256u
+#define COURSE_NANO_MODEL_CONTEXT 32u
+#define COURSE_NANO_MODEL_MAX_GENERATED_TOKENS 12u
+#define COURSE_NANO_MODEL_D_NOPE 8u
+#define COURSE_NANO_MODEL_D_ROPE 4u
+#define COURSE_NANO_MODEL_INDEXER_DIM 8u
+#define COURSE_NANO_MODEL_VALUE_DIM 8u
+#define COURSE_NANO_SEGMENT_WEIGHT_ATTENTION_CKV_OFFSET 0u
+#define COURSE_NANO_SEGMENT_WEIGHT_ATTENTION_CKV_SIZE 128u
+#define COURSE_NANO_SEGMENT_WEIGHT_ATTENTION_INDEX_K_OFFSET 128u
+#define COURSE_NANO_SEGMENT_WEIGHT_ATTENTION_INDEX_K_SIZE 128u
+#define COURSE_NANO_SEGMENT_WEIGHT_ATTENTION_INDEX_Q_OFFSET 256u
+#define COURSE_NANO_SEGMENT_WEIGHT_ATTENTION_INDEX_Q_SIZE 128u
+#define COURSE_NANO_SEGMENT_WEIGHT_ATTENTION_KPE_OFFSET 384u
+#define COURSE_NANO_SEGMENT_WEIGHT_ATTENTION_KPE_SIZE 64u
+#define COURSE_NANO_SEGMENT_WEIGHT_ATTENTION_NORM_OFFSET 448u
+#define COURSE_NANO_SEGMENT_WEIGHT_ATTENTION_NORM_SIZE 16u
+#define COURSE_NANO_SEGMENT_WEIGHT_ATTENTION_OUT_OFFSET 512u
+#define COURSE_NANO_SEGMENT_WEIGHT_ATTENTION_OUT_SIZE 128u
+#define COURSE_NANO_SEGMENT_WEIGHT_ATTENTION_Q_NOPE_OFFSET 640u
+#define COURSE_NANO_SEGMENT_WEIGHT_ATTENTION_Q_NOPE_SIZE 128u
+#define COURSE_NANO_SEGMENT_WEIGHT_ATTENTION_Q_PE_OFFSET 768u
+#define COURSE_NANO_SEGMENT_WEIGHT_ATTENTION_Q_PE_SIZE 64u
+#define COURSE_NANO_SEGMENT_WEIGHT_DOWN_OFFSET 832u
+#define COURSE_NANO_SEGMENT_WEIGHT_DOWN_SIZE 512u
+#define COURSE_NANO_SEGMENT_WEIGHT_EMBEDDING_OFFSET 1344u
+======== cpu v2 header script
+"""Header compatibility for the v2 (question-independent) CPU firmware.
+
+The v2 firmware reads the prompt length at run time and never references the
+per-question macros below; every other line of the generated image header
+(segment offsets, model shape, scale indices, special tokens) must be identical.
+"""
+import re
+
+QUESTION_MACROS = ('COURSE_NANO_PROMPT_TOKENS', 'COURSE_NANO_SEGMENT_PROMPT_TOKENS_U32_SIZE',
+                   'COURSE_NANO_SEGMENT_USER_UTF8_SIZE')
+
+
+def checked_header_v2(original, selected):
+    old = original.replace('\r\n', '\n').splitlines()
+    new = selected.replace('\r\n', '\n').splitlines()
+    if len(old) != len(new):
+        raise ValueError('image header layout differs')
+    values = {}
+    for a, b in zip(old, new):
+        if a == b:
+            continue
+        name_a = re.match(r'#define (\S+) (\d+)u$', a)
+        name_b = re.match(r'#define (\S+) (\d+)u$', b)
+        if not (name_a and name_b and name_a.group(1) == name_b.group(1) and name_a.group(1) in QUESTION_MACROS):
+            raise ValueError('image header differs beyond the run-time prompt length: ' + a)
+        values[name_a.group(1)] = (int(name_a.group(2)), int(name_b.group(2)))
+    capacity = values.get('COURSE_NANO_SEGMENT_PROMPT_TOKENS_U32_SIZE')
+    if capacity and capacity[1] > capacity[0]:
+        raise ValueError('prompt exceeds the compiled prompt-segment capacity')
+======== combined_cpu_v2 script
+"""v2: execute all CPU baselines and native Nano with one question-independent Full_4k ROM.
+
+Identical to run_student_mini_combined_cpu.py except that the BIOS package is
+integration/litex/combined_mini_bios_v2 (prompt length read at run time).
+
+An isolated BIOS package leaves all historical CPU sources/results untouched.
+The existing mini loader accepts 1936-byte blocks: trailing zero padding is only
+a transport container, not test cases, and its count is never used by this BIOS.
+"""
+import argparse
+from datetime import datetime, timezone
+import hashlib
+import json
+import os
+from pathlib import Path
+import queue
+import signal
+import subprocess
+import sys
+import threading
+import time
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from scripts.student_mini import sha
+
+
+def python_build_environment(environment, executable):
+    result=dict(environment)
+    # Do not resolve(): a venv executable is normally a symlink to /usr/bin.
+    binary_directory=Path(executable).absolute().parent
+    result['PATH']=str(binary_directory)+os.pathsep+result.get('PATH','')
+    if (binary_directory.parent/'pyvenv.cfg').is_file():
+        result['VIRTUAL_ENV']=str(binary_directory.parent)
+    return result
+
+
+def build_child(work, image_dir, baseline_dir):
+    os.cpu_count = lambda: min(2, len(os.sched_getaffinity(0)))
+    from litex.soc.integration.builder import Builder
+    from integration.litex.soc import build_soc
+    original = Builder.add_software_package
+    def add_package(self, name, *args, **kwargs):
+        if name == 'bios':
+            return original(self, name, str(ROOT/'integration/litex/combined_mini_bios_v2'))
+        return original(self, name, *args, **kwargs)
+    Builder.add_software_package = add_package
+    os.environ.update(COURSE_ROOT=str(ROOT), COURSE_NATIVE_IMAGE_DIR=str(image_dir),
+        COURSE_MINI_BASELINE_RECORD_COUNT='1000', COURSE_NATIVE_BASE_OFFSET=str((baseline_dir/'inputs.bin').stat().st_size))
+    image = work/'loader.bin'
+    build_soc(output_dir=work/'soc', run=False, cpu_b0=True, control_smoke=True,
+              cpu_variant='full', student_mini_image=image,
+              student_mini_count=image.stat().st_size//1936)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--image-dir', type=Path, required=True)
+    parser.add_argument('--build-child', type=Path)
+    parser.add_argument('--baseline-input-dir', type=Path, required=True)
+    args = parser.parse_args()
+    image_dir = args.image_dir.resolve()
+    baseline_dir = args.baseline_input_dir.resolve()
+    if args.build_child:
+        build_child(args.build_child.resolve(), image_dir, baseline_dir)
+        return 0
+    import fcntl
+    baseline_manifest = json.loads((baseline_dir/'manifest.json').read_text())
+    if baseline_manifest['count'] != 1000 or (baseline_dir/'inputs.bin').stat().st_size != 1936000:
+        raise ValueError('exact frozen 1000-record baseline input required')
+    for name, digest in baseline_manifest['artifacts'].items():
+        if sha(baseline_dir/name) != digest:
+            raise ValueError('baseline input artifact changed')
+    for name, digest in baseline_manifest['bindings'].items():
+        if sha(ROOT/name) != digest:
+            raise ValueError('baseline input source changed')
+    manifest_path = image_dir/'manifest.json'
+    manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
+    if manifest.get('contains_expected_tokens') is not False or sha(image_dir/'image.bin') != manifest['image_sha256']:
+        raise ValueError('input-only image binding required')
+    for name, digest in manifest['bindings'].items():
+        if sha(ROOT/name) != digest:
+            raise ValueError('image source changed: '+name)
+    paths = [Path(__file__), manifest_path, image_dir/'image.bin', image_dir/'student_mini_native_image.h',
+        ROOT/'integration/litex/soc.py', ROOT/'integration/litex/bios/Makefile',
+        ROOT/'software/student_mini_native_nano.c', ROOT/'software/operator_scalar.c',
+        ROOT/'build/vexriscv-profiles/VexRiscv_Full_4k.v']
+    paths += list((ROOT/'integration/litex/native_nano_bios').glob('*'))
+    paths += list((ROOT/'integration/litex/combined_mini_bios').glob('*'))
+    paths += list((ROOT/'integration/litex/combined_mini_bios_v2').glob('*'))
+    paths += [baseline_dir/'manifest.json', baseline_dir/'inputs.bin',
+        ROOT/'integration/litex/bios/student_mini_session.c', ROOT/'software/student_mini_scalar.c']
+    paths += list((ROOT/'software/include').glob('*.h'))
+    paths += list((ROOT/'shared/rtl').glob('*.sv'))+list((ROOT/'shared/rtl').glob('*.svh'))
+    paths += [ROOT/'exercises/05-integration/05.01-ibex-accelerator/solution/rtl/accelerator_shell.sv']
+    import litex
+    upstream = Path(litex.__file__).resolve().parent/'soc/software'
+    paths += [upstream/'common.mak']
+    paths += [p for p in (upstream/'bios').rglob('*') if p.is_file() and '__pycache__' not in p.parts]
+    paths += [Path('/home/soclab/tools/verilator-5.040/bin')/name for name in ('verilator','verilator_bin')]
+    bindings = {str(p): sha(p) for p in paths if p.is_file()}
+    identity = hashlib.sha256(json.dumps(bindings, sort_keys=True).encode()).hexdigest()
+    work = ROOT/'build/student-mini/combined-cpu-v2'/identity
+    work.mkdir(parents=True, exist_ok=False)
+    (work/'inputs.json').write_text(json.dumps(dict(bindings=bindings,
+        runtime_input_contains_golden=False, loader_block_bytes=1936, baseline_count=1000,
+        native_image_offset=1936000, input_manifest=baseline_manifest), indent=2)+'\n')
+    blob = (baseline_dir/'inputs.bin').read_bytes()+(image_dir/'image.bin').read_bytes()
+    (work/'loader.bin').write_bytes(blob+bytes((-len(blob)) % 1936))
+    result = dict(status='HOLD', formal_baseline=False, accepted_nano_session=False,
+                  bindings=bindings, target='VexRiscv_Full_4k', target_run_complete=False)
+    started = time.monotonic()
+    child = None
+    lock = Path('/mnt/e/open-soc-ai-labs-temp/persistent-ppa/matrix.lock').open('a')
+    def interrupted(signum, frame):
+        raise InterruptedError('CPU execution termination requested')
+    previous = signal.signal(signal.SIGTERM, interrupted)
+    def heartbeat(stage):
+        (work/'heartbeat.json').write_text(json.dumps(dict(stage=stage,
+            updated_at=datetime.now(timezone.utc).isoformat(), elapsed_seconds=time.monotonic()-started))+'\n')
+    env = dict(os.environ, COURSE_ROOT=str(ROOT), COURSE_NATIVE_IMAGE_DIR=str(image_dir),
+        COURSE_VERILATOR_BIN='/home/soclab/tools/verilator-5.040/bin/verilator',
+        MAKEFLAGS='-j2', PYTHONUNBUFFERED='1', CUDA_VISIBLE_DEVICES='', HIP_VISIBLE_DEVICES='')
+    env = python_build_environment(env, sys.executable)
+    env.pop('COURSE_STUDENT_MINI', None)
+    try:
+        if lock:
+            heartbeat('WAITING_FOR_SERIAL_QUEUE')
+            print(json.dumps(dict(work=str(work), stage='WAITING_FOR_SERIAL_QUEUE')), flush=True)
+            fcntl.flock(lock, fcntl.LOCK_EX)
+            if any(sha(Path(p)) != digest for p, digest in bindings.items()):
+                raise ValueError('source changed while queued')
+            heartbeat('BUILDING')
+            with (work/'build.log').open('x') as log:
+                child = subprocess.Popen([sys.executable, str(Path(__file__)), '--image-dir', str(image_dir),
+                    '--baseline-input-dir', str(baseline_dir), '--build-child', str(work)], cwd=ROOT, env=env, stdout=log,
+                    stderr=subprocess.STDOUT, start_new_session=True)
+                code = child.wait(timeout=1500)
+                if code:
+                    raise RuntimeError('CPU build failed: '+str(code))
+            heartbeat('VEXRISCV_EXECUTING')
+            child = subprocess.Popen([str(work/'soc/gateware/obj_dir/Vsim')], cwd=work/'soc/gateware',
+                env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
+                errors='replace', bufsize=1, start_new_session=True)
+            messages = queue.Queue()
+            def drain():
+                for line in child.stdout:
+                    messages.put(line)
+                messages.put(None)
+            threading.Thread(target=drain, daemon=True).start()
+            deadline = time.monotonic()+3600
+            complete = False
+            baseline_complete = False
+            native_complete = False
+            with (work/'console.log').open('x', buffering=1) as log:
+                while time.monotonic() < deadline:
+                    try:
+                        line = messages.get(timeout=1)
+                    except queue.Empty:
+                        continue
+======== v2 entry source
+total 24
+drwxrwxrwx 2 h18 h18 4096 Dec  8 18:09 .
+drwxrwxrwx 7 h18 h18 4096 Dec  8 20:16 ..
+-rwxrwxrwx 1 h18 h18  682 Dec 13 18:33 Makefile
+-rwxrwxrwx 1 h18 h18  280 Oct 14 22:23 student_mini_native_entry_v2.c
+-rwxrwxrwx 1 h18 h18 5518 Oct 14 22:23 student_mini_native_session_v2.c
+======== v2 Makefile
+# v2: one immutable ROM contains the baseline and the question-independent native Nano program.
+COURSE_MINI_ENTRY_OBJECTS := student_mini_baseline_entry.o student_mini_scalar.o student_mini_native_entry_v2.o
+include $(COURSE_ROOT)/integration/litex/native_nano_bios/Makefile
+CFLAGS += -DCOURSE_MINI_BASELINE_RECORD_COUNT=$(COURSE_MINI_BASELINE_RECORD_COUNT) -DCOURSE_NATIVE_BASE_OFFSET=$(COURSE_NATIVE_BASE_OFFSET)
+VPATH := $(COURSE_ROOT)/integration/litex/combined_mini_bios_v2:$(COURSE_ROOT)/integration/litex/combined_mini_bios:$(VPATH)
+
+# course-owned: optional P3 accelerator session path
+ifdef COURSE_STUDENT_MINI_ACCELERATOR
+CFLAGS += -DCOURSE_STUDENT_MINI_ACCELERATOR
+endif

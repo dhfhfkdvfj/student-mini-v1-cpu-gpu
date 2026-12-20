@@ -1,0 +1,18 @@
+=== drt_clean summary 2026-12-11T15:32:46 ===
+    Completing 100% with 261336 violations.
+[INFO DRT-0199]   Number of violations = 308419.
+    Completing 100% with 107972 violations.
+[INFO DRT-0199]   Number of violations = 107972.
+=== end make rc=0 15:32:32 ===
+--- iterations ---
+[INFO DRT-0195] Start 0th optimization iteration.
+5_2_route.odb 901290249 bytes 2026-12-11 15:32:27.490870483 +0800
+--- drc report ---
+5_route_drc.rpt: 2695404 B
+DRC_TOTAL=20158
+DRC_KIND Short = 10000
+DRC_KIND Metal Spacing = 10000
+DRC_KIND Cut Spacing = 119
+DRC_KIND Min Hole = 21
+DRC_KIND Recheck = 14
+DRC_KIND Cut Short = 4

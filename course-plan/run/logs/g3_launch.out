@@ -1,0 +1,8 @@
+== g3 start 03:43:34
+== block netlist exists, skip synth
+6559206 /home/h18/orfs/flow/results/sky130hd/p3_actcache_cur/base/1_2_yosys.v
+== equiv start 03:43:34
+== equiv rc=1 03:43:54
+== equiv start 03:43:34
+ERROR: Found 284 unproven $equiv cells in 'equiv_status -assert'.
+== equiv rc=1 03:43:54

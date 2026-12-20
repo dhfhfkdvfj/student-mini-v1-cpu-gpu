@@ -1,0 +1,39 @@
+== start 2026-12-13T22:13:38+08:00 ==
+Note: switching to 'v3.0'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 7fe1936 cp: tag the low address bits in_global() leaves undecoded
+7fe1936
+VORTEX_VERSION=3.0
+TOOLCHAIN_REV=v3.0.1
+GEM5_REV=v25.0.0.1
+From https://github.com/oprecomp/flexfloat
+ * branch            28be2d4fbf41b38fc37763bb6e90a1c88f6aaa61 -> FETCH_HEAD
+Submodule path 'third_party/cvfpu/tb/flexfloat': checked out '28be2d4fbf41b38fc37763bb6e90a1c88f6aaa61'
+From https://github.com/CMU-SAFARI/ramulator2
+ * branch            e62c84a6f0e06566ba6e182d308434b4532068a5 -> FETCH_HEAD
+Submodule path 'third_party/ramulator': checked out 'e62c84a6f0e06566ba6e182d308434b4532068a5'
+From https://github.com/ucb-bar/berkeley-softfloat-3
+ * branch            b51ef8f3201669b2288104c28546fc72532a1ea4 -> FETCH_HEAD
+Submodule path 'third_party/softfloat': checked out 'b51ef8f3201669b2288104c28546fc72532a1ea4'
+== submodule status ==
+ b1befdb36df8af7ac9e2c96acaf81957aab5d107 third_party/cocogfx (b1befdb)
+ 79e453139072df42c9ec8f697132ba485d74e23d third_party/cvfpu (79e4531)
+ aaf5736dffa521603b681fd5853760c671446c85 third_party/hardfloat (heads/master)
+ e62c84a6f0e06566ba6e182d308434b4532068a5 third_party/ramulator (e62c84a)
+ b51ef8f3201669b2288104c28546fc72532a1ea4 third_party/softfloat (b51ef8f)
+== done 2026-12-13T22:15:39+08:00 ==

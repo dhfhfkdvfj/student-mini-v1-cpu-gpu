@@ -1,0 +1,44 @@
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="validate pins and memory budgets without LiteX")
+    parser.add_argument("--build", action="store_true", help="generate BIOS/gateware and compile the Verilator SoC")
+    parser.add_argument(
+        "--build-p123", action="store_true",
+        help="compile the LiteX SoC with the real P1/P2/P3 B0 numerical dispatcher",
+    )
+    parser.add_argument("--run-smoke", action="store_true", help="build and run the LiteX BIOS/SDRAM smoke simulation")
+    parser.add_argument(
+        "--run-control-smoke",
+        action="store_true",
+        help="run CPU/CSR/descriptor-DMA/response smoke for P1, P2, and P3",
+    )
+    parser.add_argument(
+        "--run-numeric-smoke", action="store_true",
+        help="run valid minimal P1/P2/P3 numerical descriptors on the unified LiteX dispatcher",
+    )
+    parser.add_argument(
+        "--run-nano", action="store_true",
+        help="run the complete P1/P2/P3-native eight-token LiteX firmware session",
+    )
+    parser.add_argument(
+        "--run-chat", action="store_true",
+        help="run the qualified variable-length P1/P2/P3 Nano-chat session",
+    )
+    parser.add_argument(
+        "--run-cpu-b0-directed", action="store_true",
+        help="run directed scalar P1/P2/P3 seams on LiteX/VexRiscv (not full B0)",
+    )
+    parser.add_argument("--output-dir", type=Path, default=ROOT / "build" / "litex")
+    parser.add_argument(
+        "--cpu-variant", choices=("standard", "full"), default="standard",
+        help="VexRiscv RV32IM variant; full enables architectural performance counters",
+    )
+    parser.add_argument(
+        "--execution", choices=("accelerator", "scalar"), default="accelerator",
+        help="run Nano P1/P2/P3 on the RTL accelerator or VexRiscv scalar C",
+    )
+    parser.add_argument(
+        "--nano-image", type=Path,
+1877:        "--cpu-variant", choices=("standard", "full"), default="standard",
+1881:        "--execution", choices=("accelerator", "scalar"), default="accelerator",
+1894:        choices=(

@@ -1,0 +1,22 @@
+OpenROAD f12e2f474102bfb875eeee57fb610d7d7de17770 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+=== AREA ===
+Design area 716183 u^2 30% utilization.
+=== TIMING ===
+tns -227994.91
+wns -437.90
+worst slack -437.90
+=== POWER ===
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power
+----------------------------------------------------------------
+Sequential             1.09e-02   2.65e-03   2.14e-08   1.35e-02   0.0%
+Combinational          6.57e+01   8.88e+01   2.52e-07   1.55e+02 100.0%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  6.58e+01   8.88e+01   2.73e-07   1.55e+02 100.0%
+                          42.6%      57.4%       0.0%
+=== CELLS ===
+instance_count 95436

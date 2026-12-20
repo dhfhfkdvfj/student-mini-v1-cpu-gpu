@@ -1,0 +1,19 @@
+{
+ "name": "gpu_quad_q2",
+ "engine": "openroad",
+ "binary": "/opt/ord/bin/openroad",
+ "rc": 0,
+ "seconds": 19.0,
+ "top": "vortex_physical_top_q2",
+ "log": "/mnt/c/1/course-plan/run/logs/signoff/orsta_gpu_quad_q2.log",
+ "tcl": "/mnt/c/1/course-plan/run/logs/signoff/orsta_gpu_quad_q2.tcl",
+ "wns_setup": -0.5772325003588796,
+ "tns_setup": -9.35827797298583,
+ "wns_hold": 0.3271778496289468,
+ "tns_hold": 0.0,
+ "clocks": 2.0,
+ "registers": 66127.0,
+ "instances": 97762.0,
+ "errors": [],
+ "warnings_n": 0
+}

@@ -1,0 +1,871 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-11-30T14:08:16.452802+00:00",
+  "status": "REFERENCE_13_OF_13_TOKEN_MATCH_OPEN_QUESTION_ANSWER_OFF_TOPIC",
+  "report_section": "02/2",
+  "evidence": {
+    "report": {
+      "path": "/mnt/f/Deepseek/report.html",
+      "sha256": "d1fe153321bdfc297a0e03f588d846e23420f237134b9abd8e179e3ec50e09c0"
+    },
+    "package_sessions": {
+      "path": "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/data/nano/sessions.json",
+      "sha256": "0a815042276436238e49f6ff6631ecdab5908baff1aa94e22266c090072ffc45"
+    },
+    "package_ptq": {
+      "path": "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/sources/build/student-mini/native-nano/876398eac822028468e275044f350988a847429d5c3a2f3aed2be1e74ca47572/ptq.npz",
+      "sha256": "809472c0b65cab930dbf05254f23bf6dd4a13f3b6b6ee76f08e4c086a9446b74"
+    },
+    "package_tokenizer_inputs": {
+      "path": "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/sources/build/student-mini/native-nano/876398eac822028468e275044f350988a847429d5c3a2f3aed2be1e74ca47572/inputs.json",
+      "sha256": "1907fbdd67992819acab34f0c0822556a06654fc567e341610b8c80be4ff9be1"
+    },
+    "package_nano_runtime": {
+      "path": "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/sources/shared/python/soc_ai_labs/student_mini_nano_runtime.py",
+      "sha256": "579ef159e3d323375560846c8d429fc30f9ff520d6d29bc24a72a352071bc219"
+    },
+    "local_rtl_comparison_index": {
+      "path": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-mapped-comparison.json",
+      "sha256": "01483ed4b974c5d5a9f75668bab2fefd886c31802ee12d0f3b79483236fa53a5"
+    },
+    "prior_local_frozen_rtl": {
+      "path": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-mapped-session-metrics-57.json",
+      "sha256": "34c67c2b1fda9ded237ab6a3fedace6f958a877177e1bddeaadec5f01ae11722"
+    },
+    "prior_local_open_question_rtl": {
+      "path": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-sqrt5-sc1ddw_d.json",
+      "sha256": "fc4803bfdd2f3bc4d454e0bab18e8fa84a5076de2b02fa1c5462ba6526e96fb9"
+    },
+    "prior_local_open_question_guard": {
+      "path": "/mnt/f/Deepseek/work/environment/nano-sqrt5-rtl-r1.guard.json",
+      "sha256": "3b78ebb3615e4efaaef6407b0be155c58351c655f0bd0155dc2b8434ebb168c3"
+    }
+  },
+  "totals": {
+    "package_host_inference_run_now": 13,
+    "output_tokens_matching_report": 13,
+    "frozen_package_cpu_rtl": 12,
+    "frozen_package_gpu_simx": 12,
+    "prior_local_mapped_rtl_each_platform": 13,
+    "report_gpu_gate_questions_each_version": 1,
+    "new_target_or_gate_simulations": 0,
+    "answer_quality_acceptable": 12
+  },
+  "notes": {
+    "package_hardware_sessions_cover_open_question": false,
+    "report_adds_open_question": true,
+    "prior_local_rtl_uses_recovered_cpu_and_57_cycle_gpu": true,
+    "reference_runtime_dependency_fallback": "Workspace Python sources supplement imports absent from the package"
+  },
+  "questions": [
+    {
+      "report_session": "q00",
+      "question": "你叫什么",
+      "domain": "identity",
+      "frozen": true,
+      "answer": "我是小助手。",
+      "input_token_ids": [
+        1,
+        2,
+        23,
+        33,
+        17,
+        14,
+        3
+      ],
+      "unknown_characters": [],
+      "output_token_ids": [
+        67,
+        73,
+        58,
+        30,
+        68,
+        8,
+        4
+      ],
+      "output_token_sha256": "deb046abde088111505ed9cdd899f02db625cc565f08ecd397a7c1a93afcc7ce",
+      "matches_report_reference": true,
+      "package_platform_sessions": {
+        "cpu": {
+          "backend": "vexriscv-rtl",
+          "matched_tokens": true,
+          "source_session_sha256": "f1d622277eff61abf234db2ec800e8e994e6f7c8894d51ec089ac1d29c9ecdfc"
+        },
+        "gpu": {
+          "backend": "simx",
+          "matched_tokens": true,
+          "source_session_sha256": "5b7bb1aa7dda273f460a12efe4397cf27a4098efcc567a65100bbe5bfe49624a"
+        }
+      },
+      "local_prior_platform_tokens_match": true,
+      "report_gpu_gate_read_first": {},
+      "answer_quality": {
+        "acceptable_for_course_domain": true,
+        "note": "relevant identification"
+      },
+      "prior_local_trace_files": {
+        "cpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/00-0a7fb585f83b22a93e9bb9aa61b5583d1c0b2c44d82b9638aefc7a4af7838175/session.json",
+          "sha256": "c7e55492fb007b47345e3ffc8593788eea4e2cc0622a8c54a32686f6a96c8452",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/00-0a7fb585f83b22a93e9bb9aa61b5583d1c0b2c44d82b9638aefc7a4af7838175/console.log",
+          "raw_log_sha256": "5a9aa661aa596df4ef299410308ad7a4c79868cfbd91fd71f90861b0e4c58a8e"
+        },
+        "gpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/00-0a7fb585f83b22a93e9bb9aa61b5583d1c0b2c44d82b9638aefc7a4af7838175/session.json",
+          "sha256": "14ff9d9bfb5c234b564300f0a9064f294649a0649759e176c69e067fc92776e4",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/00-0a7fb585f83b22a93e9bb9aa61b5583d1c0b2c44d82b9638aefc7a4af7838175/execute.log",
+          "raw_log_sha256": "3e38b42c53b5952378ffe5a116e2485e5fd739303608e7788e0e8ff345d8d0f7"
+        }
+      },
+      "local_prior_cpu_and_gpu_hidden_logits_match_reference_each_step": true
+    },
+    {
+      "report_session": "q01",
+      "question": "今天会下雨吗？",
+      "domain": "weather",
+      "frozen": true,
+      "answer": "我无法获知实时天气。",
+      "input_token_ids": [
+        1,
+        2,
+        18,
+        51,
+        21,
+        11,
+        107,
+        36,
+        111,
+        3
+      ],
+      "unknown_characters": [],
+      "output_token_ids": [
+        67,
+        69,
+        84,
+        97,
+        90,
+        56,
+        71,
+        51,
+        82,
+        8,
+        4
+      ],
+      "output_token_sha256": "420033bddbc7de6532338a433a8bd07d50a683ba8c4322245012e254dbe60aac",
+      "matches_report_reference": true,
+      "package_platform_sessions": {
+        "cpu": {
+          "backend": "vexriscv-rtl",
+          "matched_tokens": true,
+          "source_session_sha256": "a73d67ca56eaca28b6fe2687dc3f4802011c5e4a2924377e574db81994596d2d"
+        },
+        "gpu": {
+          "backend": "simx",
+          "matched_tokens": true,
+          "source_session_sha256": "7005886013c028b35703276c35652a2dd182ee31369585c1e7c7a4d1016865e9"
+        }
+      },
+      "local_prior_platform_tokens_match": true,
+      "report_gpu_gate_read_first": {},
+      "answer_quality": {
+        "acceptable_for_course_domain": true,
+        "note": "honest limitation"
+      },
+      "prior_local_trace_files": {
+        "cpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/01-2cc31bf13fb9b88db4c56c9287c44ba8b0362495c98a635bbfe63e2d188c574b/session.json",
+          "sha256": "993de8bb44f09115abf4bd33dfbe63b98932ad21c6d456dbd3ccf71a24b4f6ff",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/01-2cc31bf13fb9b88db4c56c9287c44ba8b0362495c98a635bbfe63e2d188c574b/console.log",
+          "raw_log_sha256": "3677fe8fc1ecdc5ca5176cc7c66f57d520655ca0f3dc066646b83d435f2670d6"
+        },
+        "gpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/01-2cc31bf13fb9b88db4c56c9287c44ba8b0362495c98a635bbfe63e2d188c574b/session.json",
+          "sha256": "3205cd0848b7a69d92471a24ff8baa3ad41fbc21ee123a54433cc6f82338d27c",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/01-2cc31bf13fb9b88db4c56c9287c44ba8b0362495c98a635bbfe63e2d188c574b/execute.log",
+          "raw_log_sha256": "7c99819c3f2952a379980feea3a8a5b6e3ada96728d6ed4aada1c3a6e888c1b4"
+        }
+      },
+      "local_prior_cpu_and_gpu_hidden_logits_match_reference_each_step": true
+    },
+    {
+      "report_session": "q02",
+      "question": "一加一？",
+      "domain": "arithmetic",
+      "frozen": true,
+      "answer": "等于二。",
+      "input_token_ids": [
+        1,
+        2,
+        9,
+        29,
+        9,
+        111,
+        3
+      ],
+      "unknown_characters": [],
+      "output_token_ids": [
+        92,
+        16,
+        15,
+        8,
+        4
+      ],
+      "output_token_sha256": "102ce9a7f7a75934d867dec8d8a566f515b939ed3f13f7c198597f7a5a3a0195",
+      "matches_report_reference": true,
+      "package_platform_sessions": {
+        "cpu": {
+          "backend": "vexriscv-rtl",
+          "matched_tokens": true,
+          "source_session_sha256": "fba76dffb4030c25f135fe89841670ff68a8273445ba6d1de4cf6cfc422e6d9b"
+        },
+        "gpu": {
+          "backend": "simx",
+          "matched_tokens": true,
+          "source_session_sha256": "7eb8202014645382fad235faa193ff9b11b9e78bc1ab4858e6d338016a49bf12"
+        }
+      },
+      "local_prior_platform_tokens_match": true,
+      "report_gpu_gate_read_first": {},
+      "answer_quality": {
+        "acceptable_for_course_domain": true,
+        "note": "correct answer for one plus one"
+      },
+      "prior_local_trace_files": {
+        "cpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/02-2f4bd781665ca7d91ffb4c45f6c2be5e04a8ae57dd2267a462cb6affd8430e89/session.json",
+          "sha256": "ef523fa0bf92321ce43d59b9495d224a8e2d1833525451e301d0740f26aed673",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/02-2f4bd781665ca7d91ffb4c45f6c2be5e04a8ae57dd2267a462cb6affd8430e89/console.log",
+          "raw_log_sha256": "a8e3b9fd1658b30e7dc74c4f8099f6fd1446ba14e28062b4331096b5bed0e806"
+        },
+        "gpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/02-2f4bd781665ca7d91ffb4c45f6c2be5e04a8ae57dd2267a462cb6affd8430e89/session.json",
+          "sha256": "ebdcec1dd335325a800f4ffa5e460b1e00d862a96a4ae655304af0d2532f245e",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/02-2f4bd781665ca7d91ffb4c45f6c2be5e04a8ae57dd2267a462cb6affd8430e89/execute.log",
+          "raw_log_sha256": "6fef57d20beeb506cfb59f31988a0327a87e093359e7f6f0e3c50a158d27540c"
+        }
+      },
+      "local_prior_cpu_and_gpu_hidden_logits_match_reference_each_step": true
+    },
+    {
+      "report_session": "q03",
+      "question": "1+1是多少？",
+      "domain": "arithmetic",
+      "frozen": true,
+      "answer": "等于二。",
+      "input_token_ids": [
+        1,
+        2,
+        7,
+        6,
+        7,
+        73,
+        49,
+        59,
+        111,
+        3
+      ],
+      "unknown_characters": [],
+      "output_token_ids": [
+        92,
+        16,
+        15,
+        8,
+        4
+      ],
+      "output_token_sha256": "102ce9a7f7a75934d867dec8d8a566f515b939ed3f13f7c198597f7a5a3a0195",
+      "matches_report_reference": true,
+      "package_platform_sessions": {
+        "cpu": {
+          "backend": "vexriscv-rtl",
+          "matched_tokens": true,
+          "source_session_sha256": "8beb3bae4995d21695f9a071f24214d104cef3cab505037cceba98520e057ba0"
+        },
+        "gpu": {
+          "backend": "simx",
+          "matched_tokens": true,
+          "source_session_sha256": "ceab7b2e073b7cd7281fd243a2f18a319b85ddd4f29d05e0459573db052409b6"
+        }
+      },
+      "local_prior_platform_tokens_match": true,
+      "report_gpu_gate_read_first": {},
+      "answer_quality": {
+        "acceptable_for_course_domain": true,
+        "note": "correct answer for one plus one"
+      },
+      "prior_local_trace_files": {
+        "cpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/03-6355661efa3ca254ea866028a319d38f72ff2220f7f427036c0b1484c74741bc/session.json",
+          "sha256": "f433c44d2f7c5ab8a5f505a26068e953d7b817b8119a6b24b4b03726e241a174",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/03-6355661efa3ca254ea866028a319d38f72ff2220f7f427036c0b1484c74741bc/console.log",
+          "raw_log_sha256": "bd2f853d094c6716e5ff3a29224bfb239fa0e452df9b4896feea09e95cbde27c"
+        },
+        "gpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/03-6355661efa3ca254ea866028a319d38f72ff2220f7f427036c0b1484c74741bc/session.json",
+          "sha256": "1daadb647bd8ac6fca9e8a6f1d133083e19bbba6d6478c18e1f0f258beb71a94",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/03-6355661efa3ca254ea866028a319d38f72ff2220f7f427036c0b1484c74741bc/execute.log",
+          "raw_log_sha256": "dbf51a78f3883ffc7ef9a0e6bcc7e1802d3f9070c2c4a69124f225d213e1374b"
+        }
+      },
+      "local_prior_cpu_and_gpu_hidden_logits_match_reference_each_step": true
+    },
+    {
+      "report_session": "q04",
+      "question": "今天天气怎么样？",
+      "domain": "weather",
+      "frozen": true,
+      "answer": "我无法获知实时天气。",
+      "input_token_ids": [
+        1,
+        2,
+        18,
+        51,
+        51,
+        82,
+        63,
+        14,
+        80,
+        111,
+        3
+      ],
+      "unknown_characters": [],
+      "output_token_ids": [
+        67,
+        69,
+        84,
+        97,
+        90,
+        56,
+        71,
+        51,
+        82,
+        8,
+        4
+      ],
+      "output_token_sha256": "420033bddbc7de6532338a433a8bd07d50a683ba8c4322245012e254dbe60aac",
+      "matches_report_reference": true,
+      "package_platform_sessions": {
+        "cpu": {
+          "backend": "vexriscv-rtl",
+          "matched_tokens": true,
+          "source_session_sha256": "7a53dce52764b80fca9df47382a67c07718df591ec75a0c2bc7b1ef47b577976"
+        },
+        "gpu": {
+          "backend": "simx",
+          "matched_tokens": true,
+          "source_session_sha256": "8a02a2cd2489b55c4cc1c2325cb4192cf5f9617926a67d09c60cf34e5b463275"
+        }
+      },
+      "local_prior_platform_tokens_match": true,
+      "report_gpu_gate_read_first": {},
+      "answer_quality": {
+        "acceptable_for_course_domain": true,
+        "note": "honest limitation"
+      },
+      "prior_local_trace_files": {
+        "cpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/04-7de13d49c71d6a6a0b2e816757d1eb8e6a2480d4438c6bd40f5fc84cf50a1a64/session.json",
+          "sha256": "4325212e0374dea0a61b94456f0fb263d87de5f657dcf96e0c8263046921549c",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/04-7de13d49c71d6a6a0b2e816757d1eb8e6a2480d4438c6bd40f5fc84cf50a1a64/console.log",
+          "raw_log_sha256": "434885166aa5d670b51510d266d32ca164857c520d0e32263dc5d76c7a2954bb"
+        },
+        "gpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/04-7de13d49c71d6a6a0b2e816757d1eb8e6a2480d4438c6bd40f5fc84cf50a1a64/session.json",
+          "sha256": "56049dcce3a55e0ea252ffb808a9758e3e1828a425ce47e58bcc9be0eaac24e6",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/04-7de13d49c71d6a6a0b2e816757d1eb8e6a2480d4438c6bd40f5fc84cf50a1a64/execute.log",
+          "raw_log_sha256": "4618b92e17538621fb78c0f939c81472509eb65945370e4e515ce25d92803cea"
+        }
+      },
+      "local_prior_cpu_and_gpu_hidden_logits_match_reference_each_step": true
+    },
+    {
+      "report_session": "q05",
+      "question": "介绍自己",
+      "domain": "identity",
+      "frozen": true,
+      "answer": "我是小助手。",
+      "input_token_ids": [
+        1,
+        2,
+        19,
+        94,
+        96,
+        60,
+        3
+      ],
+      "unknown_characters": [],
+      "output_token_ids": [
+        67,
+        73,
+        58,
+        30,
+        68,
+        8,
+        4
+      ],
+      "output_token_sha256": "deb046abde088111505ed9cdd899f02db625cc565f08ecd397a7c1a93afcc7ce",
+      "matches_report_reference": true,
+      "package_platform_sessions": {
+        "cpu": {
+          "backend": "vexriscv-rtl",
+          "matched_tokens": true,
+          "source_session_sha256": "21c446a53923061d5199693124a8942e4383f926b9e4acff730c49bf3c1c61c8"
+        },
+        "gpu": {
+          "backend": "simx",
+          "matched_tokens": true,
+          "source_session_sha256": "4ea820d78a7bb6c9f2e8762e1c8c0bf6562d476ae9f32ed1be5c25021391f9ad"
+        }
+      },
+      "local_prior_platform_tokens_match": true,
+      "report_gpu_gate_read_first": {},
+      "answer_quality": {
+        "acceptable_for_course_domain": true,
+        "note": "relevant identification"
+      },
+      "prior_local_trace_files": {
+        "cpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/05-82311220bf7fb0baa0b3dfcb15a21387fc68e9e81f6cd56598f00ded097d9fdf/session.json",
+          "sha256": "e99509a2c4ddd77f24f7434729c1a13ca8c993a011b40325646b017371f847d8",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/05-82311220bf7fb0baa0b3dfcb15a21387fc68e9e81f6cd56598f00ded097d9fdf/console.log",
+          "raw_log_sha256": "5eb5f1dde6c7594cf13171ff6134784e316631fa76763426bcd32b433ddcb738"
+        },
+        "gpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/05-82311220bf7fb0baa0b3dfcb15a21387fc68e9e81f6cd56598f00ded097d9fdf/session.json",
+          "sha256": "15ac395cb9afa01f9bd628a84262a42e07410c6071bf658b681a25024b1c33f0",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/05-82311220bf7fb0baa0b3dfcb15a21387fc68e9e81f6cd56598f00ded097d9fdf/execute.log",
+          "raw_log_sha256": "1fb1ce95e02146a4de008d5168bf987cfaaa37be7c1c2dec45a992d2a290be50"
+        }
+      },
+      "local_prior_cpu_and_gpu_hidden_logits_match_reference_each_step": true
+    },
+    {
+      "report_session": "q06",
+      "question": "早上好",
+      "domain": "greeting",
+      "frozen": true,
+      "answer": "你好！",
+      "input_token_ids": [
+        1,
+        2,
+        70,
+        10,
+        52,
+        3
+      ],
+      "unknown_characters": [],
+      "output_token_ids": [
+        23,
+        52,
+        109,
+        4
+      ],
+      "output_token_sha256": "f8b585f700fd9a17e7e8953c879d745c6aab60df3ef69c2a3f5cbf36362efbd7",
+      "matches_report_reference": true,
+      "package_platform_sessions": {
+        "cpu": {
+          "backend": "vexriscv-rtl",
+          "matched_tokens": true,
+          "source_session_sha256": "9f49c7b546e373550ce818fddd54d63d1bc2e51e0effa4df2c4b70e4c0ce8063"
+        },
+        "gpu": {
+          "backend": "simx",
+          "matched_tokens": true,
+          "source_session_sha256": "8bd47ec21b4974bfa900854b99fa57e6cf672cb39b0e176aeca2704cee3c4b85"
+        }
+      },
+      "local_prior_platform_tokens_match": true,
+      "report_gpu_gate_read_first": {},
+      "answer_quality": {
+        "acceptable_for_course_domain": true,
+        "note": "relevant greeting"
+      },
+      "prior_local_trace_files": {
+        "cpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/06-8dff2c5cbf0b618d81c1b36919e57ea9279e9f409468ba43075085b02a928da1/session.json",
+          "sha256": "5a4064093e82f1110ffb10361a7686e08775b62555c06bcd0f59e757f03f7134",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/06-8dff2c5cbf0b618d81c1b36919e57ea9279e9f409468ba43075085b02a928da1/console.log",
+          "raw_log_sha256": "84a5e3b420b34d688540698dc1279da94c230bfb2dec92c2893281206bb18ccd"
+        },
+        "gpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/06-8dff2c5cbf0b618d81c1b36919e57ea9279e9f409468ba43075085b02a928da1/session.json",
+          "sha256": "7febc46e73e5deb60cc4256a1c991ee9c41d5def2c9ac8134e322ae2898367ae",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/06-8dff2c5cbf0b618d81c1b36919e57ea9279e9f409468ba43075085b02a928da1/execute.log",
+          "raw_log_sha256": "a7a79b8bd2fbf8b05f6a6ddf40d675e1daee375ed54a76eb55bb48a23ad78c6a"
+        }
+      },
+      "local_prior_cpu_and_gpu_hidden_logits_match_reference_each_step": true
+    },
+    {
+      "report_session": "q07",
+      "question": "一加一等于几？",
+      "domain": "arithmetic",
+      "frozen": true,
+      "answer": "等于二。",
+      "input_token_ids": [
+        1,
+        2,
+        9,
+        29,
+        9,
+        92,
+        16,
+        27,
+        111,
+        3
+      ],
+      "unknown_characters": [],
+      "output_token_ids": [
+        92,
+        16,
+        15,
+        8,
+        4
+      ],
+      "output_token_sha256": "102ce9a7f7a75934d867dec8d8a566f515b939ed3f13f7c198597f7a5a3a0195",
+      "matches_report_reference": true,
+      "package_platform_sessions": {
+        "cpu": {
+          "backend": "vexriscv-rtl",
+          "matched_tokens": true,
+          "source_session_sha256": "f4d53a30db3b4b77f485c24a9a6c912a4b57b63feac94306f6556926be5640b5"
+        },
+        "gpu": {
+          "backend": "simx",
+          "matched_tokens": true,
+          "source_session_sha256": "393b610f4a68e07b078d859bb6219735879e54f9e0203d62c484761e9097b795"
+        }
+      },
+      "local_prior_platform_tokens_match": true,
+      "report_gpu_gate_read_first": {},
+      "answer_quality": {
+        "acceptable_for_course_domain": true,
+        "note": "correct answer for one plus one"
+      },
+      "prior_local_trace_files": {
+        "cpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/07-b5590cc89b90d93b9235c2be0b8369d0f8f3d5ecb29aefe415f68c6b0a729f95/session.json",
+          "sha256": "dc6225f656dd5d08335045a0e4930e6469218953a5681b94f791c3888bf31974",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/07-b5590cc89b90d93b9235c2be0b8369d0f8f3d5ecb29aefe415f68c6b0a729f95/console.log",
+          "raw_log_sha256": "7a738ccab188f243fbc215df4032f241fe055bd480f6c8a057a58e3e53d2cf90"
+        },
+        "gpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/07-b5590cc89b90d93b9235c2be0b8369d0f8f3d5ecb29aefe415f68c6b0a729f95/session.json",
+          "sha256": "7daab28d0d1b941ac5dc1147ae6b23e4a49e637b374675bc822d989452c660c1",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/07-b5590cc89b90d93b9235c2be0b8369d0f8f3d5ecb29aefe415f68c6b0a729f95/execute.log",
+          "raw_log_sha256": "9efc061faf8708f210128d30ae4a034ae981d4570293fc9656fedbf4f3adb791"
+        }
+      },
+      "local_prior_cpu_and_gpu_hidden_logits_match_reference_each_step": true
+    },
+    {
+      "report_session": "q08",
+      "question": "你是谁呀",
+      "domain": "identity",
+      "frozen": true,
+      "answer": "我是小助手。",
+      "input_token_ids": [
+        1,
+        2,
+        23,
+        73,
+        103,
+        37,
+        3
+      ],
+      "unknown_characters": [],
+      "output_token_ids": [
+        67,
+        73,
+        58,
+        30,
+        68,
+        8,
+        4
+      ],
+      "output_token_sha256": "deb046abde088111505ed9cdd899f02db625cc565f08ecd397a7c1a93afcc7ce",
+      "matches_report_reference": true,
+      "package_platform_sessions": {
+        "cpu": {
+          "backend": "vexriscv-rtl",
+          "matched_tokens": true,
+          "source_session_sha256": "335987fe5e143bd0cdb208ce988244185ae32917355d1ee35fbdb585d7242d92"
+        },
+        "gpu": {
+          "backend": "simx",
+          "matched_tokens": true,
+          "source_session_sha256": "fea7dacf3905b135499f29f402ce3ff9dfbb7099a227bea0438f996499203bcb"
+        }
+      },
+      "local_prior_platform_tokens_match": true,
+      "report_gpu_gate_read_first": {},
+      "answer_quality": {
+        "acceptable_for_course_domain": true,
+        "note": "relevant identification"
+      },
+      "prior_local_trace_files": {
+        "cpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/08-bc17655f548d82a3d211f400968e303c6c304c99ce3243e097fcb1069d11fd91/session.json",
+          "sha256": "9f5b338fb69b5cb26e660fed027f8ab83d7f05ac18cfe8d6cde4e37551dda298",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/08-bc17655f548d82a3d211f400968e303c6c304c99ce3243e097fcb1069d11fd91/console.log",
+          "raw_log_sha256": "9a257f9e09553bc4a458386a46f0013a1a8aa00cafa205830d58b3240f6f0926"
+        },
+        "gpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/08-bc17655f548d82a3d211f400968e303c6c304c99ce3243e097fcb1069d11fd91/session.json",
+          "sha256": "80cfd5b047998b1035de9ec241172daf6e8a94c1012e1bb449f73b6ebecb8a85",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/08-bc17655f548d82a3d211f400968e303c6c304c99ce3243e097fcb1069d11fd91/execute.log",
+          "raw_log_sha256": "ce8579f360415f76578317070108f29a7eadb5f8fd094ab9711f8a18fdcf42f4"
+        }
+      },
+      "local_prior_cpu_and_gpu_hidden_logits_match_reference_each_step": true
+    },
+    {
+      "report_session": "q09",
+      "question": "嗨",
+      "domain": "greeting",
+      "frozen": true,
+      "answer": "你好！",
+      "input_token_ids": [
+        1,
+        2,
+        46,
+        3
+      ],
+      "unknown_characters": [],
+      "output_token_ids": [
+        23,
+        52,
+        109,
+        4
+      ],
+      "output_token_sha256": "f8b585f700fd9a17e7e8953c879d745c6aab60df3ef69c2a3f5cbf36362efbd7",
+      "matches_report_reference": true,
+      "package_platform_sessions": {
+        "cpu": {
+          "backend": "vexriscv-rtl",
+          "matched_tokens": true,
+          "source_session_sha256": "c294a9197bdc8a842e847de283ff293ea574718fd15379412d809a527f1b2cf1"
+        },
+        "gpu": {
+          "backend": "simx",
+          "matched_tokens": true,
+          "source_session_sha256": "e9008e2359f818ca84d833e4d304645f47227a60ef3e0fdd7a21cea1dc6e5e6c"
+        }
+      },
+      "local_prior_platform_tokens_match": true,
+      "report_gpu_gate_read_first": {},
+      "answer_quality": {
+        "acceptable_for_course_domain": true,
+        "note": "relevant greeting"
+      },
+      "prior_local_trace_files": {
+        "cpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/09-daff2462ea9ae84f0685b7430a088df6fcb9d1c20dbfd34b9bb3b4edda219cbe/session.json",
+          "sha256": "41d7eed0ee5394bfc974e1359867eae310e18304f2e34c7faaf66cb1acd6c56c",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/09-daff2462ea9ae84f0685b7430a088df6fcb9d1c20dbfd34b9bb3b4edda219cbe/console.log",
+          "raw_log_sha256": "a0d01ef9e61f53a9dc7da92072b88f3d20577d58743e8961613792f393bb461d"
+        },
+        "gpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/09-daff2462ea9ae84f0685b7430a088df6fcb9d1c20dbfd34b9bb3b4edda219cbe/session.json",
+          "sha256": "62e258a39dda10f814c30120be3b3bd65bae8e81eeffc52661b053d423bc6795",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/09-daff2462ea9ae84f0685b7430a088df6fcb9d1c20dbfd34b9bb3b4edda219cbe/execute.log",
+          "raw_log_sha256": "8969674071ed786b3aa47615e1685016a5f731b51fe7d3c561061372cc15dfff"
+        }
+      },
+      "local_prior_cpu_and_gpu_hidden_logits_match_reference_each_step": true
+    },
+    {
+      "report_session": "q10",
+      "question": "现在冷不冷？",
+      "domain": "weather",
+      "frozen": true,
+      "answer": "我无法获知实时天气。",
+      "input_token_ids": [
+        1,
+        2,
+        87,
+        47,
+        26,
+        12,
+        26,
+        111,
+        3
+      ],
+      "unknown_characters": [],
+      "output_token_ids": [
+        67,
+        69,
+        84,
+        97,
+        90,
+        56,
+        71,
+        51,
+        82,
+        8,
+        4
+      ],
+      "output_token_sha256": "420033bddbc7de6532338a433a8bd07d50a683ba8c4322245012e254dbe60aac",
+      "matches_report_reference": true,
+      "package_platform_sessions": {
+        "cpu": {
+          "backend": "vexriscv-rtl",
+          "matched_tokens": true,
+          "source_session_sha256": "98001a73c89a31a9012ac27ade5e08812256dfd51759e65ce438813ac22af8b8"
+        },
+        "gpu": {
+          "backend": "simx",
+          "matched_tokens": true,
+          "source_session_sha256": "78ebdf1d7471d53a209157f5923d6a45438795293062b2360b4a431be7856af7"
+        }
+      },
+      "local_prior_platform_tokens_match": true,
+      "report_gpu_gate_read_first": {},
+      "answer_quality": {
+        "acceptable_for_course_domain": true,
+        "note": "honest limitation"
+      },
+      "prior_local_trace_files": {
+        "cpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/10-eb4be20e77e4236c4d5ba5614a674bfde80d637496d6c7f2601f4a8bf1fc433f/session.json",
+          "sha256": "83bdcedd039ce28842cd51da4daf4bec629ddef23d4e44e60e278946037c805e",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/10-eb4be20e77e4236c4d5ba5614a674bfde80d637496d6c7f2601f4a8bf1fc433f/console.log",
+          "raw_log_sha256": "2b256fb2752fb31f093ab970400258af7ccdaf6261483afb10e0a9f6039fe1bc"
+        },
+        "gpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/10-eb4be20e77e4236c4d5ba5614a674bfde80d637496d6c7f2601f4a8bf1fc433f/session.json",
+          "sha256": "7764023e72df71b596efde58124d02f52b7ae535754c6de6b1ee5b35850f82ae",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/10-eb4be20e77e4236c4d5ba5614a674bfde80d637496d6c7f2601f4a8bf1fc433f/execute.log",
+          "raw_log_sha256": "c016a7357c12d23ec873d6300cf756e9740dbe093850c2d5ab698682ba555419"
+        }
+      },
+      "local_prior_cpu_and_gpu_hidden_logits_match_reference_each_step": true
+    },
+    {
+      "report_session": "q11",
+      "question": "你好呀",
+      "domain": "greeting",
+      "frozen": true,
+      "answer": "你好！",
+      "input_token_ids": [
+        1,
+        2,
+        23,
+        52,
+        37,
+        3
+      ],
+      "unknown_characters": [],
+      "output_token_ids": [
+        23,
+        52,
+        109,
+        4
+      ],
+      "output_token_sha256": "f8b585f700fd9a17e7e8953c879d745c6aab60df3ef69c2a3f5cbf36362efbd7",
+      "matches_report_reference": true,
+      "package_platform_sessions": {
+        "cpu": {
+          "backend": "vexriscv-rtl",
+          "matched_tokens": true,
+          "source_session_sha256": "bf718284daa7a9a3a775fc004e7a198c62550b8b8346768ee74501e8334bc9e9"
+        },
+        "gpu": {
+          "backend": "simx",
+          "matched_tokens": true,
+          "source_session_sha256": "72149a844c856086dd2da2b287c4543f1f92f69c3aca731f3411a9f6ff701b90"
+        }
+      },
+      "local_prior_platform_tokens_match": true,
+      "report_gpu_gate_read_first": {},
+      "answer_quality": {
+        "acceptable_for_course_domain": true,
+        "note": "relevant greeting"
+      },
+      "prior_local_trace_files": {
+        "cpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/11-ed5a20f62d288936ec42a7877ffc5b246ec19a8cfd955627a4ffa40ed4fd2d1b/session.json",
+          "sha256": "487a214851ff57d71e5dc76e13cad1d974e73a95b2246ea65b3cf3d0b3380975",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-cpu-mapped/11-ed5a20f62d288936ec42a7877ffc5b246ec19a8cfd955627a4ffa40ed4fd2d1b/console.log",
+          "raw_log_sha256": "7515a7e5de803c48c3b8155d252215377a7c2511e341ad5c5ad19a545b5ccec5"
+        },
+        "gpu": {
+          "session": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/11-ed5a20f62d288936ec42a7877ffc5b246ec19a8cfd955627a4ffa40ed4fd2d1b/session.json",
+          "sha256": "d10d9f0ead19615348061dc3363dd4de3dac9fa79331f4e38e407e128461ddd6",
+          "raw_log": "/mnt/f/Deepseek/work/cpu-gpu/results/nano-gpu-mapped-57/11-ed5a20f62d288936ec42a7877ffc5b246ec19a8cfd955627a4ffa40ed4fd2d1b/execute.log",
+          "raw_log_sha256": "667e70f6965c8daf78cc07dc4d355db65ecdcc07f80133ba2b86ad840e498bf6"
+        }
+      },
+      "local_prior_cpu_and_gpu_hidden_logits_match_reference_each_step": true
+    },
+    {
+      "report_session": "q12",
+      "question": "根号5等于几？",
+      "domain": "open (not in the 12 frozen questions)",
+      "frozen": false,
+      "answer": "我无法获知实时天气。",
+      "input_token_ids": [
+        1,
+        2,
+        5,
+        5,
+        5,
+        92,
+        16,
+        27,
+        111,
+        3
+      ],
+      "unknown_characters": [
+        {
+          "character": "根",
+          "character_index": 0,
+          "prompt_token_index": 2
+        },
+        {
+          "character": "号",
+          "character_index": 1,
+          "prompt_token_index": 3
+        },
+        {
+          "character": "5",
+          "character_index": 2,
+          "prompt_token_index": 4
+        }
+      ],
+      "output_token_ids": [
+        67,
+        69,
+        84,
+        97,
+        90,
+        56,
+        71,
+        51,
+        82,
+        8,
+        4
+      ],
+      "output_token_sha256": "420033bddbc7de6532338a433a8bd07d50a683ba8c4322245012e254dbe60aac",
+      "matches_report_reference": true,
+      "package_platform_sessions": {},
+      "local_prior_platform_tokens_match": true,
+      "report_gpu_gate_read_first": {
+        "baseline": {
+          "checked_cycles": 19503210,
+          "mismatched_cycles": 0
+        },
+        "candidate": {
+          "checked_cycles": 13981658,
+          "mismatched_cycles": 0
+        }
+      },
+      "answer_quality": {
+        "acceptable_for_course_domain": false,
+        "note": "Answer describes weather, unrelated to square root of five",
+        "mathematical_reference": 2.23606797749979
+      },
+      "prior_local_trace_files": {},
+      "local_prior_cpu_and_gpu_hidden_logits_match_reference_each_step": true
+    }
+  ]
+}

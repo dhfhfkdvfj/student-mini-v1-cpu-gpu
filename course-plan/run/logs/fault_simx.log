@@ -1,0 +1,102 @@
+Traceback (most recent call last):
+  File "/home/h18/course/student-mini-v1-cpu-gpu/sources/grading_tools/run_gpu_simx_functional.py", line 89, in <module>
+    main()
+    ~~~~^^
+  File "/home/h18/course/student-mini-v1-cpu-gpu/sources/grading_tools/run_gpu_simx_functional.py", line 73, in main
+    row = future.result()
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 443, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 395, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/home/h18/course/student-mini-v1-cpu-gpu/sources/grading_tools/run_gpu_simx_functional.py", line 59, in execute
+    raise RuntimeError(f'ordinal {ordinal} failed: {last}')
+RuntimeError: ordinal 0 failed: CHIP info [TID 557] [1797438855.087638764] : CHIP_PLATFORM=0
+CHIP info [TID 557] [1797438855.087705110] : CHIP_DEVICE_TYPE=gpu
+CHIP info [TID 557] [1797438855.087707174] : CHIP_DEVICE=0
+CHIP info [TID 557] [1797438855.087712594] : CHIP_BE=default
+CHIP info [TID 557] [1797438855.087715570] : CHIP_DUMP_SPIRV=off
+CHIP info [TID 557] [1797438855.087716622] : CHIP_RTC_SAVE_TEMPS=off
+CHIP info [TID 557] [1797438855.087718906] : CHIP_JIT_FLAGS_OVERRIDE=
+CHIP info [TID 557] [1797438855.087719838] : CHIP_L0_COLLECT_EVENTS_TIMEOUT=0
+CHIP info [TID 557] [1797438855.087722433] : CHIP_L0_EVENT_TIMEOUT=0
+CHIP info [TID 557] [1797438855.087723344] : CHIP_SKIP_UNINIT=off
+CHIP info [TID 557] [1797438855.087724797] : CHIP_LAZY_JIT=on
+CHIP info [TID 557] [1797438855.087725669] : CHIP_OCL_DISABLE_QUEUE_PROFILING=off
+CHIP info [TID 557] [1797438855.087726591] : CHIP_OCL_USE_ALLOC_STRATEGY=off
+CHIP info [TID 557] [1797438855.087727512] : CHIP_MODULE_CACHE_DIR=/home/h18/.cache/chipStar
+CHIP info [TID 557] [1797438855.087728394] : CHIP_DUMP_PROCESSED_SPIRV=off
+CHIP debug [TID 557] [1797438855.087853251] : CHIPDriver Initialize
+CHIP debug [TID 557] [1797438855.087854714] : CHIPBE=default... trying OpenCL Backend
+vortex: cannot open backend library 'libvortex-simx.so': libvortex-simx.so: cannot open shared object file: No such file or directory
+CHIP error [TID 557] [1797438855.203093481] : hipErrorNotInitialized (No OpenCL platforms found with devices of type gpu that support SPIR-V) in /home/blaisetine/dev/chipStar/src/backend/OpenCL/CHIPBackendOpenCL.cc:2809:initializeImpl
+
+CHIP debug [TID 557] [1797438855.203167201] : OpenCL backend failed to initialize
+CHIP error [TID 557] [1797438855.203174505] : hipErrorNotInitialized (No backend could be initialized. Tried all compiled backends.) in /home/blaisetine/dev/chipStar/src/CHIPDriver.cc:147:CHIPInitializeCallOnce
+
+CHIP debug [TID 557] [1797438855.203243777] : CHIPDriver Initialize
+CHIP debug [TID 557] [1797438855.203245750] : CHIPBE=default... trying OpenCL Backend
+vortex: cannot open backend library 'libvortex-simx.so': libvortex-simx.so: cannot open shared object file: No such file or directory
+CHIP error [TID 557] [1797438855.204099156] : hipErrorNotInitialized (No OpenCL platforms found with devices of type gpu that support SPIR-V) in /home/blaisetine/dev/chipStar/src/backend/OpenCL/CHIPBackendOpenCL.cc:2809:initializeImpl
+
+CHIP debug [TID 557] [1797438855.204161184] : OpenCL backend failed to initialize
+CHIP error [TID 557] [1797438855.204169980] : hipErrorNotInitialized (No backend could be initialized. Tried all compiled backends.) in /home/blaisetine/dev/chipStar/src/CHIPDriver.cc:147:CHIPInitializeCallOnce
+
+CHIP error [TID 557] [1797438855.204198344] : Caught Error: hipErrorNotInitialized
+allocate: hipErrorNotInitialized
+
+Traceback (most recent call last):
+  File "/home/h18/course/student-mini-v1-cpu-gpu/sources/grading_tools/run_gpu_simx_functional.py", line 89, in <module>
+    main()
+    ~~~~^^
+  File "/home/h18/course/student-mini-v1-cpu-gpu/sources/grading_tools/run_gpu_simx_functional.py", line 73, in main
+    row = future.result()
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 443, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 395, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/home/h18/course/student-mini-v1-cpu-gpu/sources/grading_tools/run_gpu_simx_functional.py", line 59, in execute
+    raise RuntimeError(f'ordinal {ordinal} failed: {last}')
+RuntimeError: ordinal 5 failed: CHIP info [TID 9569] [1797438900.227038707] : CHIP_PLATFORM=0
+CHIP info [TID 9569] [1797438900.227092550] : CHIP_DEVICE_TYPE=gpu
+CHIP info [TID 9569] [1797438900.227095485] : CHIP_DEVICE=0
+CHIP info [TID 9569] [1797438900.227097459] : CHIP_BE=default
+CHIP info [TID 9569] [1797438900.227098341] : CHIP_DUMP_SPIRV=off
+CHIP info [TID 9569] [1797438900.227099032] : CHIP_RTC_SAVE_TEMPS=off
+CHIP info [TID 9569] [1797438900.227100284] : CHIP_JIT_FLAGS_OVERRIDE=
+CHIP info [TID 9569] [1797438900.227101116] : CHIP_L0_COLLECT_EVENTS_TIMEOUT=0
+CHIP info [TID 9569] [1797438900.227102599] : CHIP_L0_EVENT_TIMEOUT=0
+CHIP info [TID 9569] [1797438900.227103370] : CHIP_SKIP_UNINIT=off
+CHIP info [TID 9569] [1797438900.227104082] : CHIP_LAZY_JIT=on
+CHIP info [TID 9569] [1797438900.227104813] : CHIP_OCL_DISABLE_QUEUE_PROFILING=off
+CHIP info [TID 9569] [1797438900.227105594] : CHIP_OCL_USE_ALLOC_STRATEGY=off
+CHIP info [TID 9569] [1797438900.227106426] : CHIP_MODULE_CACHE_DIR=/home/h18/.cache/chipStar
+CHIP info [TID 9569] [1797438900.227107197] : CHIP_DUMP_PROCESSED_SPIRV=off
+CHIP debug [TID 9569] [1797438900.227196868] : CHIPDriver Initialize
+CHIP debug [TID 9569] [1797438900.227210093] : CHIPBE=default... trying OpenCL Backend
+vortex: cannot open backend library 'libvortex-simx.so': libvortex-simx.so: cannot open shared object file: No such file or directory
+CHIP error [TID 9569] [1797438900.335761265] : hipErrorNotInitialized (No OpenCL platforms found with devices of type gpu that support SPIR-V) in /home/blaisetine/dev/chipStar/src/backend/OpenCL/CHIPBackendOpenCL.cc:2809:initializeImpl
+
+CHIP debug [TID 9569] [1797438900.335805769] : OpenCL backend failed to initialize
+CHIP error [TID 9569] [1797438900.335815137] : hipErrorNotInitialized (No backend could be initialized. Tried all compiled backends.) in /home/blaisetine/dev/chipStar/src/CHIPDriver.cc:147:CHIPInitializeCallOnce
+
+CHIP debug [TID 9569] [1797438900.335866234] : CHIPDriver Initialize
+CHIP debug [TID 9569] [1797438900.335868999] : CHIPBE=default... trying OpenCL Backend
+vortex: cannot open backend library 'libvortex-simx.so': libvortex-simx.so: cannot open shared object file: No such file or directory
+CHIP error [TID 9569] [1797438900.336983082] : hipErrorNotInitialized (No OpenCL platforms found with devices of type gpu that support SPIR-V) in /home/blaisetine/dev/chipStar/src/backend/OpenCL/CHIPBackendOpenCL.cc:2809:initializeImpl
+
+CHIP debug [TID 9569] [1797438900.337000746] : OpenCL backend failed to initialize
+CHIP error [TID 9569] [1797438900.337003871] : hipErrorNotInitialized (No backend could be initialized. Tried all compiled backends.) in /home/blaisetine/dev/chipStar/src/CHIPDriver.cc:147:CHIPInitializeCallOnce
+
+CHIP error [TID 9569] [1797438900.337020864] : Caught Error: hipErrorNotInitialized
+allocate: hipErrorNotInitialized
+

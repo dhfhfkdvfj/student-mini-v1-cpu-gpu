@@ -1,0 +1,91 @@
+{
+  "source": "C:/Users/27638/Downloads/清单-个人-设计与分析.md",
+  "rubric": {
+    "A": 40,
+    "B": 20,
+    "C": 20,
+    "D": 20
+  },
+  "levels": [
+    {
+      "id": "L1",
+      "title": "口径对齐（CPU+GPU 主线）",
+      "points": "结构性",
+      "status": "done",
+      "note": "双平台口径已并列：route A（CPU+加速器）score_project TOTAL=93.7；GPU 平台 1000 题两臂 fault 臂 1000/1000 PASS（`run/gpu-fault-{base,opt}-results.json`，30 条 dma-error 全 BUS_ERROR）、GPU RTL 12 题与门级开放问题均已实测"
+    },
+    {
+      "id": "L2",
+      "title": "A1 合规补齐",
+      "points": 8,
+      "status": "done",
+      "done": "A1 四格 2+2+2+2：A1.2 边界合规（split 1/2/4、K≤4、饱和/上下界边界）见 run/清单边界合规-A1.2.md"
+    },
+    {
+      "id": "L3",
+      "title": "A2 四格（8 格矩阵）",
+      "points": 16,
+      "status": "blocked",
+      "note": "RTL 四臂完成（CPU 前/后 = cpuonly-os/o2b；GPU 前/后 = gpu-fault-base/opt，四臂 1000/1000；P3 门级 330/330）；布线后网表 1000 题未做（GPU 187,088,542 拍≈28.7 h/臂、CPU 缺 DFI harness）→ A2 系数 0.7（补到 1.0 可 +4.8），已如实登记"
+    },
+    {
+      "id": "L4",
+      "title": "A3 小模型",
+      "points": 10,
+      "status": "partial",
+      "done": "A3.1 GPU RTL 12/12、A3.2 GPU RTL、A3.4 已有；A3.5 GPU 已补（布线路网表门级 11 token 与 RTL 同，完整跑完 7,594.55 s）；A3.5 CPU 缺网表（0，如实登记）",
+      "note": "A3.1–A3.4 已有 + A3.5 GPU 已补（布线后网表门级 11 token 与 RTL 相同、完整 7,594.55 s）；A3.5 CPU 缺网表（0）；小模型项 9/10"
+    },
+    {
+      "id": "L5",
+      "title": "A4 可复现",
+      "points": 6,
+      "status": "done",
+      "note": "A4 可复现：命令/种子/输入 SHA-256/原始证据/证据索引齐（自评 A4 满分）"
+    },
+    {
+      "id": "L6",
+      "title": "B1 手算三对照",
+      "points": 8,
+      "status": "done",
+      "done": "B1 三对照入报告 §b1（report 29 章）"
+    },
+    {
+      "id": "L7",
+      "title": "B2/B3/B4 报告补齐",
+      "points": 12,
+      "status": "done",
+      "done": "B2.3 入 §b2；B3 入 §b3；B4 已有（一图一论点/口径/来源与未完成）"
+    },
+    {
+      "id": "L8",
+      "title": "C 理解 4-5 档",
+      "points": 20,
+      "status": "done",
+      "done": "report §c C.1–C.4 全部 5 档（预测-验证-边界）"
+    },
+    {
+      "id": "L9",
+      "title": "D 优化 CPU/GPU",
+      "points": 20,
+      "status": "partial",
+      "done": "D.1 CPU 1.3916× / GPU 1.2373×；D.3 CPU 三档 / GPU 五变体消融；D.4 CPU 三指标 / GPU RTL 三指标；D.5 已有；D.2 两平台缺网表（0）",
+      "note": "D.1 CPU 1.3916× / GPU 1.2373×；D.3 CPU 三档 / GPU 五变体消融；D.4 CPU 三指标 / GPU RTL 三指标；D.5 已有；D.2 两平台缺网表 1000 题（0）→ D 16/20"
+    },
+    {
+      "id": "L10",
+      "title": "收尾重建/冻结/自评",
+      "points": 0,
+      "status": "done",
+      "note": "v7 自评 90.2 已落地：report.html 80,694 字符（29 章）、报告 PDF、evidence-index 20 包/209 文件、submission-final.zip、release gate 10/10 PASS + freeze/verify；最终交付文件夹 最终交付/（364+ 文件）"
+    }
+  ],
+  "self_score": 90.2,
+  "remaining": [
+    "A2 四格系数 0.7（缺布线后网表 1000 题；补到 1.0 可 +4.8）:+4.8",
+    "D.2 有效晋升（缺网表 1000 题）:+4",
+    "A3.5 CPU（缺 DFI harness）:+1"
+  ],
+  "final_state_asof": "2026-12-17",
+  "self_doc": "run/清单个人-自评-v7.md"
+}

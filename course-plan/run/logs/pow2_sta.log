@@ -1,0 +1,7 @@
+POW2_CLOCKS: _a034fb8ced330000_p_Clock
+STA-2141
+    while executing
+"worst_slack_cmd $min_max"
+    invoked from within
+"report_worst_slack -max > /tmp/pow2_worst.txt"
+    (file "/tmp/pow2_sta.tcl" line 11)

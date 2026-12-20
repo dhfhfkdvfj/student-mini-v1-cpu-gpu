@@ -1,0 +1,672 @@
+[03:09:25] chain start (pid 496) waiting for /tmp/orfs_go
+[03:09:25] go file seen; starting steps
+[03:09:25] BEGIN cts attempt=1 :: make do-4_1_cts
+/home/h18/orfs/flow/scripts/flow.sh 4_1_cts cts
+Running cts.tcl, stage 4_1_cts
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/3_place.odb
+read_sdc ./results/sky130hd/sim/base/3_place.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+clock_tree_synthesis -sink_clustering_enable -repair_clock_nets
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_16
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0007] Net "sys_clk" found for clock "core_clock".
+[INFO CTS-0010]  Clock net "sys_clk" has 133847 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net sys_clk.
+[INFO CTS-0028]  Total number of sinks: 133847.
+[INFO CTS-0060]  Register sinks will be clustered in groups of up to 12 and based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from clustering size of 12 and max clustering diameter of 276.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 14161.
+[INFO CTS-0024]  Normalized sink region: [(2.00868, 2.3761), (380.158, 336)].
+[INFO CTS-0025]     Width:  378.1492.
+[INFO CTS-0026]     Height: 333.6239.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 7081
+    Sub-region size: 189.0746 X 333.6239
+[INFO CTS-0034]     Segment length (rounded): 94.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 3541
+    Sub-region size: 189.0746 X 166.8119
+[INFO CTS-0034]     Segment length (rounded): 84.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 1771
+    Sub-region size: 94.5373 X 166.8119
+[INFO CTS-0034]     Segment length (rounded): 48.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 886
+    Sub-region size: 94.5373 X 83.4060
+[INFO CTS-0034]     Segment length (rounded): 42.
+ Level 5
+    Direction: Horizontal
+    Sinks per sub-region: 443
+    Sub-region size: 47.2686 X 83.4060
+[INFO CTS-0034]     Segment length (rounded): 24.
+ Level 6
+    Direction: Vertical
+    Sinks per sub-region: 222
+    Sub-region size: 47.2686 X 41.7030
+[INFO CTS-0034]     Segment length (rounded): 20.
+ Level 7
+    Direction: Horizontal
+    Sinks per sub-region: 111
+    Sub-region size: 23.6343 X 41.7030
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 8
+    Direction: Vertical
+    Sinks per sub-region: 56
+    Sub-region size: 23.6343 X 20.8515
+[INFO CTS-0034]     Segment length (rounded): 10.
+ Level 9
+    Direction: Horizontal
+    Sinks per sub-region: 28
+    Sub-region size: 11.8172 X 20.8515
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 10
+    Direction: Vertical
+    Sinks per sub-region: 14
+    Sub-region size: 11.8172 X 10.4257
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 11
+    Direction: Horizontal
+    Sinks per sub-region: 7
+    Sub-region size: 5.9086 X 10.4257
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 12
+    Direction: Vertical
+    Sinks per sub-region: 4
+    Sub-region size: 5.9086 X 5.2129
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 13
+    Direction: Horizontal
+    Sinks per sub-region: 2
+    Sub-region size: 2.9543 X 5.2129
+[INFO CTS-0034]     Segment length (rounded): 1.
+ Level 14
+    Direction: Vertical
+    Sinks per sub-region: 1
+    Sub-region size: 2.9543 X 2.6064
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (1911.535 um) and max number of sinks is 12.
+[INFO CTS-0035]  Number of sinks covered: 14161.
+[INFO CTS-0018]     Created 30615 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 15.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 15.
+[INFO CTS-0015]     Created 30615 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 1:13853, 2:165, 3:30, 4:49, 5:91, 6:249, 7:691, 8:1957, 9:3721, 10:4162, 11:2412, 12:788..
+[INFO CTS-0017]     Max level of the clock tree: 14.
+[INFO CTS-0098] Clock net "sys_clk"
+[INFO CTS-0099]  Sinks 135376
+[INFO CTS-0100]  Leaf buffers 14161
+[INFO CTS-0101]  Average sink wire length 9534.81 um
+[INFO CTS-0102]  Path depth 13 - 15
+[INFO CTS-0207]  Dummy loads inserted 1529
+[INFO RSZ-0047] Found 266 long wires.
+[INFO RSZ-0048] Inserted 431 buffers in 266 nets.
+[INFO CTS-0500] Runtime: 22.44s
+Took 22 seconds: clock_tree_synthesis -sink_clustering_enable -repair_clock_nets
+detailed_placement -quiet
+[INFO DPL-0009] Utilization: 36.4%
+[WARNING DPL-0700] Negotiation phase 1: violations stuck at 8 for 3 consecutive iterations. Using diamond search for 2 remaining illegal cells.
+diamond recovery: recovered 2/2 stuck cells.
+[INFO DPL-0501] Legalized with 257669 moves: displacement total 642328.9 u, max 76.9 u; HPWL 27970840.0 -> 28304959.8 u (+1.2 %).
+[INFO DPL-0500] Runtime: 43.85s
+Took 44 seconds: detailed_placement -quiet
+estimate_parasitics
+Took 6 seconds: estimate_parasitics
+Report metrics stage 4, cts final...
+
+==========================================================================
+cts final report_design_area
+--------------------------------------------------------------------------
+Design area 8544633 um^2 36% utilization.
+write_sdc -no_timestamp ./results/sky130hd/sim/base/4_1_cts.sdc
+write_db ./results/sky130hd/sim/base/4_1_cts.odb
+Elapsed time: 37:42.11[h:]min:sec. CPU time: user 4332.72 sys 21.95 (192%). Peak memory: 4032608KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+4_1_cts                .odb       2262     4355     1.93     3938 c54b6dbc7b
+4_1_cts                .sdc                                       d9c1c79ffe
+[03:47:07] END cts rc=0 missing=0
+[03:47:07] BEGIN grt attempt=1 :: make do-5_1_grt
+/home/h18/orfs/flow/scripts/flow.sh 5_1_grt global_route
+Running global_route.tcl, stage 5_1_grt
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/4_cts.odb
+[ERROR ORD-0007] ./results/sky130hd/sim/base/4_cts.odb does not exist.
+No design loaded, no failure checkpoint written
+ORD-0007
+    while executing
+"utl::error "ORD" 7 "$filename does not exist.""
+    (procedure "read_db" line 9)
+    invoked from within
+"read_db ./results/sky130hd/sim/base/4_cts.odb"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel 1 [list $cmd {*}$args]"
+    (procedure "log_cmd" line 13)
+    invoked from within
+"log_cmd read_db {*}[hier_options] $dir/$design_file"
+    (procedure "load_design_from" line 27)
+    invoked from within
+"load_design_from $::env(INPUT_RESULTS_DIR) $design_file"
+    (procedure "load_stage_input" line 14)
+    invoked from within
+"load_stage_input 4_cts.odb"
+    (file "/home/h18/orfs/flow/scripts/global_route.tcl" line 4)
+    invoked from within
+"source /home/h18/orfs/flow/scripts/global_route.tcl"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel #0 [list source $::env(STEP_TCL)] "
+    invoked from within
+"if { [catch { uplevel #0 [list source $::env(STEP_TCL)] } msg opts] != 0 } {
+  if { [catch { write_failure_checkpoint } checkpoint_error] } {
+    puts..."
+    (file "/home/h18/orfs/flow/scripts/run_step.tcl" line 26)
+Elapsed time: 0:00.21[h:]min:sec. CPU time: user 0.13 sys 0.06 (91%). Peak memory: 99580KB.
+make: *** [Makefile:632: do-5_1_grt] Error 1
+[03:47:08] END grt rc=2 missing=1
+[03:47:13] BEGIN grt attempt=2 :: make do-5_1_grt
+/home/h18/orfs/flow/scripts/flow.sh 5_1_grt global_route
+Running global_route.tcl, stage 5_1_grt
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/4_cts.odb
+[ERROR ORD-0007] ./results/sky130hd/sim/base/4_cts.odb does not exist.
+No design loaded, no failure checkpoint written
+ORD-0007
+    while executing
+"utl::error "ORD" 7 "$filename does not exist.""
+    (procedure "read_db" line 9)
+    invoked from within
+"read_db ./results/sky130hd/sim/base/4_cts.odb"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel 1 [list $cmd {*}$args]"
+    (procedure "log_cmd" line 13)
+    invoked from within
+"log_cmd read_db {*}[hier_options] $dir/$design_file"
+    (procedure "load_design_from" line 27)
+    invoked from within
+"load_design_from $::env(INPUT_RESULTS_DIR) $design_file"
+    (procedure "load_stage_input" line 14)
+    invoked from within
+"load_stage_input 4_cts.odb"
+    (file "/home/h18/orfs/flow/scripts/global_route.tcl" line 4)
+    invoked from within
+"source /home/h18/orfs/flow/scripts/global_route.tcl"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel #0 [list source $::env(STEP_TCL)] "
+    invoked from within
+"if { [catch { uplevel #0 [list source $::env(STEP_TCL)] } msg opts] != 0 } {
+  if { [catch { write_failure_checkpoint } checkpoint_error] } {
+    puts..."
+    (file "/home/h18/orfs/flow/scripts/run_step.tcl" line 26)
+Elapsed time: 0:00.21[h:]min:sec. CPU time: user 0.12 sys 0.07 (90%). Peak memory: 99428KB.
+make: *** [Makefile:632: do-5_1_grt] Error 1
+[03:47:13] END grt rc=2 missing=1
+[03:47:18] GRT FAILED
+[03:47:18] BEGIN route attempt=1 :: make do-5_2_route
+/home/h18/orfs/flow/scripts/flow.sh 5_2_route detail_route
+Running detail_route.tcl, stage 5_2_route
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/5_1_grt.odb
+[ERROR ORD-0007] ./results/sky130hd/sim/base/5_1_grt.odb does not exist.
+No design loaded, no failure checkpoint written
+ORD-0007
+    while executing
+"utl::error "ORD" 7 "$filename does not exist.""
+    (procedure "read_db" line 9)
+    invoked from within
+"read_db ./results/sky130hd/sim/base/5_1_grt.odb"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel 1 [list $cmd {*}$args]"
+    (procedure "log_cmd" line 13)
+    invoked from within
+"log_cmd read_db {*}[hier_options] $dir/$design_file"
+    (procedure "load_design_from" line 27)
+    invoked from within
+"load_design_from $::env(INPUT_RESULTS_DIR) $design_file"
+    (procedure "load_stage_input" line 14)
+    invoked from within
+"load_stage_input 5_1_grt.odb"
+    (file "/home/h18/orfs/flow/scripts/detail_route.tcl" line 3)
+    invoked from within
+"source /home/h18/orfs/flow/scripts/detail_route.tcl"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel #0 [list source $::env(STEP_TCL)] "
+    invoked from within
+"if { [catch { uplevel #0 [list source $::env(STEP_TCL)] } msg opts] != 0 } {
+  if { [catch { write_failure_checkpoint } checkpoint_error] } {
+    puts..."
+    (file "/home/h18/orfs/flow/scripts/run_step.tcl" line 26)
+Elapsed time: 0:00.12[h:]min:sec. CPU time: user 0.06 sys 0.05 (87%). Peak memory: 99716KB.
+make: *** [Makefile:636: do-5_2_route] Error 1
+[03:47:19] END route rc=2 missing=1
+[03:47:24] BEGIN route attempt=2 :: make do-5_2_route
+/home/h18/orfs/flow/scripts/flow.sh 5_2_route detail_route
+Running detail_route.tcl, stage 5_2_route
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/5_1_grt.odb
+[ERROR ORD-0007] ./results/sky130hd/sim/base/5_1_grt.odb does not exist.
+No design loaded, no failure checkpoint written
+ORD-0007
+    while executing
+"utl::error "ORD" 7 "$filename does not exist.""
+    (procedure "read_db" line 9)
+    invoked from within
+"read_db ./results/sky130hd/sim/base/5_1_grt.odb"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel 1 [list $cmd {*}$args]"
+    (procedure "log_cmd" line 13)
+    invoked from within
+"log_cmd read_db {*}[hier_options] $dir/$design_file"
+    (procedure "load_design_from" line 27)
+    invoked from within
+"load_design_from $::env(INPUT_RESULTS_DIR) $design_file"
+    (procedure "load_stage_input" line 14)
+    invoked from within
+"load_stage_input 5_1_grt.odb"
+    (file "/home/h18/orfs/flow/scripts/detail_route.tcl" line 3)
+    invoked from within
+"source /home/h18/orfs/flow/scripts/detail_route.tcl"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel #0 [list source $::env(STEP_TCL)] "
+    invoked from within
+"if { [catch { uplevel #0 [list source $::env(STEP_TCL)] } msg opts] != 0 } {
+  if { [catch { write_failure_checkpoint } checkpoint_error] } {
+    puts..."
+    (file "/home/h18/orfs/flow/scripts/run_step.tcl" line 26)
+Elapsed time: 0:00.11[h:]min:sec. CPU time: user 0.07 sys 0.03 (88%). Peak memory: 99932KB.
+make: *** [Makefile:636: do-5_2_route] Error 1
+[03:47:24] END route rc=2 missing=1
+[03:47:29] ROUTE FAILED
+[03:47:29] BEGIN fill attempt=1 :: make do-5_route
+cp ./results/sky130hd/sim/base/5_3_fillcell.sdc ./results/sky130hd/sim/base/5_route.sdc
+cp: cannot stat './results/sky130hd/sim/base/5_3_fillcell.sdc': No such file or directory
+make: *** [Makefile:640: do-5_route] Error 1
+[03:47:29] END fill rc=2 missing=1
+[03:47:34] BEGIN fill attempt=2 :: make do-5_route
+cp ./results/sky130hd/sim/base/5_3_fillcell.sdc ./results/sky130hd/sim/base/5_route.sdc
+cp: cannot stat './results/sky130hd/sim/base/5_3_fillcell.sdc': No such file or directory
+make: *** [Makefile:640: do-5_route] Error 1
+[03:47:34] END fill rc=2 missing=1
+[03:47:39] FILLCELL FAILED
+[03:47:40] BEGIN report attempt=1 :: make do-6_report
+/home/h18/orfs/flow/scripts/flow.sh 6_report final_report
+Running final_report.tcl, stage 6_report
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/6_1_fill.odb
+[ERROR ORD-0007] ./results/sky130hd/sim/base/6_1_fill.odb does not exist.
+No design loaded, no failure checkpoint written
+ORD-0007
+    while executing
+"utl::error "ORD" 7 "$filename does not exist.""
+    (procedure "read_db" line 9)
+    invoked from within
+"read_db ./results/sky130hd/sim/base/6_1_fill.odb"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel 1 [list $cmd {*}$args]"
+    (procedure "log_cmd" line 13)
+    invoked from within
+"log_cmd read_db {*}[hier_options] $dir/$design_file"
+    (procedure "load_design_from" line 27)
+    invoked from within
+"load_design_from $::env(RESULTS_DIR) $design_file"
+    (procedure "load_design" line 2)
+    invoked from within
+"load_design 6_1_fill.odb"
+    (file "/home/h18/orfs/flow/scripts/final_connect.tcl" line 4)
+    invoked from within
+"source $::env(SCRIPTS_DIR)/final_connect.tcl"
+    (file "/home/h18/orfs/flow/scripts/final_report.tcl" line 4)
+    invoked from within
+"source /home/h18/orfs/flow/scripts/final_report.tcl"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel #0 [list source $::env(STEP_TCL)] "
+    invoked from within
+"if { [catch { uplevel #0 [list source $::env(STEP_TCL)] } msg opts] != 0 } {
+  if { [catch { write_failure_checkpoint } checkpoint_error] } {
+    puts..."
+    (file "/home/h18/orfs/flow/scripts/run_step.tcl" line 26)
+Elapsed time: 0:00.19[h:]min:sec. CPU time: user 0.12 sys 0.05 (87%). Peak memory: 99716KB.
+make: *** [Makefile:685: do-6_report] Error 1
+[03:47:40] END report rc=2 missing=1
+[03:47:45] BEGIN report attempt=2 :: make do-6_report
+/home/h18/orfs/flow/scripts/flow.sh 6_report final_report
+Running final_report.tcl, stage 6_report
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/6_1_fill.odb
+[ERROR ORD-0007] ./results/sky130hd/sim/base/6_1_fill.odb does not exist.
+No design loaded, no failure checkpoint written
+ORD-0007
+    while executing
+"utl::error "ORD" 7 "$filename does not exist.""
+    (procedure "read_db" line 9)
+    invoked from within
+"read_db ./results/sky130hd/sim/base/6_1_fill.odb"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel 1 [list $cmd {*}$args]"
+    (procedure "log_cmd" line 13)
+    invoked from within
+"log_cmd read_db {*}[hier_options] $dir/$design_file"
+    (procedure "load_design_from" line 27)
+    invoked from within
+"load_design_from $::env(RESULTS_DIR) $design_file"
+    (procedure "load_design" line 2)
+    invoked from within
+"load_design 6_1_fill.odb"
+    (file "/home/h18/orfs/flow/scripts/final_connect.tcl" line 4)
+    invoked from within
+"source $::env(SCRIPTS_DIR)/final_connect.tcl"
+    (file "/home/h18/orfs/flow/scripts/final_report.tcl" line 4)
+    invoked from within
+"source /home/h18/orfs/flow/scripts/final_report.tcl"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel #0 [list source $::env(STEP_TCL)] "
+    invoked from within
+"if { [catch { uplevel #0 [list source $::env(STEP_TCL)] } msg opts] != 0 } {
+  if { [catch { write_failure_checkpoint } checkpoint_error] } {
+    puts..."
+    (file "/home/h18/orfs/flow/scripts/run_step.tcl" line 26)
+Elapsed time: 0:00.18[h:]min:sec. CPU time: user 0.13 sys 0.04 (90%). Peak memory: 99800KB.
+make: *** [Makefile:685: do-6_report] Error 1
+[03:47:45] END report rc=2 missing=1
+[03:47:50] REPORT FAILED
+[03:47:50] BEGIN cdl attempt=1 :: make 6_final.cdl
+make: *** No rule to make target '6_final.cdl'.  Stop.
+[03:47:51] END cdl rc=2 missing=1
+[03:47:56] BEGIN cdl attempt=2 :: make 6_final.cdl
+make: *** No rule to make target '6_final.cdl'.  Stop.
+[03:47:56] END cdl rc=2 missing=1
+[03:48:01] CDL FAILED
+[03:48:01] BEGIN drc attempt=1 :: make drc
+/home/h18/orfs/flow/scripts/synth.sh /home/h18/orfs/flow/scripts/synth_canonicalize.tcl ./logs/sky130hd/sim/base/1_1_yosys_canonicalize.log
+Using ABC speed script.
+1. Executing Liberty frontend: /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+2. Executing Liberty frontend: /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+3. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/build/vexriscv-profiles/VexRiscv_Full_4k.v
+4. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/course_csr.sv
+5. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_wishbone_csr_bridge.sv
+6. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_descriptor_engine.sv
+7. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_native_dma_bridge.sv
+8. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/exercises/05-integration/05.01-ibex-accelerator/solution/rtl/accelerator_shell.sv
+9. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15.sv
+10. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/stable_topk.sv
+11. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step.sv
+12. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step_sync.sv
+13. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/softmax_merge_q.sv
+14. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/softmax_merge_q_sync.sv
+15. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv
+16. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv
+17. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv
+18. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int8_dot_serial.sv
+19. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv
+20. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv
+21. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/silu_q11.sv
+22. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/silu_q11_sync.sv
+23. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv
+24. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_split_kv_b0.sv
+25. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_expert_row_b0.sv
+26. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/dma_128_adapter.sv
+27. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_accelerator_dispatcher.sv
+28. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dma_operator_b0.sv
+29. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_trace_operator_b0.sv
+30. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_dma_operator_b0.sv
+31. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_dma_operator_b0.sv
+32. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b0_top.sv
+33. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_dma_operator_actcache.sv
+34. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_actcache_top.sv
+35. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fixed_divider_rne.sv
+36. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15_sync.sv
+37. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/student_mini_native_dma_bridge.sv
+38. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/cpu-accel-soc/gateware/sim.v
+39. Executing Verilog-2005 frontend: /home/h18/orfs/flow/platforms/sky130hd/cells_clkgate_hd.v
+40. Executing HIERARCHY pass (managing design hierarchy).
+41. Executing AST frontend in derive mode using pre-parsed AST for module `\sim'.
+41.1. Analyzing design hierarchy..
+41.2. Executing AST frontend in derive mode using pre-parsed AST for module `\VexRiscv'.
+41.3. Executing AST frontend in derive mode using pre-parsed AST for module `\student_mini_native_dma_bridge'.
+41.4. Executing AST frontend in derive mode using pre-parsed AST for module `\litex_p123_actcache_top'.
+41.5. Executing AST frontend in derive mode using pre-parsed AST for module `\accelerator_shell'.
+41.6. Executing AST frontend in derive mode using pre-parsed AST for module `\litex_wishbone_csr_bridge'.
+41.7. Analyzing design hierarchy..
+41.8. Executing AST frontend in derive mode using pre-parsed AST for module `\course_csr'.
+41.9. Executing AST frontend in derive mode using pre-parsed AST for module `\DataCache'.
+41.10. Executing AST frontend in derive mode using pre-parsed AST for module `\InstructionCache'.
+41.11. Executing AST frontend in derive mode using pre-parsed AST for module `\litex_native_dma_bridge'.
+41.12. Executing AST frontend in derive mode using pre-parsed AST for module `\p3_dma_operator_actcache'.
+41.13. Executing AST frontend in derive mode using pre-parsed AST for module `\p2_dma_operator_b0'.
+41.14. Executing AST frontend in derive mode using pre-parsed AST for module `\p1_dma_operator_b0'.
+Warning: Replacing memory \kv_record with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dma_operator_b0.sv:271
+Warning: Replacing memory \query_record with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dma_operator_b0.sv:270
+41.15. Executing AST frontend in derive mode using pre-parsed AST for module `\litex_accelerator_dispatcher'.
+Warning: Replacing memory \local_cycles with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_actcache_top.sv:0
+Warning: Replacing memory \local_status with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_actcache_top.sv:0
+Warning: Replacing memory \req_wstrb with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_actcache_top.sv:0
+Warning: Replacing memory \req_wdata with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_actcache_top.sv:0
+Warning: Replacing memory \req_addr with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_actcache_top.sv:0
+41.16. Analyzing design hierarchy..
+41.17. Executing AST frontend in derive mode using pre-parsed AST for module `\dma_128_adapter'.
+41.18. Executing AST frontend in derive mode using pre-parsed AST for module `\litex_descriptor_engine'.
+41.19. Analyzing design hierarchy..
+41.20. Executing AST frontend in derive mode using pre-parsed AST for module `\p3_expert_row_b0'.
+Warning: Replacing memory \intermediate_mem with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_expert_row_b0.sv:168
+41.21. Executing AST frontend in derive mode using pre-parsed AST for module `\fp32_scale_check'.
+41.22. Executing AST frontend in derive mode using pre-parsed AST for module `\int32_scale_to_q5_11'.
+41.23. Executing AST frontend in derive mode using pre-parsed AST for module `\int8_dot_serial'.
+41.24. Executing AST frontend in derive mode using pre-parsed AST for module `\p1_dsa_mla_b0'.
+Warning: Replacing memory \online_rsp_valid with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:134
+Warning: Replacing memory \online_req_ready with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:133
+Warning: Replacing memory \local_weighted_q with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:212
+Warning: Replacing memory \output_q with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:211
+41.25. Executing AST frontend in derive mode using pre-parsed AST for module `\p2_split_kv_b0'.
+Warning: Replacing memory \partial_weighted_q with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_split_kv_b0.sv:201
+Warning: Replacing memory \partial_sum_q with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_split_kv_b0.sv:200
+Warning: Replacing memory \partial_max_q with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_split_kv_b0.sv:199
+41.26. Analyzing design hierarchy..
+41.27. Executing AST frontend in derive mode using pre-parsed AST for module `\softmax_merge_q'.
+41.28. Executing AST frontend in derive mode using pre-parsed AST for module `\online_softmax_step'.
+41.29. Executing AST frontend in derive mode using pre-parsed AST for module `\int32_times_fp32_to_bf16'.
+41.30. Executing AST frontend in derive mode using pre-parsed AST for module `\fp32_positive_mul_rne'.
+41.31. Executing AST frontend in derive mode using pre-parsed AST for module `\fixed_divider_rne'.
+41.32. Executing AST frontend in derive mode using pre-parsed AST for module `\q22_requantize_int8'.
+41.33. Executing AST frontend in derive mode using pre-parsed AST for module `\silu_q11_sync'.
+Warning: Replacing memory \bank_value_q with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/silu_q11_sync.sv:63
+Warning: Replacing memory \bank_value_w with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/silu_q11_sync.sv:47
+41.34. Executing AST frontend in derive mode using pre-parsed AST for module `\silu_q11'.
+41.35. Executing AST frontend in derive mode using pre-parsed AST for module `\int32_scale_to_q5_11'.
+41.36. Executing AST frontend in derive mode using pre-parsed AST for module `\stable_topk'.
+Warning: Replacing memory \token_q with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/stable_topk.sv:63
+Warning: Replacing memory \score_q with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/stable_topk.sv:62
+Warning: Replacing memory \output_bf16_bad with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+Warning: Replacing memory \divider_saturated with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+Warning: Replacing memory \divider_zero with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+Warning: Replacing memory \divider_quotient with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+Warning: Replacing memory \divider_rsp_valid with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+Warning: Replacing memory \divider_cmd_ready with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+Warning: Replacing memory \next_local_weighted with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+Warning: Replacing memory \next_local_sum with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+Warning: Replacing memory \next_local_max with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+Warning: Replacing memory \next_local_valid with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+41.37. Analyzing design hierarchy..
+41.38. Executing AST frontend in derive mode using pre-parsed AST for module `\exp_neg_q15'.
+41.39. Analyzing design hierarchy..
+41.40. Analyzing design hierarchy..
+Warning: Resizing cell port sim.litex_wishbone_csr_bridge.wb_adr_i from 28 bits to 30 bits.
+42. Executing OPT_CLEAN pass (remove unused cells and wires).
+Warning: Ignoring module $paramod$ea44b6228c5fdf6f2491a7fe9a1522fcc58fe128\p1_dsa_mla_b0 because it contains processes (run 'proc' command first).
+Warning: Ignoring module fp32_positive_mul_rne because it contains processes (run 'proc' command first).
+Warning: Ignoring module int32_times_fp32_to_bf16 because it contains processes (run 'proc' command first).
+Warning: Ignoring module online_softmax_step because it contains processes (run 'proc' command first).
+Warning: Ignoring module softmax_merge_q because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod$1d7e151662c1a9ddee8986c4d885c4cf42485d38\fixed_divider_rne because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\stable_topk\K_MAX=s32'00000000000000000000000000100000 because it contains processes (run 'proc' command first).
+Warning: Ignoring module int8_dot_serial because it contains processes (run 'proc' command first).
+Warning: Ignoring module int32_scale_to_q5_11 because it contains processes (run 'proc' command first).
+Warning: Ignoring module fp32_scale_check because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod$8dad0a75ff9642af85699adafe06259f258ed635\p3_expert_row_b0 because it contains processes (run 'proc' command first).
+Warning: Ignoring module litex_descriptor_engine because it contains processes (run 'proc' command first).
+Warning: Ignoring module dma_128_adapter because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod$71ecf409047828b927ba6804268fb2be2b0fe7c5\litex_p123_actcache_top because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod$d9fb558407183eccc45ca1d8b247feebc422f01c\p1_dma_operator_b0 because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\p2_dma_operator_b0\PIPELINED_SOFTMAX=1'0 because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod$8d854575a4c43d71829cac432422fba29309c654\p3_dma_operator_actcache because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod$a4210fa9409a60a97d482688c0fa3a260953de16\litex_native_dma_bridge because it contains processes (run 'proc' command first).
+Warning: Ignoring module InstructionCache because it contains processes (run 'proc' command first).
+Warning: Ignoring module DataCache because it contains processes (run 'proc' command first).
+Warning: Ignoring module course_csr because it contains processes (run 'proc' command first).
+Warning: Ignoring module litex_wishbone_csr_bridge because it contains processes (run 'proc' command first).
+Warning: Ignoring module accelerator_shell because it contains processes (run 'proc' command first).
+Warning: Ignoring module litex_accelerator_dispatcher because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\student_mini_native_dma_bridge\NATIVE_ADDR_WIDTH=5'11000\DEBUG=1'0 because it contains processes (run 'proc' command first).
+Warning: Ignoring module VexRiscv because it contains processes (run 'proc' command first).
+Warning: Ignoring module sim because it contains processes (run 'proc' command first).
+Warning: Ignoring module exp_neg_q15 because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\int32_scale_to_q5_11\REQUIRE_PROJECT_SCALE_RANGE=1'0 because it contains processes (run 'proc' command first).
+Warning: Ignoring module silu_q11 because it contains processes (run 'proc' command first).
+Warning: Ignoring module silu_q11_sync because it contains processes (run 'proc' command first).
+Warning: Ignoring module q22_requantize_int8 because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\p2_split_kv_b0\PIPELINED_SOFTMAX=1'0 because it contains processes (run 'proc' command first).
+43. Executing RTLIL backend.
+Warnings: 63 unique messages, 70 total
+End of script. Logfile hash: 5d35bf19dd, CPU: user 1.45s system 0.18s, MEM: 164.66 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 50% 2x write_rtlil (0 sec), 40% 1x hierarchy (0 sec), ...
+Elapsed time: 0:01.74[h:]min:sec. CPU time: user 1.52 sys 0.20 (98%). Peak memory: 168880KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+1_1_yosys_canonicalize .rtlil        1        2     0.99      164 239450b206
+/home/h18/orfs/flow/scripts/synth.sh /home/h18/orfs/flow/scripts/synth.tcl ./logs/sky130hd/sim/base/1_2_yosys.log
+Using ABC speed script.
+1. Executing RTLIL frontend.
+2. Executing HIERARCHY pass (managing design hierarchy).
+2.1. Analyzing design hierarchy..
+2.2. Analyzing design hierarchy..
+3. Executing SYNTH pass.
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+3.1.1. Analyzing design hierarchy..
+3.1.2. Analyzing design hierarchy..
+3.2. Executing PROC pass (convert processes to netlists).
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+3.3. Executing FLATTEN pass (flatten design).
+3.4. Executing OPT_EXPR pass (perform const folding).
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.6. Executing CHECK pass (checking for obvious problems).
+3.7. Executing OPT pass (performing simple optimizations).
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+3.7.16. Rerunning OPT passes. (Maybe there is more to do..)
+3.7.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.7.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.7.19. Executing OPT_MERGE pass (detect identical cells).
+3.7.20. Executing OPT_DFF pass (perform DFF optimizations).
+3.7.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.7.22. Executing OPT_EXPR pass (perform const folding).
+3.7.23. Finished OPT passes. (There is nothing left to do.)
+3.8. Executing FSM pass (extract and optimize FSM).
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+3.9. Executing OPT pass (performing simple optimizations).
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+3.9.16. Rerunning OPT passes. (Maybe there is more to do..)
+3.9.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.9.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.9.19. Executing OPT_MERGE pass (detect identical cells).
+3.9.20. Executing OPT_DFF pass (perform DFF optimizations).
+3.9.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.9.22. Executing OPT_EXPR pass (perform const folding).
+3.9.23. Rerunning OPT passes. (Maybe there is more to do..)
+3.9.24. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.9.25. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.9.26. Executing OPT_MERGE pass (detect identical cells).
+3.9.27. Executing OPT_DFF pass (perform DFF optimizations).
+3.9.28. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.9.29. Executing OPT_EXPR pass (perform const folding).
+3.9.30. Rerunning OPT passes. (Maybe there is more to do..)
+3.9.31. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.9.32. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.9.33. Executing OPT_MERGE pass (detect identical cells).
+3.9.34. Executing OPT_DFF pass (perform DFF optimizations).
+3.9.35. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.9.36. Executing OPT_EXPR pass (perform const folding).
+3.9.37. Rerunning OPT passes. (Maybe there is more to do..)
+3.9.38. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.9.39. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.9.40. Executing OPT_MERGE pass (detect identical cells).
+3.9.41. Executing OPT_DFF pass (perform DFF optimizations).
+3.9.42. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.9.43. Executing OPT_EXPR pass (perform const folding).
+3.9.44. Finished OPT passes. (There is nothing left to do.)
+3.10. Executing WREDUCE pass (reducing word size of cells).
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+3.14. Executing SHARE pass (SAT-based resource sharing).
+make: *** [Makefile:340: results/sky130hd/sim/base/1_2_yosys.v] Killed
+Elapsed time: 1:21.08[h:]min:sec. CPU time: user 66.96 sys 13.99 (99%). Peak memory: 879876KB.

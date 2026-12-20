@@ -1,0 +1,6 @@
+[08:34:32] chain2 start pid=3220
+[08:34:32] BEGIN route :: make do-5_2_route
+Terminated                 ( cd "$F" && nice -n 5 make DESIGN_CONFIG="$DESIGN_CONFIG" "$target" ) >> "$LOG" 2>&1
+[12:03:18] MISSING /home/h18/orfs/flow/results/sky130hd/sim/base/5_2_route.odb
+[12:03:18] END route rc=143 missing=1
+[12:03:18] ROUTE FAILED - stop

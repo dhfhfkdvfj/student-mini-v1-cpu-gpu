@@ -1,0 +1,23 @@
+OpenROAD f12e2f474102bfb875eeee57fb610d7d7de17770 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0008] extracting parasitics of p3_dma_operator_actcache ...
+[INFO RCX-0435] Reading extraction model file /home/h18/orfs/flow/platforms/sky130hd/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation p3_dma_operator_actcache (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 0 rc segments
+[INFO RCX-0439] Coupling Cap extraction p3_dma_operator_actcache ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0043] 801 wires to be extracted
+[INFO RCX-0442] 24% completion -- 194 wires have been extracted
+[INFO RCX-0442] 49% completion -- 397 wires have been extracted
+[INFO RCX-0442] 85% completion -- 687 wires have been extracted
+[INFO RCX-0442] 94% completion -- 753 wires have been extracted
+[INFO RCX-0442] 100% completion -- 801 wires have been extracted
+[WARNING RCX-0107] Nothing is extracted out of 77648 nets!
+[INFO RCX-0015] Finished extracting p3_dma_operator_actcache.
+[INFO RCX-0016] Writing SPEF ...
+[INFO RCX-0134] Can't execute write_spef command. There's no extraction data.
+[INFO RCX-0017] Finished writing SPEF ...
+=== SPEF WRITTEN ===

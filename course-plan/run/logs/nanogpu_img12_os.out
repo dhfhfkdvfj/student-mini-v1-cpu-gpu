@@ -1,0 +1,14 @@
+work = /home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a82a2cc09d211ea84a6265eea6dde3776fbc5ab378efb03d8133196762f4025d
+[0] 你好呀      tok=[23, 52, 109, 4]       match=True cycles=7607336   instrs=739002   6.3s
+[1] 早上好      tok=[23, 52, 109, 4]       match=True cycles=7595844   instrs=737788   6.2s
+[2] 嗨        tok=[15, 8, 4]             match=False cycles=6482027   instrs=629572   5.7s
+[3] 你叫什么     tok=[23, 52, 109, 4]       match=False cycles=7597114   instrs=737911   6.1s
+[4] 你是谁呀     tok=[30, 68, 8, 4]         match=False cycles=7580628   instrs=736228   6.6s
+[5] 介绍自己     tok=[30, 68, 8, 4]         match=False cycles=7578089   instrs=735982   6.2s
+[6] 今天天气怎么样？ tok=[8, 4]                 match=False cycles=5365554   instrs=520722   5.2s
+[7] 今天会下雨吗？  tok=[4]                    match=False cycles=4295166   instrs=416574   10.4s
+[8] 现在冷不冷？   tok=[16, 15, 8, 4]         match=False cycles=7575593   instrs=735617   6.3s
+[9] 一加一等于几？  tok=[16, 15, 8, 4]         match=False cycles=7574473   instrs=735570   6.1s
+[10] 1+1是多少？  tok=[58, 92, 16, 15, 8, 4] match=False cycles=9883287   instrs=959947   7.1s
+[11] 一加一？     tok=[71, 51, 82, 8, 4]     match=False cycles=8723853   instrs=847273   6.6s
+DONE tag=os rows=12 match=2 total_cycles=87858964 -> /mnt/c/1/course-plan/run/logs/nanogpu_img12_os.json

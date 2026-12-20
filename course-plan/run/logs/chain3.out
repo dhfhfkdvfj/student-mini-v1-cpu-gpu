@@ -1,0 +1,12 @@
+[12:03:56] chain3 start pid=7294 (bounded route: end_iter=1, skip incremental repair)
+[12:03:56] BEGIN route :: make do-5_2_route
+[15:03:33] END route rc=0 missing=0
+[15:03:33] BEGIN fillcell :: make do-5_3_fillcell
+[15:04:27] END fillcell rc=0 missing=0
+[15:04:27] BEGIN copy5 :: make do-5_route
+[15:04:28] END copy5 rc=0 missing=0
+[15:04:28] BEGIN fill1 :: make do-6_1_fill
+[15:04:38] END fill1 rc=0 missing=0
+[15:04:38] BEGIN report :: make do-6_report
+[15:08:42] END report rc=2 missing=0
+[15:08:42] chain3: REPORT FAILED - stop

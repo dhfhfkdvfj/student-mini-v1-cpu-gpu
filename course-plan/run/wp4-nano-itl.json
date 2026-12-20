@@ -1,0 +1,105 @@
+{
+ "source": "~/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/de6a96581b8915df4d416bc7e1e02ce921e15019318de5cc9a6cdd7744ce05ba/console.log",
+ "freq_hz": 100000000.0,
+ "tokens": [
+  {
+   "step": 0,
+   "token": 67,
+   "cycles": 3078882
+  },
+  {
+   "step": 1,
+   "token": 69,
+   "cycles": 3750554
+  },
+  {
+   "step": 2,
+   "token": 84,
+   "cycles": 4437742
+  },
+  {
+   "step": 3,
+   "token": 97,
+   "cycles": 5143808
+  },
+  {
+   "step": 4,
+   "token": 90,
+   "cycles": 5865311
+  },
+  {
+   "step": 5,
+   "token": 56,
+   "cycles": 6606967
+  },
+  {
+   "step": 6,
+   "token": 71,
+   "cycles": 7366640
+  },
+  {
+   "step": 7,
+   "token": 51,
+   "cycles": 8143996
+  },
+  {
+   "step": 8,
+   "token": 82,
+   "cycles": 8941624
+  },
+  {
+   "step": 9,
+   "token": 8,
+   "cycles": 9754499
+  },
+  {
+   "step": 10,
+   "token": 4,
+   "cycles": 10587223
+  }
+ ],
+ "ttft_cycles": 3078882,
+ "ttft_ms": 30.789,
+ "itl_cycles": [
+  671672,
+  687188,
+  706066,
+  721503,
+  741656,
+  759673,
+  777356,
+  797628,
+  812875,
+  832724
+ ],
+ "itl_ms": [
+  6.717,
+  6.872,
+  7.061,
+  7.215,
+  7.417,
+  7.597,
+  7.774,
+  7.976,
+  8.129,
+  8.327
+ ],
+ "itl_mean_cycles": 750834.1,
+ "itl_mean_ms": 7.508,
+ "itl_min_cycles": 671672,
+ "itl_max_cycles": 832724,
+ "tpot_cycles": 750834.1,
+ "tpot_ms": 7.508,
+ "e2e_cycles": 10587223,
+ "e2e_ms": 105.872,
+ "operator_cycles": {
+  "1": 241145,
+  "2": 814533,
+  "3": 1878638
+ },
+ "operator_calls": {
+  "p1": 1,
+  "p2": 10,
+  "p3": 36
+ }
+}

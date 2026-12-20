@@ -1,0 +1,55 @@
+== start 21:41:26 PAR=6 ==
+SKIP llvm-vortex.tar.bz2.partac
+SKIP riscv32-gnu-toolchain.tar.bz2.partab
+SKIP llvm-vortex.tar.bz2.partaa
+SKIP riscv32-gnu-toolchain.tar.bz2.partad
+SKIP riscv32-gnu-toolchain.tar.bz2.partaf
+== start 21:42:54 PAR=6 ==
+SKIP riscv32-gnu-toolchain.tar.bz2.partab
+SKIP llvm-vortex.tar.bz2.partac
+SKIP llvm-vortex.tar.bz2.partaa
+SKIP riscv32-gnu-toolchain.tar.bz2.partad
+SKIP riscv32-gnu-toolchain.tar.bz2.partag
+SKIP llvm-vortex.tar.bz2.partab
+SKIP riscv32-gnu-toolchain.tar.bz2.partai
+SKIP riscv32-gnu-toolchain.tar.bz2.partaf
+SKIP riscv32-gnu-toolchain.tar.bz2.partaj
+SKIP riscv32-gnu-toolchain.tar.bz2.partak
+OK riscv32-gnu-toolchain.tar.bz2.partaa 52428800
+SKIP libc32.tar.bz2
+SKIP pocl.tar.bz2
+OK libcrt32.tar.bz2 71920
+OK riscv32-gnu-toolchain.tar.bz2.partac 52428800
+OK chipstar.tar.bz2 13212921
+curl: (28) Failed to connect to ghfast.top port 443 after 150277 ms: Could not connect to server
+OK riscv32-gnu-toolchain.tar.bz2.partae 52428800
+OK verilator.tar.bz2.partaa 52428800
+OK riscv32-gnu-toolchain.tar.bz2.partah 52428800
+OK verilator.tar.bz2.partab 52428800
+NOLEN verilator.tar.bz2.partac
+== done 21:48:50 ==
+733M	/home/h18/course/vortex-dl
+== start 21:53:02 PAR=6 ==
+SKIP llvm-vortex.tar.bz2.partaa
+SKIP riscv32-gnu-toolchain.tar.bz2.partaa
+SKIP llvm-vortex.tar.bz2.partab
+SKIP llvm-vortex.tar.bz2.partac
+SKIP riscv32-gnu-toolchain.tar.bz2.partab
+SKIP riscv32-gnu-toolchain.tar.bz2.partac
+SKIP riscv32-gnu-toolchain.tar.bz2.partai
+SKIP riscv32-gnu-toolchain.tar.bz2.partag
+SKIP riscv32-gnu-toolchain.tar.bz2.partaf
+SKIP riscv32-gnu-toolchain.tar.bz2.partae
+SKIP riscv32-gnu-toolchain.tar.bz2.partah
+SKIP riscv32-gnu-toolchain.tar.bz2.partaj
+SKIP pocl.tar.bz2
+SKIP riscv32-gnu-toolchain.tar.bz2.partak
+SKIP libcrt32.tar.bz2
+SKIP libc32.tar.bz2
+SKIP chipstar.tar.bz2
+SKIP verilator.tar.bz2.partaa
+SKIP verilator.tar.bz2.partab
+SKIP riscv32-gnu-toolchain.tar.bz2.partad
+OK verilator.tar.bz2.partac 9023495
+== done 21:54:35 ==
+741M	/home/h18/course/vortex-dl

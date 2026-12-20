@@ -1,0 +1,26 @@
+{
+ "log": "wp5-cpu/accel4-pow2.log",
+ "matched": 1000,
+ "bits_ok": 1000,
+ "records": 1000,
+ "per_op": {
+  "p1": {
+   "n": 330,
+   "bits_ok": 330,
+   "status_ok": 330,
+   "bad": []
+  },
+  "p2": {
+   "n": 340,
+   "bits_ok": 340,
+   "status_ok": 340,
+   "bad": []
+  },
+  "p3": {
+   "n": 330,
+   "bits_ok": 330,
+   "status_ok": 330,
+   "bad": []
+  }
+ }
+}

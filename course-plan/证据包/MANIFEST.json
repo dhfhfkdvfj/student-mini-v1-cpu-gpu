@@ -1,0 +1,161 @@
+{
+ "root": "C:\\1\\course-plan\\证据包",
+ "count": 31,
+ "files": [
+  {
+   "path": "baseline-results-rerun.json",
+   "bytes": 19315949,
+   "sha256": "5e9a4edee09d92347cf49176927c21f2836f5c827625a55422a86e332668ee1a"
+  },
+  {
+   "path": "gpu-results.json",
+   "bytes": 19677857,
+   "sha256": "887cf24cb544147daa1d476073238a6b55ed073fa802ba05c5abd9cf2875ea34"
+  },
+  {
+   "path": "MANIFEST.json",
+   "bytes": 3938,
+   "sha256": "244ea5df1c35a5d4f283cd07480651d3708f3cd153e3b0fa403d19e9ff576e57"
+  },
+  {
+   "path": "MANIFEST.sha256",
+   "bytes": 2279,
+   "sha256": "7fe73e89eb31d83685633f2e320ef1b177373b9249120f9e5e135f831d9943f8"
+  },
+  {
+   "path": "oneclick-repro.sh",
+   "bytes": 5351,
+   "sha256": "96110d375b102cb8c6bfa90ec6616058b6fb6ff9d7b2a232064b3bc3a27f7ce9"
+  },
+  {
+   "path": "wp1-env.json",
+   "bytes": 7159,
+   "sha256": "882e7e889ab485413837a6fe2e8aee38588156d2ad15707fee54e668e33c6144"
+  },
+  {
+   "path": "WP1-环境核验.md",
+   "bytes": 3806,
+   "sha256": "869c759d4370195a22e7172462a92fde72cf266035930d469fa62b9b70fad7f9"
+  },
+  {
+   "path": "wp2-cpu-compare.json",
+   "bytes": 2184,
+   "sha256": "201be1d471ef454160e915db63877476d0ec620c1ad4f9a191491a63c63bcc70"
+  },
+  {
+   "path": "wp2-cpu-fit.json",
+   "bytes": 1333,
+   "sha256": "17ee6610954a12c639989476cd4e30bd35dfd544c1f6cf0870c258313ec0a052"
+  },
+  {
+   "path": "WP2-CPU-计数差异分析.md",
+   "bytes": 2606,
+   "sha256": "9046535b118e14655ea0cfda21e8041d4f01142dc60d65e7acce09efc76d86df"
+  },
+  {
+   "path": "WP2-CPU比对.md",
+   "bytes": 1513,
+   "sha256": "a3f8e1b4ca62b0d3c06b6f5966356dc01b4b0b95ba9395e33ec23368407c6340"
+  },
+  {
+   "path": "wp2-fresh-baseline-2.json",
+   "bytes": 496,
+   "sha256": "b04590bb138d1fed8ece047f966d67783bd35edf1566cb07a15122c23c5fea1b"
+  },
+  {
+   "path": "WP2-GPU说明.md",
+   "bytes": 3384,
+   "sha256": "aab8aff37a8e33830e854c0f60ebd505e375f82a33c4b88e00cc16a58fa5d42b"
+  },
+  {
+   "path": "WP2-GPU逆向重建.md",
+   "bytes": 13256,
+   "sha256": "1b16b4d993c29874d53dbfff23c069c7c2518533406fef01c7a4d00a7ab64ae5"
+  },
+  {
+   "path": "WP3-门级与物理静态核验.md",
+   "bytes": 8565,
+   "sha256": "0eabaa67ba899728fdcac27c445504bc7c26b6a0a1ccbfd043382b9124e8868d"
+  },
+  {
+   "path": "wp4-data.json",
+   "bytes": 3622,
+   "sha256": "9a2777780037dd6b62618a2d5a02fd6fb52599fb4b3dd30258a2322d99fba5a3"
+  },
+  {
+   "path": "WP4-剖析.md",
+   "bytes": 2735,
+   "sha256": "f3240b1a15aad9ff2828f07e329f7f9acdc2732a312a6df206de0a9beebeb632"
+  },
+  {
+   "path": "wp5-cpu/console.log",
+   "bytes": 226704,
+   "sha256": "1408fb03a4d34e7c4de01915979812077e5addb5fb750e48d4a75b6f4a50f979"
+  },
+  {
+   "path": "wp5-cpu/files.json",
+   "bytes": 497,
+   "sha256": "fb3d831512d3640c668c00f101e717cbb8f266f98428395e8818c1c592b36bb2"
+  },
+  {
+   "path": "wp5-cpu/operator_scalar.c",
+   "bytes": 8602,
+   "sha256": "0033aeca594b264570c6d4ddfd03d11bb4c3c69e7d3b6238970a4120c065c910"
+  },
+  {
+   "path": "wp5-cpu/results.json",
+   "bytes": 19315656,
+   "sha256": "5715e02dcf7bffc259d839f0ab143d9e0b96aebb7bcfa3a6e4bad61a412c975b"
+  },
+  {
+   "path": "wp5-cpu/student_mini_scalar.c",
+   "bytes": 6224,
+   "sha256": "f2a3e9aebd71e89845842776f75cdd9bd1904219f27c45a13a1d87588d3202f9"
+  },
+  {
+   "path": "wp5-cpu/student_mini_scalar.patch",
+   "bytes": 1799,
+   "sha256": "4101ecb837efb111768992a566c846959a6d0bce3af8eb30d520530ac9238d13"
+  },
+  {
+   "path": "wp5-cpu-candidate.json",
+   "bytes": 1329,
+   "sha256": "0de9afa7d8f9fc6b11ac9bdc1a415c30f3618e75b76284a0ae04bbd431514c78"
+  },
+  {
+   "path": "WP5-CPU-布局敏感性与门禁修订.md",
+   "bytes": 4982,
+   "sha256": "8cc7933c1d89f5f7f1caa5c57d09fc5657fa663aecd594a8bf36f17bb6e4109a"
+  },
+  {
+   "path": "WP5-CPU候选.md",
+   "bytes": 7891,
+   "sha256": "893cf456e5830d8229fe639ae6bf04b3114740bdca46b0ad675864f76ca6a792"
+  },
+  {
+   "path": "wp5-gpu-compare.json",
+   "bytes": 2019,
+   "sha256": "5fea4c7b7d38ca21a33645cfc20a9ef8928020d00601638fd1ef78c37790058c"
+  },
+  {
+   "path": "wp5-gpu-summary.json",
+   "bytes": 1544,
+   "sha256": "4f58c49774b88494bdb0c546b5737ac1b54f801de760e39ad6600b50543a1efe"
+  },
+  {
+   "path": "WP5-GPU候选说明.md",
+   "bytes": 2846,
+   "sha256": "fe1eae9aee6dc8c5334a33c60afc3ad7feab4b4cbe04ff4314b6aae63f31fa96"
+  },
+  {
+   "path": "执行报告.md",
+   "bytes": 11063,
+   "sha256": "ae97e17c892549c923425e3316ff896e55d303805d6f3a8f43c17ddeae0466b3"
+  },
+  {
+   "path": "进度看板.md",
+   "bytes": 7794,
+   "sha256": "c6dfa52fcac7b254c4d4d9fb5105d95af6421eb79f1445e63ca488ec41284a38"
+  }
+ ]
+}

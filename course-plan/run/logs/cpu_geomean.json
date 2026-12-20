@@ -1,0 +1,25 @@
+{
+ "arms": {
+  "o2": {
+   "n": 1000,
+   "geomean": 1.201352648218411,
+   "speedup_pct": 20.13526482184109,
+   "slower_count": 84,
+   "worst_slowdown_pct": 11.311983471074383,
+   "worst_ordinal": 78,
+   "min_ratio": 0.8868801652892562,
+   "max_ratio": 2.0836892782161733
+  },
+  "o2b": {
+   "n": 1000,
+   "geomean": 1.3915510713842147,
+   "speedup_pct": 39.15510713842147,
+   "slower_count": 0,
+   "worst_slowdown_pct": 0.0,
+   "worst_ordinal": -1,
+   "min_ratio": 1.0746602288984264,
+   "max_ratio": 2.3535857388175647
+  }
+ },
+ "n": 1000
+}

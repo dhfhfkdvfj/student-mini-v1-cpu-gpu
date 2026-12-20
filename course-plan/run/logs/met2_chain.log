@@ -1,0 +1,2341 @@
+=== M1 start 11:04:44 (lock already held by serial.sh wrapper) ===
+=== BEGIN synth-canon 11:04:44 :: make do-yosys-canonicalize ===
+/home/h18/orfs/flow/scripts/synth.sh /home/h18/orfs/flow/scripts/synth_canonicalize.tcl ./logs/sky130hd/sim/base/1_1_yosys_canonicalize.log
+Using ABC speed script.
+1. Executing Liberty frontend: /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+2. Executing Liberty frontend: /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+3. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/build/vexriscv-profiles/VexRiscv_Full_4k.v
+4. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/course_csr.sv
+5. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_wishbone_csr_bridge.sv
+6. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_descriptor_engine.sv
+7. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_native_dma_bridge.sv
+8. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/exercises/05-integration/05.01-ibex-accelerator/solution/rtl/accelerator_shell.sv
+9. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15.sv
+10. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/stable_topk.sv
+11. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step.sv
+12. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/online_softmax_step_sync.sv
+13. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/softmax_merge_q.sv
+14. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/softmax_merge_q_sync.sv
+15. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv
+16. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_positive_mul_rne.sv
+17. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv
+18. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int8_dot_serial.sv
+19. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv
+20. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv
+21. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/silu_q11.sv
+22. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/silu_q11_sync.sv
+23. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv
+24. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_split_kv_b0.sv
+25. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_expert_row_b0.sv
+26. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/dma_128_adapter.sv
+27. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_accelerator_dispatcher.sv
+28. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dma_operator_b0.sv
+29. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_trace_operator_b0.sv
+30. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_dma_operator_b0.sv
+31. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_dma_operator_b0.sv
+32. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_b0_top.sv
+33. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_dma_operator_actcache.sv
+34. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_actcache_top.sv
+35. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/fixed_divider_rne.sv
+36. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15_sync.sv
+37. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/student_mini_native_dma_bridge.sv
+38. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/cpu-accel-soc/gateware/sim.v
+39. Executing Verilog-2005 frontend: /home/h18/orfs/flow/platforms/sky130hd/cells_clkgate_hd.v
+40. Executing HIERARCHY pass (managing design hierarchy).
+41. Executing AST frontend in derive mode using pre-parsed AST for module `\sim'.
+41.1. Analyzing design hierarchy..
+41.2. Executing AST frontend in derive mode using pre-parsed AST for module `\VexRiscv'.
+41.3. Executing AST frontend in derive mode using pre-parsed AST for module `\student_mini_native_dma_bridge'.
+41.4. Executing AST frontend in derive mode using pre-parsed AST for module `\litex_p123_actcache_top'.
+41.5. Executing AST frontend in derive mode using pre-parsed AST for module `\accelerator_shell'.
+41.6. Executing AST frontend in derive mode using pre-parsed AST for module `\litex_wishbone_csr_bridge'.
+41.7. Analyzing design hierarchy..
+41.8. Executing AST frontend in derive mode using pre-parsed AST for module `\course_csr'.
+41.9. Executing AST frontend in derive mode using pre-parsed AST for module `\DataCache'.
+41.10. Executing AST frontend in derive mode using pre-parsed AST for module `\InstructionCache'.
+41.11. Executing AST frontend in derive mode using pre-parsed AST for module `\litex_native_dma_bridge'.
+41.12. Executing AST frontend in derive mode using pre-parsed AST for module `\p3_dma_operator_actcache'.
+41.13. Executing AST frontend in derive mode using pre-parsed AST for module `\p2_dma_operator_b0'.
+41.14. Executing AST frontend in derive mode using pre-parsed AST for module `\p1_dma_operator_b0'.
+Warning: Replacing memory \kv_record with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dma_operator_b0.sv:271
+Warning: Replacing memory \query_record with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dma_operator_b0.sv:270
+41.15. Executing AST frontend in derive mode using pre-parsed AST for module `\litex_accelerator_dispatcher'.
+Warning: Replacing memory \local_cycles with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_actcache_top.sv:0
+Warning: Replacing memory \local_status with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_actcache_top.sv:0
+Warning: Replacing memory \req_wstrb with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_actcache_top.sv:0
+Warning: Replacing memory \req_wdata with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_actcache_top.sv:0
+Warning: Replacing memory \req_addr with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_p123_actcache_top.sv:0
+41.16. Analyzing design hierarchy..
+41.17. Executing AST frontend in derive mode using pre-parsed AST for module `\dma_128_adapter'.
+41.18. Executing AST frontend in derive mode using pre-parsed AST for module `\litex_descriptor_engine'.
+41.19. Analyzing design hierarchy..
+41.20. Executing AST frontend in derive mode using pre-parsed AST for module `\p3_expert_row_b0'.
+Warning: Replacing memory \intermediate_mem with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p3_expert_row_b0.sv:179
+41.21. Executing AST frontend in derive mode using pre-parsed AST for module `\fp32_scale_check'.
+41.22. Executing AST frontend in derive mode using pre-parsed AST for module `\int32_scale_to_q5_11'.
+41.23. Executing AST frontend in derive mode using pre-parsed AST for module `\int8_dot_serial'.
+41.24. Executing AST frontend in derive mode using pre-parsed AST for module `\p1_dsa_mla_b0'.
+Warning: Replacing memory \online_rsp_valid with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:134
+Warning: Replacing memory \online_req_ready with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:133
+Warning: Replacing memory \local_weighted_q with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:212
+Warning: Replacing memory \output_q with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:211
+41.25. Executing AST frontend in derive mode using pre-parsed AST for module `\p2_split_kv_b0'.
+Warning: Replacing memory \partial_weighted_q with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_split_kv_b0.sv:201
+Warning: Replacing memory \partial_sum_q with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_split_kv_b0.sv:200
+Warning: Replacing memory \partial_max_q with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p2_split_kv_b0.sv:199
+41.26. Analyzing design hierarchy..
+41.27. Executing AST frontend in derive mode using pre-parsed AST for module `\softmax_merge_q'.
+41.28. Executing AST frontend in derive mode using pre-parsed AST for module `\online_softmax_step'.
+41.29. Executing AST frontend in derive mode using pre-parsed AST for module `\int32_times_fp32_to_bf16'.
+41.30. Executing AST frontend in derive mode using pre-parsed AST for module `\fp32_positive_mul_rne'.
+41.31. Executing AST frontend in derive mode using pre-parsed AST for module `\fixed_divider_rne'.
+41.32. Executing AST frontend in derive mode using pre-parsed AST for module `\int32_times_fp32_to_bf16_pow2_pipe'.
+41.33. Executing AST frontend in derive mode using pre-parsed AST for module `\fp32_pow2_times_fp32'.
+41.34. Executing AST frontend in derive mode using pre-parsed AST for module `\fp32_pow2_mul'.
+41.35. Executing AST frontend in derive mode using pre-parsed AST for module `\q22_requantize_int8_pow2_pipe'.
+41.36. Executing AST frontend in derive mode using pre-parsed AST for module `\silu_q11'.
+41.37. Executing AST frontend in derive mode using pre-parsed AST for module `\int32_scale_to_q5_11_pow2_pipe'.
+41.38. Executing AST frontend in derive mode using pre-parsed AST for module `\stable_topk'.
+Warning: Replacing memory \token_q with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/stable_topk.sv:63
+Warning: Replacing memory \score_q with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/stable_topk.sv:62
+Warning: Replacing memory \output_bf16_bad with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+Warning: Replacing memory \divider_saturated with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+Warning: Replacing memory \divider_zero with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+Warning: Replacing memory \divider_quotient with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+Warning: Replacing memory \divider_rsp_valid with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+Warning: Replacing memory \divider_cmd_ready with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+Warning: Replacing memory \next_local_weighted with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+Warning: Replacing memory \next_local_sum with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+Warning: Replacing memory \next_local_max with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+Warning: Replacing memory \next_local_valid with list of registers. See /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/p1_dsa_mla_b0.sv:0
+41.39. Analyzing design hierarchy..
+41.40. Executing AST frontend in derive mode using pre-parsed AST for module `\exp_neg_q15'.
+41.41. Analyzing design hierarchy..
+41.42. Analyzing design hierarchy..
+Warning: Resizing cell port sim.litex_wishbone_csr_bridge.wb_adr_i from 28 bits to 30 bits.
+42. Executing OPT_CLEAN pass (remove unused cells and wires).
+Warning: Ignoring module online_softmax_step because it contains processes (run 'proc' command first).
+Warning: Ignoring module softmax_merge_q because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod$1d7e151662c1a9ddee8986c4d885c4cf42485d38\fixed_divider_rne because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\stable_topk\K_MAX=s32'00000000000000000000000000100000 because it contains processes (run 'proc' command first).
+Warning: Ignoring module int8_dot_serial because it contains processes (run 'proc' command first).
+Warning: Ignoring module int32_scale_to_q5_11 because it contains processes (run 'proc' command first).
+Warning: Ignoring module fp32_scale_check because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod$8dad0a75ff9642af85699adafe06259f258ed635\p3_expert_row_b0 because it contains processes (run 'proc' command first).
+Warning: Ignoring module litex_descriptor_engine because it contains processes (run 'proc' command first).
+Warning: Ignoring module dma_128_adapter because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod$71ecf409047828b927ba6804268fb2be2b0fe7c5\litex_p123_actcache_top because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod$d9fb558407183eccc45ca1d8b247feebc422f01c\p1_dma_operator_b0 because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\p2_dma_operator_b0\PIPELINED_SOFTMAX=1'0 because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod$8d854575a4c43d71829cac432422fba29309c654\p3_dma_operator_actcache because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod$a4210fa9409a60a97d482688c0fa3a260953de16\litex_native_dma_bridge because it contains processes (run 'proc' command first).
+Warning: Ignoring module InstructionCache because it contains processes (run 'proc' command first).
+Warning: Ignoring module DataCache because it contains processes (run 'proc' command first).
+Warning: Ignoring module course_csr because it contains processes (run 'proc' command first).
+Warning: Ignoring module litex_wishbone_csr_bridge because it contains processes (run 'proc' command first).
+Warning: Ignoring module accelerator_shell because it contains processes (run 'proc' command first).
+Warning: Ignoring module litex_accelerator_dispatcher because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\student_mini_native_dma_bridge\NATIVE_ADDR_WIDTH=5'11000\DEBUG=1'0 because it contains processes (run 'proc' command first).
+Warning: Ignoring module VexRiscv because it contains processes (run 'proc' command first).
+Warning: Ignoring module sim because it contains processes (run 'proc' command first).
+Warning: Ignoring module exp_neg_q15 because it contains processes (run 'proc' command first).
+Warning: Ignoring module int32_scale_to_q5_11_pow2_pipe because it contains processes (run 'proc' command first).
+Warning: Ignoring module silu_q11 because it contains processes (run 'proc' command first).
+Warning: Ignoring module q22_requantize_int8_pow2_pipe because it contains processes (run 'proc' command first).
+Warning: Ignoring module fp32_pow2_mul because it contains processes (run 'proc' command first).
+Warning: Ignoring module fp32_pow2_times_fp32 because it contains processes (run 'proc' command first).
+Warning: Ignoring module int32_times_fp32_to_bf16_pow2_pipe because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\p2_split_kv_b0\PIPELINED_SOFTMAX=1'0 because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod$ea44b6228c5fdf6f2491a7fe9a1522fcc58fe128\p1_dsa_mla_b0 because it contains processes (run 'proc' command first).
+Warning: Ignoring module fp32_positive_mul_rne because it contains processes (run 'proc' command first).
+Warning: Ignoring module int32_times_fp32_to_bf16 because it contains processes (run 'proc' command first).
+43. Executing RTLIL backend.
+Warnings: 63 unique messages, 70 total
+End of script. Logfile hash: 22dd54e3a4, CPU: user 1.42s system 0.19s, MEM: 165.48 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 48% 2x write_rtlil (0 sec), 40% 1x hierarchy (0 sec), ...
+Elapsed time: 0:01.74[h:]min:sec. CPU time: user 1.52 sys 0.20 (98%). Peak memory: 170024KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+1_1_yosys_canonicalize .rtlil        1        2     0.99      166 8388b4f6b0
+=== END synth-canon rc=0 11:04:47 ===
+=== BEGIN synth 11:04:47 :: make synth ===
+/home/h18/orfs/flow/scripts/synth.sh /home/h18/orfs/flow/scripts/synth.tcl ./logs/sky130hd/sim/base/1_2_yosys.log
+Using ABC speed script.
+1. Executing RTLIL frontend.
+2. Executing HIERARCHY pass (managing design hierarchy).
+2.1. Analyzing design hierarchy..
+2.2. Analyzing design hierarchy..
+3. Executing SYNTH pass.
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+3.1.1. Analyzing design hierarchy..
+3.1.2. Analyzing design hierarchy..
+3.2. Executing PROC pass (convert processes to netlists).
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+3.3. Executing FLATTEN pass (flatten design).
+3.4. Executing OPT_EXPR pass (perform const folding).
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.6. Executing CHECK pass (checking for obvious problems).
+3.7. Executing OPT pass (performing simple optimizations).
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+3.7.16. Rerunning OPT passes. (Maybe there is more to do..)
+3.7.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.7.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.7.19. Executing OPT_MERGE pass (detect identical cells).
+3.7.20. Executing OPT_DFF pass (perform DFF optimizations).
+3.7.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.7.22. Executing OPT_EXPR pass (perform const folding).
+3.7.23. Finished OPT passes. (There is nothing left to do.)
+3.8. Executing FSM pass (extract and optimize FSM).
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+3.9. Executing OPT pass (performing simple optimizations).
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+3.9.16. Rerunning OPT passes. (Maybe there is more to do..)
+3.9.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.9.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.9.19. Executing OPT_MERGE pass (detect identical cells).
+3.9.20. Executing OPT_DFF pass (perform DFF optimizations).
+3.9.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.9.22. Executing OPT_EXPR pass (perform const folding).
+3.9.23. Rerunning OPT passes. (Maybe there is more to do..)
+3.9.24. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.9.25. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.9.26. Executing OPT_MERGE pass (detect identical cells).
+3.9.27. Executing OPT_DFF pass (perform DFF optimizations).
+3.9.28. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.9.29. Executing OPT_EXPR pass (perform const folding).
+3.9.30. Rerunning OPT passes. (Maybe there is more to do..)
+3.9.31. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.9.32. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.9.33. Executing OPT_MERGE pass (detect identical cells).
+3.9.34. Executing OPT_DFF pass (perform DFF optimizations).
+3.9.35. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.9.36. Executing OPT_EXPR pass (perform const folding).
+3.9.37. Rerunning OPT passes. (Maybe there is more to do..)
+3.9.38. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.9.39. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.9.40. Executing OPT_MERGE pass (detect identical cells).
+3.9.41. Executing OPT_DFF pass (perform DFF optimizations).
+3.9.42. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.9.43. Executing OPT_EXPR pass (perform const folding).
+3.9.44. Finished OPT passes. (There is nothing left to do.)
+3.10. Executing WREDUCE pass (reducing word size of cells).
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+3.14. Executing SHARE pass (SAT-based resource sharing).
+3.15. Executing OPT pass (performing simple optimizations).
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+3.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+3.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.15.12. Executing OPT_MERGE pass (detect identical cells).
+3.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+3.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.15.15. Executing OPT_EXPR pass (perform const folding).
+3.15.16. Finished OPT passes. (There is nothing left to do.)
+3.16. Executing MEMORY pass.
+3.16.1. Executing OPT_MEM pass (optimize memories).
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+4. Executing MEMORY_COLLECT pass (generating $mem cells).
+Memory sim/VexRiscv.IBusCachedPlugin_cache.banks_0 has dimensions 1024 x 32 = 32768
+Shrunk memory sim/VexRiscv.IBusCachedPlugin_cache.banks_0 from 1024 rows to 1
+Memory sim/VexRiscv.IBusCachedPlugin_cache.ways_0_tags has dimensions 128 x 22 = 2816
+Memory sim/VexRiscv.RegFilePlugin_regFile has dimensions 32 x 32 = 1024
+Memory sim/VexRiscv.dataCache_1.ways_0_data_symbol0 has dimensions 1024 x 8 = 8192
+Memory sim/VexRiscv.dataCache_1.ways_0_data_symbol1 has dimensions 1024 x 8 = 8192
+Memory sim/VexRiscv.dataCache_1.ways_0_data_symbol2 has dimensions 1024 x 8 = 8192
+Memory sim/VexRiscv.dataCache_1.ways_0_data_symbol3 has dimensions 1024 x 8 = 8192
+Memory sim/VexRiscv.dataCache_1.ways_0_tags has dimensions 128 x 22 = 2816
+Memory sim/data_mem_grain0 has dimensions 512 x 8 = 4096
+Memory sim/data_mem_grain1 has dimensions 512 x 8 = 4096
+Memory sim/data_mem_grain10 has dimensions 512 x 8 = 4096
+Memory sim/data_mem_grain11 has dimensions 512 x 8 = 4096
+Memory sim/data_mem_grain12 has dimensions 512 x 8 = 4096
+Memory sim/data_mem_grain13 has dimensions 512 x 8 = 4096
+Memory sim/data_mem_grain14 has dimensions 512 x 8 = 4096
+Memory sim/data_mem_grain15 has dimensions 512 x 8 = 4096
+Memory sim/data_mem_grain2 has dimensions 512 x 8 = 4096
+Memory sim/data_mem_grain3 has dimensions 512 x 8 = 4096
+Memory sim/data_mem_grain4 has dimensions 512 x 8 = 4096
+Memory sim/data_mem_grain5 has dimensions 512 x 8 = 4096
+Memory sim/data_mem_grain6 has dimensions 512 x 8 = 4096
+Memory sim/data_mem_grain7 has dimensions 512 x 8 = 4096
+Memory sim/data_mem_grain8 has dimensions 512 x 8 = 4096
+Memory sim/data_mem_grain9 has dimensions 512 x 8 = 4096
+Memory sim/litex_p123_actcache_top.u_p1.u_core.g_value_lane[0].g_combinational_online.u_online.u_new_exp.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p1.u_core.g_value_lane[0].g_combinational_online.u_online.u_old_exp.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p1.u_core.g_value_lane[1].g_combinational_online.u_online.u_new_exp.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p1.u_core.g_value_lane[1].g_combinational_online.u_online.u_old_exp.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p1.u_core.g_value_lane[2].g_combinational_online.u_online.u_new_exp.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p1.u_core.g_value_lane[2].g_combinational_online.u_online.u_old_exp.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p1.u_core.g_value_lane[3].g_combinational_online.u_online.u_new_exp.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p1.u_core.g_value_lane[3].g_combinational_online.u_online.u_old_exp.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p1.u_core.g_value_lane[4].g_combinational_online.u_online.u_new_exp.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p1.u_core.g_value_lane[4].g_combinational_online.u_online.u_old_exp.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p1.u_core.g_value_lane[5].g_combinational_online.u_online.u_new_exp.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p1.u_core.g_value_lane[5].g_combinational_online.u_online.u_old_exp.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p1.u_core.g_value_lane[6].g_combinational_online.u_online.u_new_exp.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p1.u_core.g_value_lane[6].g_combinational_online.u_online.u_old_exp.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p1.u_core.g_value_lane[7].g_combinational_online.u_online.u_new_exp.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p1.u_core.g_value_lane[7].g_combinational_online.u_online.u_old_exp.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p2.u_core.g_combinational_merge.u_merge.u_exp_left.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p2.u_core.g_combinational_merge.u_merge.u_exp_right.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p2.u_core.g_combinational_online.u_online.u_new_exp.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p2.u_core.g_combinational_online.u_online.u_old_exp.rom has dimensions 1025 x 16 = 16400, a ROM
+Memory sim/litex_p123_actcache_top.u_p3.u_core.u_silu.rom has dimensions 2049 x 16 = 32784, a ROM
+Shrunk memory sim/litex_p123_actcache_top.u_p3.u_core.u_silu.rom from 2049 rows to 1
+Memory sim/mem has dimensions 17 x 7 = 119, a ROM
+Memory sim/mem_1 has dimensions 4194304 x 128 = 536870912
+Shrunk memory sim/mem_1 from 4194304 rows to 1
+Memory sim/mem_2 has dimensions 4194304 x 128 = 536870912
+Shrunk memory sim/mem_2 from 4194304 rows to 1
+Memory sim/mem_3 has dimensions 4194304 x 128 = 536870912
+Shrunk memory sim/mem_3 from 4194304 rows to 1
+Memory sim/mem_4 has dimensions 4194304 x 128 = 536870912
+Shrunk memory sim/mem_4 from 4194304 rows to 1
+Memory sim/rom has dimensions 13366 x 32 = 427712, a ROM
+Shrunk memory sim/rom from 13366 rows to 1
+Memory sim/sram has dimensions 2048 x 32 = 65536
+Shrunk memory sim/sram from 2048 rows to 1
+Memory sim/storage has dimensions 16 x 10 = 160
+Memory sim/storage_1 has dimensions 16 x 10 = 160
+Memory sim/storage_2 has dimensions 8 x 25 = 200
+Memory sim/storage_3 has dimensions 8 x 25 = 200
+Memory sim/storage_4 has dimensions 8 x 25 = 200
+Memory sim/storage_5 has dimensions 8 x 25 = 200
+Memory sim/storage_6 has dimensions 3 x 130 = 390
+Memory sim/storage_7 has dimensions 3 x 38 = 114
+Memory sim/tag_mem has dimensions 512 x 22 = 11264
+5. Executing JSON backend.
+6. Executing SYNTH pass.
+6.1. Executing OPT pass (performing simple optimizations).
+6.1.1. Executing OPT_EXPR pass (perform const folding).
+6.1.2. Executing OPT_MERGE pass (detect identical cells).
+6.1.3. Executing OPT_DFF pass (perform DFF optimizations).
+6.1.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.1.5. Finished fast OPT passes.
+6.2. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+6.3. Executing OPT pass (performing simple optimizations).
+6.3.1. Executing OPT_EXPR pass (perform const folding).
+6.3.2. Executing OPT_MERGE pass (detect identical cells).
+6.3.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+6.3.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+6.3.5. Executing OPT_MERGE pass (detect identical cells).
+6.3.6. Executing OPT_SHARE pass.
+6.3.7. Executing OPT_DFF pass (perform DFF optimizations).
+6.3.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.3.9. Executing OPT_EXPR pass (perform const folding).
+6.3.10. Rerunning OPT passes. (Maybe there is more to do..)
+6.3.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+6.3.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+6.3.13. Executing OPT_MERGE pass (detect identical cells).
+6.3.14. Executing OPT_SHARE pass.
+6.3.15. Executing OPT_DFF pass (perform DFF optimizations).
+6.3.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.3.17. Executing OPT_EXPR pass (perform const folding).
+6.3.18. Rerunning OPT passes. (Maybe there is more to do..)
+6.3.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+6.3.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+6.3.21. Executing OPT_MERGE pass (detect identical cells).
+6.3.22. Executing OPT_SHARE pass.
+6.3.23. Executing OPT_DFF pass (perform DFF optimizations).
+6.3.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.3.25. Executing OPT_EXPR pass (perform const folding).
+6.3.26. Rerunning OPT passes. (Maybe there is more to do..)
+6.3.27. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+6.3.28. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+6.3.29. Executing OPT_MERGE pass (detect identical cells).
+6.3.30. Executing OPT_SHARE pass.
+6.3.31. Executing OPT_DFF pass (perform DFF optimizations).
+6.3.32. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.3.33. Executing OPT_EXPR pass (perform const folding).
+6.3.34. Rerunning OPT passes. (Maybe there is more to do..)
+6.3.35. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+6.3.36. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+6.3.37. Executing OPT_MERGE pass (detect identical cells).
+6.3.38. Executing OPT_SHARE pass.
+6.3.39. Executing OPT_DFF pass (perform DFF optimizations).
+6.3.40. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.3.41. Executing OPT_EXPR pass (perform const folding).
+6.3.42. Rerunning OPT passes. (Maybe there is more to do..)
+6.3.43. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+6.3.44. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+6.3.45. Executing OPT_MERGE pass (detect identical cells).
+6.3.46. Executing OPT_SHARE pass.
+6.3.47. Executing OPT_DFF pass (perform DFF optimizations).
+6.3.48. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.3.49. Executing OPT_EXPR pass (perform const folding).
+6.3.50. Rerunning OPT passes. (Maybe there is more to do..)
+6.3.51. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+6.3.52. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+6.3.53. Executing OPT_MERGE pass (detect identical cells).
+6.3.54. Executing OPT_SHARE pass.
+6.3.55. Executing OPT_DFF pass (perform DFF optimizations).
+6.3.56. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.3.57. Executing OPT_EXPR pass (perform const folding).
+6.3.58. Finished OPT passes. (There is nothing left to do.)
+6.4. Executing TECHMAP pass (map to technology primitives).
+6.4.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+6.4.2. Executing Verilog-2005 frontend: /home/h18/orfs/flow/platforms/common/lcu_kogge_stone.v
+6.4.3. Continuing TECHMAP pass.
+6.4.512. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+6.4.513. Executing OPT_EXPR pass (perform const folding).
+6.4.546. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+6.4.547. Executing OPT_EXPR pass (perform const folding).
+6.5. Executing OPT pass (performing simple optimizations).
+6.5.1. Executing OPT_EXPR pass (perform const folding).
+6.5.2. Executing OPT_MERGE pass (detect identical cells).
+6.5.3. Executing OPT_DFF pass (perform DFF optimizations).
+6.5.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.5.5. Rerunning OPT passes. (Removed registers in this run.)
+6.5.6. Executing OPT_EXPR pass (perform const folding).
+6.5.7. Executing OPT_MERGE pass (detect identical cells).
+6.5.8. Executing OPT_DFF pass (perform DFF optimizations).
+6.5.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.5.10. Rerunning OPT passes. (Removed registers in this run.)
+6.5.11. Executing OPT_EXPR pass (perform const folding).
+6.5.12. Executing OPT_MERGE pass (detect identical cells).
+6.5.13. Executing OPT_DFF pass (perform DFF optimizations).
+6.5.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.5.15. Rerunning OPT passes. (Removed registers in this run.)
+6.5.16. Executing OPT_EXPR pass (perform const folding).
+6.5.17. Executing OPT_MERGE pass (detect identical cells).
+6.5.18. Executing OPT_DFF pass (perform DFF optimizations).
+6.5.19. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.5.20. Rerunning OPT passes. (Removed registers in this run.)
+6.5.21. Executing OPT_EXPR pass (perform const folding).
+6.5.22. Executing OPT_MERGE pass (detect identical cells).
+6.5.23. Executing OPT_DFF pass (perform DFF optimizations).
+6.5.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.5.25. Rerunning OPT passes. (Removed registers in this run.)
+6.5.26. Executing OPT_EXPR pass (perform const folding).
+6.5.27. Executing OPT_MERGE pass (detect identical cells).
+6.5.28. Executing OPT_DFF pass (perform DFF optimizations).
+6.5.29. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.5.30. Rerunning OPT passes. (Removed registers in this run.)
+6.5.31. Executing OPT_EXPR pass (perform const folding).
+6.5.32. Executing OPT_MERGE pass (detect identical cells).
+6.5.33. Executing OPT_DFF pass (perform DFF optimizations).
+6.5.34. Executing OPT_CLEAN pass (remove unused cells and wires).
+6.5.35. Finished fast OPT passes.
+6.6. Executing HIERARCHY pass (managing design hierarchy).
+6.6.1. Analyzing design hierarchy..
+6.6.2. Analyzing design hierarchy..
+6.7. Printing statistics.
+6.8. Executing CHECK pass (checking for obvious problems).
+7. Executing OPT pass (performing simple optimizations).
+7.1. Executing OPT_EXPR pass (perform const folding).
+7.2. Executing OPT_MERGE pass (detect identical cells).
+7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+7.5. Executing OPT_MERGE pass (detect identical cells).
+7.6. Executing OPT_DFF pass (perform DFF optimizations).
+7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+7.8. Executing OPT_EXPR pass (perform const folding).
+7.9. Rerunning OPT passes. (Maybe there is more to do..)
+7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+7.12. Executing OPT_MERGE pass (detect identical cells).
+7.13. Executing OPT_DFF pass (perform DFF optimizations).
+7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+7.15. Executing OPT_EXPR pass (perform const folding).
+7.16. Finished OPT passes. (There is nothing left to do.)
+8. Executing EXTRACT_FA pass (find and extract full/half adders).
+9. Executing TECHMAP pass (map to technology primitives).
+9.1. Executing Verilog-2005 frontend: /home/h18/orfs/flow/platforms/sky130hd/cells_adders_hd.v
+9.2. Continuing TECHMAP pass.
+10. Executing TECHMAP pass (map to technology primitives).
+10.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+10.2. Continuing TECHMAP pass.
+11. Executing OPT pass (performing simple optimizations).
+11.1. Executing OPT_EXPR pass (perform const folding).
+11.2. Executing OPT_MERGE pass (detect identical cells).
+11.3. Executing OPT_DFF pass (perform DFF optimizations).
+11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+11.5. Finished fast OPT passes.
+12. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+13. Executing TECHMAP pass (map to technology primitives).
+13.1. Executing Verilog-2005 frontend: /home/h18/orfs/flow/platforms/sky130hd/cells_latch_hd.v
+13.2. Continuing TECHMAP pass.
+14. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+14.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+15. Executing OPT pass (performing simple optimizations).
+15.1. Executing OPT_EXPR pass (perform const folding).
+15.2. Executing OPT_MERGE pass (detect identical cells).
+15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+15.5. Executing OPT_MERGE pass (detect identical cells).
+15.6. Executing OPT_DFF pass (perform DFF optimizations).
+15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+15.8. Executing OPT_EXPR pass (perform const folding).
+15.9. Rerunning OPT passes. (Maybe there is more to do..)
+15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+15.12. Executing OPT_MERGE pass (detect identical cells).
+15.13. Executing OPT_DFF pass (perform DFF optimizations).
+15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+15.15. Executing OPT_EXPR pass (perform const folding).
+15.16. Finished OPT passes. (There is nothing left to do.)
+16. Executing SETUNDEF pass (replace undef values with defined constants).
+abc -script /home/h18/orfs/flow/scripts/abc_speed.script -liberty /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib -dont_use sky130_fd_sc_hd__probe_p_8 -dont_use sky130_fd_sc_hd__probec_p_8 -dont_use sky130_fd_sc_hd__lpflow_bleeder_1 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_1 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_16 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_2 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_1 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_16 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_2 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_12 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_3 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_6 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_inputiso0n_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso0p_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso1n_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso1p_1 -dont_use sky130_fd_sc_hd__lpflow_inputisolatch_1 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_1 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_16 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_2 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_4 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_8 -dont_use sky130_fd_sc_hd__lpflow_isobufsrckapwr_16 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4 -constr ./objects/sky130hd/sim/base/abc.constr
+17. Executing ABC pass (technology mapping using ABC).
+17.1. Extracting gate netlist of module `\sim' to `<abc-temp-dir>/input.blif'..
+17.1.1. Executing ABC.
+17.1.2. Re-integrating ABC results.
+Took 415 seconds: abc -script /home/h18/orfs/flow/scripts/abc_speed.script -liberty /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib -dont_use sky130_fd_sc_hd__probe_p_8 -dont_use sky130_fd_sc_hd__probec_p_8 -dont_use sky130_fd_sc_hd__lpflow_bleeder_1 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_1 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_16 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_2 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_1 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_16 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_2 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_12 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_3 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_6 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_inputiso0n_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso0p_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso1n_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso1p_1 -dont_use sky130_fd_sc_hd__lpflow_inputisolatch_1 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_1 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_16 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_2 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_4 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_8 -dont_use sky130_fd_sc_hd__lpflow_isobufsrckapwr_16 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4 -constr ./objects/sky130hd/sim/base/abc.constr
+18. Executing SPLITNETS pass (splitting up multi-bit signals).
+19. Executing OPT_CLEAN pass (remove unused cells and wires).
+20. Executing HILOMAP pass (mapping to constant drivers).
+21. Executing INSBUF pass (insert buffer cells for connected wires).
+22. Executing CHECK pass (checking for obvious problems).
+23. Printing statistics.
+24. Executing CHECK pass (checking for obvious problems).
+25. Executing Verilog backend.
+25.1. Executing BMUXMAP pass.
+25.2. Executing DEMUXMAP pass.
+End of script. Logfile hash: b5c314e612, CPU: user 1088.56s system 36.38s, MEM: 4227.29 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 32% 1x extract_fa (497 sec), 27% 1x abc (415 sec), ...
+Elapsed time: 25:36.25[h:]min:sec. CPU time: user 1497.34 sys 37.92 (99%). Peak memory: 4328744KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+1_2_yosys              .v         1536     1535     1.00     4227 16b14bc35a
+1_2_yosys              .sdc                                       59c0e53e8e
+/usr/bin/python3 /home/h18/orfs/flow/scripts/run_command.py --log /home/h18/orfs/flow/logs/sky130hd/sim/base/write_binary_libs.tmp.log --tee -- /opt/ord/bin/openroad -exit -no_init -threads 2  /home/h18/orfs/flow/scripts/write_binary_libs.tcl
+OpenROAD bazel-nostamp 
+Features included (+) or not (-): -GPU -GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+Binary liberty files: 0 written, 1 already cached
+Elapsed time: 0:00.08[h:]min:sec. CPU time: user 0.05 sys 0.03 (93%). Peak memory: 78056KB.
+mv ./logs/sky130hd/sim/base/write_binary_libs.tmp.log ./logs/sky130hd/sim/base/write_binary_libs.log
+/home/h18/orfs/flow/scripts/flow.sh 1_synth synth_odb
+Running synth_odb.tcl, stage 1_synth
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+[INFO ODB-0227] LEF file: /home/h18/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /home/h18/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+link_design sim
+Took 7 seconds: link_design sim
+read_sdc ./results/sky130hd/sim/base/1_2_yosys.sdc
+[WARNING STA-0441] set_input_delay relative to a clock defined on the same port/pin not allowed.
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+eliminate_dead_logic
+Removed 7 unused instances and 7 unused nets.
+Design area 6459479 um^2 100% utilization.
+write_sdc -no_timestamp ./results/sky130hd/sim/base/1_synth.sdc
+write_db ./results/sky130hd/sim/base/1_synth.odb
+Elapsed time: 0:09.66[h:]min:sec. CPU time: user 8.74 sys 0.88 (99%). Peak memory: 1348732KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+1_synth                .odb          9       10     1.00     1317 8bb8f1533f
+1_synth                .sdc                                       d61b33d65b
+=== END synth rc=0 11:30:34 ===
+=== BEGIN floorplan 11:30:34 :: make do-floorplan ===
+/home/h18/orfs/flow/scripts/flow.sh 2_1_floorplan floorplan
+Running floorplan.tcl, stage 2_1_floorplan
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/1_synth.odb
+read_sdc ./results/sky130hd/sim/base/1_synth.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+source /home/h18/orfs/flow/platforms/sky130hd/global_connect.tcl
+global_connect
+Master sky130_ef_sc_hd__decap_12 is loaded but not used in the design
+
+==========================================================================
+Floorplan check_setup
+--------------------------------------------------------------------------
+number instances in verilog is 398542
+[WARNING IFP-0028] Core area lower left (20.000, 20.000) snapped to (20.240, 21.760).
+[INFO IFP-0001] Added 2135 rows of 14260 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 6600.000 5850.000 ) um
+[INFO IFP-0101] Core BBox: ( 20.240 21.760 ) ( 6579.840 5828.960 ) um
+[INFO IFP-0102] Core area:                     38092909.120 um^2
+[INFO IFP-0103] Total instances area:           6459478.902 um^2
+[INFO IFP-0104] Effective utilization:                0.170
+[INFO IFP-0105] Number of instances:                 398542
+source /home/h18/orfs/flow/platforms/sky130hd/make_tracks.tcl
+source /home/h18/orfs/flow/platforms/sky130hd/fastroute.tcl
+set_dont_use "sky130_fd_sc_hd__probe_p_8 sky130_fd_sc_hd__probec_p_8 sky130_fd_sc_hd__lpflow_bleeder_1 sky130_fd_sc_hd__lpflow_clkbufkapwr_1 sky130_fd_sc_hd__lpflow_clkbufkapwr_16 sky130_fd_sc_hd__lpflow_clkbufkapwr_2 sky130_fd_sc_hd__lpflow_clkbufkapwr_4 sky130_fd_sc_hd__lpflow_clkbufkapwr_8 sky130_fd_sc_hd__lpflow_clkinvkapwr_1 sky130_fd_sc_hd__lpflow_clkinvkapwr_16 sky130_fd_sc_hd__lpflow_clkinvkapwr_2 sky130_fd_sc_hd__lpflow_clkinvkapwr_4 sky130_fd_sc_hd__lpflow_clkinvkapwr_8 sky130_fd_sc_hd__lpflow_decapkapwr_12 sky130_fd_sc_hd__lpflow_decapkapwr_3 sky130_fd_sc_hd__lpflow_decapkapwr_4 sky130_fd_sc_hd__lpflow_decapkapwr_6 sky130_fd_sc_hd__lpflow_decapkapwr_8 sky130_fd_sc_hd__lpflow_inputiso0n_1 sky130_fd_sc_hd__lpflow_inputiso0p_1 sky130_fd_sc_hd__lpflow_inputiso1n_1 sky130_fd_sc_hd__lpflow_inputiso1p_1 sky130_fd_sc_hd__lpflow_inputisolatch_1 sky130_fd_sc_hd__lpflow_isobufsrc_1 sky130_fd_sc_hd__lpflow_isobufsrc_16 sky130_fd_sc_hd__lpflow_isobufsrc_2 sky130_fd_sc_hd__lpflow_isobufsrc_4 sky130_fd_sc_hd__lpflow_isobufsrc_8 sky130_fd_sc_hd__lpflow_isobufsrckapwr_16 sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1 sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2 sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4 sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4 sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1 sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2 sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4"
+repair_tie_fanout -separation 0 sky130_fd_sc_hd__tt_025C_1v80/sky130_fd_sc_hd__conb_1/LO
+[INFO RSZ-0042] Inserted 5 tie sky130_fd_sc_hd__conb_1 instances.
+repair_tie_fanout -separation 0 sky130_fd_sc_hd__tt_025C_1v80/sky130_fd_sc_hd__conb_1/HI
+[INFO RSZ-0042] Inserted 51 tie sky130_fd_sc_hd__conb_1 instances.
+Default units for flow
+ time 1ns
+ capacitance 1pF
+ resistance 1kohm
+ voltage 1v
+ current 1mA
+ power 1nW
+ distance 1um
+   Layer   | Unit Resistance | Unit Capacitance 
+           |       (kohm/um) |          (pF/um)
+------------------------------------------------
+       li1 |        7.18e-02 |         1.50e-04
+      met1 |        1.21e-03 |         1.72e-04
+      met2 |        1.22e-03 |         1.36e-04
+      met3 |        1.66e-04 |         2.15e-04
+      met4 |        1.68e-04 |         1.48e-04
+      met5 |        1.84e-05 |         1.54e-04
+------------------------------------------------
+
+   Layer   | Via Resistance 
+           |         (kohm) 
+----------------------------
+      mcon |       9.25e-03 
+       via |       4.50e-03 
+      via2 |       3.37e-03 
+      via3 |       3.77e-04 
+      via4 |       5.80e-06 
+----------------------------
+write_sdc -no_timestamp ./results/sky130hd/sim/base/2_1_floorplan.sdc
+write_db ./results/sky130hd/sim/base/2_1_floorplan.odb
+Elapsed time: 0:15.60[h:]min:sec. CPU time: user 17.79 sys 2.20 (128%). Peak memory: 1695904KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+2_1_floorplan          .odb         15       20     1.28     1656 f9551e0e76
+2_1_floorplan          .sdc                                       d61b33d65b
+/home/h18/orfs/flow/scripts/flow.sh 2_2_floorplan_macro macro_place
+Running macro_place.tcl, stage 2_2_floorplan_macro
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/2_1_floorplan.odb
+read_sdc ./results/sky130hd/sim/base/2_1_floorplan.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+No macros found: Skipping macro_placement
+Design area 6459682 um^2 17% utilization.
+write_sdc -no_timestamp ./results/sky130hd/sim/base/2_2_floorplan_macro.sdc
+write_db ./results/sky130hd/sim/base/2_2_floorplan_macro.odb
+Elapsed time: 0:01.12[h:]min:sec. CPU time: user 0.75 sys 0.34 (97%). Peak memory: 684700KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+2_2_floorplan_macro    .odb          1        1     0.97      668 f9551e0e76
+2_2_floorplan_macro    .sdc                                       d61b33d65b
+/home/h18/orfs/flow/scripts/flow.sh 2_3_floorplan_tapcell tapcell
+Running tapcell.tcl, stage 2_3_floorplan_tapcell
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/2_2_floorplan_macro.odb
+read_sdc ./results/sky130hd/sim/base/2_2_floorplan_macro.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+[INFO TAP-0005] Inserted 507537 tapcells.
+Design area 7094712 um^2 19% utilization.
+write_sdc -no_timestamp ./results/sky130hd/sim/base/2_3_floorplan_tapcell.sdc
+write_db ./results/sky130hd/sim/base/2_3_floorplan_tapcell.odb
+Elapsed time: 0:02.20[h:]min:sec. CPU time: user 1.65 sys 0.53 (99%). Peak memory: 912000KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+2_3_floorplan_tapcell  .odb          2        2     0.99      890 8bbf48692a
+2_3_floorplan_tapcell  .sdc                                       d61b33d65b
+/home/h18/orfs/flow/scripts/flow.sh 2_4_floorplan_pdn pdn
+Running pdn.tcl, stage 2_4_floorplan_pdn
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/2_3_floorplan_tapcell.odb
+read_sdc ./results/sky130hd/sim/base/2_3_floorplan_tapcell.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+[WARNING PDN-1051] No instances found for grid (CORE_macro_grid_1).
+[WARNING PDN-1051] No instances found for grid (CORE_macro_grid_2).
+[INFO PDN-0001] Inserting grid: grid
+[INFO PDN-0500] Runtime: 8.67s
+check_placement -fixed -verbose
+Design area 7094712 um^2 19% utilization.
+write_sdc -no_timestamp ./results/sky130hd/sim/base/2_4_floorplan_pdn.sdc
+write_db ./results/sky130hd/sim/base/2_4_floorplan_pdn.odb
+Elapsed time: 0:16.79[h:]min:sec. CPU time: user 14.42 sys 2.35 (99%). Peak memory: 3031152KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+2_4_floorplan_pdn      .odb         16       17     1.00     2960 7611162fa4
+2_4_floorplan_pdn      .sdc                                       d61b33d65b
+cp ./results/sky130hd/sim/base/2_4_floorplan_pdn.sdc ./results/sky130hd/sim/base/2_floorplan.sdc
+cp ./results/sky130hd/sim/base/2_4_floorplan_pdn.odb ./results/sky130hd/sim/base/2_floorplan.odb
+=== END floorplan rc=0 11:31:11 ===
+=== BEGIN place 11:31:11 :: make do-place ===
+/home/h18/orfs/flow/scripts/flow.sh 3_1_place_gp_skip_io global_place_skip_io
+Running global_place_skip_io.tcl, stage 3_1_place_gp_skip_io
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/2_floorplan.odb
+read_sdc ./results/sky130hd/sim/base/2_floorplan.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+global_placement -skip_io -density 0.25 -pad_left 0 -pad_right 0
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 20.240 21.760 ) ( 6579.840 5828.960 ) um
+[INFO GPL-0016] Core area:                  38092909.120 um^2
+[INFO GPL-0036] Movable instances area:     6459681.597 um^2
+[INFO GPL-0037] Total instances area:       7094711.891 um^2
+[INFO GPL-0035] Pin density area adjust:    263480.278 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:            906133
+[INFO GPL-0007] Movable instances:              398596
+[INFO GPL-0008] Fixed instances:                507537
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                 441203
+[INFO GPL-0011] Number of pins:                1593161
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 6600.000 5850.000 ) um
+[INFO GPL-0013] Placement BBox: ( 20.240 21.760 ) ( 6579.840 5828.960 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                38092909.120 um^2
+[INFO GPL-0017] Fixed instances area:       635030.294 um^2
+[INFO GPL-0018] Movable instances area:     6723161.875 um^2
+[INFO GPL-0019] Utilization:                    17.949 %
+[INFO GPL-0020] Standard cells area:        6723161.875 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 398596	Region center = 0
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.2500
+[INFO GPL-0024] Movable insts average area:     16.867 um^2
+[INFO GPL-0025] Ideal bin area:                 67.468 um^2
+[INFO GPL-0026] Ideal bin count:                564603
+[INFO GPL-0027] Total bin area:             38092909.120 um^2
+[INFO GPL-0028] Bin count (X, Y):         512 ,    512
+[INFO GPL-0029] Bin size (W * H):      12.812 * 11.342 um
+[INFO GPL-0030] Number of bins:                 262144
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9999 |  1.282536e+06 |   +0.00% |  9.50e-17 |      
+       10 |   0.9999 |  5.477133e+05 |  -57.29% |  1.55e-16 |      
+       20 |   0.9999 |  5.283049e+05 |   -3.54% |  2.52e-16 |      
+       30 |   0.9999 |  5.242324e+05 |   -0.77% |  4.11e-16 |      
+       40 |   0.9999 |  5.223374e+05 |   -0.36% |  6.69e-16 |      
+       50 |   0.9999 |  5.209591e+05 |   -0.26% |  1.09e-15 |      
+       60 |   0.9999 |  5.263811e+05 |   +1.04% |  1.77e-15 |      
+       70 |   0.9999 |  5.501587e+05 |   +4.52% |  2.88e-15 |      
+       80 |   0.9999 |  6.163008e+05 |  +12.02% |  4.66e-15 |      
+       90 |   0.9998 |  7.553273e+05 |  +22.56% |  7.49e-15 |      
+      100 |   0.9997 |  9.708148e+05 |  +28.53% |  1.19e-14 |      
+      110 |   0.9996 |  1.288038e+06 |  +32.68% |  1.88e-14 |      
+      120 |   0.9992 |  1.674238e+06 |  +29.98% |  2.94e-14 |      
+      130 |   0.9987 |  2.087218e+06 |  +24.67% |  4.57e-14 |      
+      140 |   0.9979 |  2.519196e+06 |  +20.70% |  7.10e-14 |      
+      150 |   0.9969 |  3.008029e+06 |  +19.40% |  1.10e-13 |      
+      160 |   0.9954 |  3.619946e+06 |  +20.34% |  1.68e-13 |      
+      170 |   0.9933 |  4.395019e+06 |  +21.41% |  2.51e-13 |      
+      180 |   0.9903 |  5.327687e+06 |  +21.22% |  3.70e-13 |      
+      190 |   0.9865 |  6.415875e+06 |  +20.43% |  5.36e-13 |      
+      200 |   0.9816 |  7.662675e+06 |  +19.43% |  7.63e-13 |      
+      210 |   0.9755 |  9.047402e+06 |  +18.07% |  1.07e-12 |      
+      220 |   0.9683 |  1.053444e+07 |  +16.44% |  1.48e-12 |      
+      230 |   0.9594 |  1.210976e+07 |  +14.95% |  2.04e-12 |      
+      240 |   0.9493 |  1.373017e+07 |  +13.38% |  2.78e-12 |      
+      250 |   0.9380 |  1.532841e+07 |  +11.64% |  3.80e-12 |      
+      260 |   0.9264 |  1.686152e+07 |  +10.00% |  5.23e-12 |      
+      270 |   0.9112 |  1.840805e+07 |   +9.17% |  7.20e-12 |      
+      280 |   0.8940 |  1.992686e+07 |   +8.25% |  9.92e-12 |      
+      290 |   0.8757 |  2.146769e+07 |   +7.73% |  1.37e-11 |      
+      300 |   0.8561 |  2.318318e+07 |   +7.99% |  1.85e-11 |      
+      310 |   0.8358 |  2.494232e+07 |   +7.59% |  2.48e-11 |      
+      320 |   0.8158 |  2.664217e+07 |   +6.82% |  3.36e-11 |      
+      330 |   0.7948 |  2.821150e+07 |   +5.89% |  4.59e-11 |      
+      340 |   0.7727 |  2.965108e+07 |   +5.10% |  6.37e-11 |      
+      350 |   0.7527 |  3.190131e+07 |   +7.59% |  8.21e-11 |      
+      360 |   0.7362 |  3.358893e+07 |   +5.29% |  1.10e-10 |      
+      370 |   0.7125 |  3.417225e+07 |   +1.74% |  1.67e-10 |      
+      380 |   0.6786 |  3.499797e+07 |   +2.42% |  2.49e-10 |      
+      390 |   0.6474 |  3.514358e+07 |   +0.42% |  3.95e-10 |      
+      400 |   0.6133 |  3.560693e+07 |   +1.32% |  6.13e-10 |      
+      410 |   0.5831 |  3.562961e+07 |   +0.06% |  9.83e-10 |      
+      420 |   0.5485 |  3.574928e+07 |   +0.34% |  1.57e-09 |      
+      430 |   0.5135 |  3.542172e+07 |   -0.92% |  2.55e-09 |      
+      440 |   0.4745 |  3.521654e+07 |   -0.58% |  4.16e-09 |      
+      450 |   0.4349 |  3.500460e+07 |   -0.60% |  6.77e-09 |      
+      460 |   0.3925 |  3.470567e+07 |   -0.85% |  1.10e-08 |      
+      470 |   0.3494 |  3.438171e+07 |   -0.93% |  1.80e-08 |      
+      480 |   0.3127 |  3.407778e+07 |   -0.88% |  2.67e-08 |      
+      490 |   0.2773 |  3.384015e+07 |   -0.70% |  3.94e-08 |      
+      500 |   0.2455 |  3.364534e+07 |   -0.58% |  5.80e-08 |      
+      510 |   0.2160 |  3.351922e+07 |   -0.37% |  8.55e-08 |      
+      520 |   0.1898 |  3.343368e+07 |   -0.26% |  1.26e-07 |      
+      530 |   0.1676 |  3.338094e+07 |   -0.16% |  1.85e-07 |      
+      540 |   0.1481 |  3.335786e+07 |   -0.07% |  2.73e-07 |      
+      550 |   0.1319 |  3.336819e+07 |   +0.03% |  4.02e-07 |      
+      560 |   0.1176 |  3.340560e+07 |   +0.11% |  5.91e-07 |      
+      570 |   0.1047 |  3.347726e+07 |   +0.21% |  8.65e-07 |      
+      575 |   0.0996 |  3.351331e+07 |          |  1.09e-06 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 575
+[INFO GPL-1002] Placed Cell Area            6723161.8747
+[INFO GPL-1003] Available Free Area         37457878.8256
+[INFO GPL-1004] Minimum Feasible Density        0.1800 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.1994
+[INFO GPL-1008]     - For 80% usage of free space: 0.2244
+[INFO GPL-1009]     - For 50% usage of free space: 0.3590
+[INFO GPL-1014] Final placement area: 6723161.87 (+0.00%)
+[INFO GPL-1018] Final HPWL (um): 33518231.17
+Took 103 seconds: global_placement -skip_io -density 0.25 -pad_left 0 -pad_right 0
+Design area 7094712 um^2 19% utilization.
+write_sdc -no_timestamp ./results/sky130hd/sim/base/3_1_place_gp_skip_io.sdc
+write_db ./results/sky130hd/sim/base/3_1_place_gp_skip_io.odb
+Elapsed time: 1:44.85[h:]min:sec. CPU time: user 154.54 sys 1.93 (149%). Peak memory: 2015732KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_1_place_gp_skip_io   .odb        104      156     1.49     1968 3220ac9d03
+3_1_place_gp_skip_io   .sdc                                       d61b33d65b
+/home/h18/orfs/flow/scripts/flow.sh 3_2_place_iop io_placement
+Running io_placement.tcl, stage 3_2_place_iop
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/3_1_place_gp_skip_io.odb
+read_sdc ./results/sky130hd/sim/base/3_1_place_gp_skip_io.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+place_pins -hor_layers met3 -ver_layers met2
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 22940
+[INFO PPL-0002] Number of I/O             22
+[INFO PPL-0003] Number of I/O w/sink      22
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 58119.34 um.
+Design area 7094712 um^2 19% utilization.
+write_sdc -no_timestamp ./results/sky130hd/sim/base/3_2_place_iop.sdc
+write_db ./results/sky130hd/sim/base/3_2_place_iop.odb
+Elapsed time: 0:02.59[h:]min:sec. CPU time: user 1.49 sys 1.09 (99%). Peak memory: 1211732KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_2_place_iop          .odb          2        3     1.00     1183 c70f999585
+3_2_place_iop          .sdc                                       d61b33d65b
+/home/h18/orfs/flow/scripts/flow.sh 3_3_place_gp global_place
+Running global_place.tcl, stage 3_3_place_gp
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/3_2_place_iop.odb
+read_sdc ./results/sky130hd/sim/base/3_2_place_iop.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+[INFO RSZ-0026] Removed 26559 buffers.
+Perform port buffering...
+[INFO RSZ-0027] Inserted 10 sky130_fd_sc_hd__buf_1 input buffers.
+[INFO RSZ-0028] Inserted 10 sky130_fd_sc_hd__buf_1 output buffers.
+global_placement -density 0.25 -pad_left 0 -pad_right 0 -routability_driven -timing_driven -force_center_initial_place -min_phi_coef 0.95 -max_phi_coef 1.05
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 20.240 21.760 ) ( 6579.840 5828.960 ) um
+[INFO GPL-0016] Core area:                  38092909.120 um^2
+[INFO GPL-0036] Movable instances area:     6359780.784 um^2
+[INFO GPL-0037] Total instances area:       6994811.078 um^2
+[INFO GPL-0035] Pin density area adjust:    298981.353 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:            879594
+[INFO GPL-0007] Movable instances:              372057
+[INFO GPL-0008] Fixed instances:                507537
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                 414664
+[INFO GPL-0011] Number of pins:                1540105
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 6600.000 5850.000 ) um
+[INFO GPL-0013] Placement BBox: ( 20.240 21.760 ) ( 6579.840 5828.960 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                38092909.120 um^2
+[INFO GPL-0017] Fixed instances area:       635030.294 um^2
+[INFO GPL-0018] Movable instances area:     6658762.137 um^2
+[INFO GPL-0019] Utilization:                    17.777 %
+[INFO GPL-0020] Standard cells area:        6658762.137 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 372057	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00313853 HPWL: 25547209133
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00179875 HPWL: 4979587045
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00031259 HPWL: 5018088219
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00041940 HPWL: 5038934700
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00032683 HPWL: 5045167646
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.00036912 HPWL: 5052537309
+[InitialPlace]  Iter: 7 conjugate gradient residual: 0.00029800 HPWL: 5052810498
+[InitialPlace]  Iter: 8 conjugate gradient residual: 0.00034913 HPWL: 5057129806
+[InitialPlace]  Iter: 9 conjugate gradient residual: 0.00029504 HPWL: 5055998630
+[InitialPlace]  Iter: 10 conjugate gradient residual: 0.00034392 HPWL: 5059374168
+[InitialPlace]  Iter: 11 conjugate gradient residual: 0.00028044 HPWL: 5057737111
+[InitialPlace]  Iter: 12 conjugate gradient residual: 0.00034396 HPWL: 5060718030
+[InitialPlace]  Iter: 13 conjugate gradient residual: 0.00028091 HPWL: 5058889188
+[InitialPlace]  Iter: 14 conjugate gradient residual: 0.00032958 HPWL: 5061539951
+[InitialPlace]  Iter: 15 conjugate gradient residual: 0.00027070 HPWL: 5059710362
+[InitialPlace]  Iter: 16 conjugate gradient residual: 0.00031546 HPWL: 5062197118
+[InitialPlace]  Iter: 17 conjugate gradient residual: 0.00027075 HPWL: 5060329211
+[InitialPlace]  Iter: 18 conjugate gradient residual: 0.00032670 HPWL: 5062757598
+[InitialPlace]  Iter: 19 conjugate gradient residual: 0.00027496 HPWL: 5060665031
+[InitialPlace]  Iter: 20 conjugate gradient residual: 0.00030830 HPWL: 5063159297
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.2500
+[INFO GPL-0024] Movable insts average area:     17.897 um^2
+[INFO GPL-0025] Ideal bin area:                 71.589 um^2
+[INFO GPL-0026] Ideal bin count:                532108
+[INFO GPL-0027] Total bin area:             38092909.120 um^2
+[INFO GPL-0028] Bin count (X, Y):         512 ,    512
+[INFO GPL-0029] Bin size (W * H):      12.812 * 11.342 um
+[INFO GPL-0030] Number of bins:                 262144
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9998 |  5.584366e+05 |   +0.00% |  1.14e-18 |      
+       10 |   0.9996 |  6.053455e+05 |   +8.40% |  1.83e-18 |      
+       20 |   0.9994 |  6.266013e+05 |   +3.51% |  2.96e-18 |      
+       30 |   0.9993 |  6.665830e+05 |   +6.38% |  4.81e-18 |      
+       40 |   0.9991 |  6.892092e+05 |   +3.39% |  7.81e-18 |      
+       50 |   0.9991 |  6.899302e+05 |   +0.10% |  1.27e-17 |      
+       60 |   0.9990 |  6.831745e+05 |   -0.98% |  2.07e-17 |      
+       70 |   0.9990 |  6.798130e+05 |   -0.49% |  3.37e-17 |      
+       80 |   0.9989 |  6.820801e+05 |   +0.33% |  5.48e-17 |      
+       90 |   0.9989 |  6.921539e+05 |   +1.48% |  8.91e-17 |      
+      100 |   0.9989 |  7.078659e+05 |   +2.27% |  1.45e-16 |      
+      110 |   0.9989 |  7.217511e+05 |   +1.96% |  2.36e-16 |      
+      120 |   0.9988 |  7.311730e+05 |   +1.31% |  3.84e-16 |      
+      130 |   0.9989 |  7.385265e+05 |   +1.01% |  6.24e-16 |      
+      140 |   0.9988 |  7.481534e+05 |   +1.30% |  1.02e-15 |      
+      150 |   0.9988 |  7.645996e+05 |   +2.20% |  1.65e-15 |      
+      160 |   0.9988 |  7.895868e+05 |   +3.27% |  2.68e-15 |      
+      170 |   0.9987 |  8.240492e+05 |   +4.36% |  4.36e-15 |      
+      180 |   0.9986 |  8.759061e+05 |   +6.29% |  7.06e-15 |      
+      190 |   0.9984 |  9.573136e+05 |   +9.29% |  1.14e-14 |      
+      200 |   0.9981 |  1.077909e+06 |  +12.60% |  1.83e-14 |      
+      210 |   0.9976 |  1.247240e+06 |  +15.71% |  2.93e-14 |      
+      220 |   0.9969 |  1.470611e+06 |  +17.91% |  4.66e-14 |      
+      230 |   0.9957 |  1.755260e+06 |  +19.36% |  7.37e-14 |      
+      240 |   0.9941 |  2.117605e+06 |  +20.64% |  1.15e-13 |      
+      250 |   0.9917 |  2.580707e+06 |  +21.87% |  1.79e-13 |      
+      260 |   0.9885 |  3.177888e+06 |  +23.14% |  2.74e-13 |      
+      270 |   0.9843 |  3.930146e+06 |  +23.67% |  4.11e-13 |      
+      280 |   0.9789 |  4.848461e+06 |  +23.37% |  6.07e-13 |      
+      290 |   0.9719 |  5.932959e+06 |  +22.37% |  8.80e-13 |      
+      300 |   0.9639 |  7.161355e+06 |  +20.70% |  1.26e-12 |      
+      310 |   0.9547 |  8.492112e+06 |  +18.58% |  1.77e-12 |      
+      320 |   0.9440 |  9.864482e+06 |  +16.16% |  2.48e-12 |      
+      330 |   0.9331 |  1.121281e+07 |  +13.67% |  3.48e-12 |      
+      340 |   0.9208 |  1.243196e+07 |  +10.87% |  4.96e-12 |      
+      350 |   0.9062 |  1.351615e+07 |   +8.72% |  7.17e-12 |      
+      360 |   0.8907 |  1.454552e+07 |   +7.62% |  1.04e-11 |      
+      370 |   0.8743 |  1.562820e+07 |   +7.44% |  1.51e-11 |      
+      380 |   0.8580 |  1.695150e+07 |   +8.47% |  2.14e-11 |      
+      390 |   0.8421 |  1.826340e+07 |   +7.74% |  3.01e-11 |      
+      400 |   0.8260 |  1.956250e+07 |   +7.11% |  4.26e-11 |      
+      410 |   0.8073 |  2.111390e+07 |   +7.93% |  5.85e-11 |      
+      420 |   0.7871 |  2.215221e+07 |   +4.92% |  8.46e-11 |      
+      430 |   0.7634 |  2.265924e+07 |   +2.29% |  1.29e-10 |      
+      440 |   0.7365 |  2.335128e+07 |   +3.05% |  1.96e-10 |      
+      450 |   0.7079 |  2.317008e+07 |   -0.78% |  3.15e-10 |      
+      460 |   0.6767 |  2.238421e+07 |   -3.39% |  5.13e-10 |      
+      470 |   0.6464 |  2.192273e+07 |   -2.06% |  8.36e-10 |      
+[INFO GPL-0100] Timing-driven iteration 1/2, virtual: false.
+[INFO GPL-0101]    Iter: 475, overflow: 0.632, keep resizer changes at: 1, HPWL: 21799954166
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |    414720
+    final |     +9.0% |   15317 |   52441 |          9990 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 9471 slew violations.
+[INFO RSZ-0035] Found 5299 fanout violations.
+[INFO RSZ-0036] Found 1367 capacitance violations.
+[INFO RSZ-0037] Found 417 long wires.
+[INFO RSZ-0039] Resized 15317 instances.
+[INFO RSZ-0038] Inserted 52441 buffers in 9990 nets.
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |    414577
+    41400 |     +0.9% |     757 |     9653 |    373177
+    82800 |     +1.3% |    3325 |    16392 |    331777
+   124200 |     +2.2% |    5894 |    27933 |    290377
+   165600 |     +2.4% |    8514 |    33049 |    248977
+   207000 |     +3.2% |   26464 |    64291 |    207577
+   248400 |     +3.1% |   38219 |    79452 |    166177
+   289800 |     +3.2% |   41702 |    84622 |    124777
+   331200 |     +3.5% |   45237 |    91892 |     83377
+   372600 |     +3.5% |   45452 |    92103 |     41977
+   414000 |     +3.4% |   51997 |    99414 |       577
+    final |     +3.4% |   52441 |    99808 |         0
+-------------------------------------------------------
+[INFO GPL-0106] Timing-driven: worst slack -2.694734e-08
+[INFO GPL-0107] Timing-driven: repair_design delta area: 872383.875 um^2 (+13.10%)
+[INFO GPL-0108] Timing-driven: repair_design, gpl delta gcells: 99808 (+26.83%)
+[INFO GPL-0109] Timing-driven: repair_design, gcells created: 152249, deleted: 52441
+[INFO GPL-0110] Timing-driven: new target density: 0.27328974
+[INFO GPL-0111] Timing-driven: restarting Nesterov momentum.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      480 |   0.6132 |  2.467129e+07 |   +0.00% |  1.36e-09 |      
+[INFO GPL-0038] Routability snapshot saved at iter = 485
+      484 |   0.5995 |  2.468841e+07 |          |           |      
+      490 |   0.5788 |  2.498821e+07 |   +1.28% |  2.15e-09 |      
+      500 |   0.5344 |  2.536053e+07 |   +1.49% |  3.35e-09 |      
+      510 |   0.4845 |  2.549445e+07 |   +0.53% |  5.37e-09 |      
+      520 |   0.4370 |  2.563176e+07 |   +0.54% |  8.63e-09 |      
+      530 |   0.3901 |  2.576947e+07 |   +0.54% |  1.38e-08 |      
+      540 |   0.3429 |  2.583620e+07 |   +0.26% |  2.24e-08 |      
+      550 |   0.3031 |  2.583669e+07 |   +0.00% |  3.29e-08 |      
+[WARNING GRT-0281] Net sys_clk has a large fanout of 133880 terminals.
+[INFO GPL-0040] Routability pass 1: weighted congestion 1.5305 (target 1.0100), 4902 of 237832 actionable tiles overflowed (2.1%).
+[INFO GPL-0048] Congestion improved on previous minimum (1e+30); updating minimum.
+[INFO GPL-0086] Inflation +147563.391 um^2 (+1.96% of movable), 2.22% of the 30.00% budget spent; target density 0.2733.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      560 |   0.5685 |  2.586394e+07 |   +0.00% |  2.15e-09 |      
+      570 |   0.5323 |  2.584163e+07 |   -0.09% |  3.14e-09 |      
+      580 |   0.4937 |  2.573430e+07 |   -0.42% |  4.62e-09 |      
+      590 |   0.4565 |  2.584831e+07 |   +0.44% |  6.75e-09 |      
+      600 |   0.4208 |  2.594196e+07 |   +0.36% |  9.86e-09 |      
+      610 |   0.3832 |  2.598221e+07 |   +0.16% |  1.45e-08 |      
+      620 |   0.3448 |  2.604877e+07 |   +0.26% |  2.12e-08 |      
+      630 |   0.3072 |  2.613702e+07 |   +0.34% |  3.10e-08 |      
+[INFO GPL-0040] Routability pass 2: weighted congestion 1.2108 (target 1.0100), 3716 of 241273 actionable tiles overflowed (1.5%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.53); updating minimum.
+[INFO GPL-0086] Inflation +64048.695 um^2 (+0.83% of movable), 3.18% of the 30.00% budget spent; target density 0.2733.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      640 |   0.5711 |  2.620260e+07 |   +0.00% |  2.01e-09 |      
+      650 |   0.5375 |  2.609313e+07 |   -0.42% |  2.93e-09 |      
+      660 |   0.4993 |  2.591108e+07 |   -0.70% |  4.31e-09 |      
+      670 |   0.4621 |  2.601763e+07 |   +0.41% |  6.30e-09 |      
+      680 |   0.4268 |  2.611019e+07 |   +0.36% |  9.20e-09 |      
+      690 |   0.3897 |  2.614224e+07 |   +0.12% |  1.35e-08 |      
+      700 |   0.3509 |  2.621144e+07 |   +0.26% |  1.98e-08 |      
+      710 |   0.3133 |  2.629597e+07 |   +0.32% |  2.90e-08 |      
+[INFO GPL-0040] Routability pass 3: weighted congestion 1.1441 (target 1.0100), 2700 of 242668 actionable tiles overflowed (1.1%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.211); updating minimum.
+[INFO GPL-0086] Inflation +43469.809 um^2 (+0.56% of movable), 3.83% of the 30.00% budget spent; target density 0.2733.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      720 |   0.5789 |  2.626299e+07 |   +0.00% |  1.88e-09 |      
+      730 |   0.5458 |  2.630748e+07 |   +0.17% |  2.65e-09 |      
+      740 |   0.5085 |  2.604782e+07 |   -0.99% |  3.90e-09 |      
+      750 |   0.4712 |  2.610520e+07 |   +0.22% |  5.71e-09 |      
+      760 |   0.4360 |  2.621439e+07 |   +0.42% |  8.32e-09 |      
+      770 |   0.3989 |  2.623811e+07 |   +0.09% |  1.22e-08 |      
+      780 |   0.3607 |  2.630419e+07 |   +0.25% |  1.79e-08 |      
+      790 |   0.3231 |  2.638718e+07 |   +0.32% |  2.62e-08 |      
+[INFO GPL-0040] Routability pass 4: weighted congestion 1.1122 (target 1.0100), 2288 of 244232 actionable tiles overflowed (0.9%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.144); updating minimum.
+[INFO GPL-0086] Inflation +33953.242 um^2 (+0.44% of movable), 4.34% of the 30.00% budget spent; target density 0.2733.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      800 |   0.5981 |  2.527742e+07 |   +0.00% |  1.85e-09 |      
+      810 |   0.5559 |  2.658080e+07 |   +5.16% |  2.30e-09 |      
+      820 |   0.5210 |  2.620391e+07 |   -1.42% |  3.39e-09 |      
+      830 |   0.4840 |  2.613134e+07 |   -0.28% |  4.99e-09 |      
+      840 |   0.4486 |  2.627952e+07 |   +0.57% |  7.25e-09 |      
+      850 |   0.4124 |  2.630705e+07 |   +0.10% |  1.06e-08 |      
+      860 |   0.3739 |  2.636699e+07 |   +0.23% |  1.56e-08 |      
+      870 |   0.3367 |  2.644244e+07 |   +0.29% |  2.29e-08 |      
+      880 |   0.2989 |  2.653098e+07 |   +0.33% |  3.34e-08 |      
+[INFO GPL-0040] Routability pass 5: weighted congestion 1.0865 (target 1.0100), 1928 of 244265 actionable tiles overflowed (0.8%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.112); updating minimum.
+[INFO GPL-0086] Inflation +27695.555 um^2 (+0.35% of movable), 4.76% of the 30.00% budget spent; target density 0.2733.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      890 |   0.5635 |  2.690112e+07 |   +0.00% |  2.03e-09 |      
+      900 |   0.5326 |  2.639190e+07 |   -1.89% |  2.99e-09 |      
+      910 |   0.4959 |  2.617878e+07 |   -0.81% |  4.40e-09 |      
+      920 |   0.4597 |  2.633336e+07 |   +0.59% |  6.41e-09 |      
+      930 |   0.4243 |  2.637966e+07 |   +0.18% |  9.39e-09 |      
+      940 |   0.3862 |  2.641383e+07 |   +0.13% |  1.38e-08 |      
+      950 |   0.3487 |  2.648975e+07 |   +0.29% |  2.02e-08 |      
+      960 |   0.3112 |  2.657898e+07 |   +0.34% |  2.95e-08 |      
+[INFO GPL-0040] Routability pass 6: weighted congestion 1.0667 (target 1.0100), 1570 of 245593 actionable tiles overflowed (0.6%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.086); updating minimum.
+[INFO GPL-0086] Inflation +22741.971 um^2 (+0.29% of movable), 5.10% of the 30.00% budget spent; target density 0.2733.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      970 |   0.5767 |  2.695137e+07 |   +0.00% |  1.80e-09 |      
+      980 |   0.5486 |  2.660463e+07 |   -1.29% |  2.48e-09 |      
+      990 |   0.5130 |  2.624861e+07 |   -1.34% |  3.66e-09 |      
+     1000 |   0.4764 |  2.630571e+07 |   +0.22% |  5.36e-09 |      
+     1010 |   0.4413 |  2.641312e+07 |   +0.41% |  7.81e-09 |      
+     1020 |   0.4045 |  2.643573e+07 |   +0.09% |  1.15e-08 |      
+     1030 |   0.3664 |  2.650749e+07 |   +0.27% |  1.68e-08 |      
+     1040 |   0.3291 |  2.659017e+07 |   +0.31% |  2.46e-08 |      
+[INFO GPL-0040] Routability pass 7: weighted congestion 1.0572 (target 1.0100), 1442 of 245282 actionable tiles overflowed (0.6%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.067); updating minimum.
+[INFO GPL-0086] Inflation +20870.881 um^2 (+0.27% of movable), 5.41% of the 30.00% budget spent; target density 0.2733.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+     1050 |   0.6084 |  2.483321e+07 |   +0.00% |  1.80e-09 |      
+     1060 |   0.5595 |  2.702843e+07 |   +8.84% |  2.09e-09 |      
+     1070 |   0.5293 |  2.640259e+07 |   -2.32% |  3.07e-09 |      
+     1080 |   0.4922 |  2.628251e+07 |   -0.45% |  4.53e-09 |      
+     1090 |   0.4571 |  2.643583e+07 |   +0.58% |  6.58e-09 |      
+     1100 |   0.4212 |  2.646713e+07 |   +0.12% |  9.66e-09 |      
+     1110 |   0.3832 |  2.652527e+07 |   +0.22% |  1.42e-08 |      
+     1120 |   0.3459 |  2.660173e+07 |   +0.29% |  2.07e-08 |      
+     1130 |   0.3079 |  2.669225e+07 |   +0.34% |  3.03e-08 |      
+[INFO GPL-0040] Routability pass 8: weighted congestion 1.0452 (target 1.0100), 1207 of 246378 actionable tiles overflowed (0.5%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.057); updating minimum.
+[INFO GPL-0086] Inflation +18313.125 um^2 (+0.23% of movable), 5.69% of the 30.00% budget spent; target density 0.2733.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+     1140 |   0.5718 |  2.721928e+07 |   +0.00% |  1.74e-09 |      
+     1150 |   0.5476 |  2.667950e+07 |   -1.98% |  2.48e-09 |      
+     1160 |   0.5126 |  2.631272e+07 |   -1.37% |  3.65e-09 |      
+     1170 |   0.4763 |  2.641060e+07 |   +0.37% |  5.33e-09 |      
+     1180 |   0.4415 |  2.649500e+07 |   +0.32% |  7.78e-09 |      
+     1190 |   0.4046 |  2.652284e+07 |   +0.11% |  1.14e-08 |      
+     1200 |   0.3669 |  2.660171e+07 |   +0.30% |  1.67e-08 |      
+     1210 |   0.3293 |  2.668201e+07 |   +0.30% |  2.45e-08 |      
+[INFO GPL-0040] Routability pass 9: weighted congestion 1.0377 (target 1.0100), 1155 of 246769 actionable tiles overflowed (0.5%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.045); updating minimum.
+[INFO GPL-0086] Inflation +16831.557 um^2 (+0.21% of movable), 5.94% of the 30.00% budget spent; target density 0.2733.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+     1220 |   0.6098 |  2.483559e+07 |   +0.00% |  1.80e-09 |      
+     1230 |   0.5606 |  2.699898e+07 |   +8.71% |  2.05e-09 |      
+     1240 |   0.5313 |  2.648529e+07 |   -1.90% |  2.99e-09 |      
+     1250 |   0.4947 |  2.636269e+07 |   -0.46% |  4.40e-09 |      
+     1260 |   0.4594 |  2.651732e+07 |   +0.59% |  6.39e-09 |      
+     1270 |   0.4240 |  2.654502e+07 |   +0.10% |  9.38e-09 |      
+     1280 |   0.3859 |  2.660578e+07 |   +0.23% |  1.38e-08 |      
+     1290 |   0.3486 |  2.668180e+07 |   +0.29% |  2.01e-08 |      
+     1300 |   0.3105 |  2.677328e+07 |   +0.34% |  2.94e-08 |      
+[INFO GPL-0040] Routability pass 10: weighted congestion 1.0304 (target 1.0100), 1029 of 246746 actionable tiles overflowed (0.4%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.038); updating minimum.
+[INFO GPL-0086] Inflation +15415.879 um^2 (+0.19% of movable), 6.17% of the 30.00% budget spent; target density 0.2733.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+     1310 |   0.5707 |  2.748645e+07 |   +0.00% |  1.70e-09 |      
+     1320 |   0.5476 |  2.682742e+07 |   -2.40% |  2.46e-09 |      
+     1330 |   0.5128 |  2.640293e+07 |   -1.58% |  3.63e-09 |      
+     1340 |   0.4770 |  2.650856e+07 |   +0.40% |  5.30e-09 |      
+     1350 |   0.4416 |  2.658014e+07 |   +0.27% |  7.74e-09 |      
+     1360 |   0.4049 |  2.660327e+07 |   +0.09% |  1.14e-08 |      
+     1370 |   0.3673 |  2.668457e+07 |   +0.31% |  1.67e-08 |      
+     1380 |   0.3296 |  2.676839e+07 |   +0.31% |  2.44e-08 |      
+[INFO GPL-0040] Routability pass 11: weighted congestion 1.0202 (target 1.0100), 925 of 246933 actionable tiles overflowed (0.4%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.03); updating minimum.
+[INFO GPL-0086] Inflation +13484.140 um^2 (+0.17% of movable), 6.37% of the 30.00% budget spent; target density 0.2733.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+     1390 |   0.6110 |  2.483748e+07 |   +0.00% |  1.80e-09 |      
+     1400 |   0.5607 |  2.720739e+07 |   +9.54% |  2.03e-09 |      
+     1410 |   0.5313 |  2.657976e+07 |   -2.31% |  2.97e-09 |      
+     1420 |   0.4950 |  2.644651e+07 |   -0.50% |  4.37e-09 |      
+     1430 |   0.4600 |  2.659648e+07 |   +0.57% |  6.34e-09 |      
+     1440 |   0.4241 |  2.661431e+07 |   +0.07% |  9.32e-09 |      
+     1450 |   0.3861 |  2.667671e+07 |   +0.23% |  1.37e-08 |      
+     1460 |   0.3493 |  2.675203e+07 |   +0.28% |  2.00e-08 |      
+     1470 |   0.3111 |  2.684458e+07 |   +0.35% |  2.92e-08 |      
+[INFO GPL-0040] Routability pass 12: weighted congestion 1.0118 (target 1.0100), 830 of 247624 actionable tiles overflowed (0.3%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.02); updating minimum.
+[INFO GPL-0086] Inflation +12166.048 um^2 (+0.15% of movable), 6.56% of the 30.00% budget spent; target density 0.2733.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+     1480 |   0.5739 |  2.796043e+07 |   +0.00% |  1.73e-09 |      
+     1490 |   0.5515 |  2.699374e+07 |   -3.46% |  2.31e-09 |      
+     1500 |   0.5180 |  2.647236e+07 |   -1.93% |  3.40e-09 |      
+     1510 |   0.4823 |  2.654559e+07 |   +0.28% |  4.97e-09 |      
+     1520 |   0.4473 |  2.663108e+07 |   +0.32% |  7.26e-09 |      
+     1530 |   0.4107 |  2.664608e+07 |   +0.06% |  1.07e-08 |      
+     1540 |   0.3732 |  2.672790e+07 |   +0.31% |  1.56e-08 |      
+     1550 |   0.3355 |  2.680897e+07 |   +0.30% |  2.29e-08 |      
+     1560 |   0.2979 |  2.689730e+07 |   +0.33% |  3.34e-08 |      
+[INFO GPL-0040] Routability pass 13: weighted congestion 1.0165 (target 1.0100), 845 of 247798 actionable tiles overflowed (0.3%).
+[INFO GPL-0049] No improvement on minimum (1.0118); consecutive non-improvement count: 1.
+[INFO GPL-0086] Inflation +12792.301 um^2 (+0.16% of movable), 6.75% of the 30.00% budget spent; target density 0.2733.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+     1570 |   0.5633 |  2.785248e+07 |   +0.00% |  1.83e-09 |      
+     1580 |   0.5407 |  2.671197e+07 |   -4.09% |  2.65e-09 |      
+     1590 |   0.5048 |  2.646536e+07 |   -0.92% |  3.91e-09 |      
+     1600 |   0.4697 |  2.662453e+07 |   +0.60% |  5.69e-09 |      
+     1610 |   0.4344 |  2.665867e+07 |   +0.13% |  8.34e-09 |      
+     1620 |   0.3971 |  2.670846e+07 |   +0.19% |  1.22e-08 |      
+     1630 |   0.3597 |  2.678636e+07 |   +0.29% |  1.79e-08 |      
+     1640 |   0.3217 |  2.687481e+07 |   +0.33% |  2.62e-08 |      
+[INFO GPL-0040] Routability pass 14: weighted congestion 1.0110 (target 1.0100), 816 of 247768 actionable tiles overflowed (0.3%).
+[INFO GPL-0049] No improvement on minimum (1.0118); consecutive non-improvement count: 2.
+[INFO GPL-0086] Inflation +11579.834 um^2 (+0.15% of movable), 6.92% of the 30.00% budget spent; target density 0.2733.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+     1650 |   0.5898 |  2.701990e+07 |   +0.00% |  1.79e-09 |      
+     1660 |   0.5568 |  2.733997e+07 |   +1.18% |  2.09e-09 |      
+     1670 |   0.5276 |  2.656620e+07 |   -2.83% |  3.06e-09 |      
+     1680 |   0.4914 |  2.655458e+07 |   -0.04% |  4.49e-09 |      
+     1690 |   0.4570 |  2.666804e+07 |   +0.43% |  6.54e-09 |      
+     1700 |   0.4208 |  2.668515e+07 |   +0.06% |  9.63e-09 |      
+     1710 |   0.3833 |  2.676896e+07 |   +0.31% |  1.41e-08 |      
+     1720 |   0.3459 |  2.684218e+07 |   +0.27% |  2.06e-08 |      
+     1730 |   0.3079 |  2.693587e+07 |   +0.35% |  3.01e-08 |      
+[INFO GPL-0040] Routability pass 15: weighted congestion 1.0075 (target 1.0100), 736 of 248354 actionable tiles overflowed (0.3%).
+[INFO GPL-0050] Weighted routing congestion is lower than target routing congestion(1.0100), end routability optimization.
+[INFO GPL-0090] Routability finished. Target routing congestion achieved succesfully.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+     1740 |   0.2724 |  2.700233e+07 |   +0.25% |  4.41e-08 |      
+     1750 |   0.2403 |  2.705576e+07 |   +0.20% |  6.47e-08 |      
+     1760 |   0.2105 |  2.712918e+07 |   +0.27% |  9.47e-08 |      
+[INFO GPL-0100] Timing-driven iteration 2/2, virtual: false.
+[INFO GPL-0101]    Iter: 1767, overflow: 0.195, keep resizer changes at: 1, HPWL: 27167290749
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |    514528
+    final |     +0.9% |    3664 |    3804 |          4733 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 3934 slew violations.
+[INFO RSZ-0035] Found 16 fanout violations.
+[INFO RSZ-0036] Found 964 capacitance violations.
+[INFO RSZ-0037] Found 20 long wires.
+[INFO RSZ-0039] Resized 3664 instances.
+[INFO RSZ-0038] Inserted 3804 buffers in 4733 nets.
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |    414577
+    41400 |     -0.0% |    9801 |     9202 |    373177
+    82800 |     -0.1% |   16652 |    15492 |    331777
+   124200 |     -0.0% |   28520 |    27304 |    290377
+   165600 |     -0.1% |   33779 |    31894 |    248977
+   207000 |     -0.1% |   66894 |    64325 |    207577
+   248400 |     -0.5% |   82873 |    78763 |    166177
+   289800 |     -0.5% |   88237 |    84174 |    124777
+   331200 |     -0.5% |   95611 |    91965 |     83377
+   372600 |     -0.5% |   95836 |    92216 |     41977
+   414000 |     -0.5% |  103209 |    99382 |       577
+    final |     -0.5% |  103612 |    99780 |         0
+-------------------------------------------------------
+[INFO GPL-0106] Timing-driven: worst slack -2.6453387e-08
+[INFO GPL-0107] Timing-driven: repair_design delta area: -42520.555 um^2 (-0.53%)
+[INFO GPL-0108] Timing-driven: repair_design, gpl delta gcells: -28 (-0.01%)
+[INFO GPL-0109] Timing-driven: repair_design, gcells created: 103584, deleted: 103612
+[INFO GPL-0110] Timing-driven: new target density: 0.27215698
+[INFO GPL-0111] Timing-driven: restarting Nesterov momentum.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+     1770 |   0.1922 |  2.892572e+07 |   +0.00% |  1.36e-07 |      
+     1780 |   0.1702 |  2.794226e+07 |   -3.40% |  2.01e-07 |      
+     1790 |   0.1447 |  2.767881e+07 |   -0.94% |  2.96e-07 |      
+     1800 |   0.1250 |  2.755725e+07 |   -0.44% |  4.36e-07 |      
+     1810 |   0.1080 |  2.753672e+07 |   -0.07% |  6.42e-07 |      
+     1815 |   0.1000 |  2.754878e+07 |          |  8.10e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 1815
+[INFO GPL-1017] Routability mode iteration count: 1249
+[INFO GPL-1005] Routability final weighted congestion: 0.9646
+[INFO GPL-1002] Placed Cell Area            7951133.0226
+[INFO GPL-1003] Available Free Area         37457878.8256
+[INFO GPL-1004] Minimum Feasible Density        0.1800 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.2359
+[INFO GPL-1008]     - For 80% usage of free space: 0.2653
+[INFO GPL-1009]     - For 50% usage of free space: 0.4245
+[INFO GPL-1011] Original area (um^2): 6658762.14
+[INFO GPL-1012] Total routability artificial inflation: 460926.44 (+6.92%)
+[INFO GPL-1013] Total timing-driven delta area: 829863.33 (+12.46%)
+[INFO GPL-1014] Final placement area: 7951133.02 (+19.41%)
+[INFO GPL-1018] Final HPWL (um): 27558131.35
+Took 926 seconds: global_placement -density 0.25 -pad_left 0 -pad_right 0 -routability_driven -timing_driven -force_center_initial_place -min_phi_coef 0.95 -max_phi_coef 1.05
+estimate_parasitics
+Took 7 seconds: estimate_parasitics
+write_sdc -no_timestamp ./results/sky130hd/sim/base/3_3_place_gp.sdc
+write_db ./results/sky130hd/sim/base/3_3_place_gp.odb
+Elapsed time: 15:47.78[h:]min:sec. CPU time: user 1267.99 sys 38.83 (137%). Peak memory: 5476036KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_3_place_gp           .odb        947     1307     1.38     5347 2ee903d983
+3_3_place_gp           .sdc                                       d61b33d65b
+/home/h18/orfs/flow/scripts/flow.sh 3_4_place_resized resize
+Running resize.tcl, stage 3_4_place_resized
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/3_3_place_gp.odb
+read_sdc ./results/sky130hd/sim/base/3_3_place_gp.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+estimate_parasitics
+Took 24 seconds: estimate_parasitics
+Perform buffer insertion and gate resizing...
+repair_design -verbose -match_cell_footprint
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |    514500
+     1000 |     +0.0% |       0 |       0 |             0 |    513500
+     2000 |     +0.0% |       0 |       0 |             0 |    512500
+     3000 |     +0.0% |       0 |       0 |             0 |    511500
+     4000 |     +0.0% |       0 |       0 |             0 |    510500
+     5000 |     +0.0% |       0 |       0 |             0 |    509500
+     6000 |     +0.0% |       0 |       0 |             0 |    508500
+     7000 |     +0.0% |       0 |       0 |             0 |    507500
+     8000 |     +0.0% |       0 |       0 |             0 |    506500
+     9000 |     +0.0% |       0 |       0 |             0 |    505500
+    10000 |     +0.0% |       0 |       0 |             0 |    504500
+    11000 |     +0.0% |       0 |       0 |             0 |    503500
+    12000 |     +0.0% |       0 |       0 |             0 |    502500
+    13000 |     +0.0% |       0 |       0 |             0 |    501500
+    14000 |     +0.0% |       0 |       0 |             0 |    500500
+    15000 |     +0.0% |       0 |       0 |             0 |    499500
+    16000 |     +0.0% |       0 |       0 |             0 |    498500
+    17000 |     +0.0% |       0 |       0 |             0 |    497500
+    18000 |     +0.0% |       0 |       0 |             0 |    496500
+    19000 |     +0.0% |       0 |       1 |             1 |    495500
+    20000 |     +0.0% |       0 |       2 |             2 |    494500
+    21000 |     +0.0% |       0 |       2 |             2 |    493500
+    22000 |     +0.0% |       1 |       2 |             3 |    492500
+    23000 |     +0.0% |       1 |       2 |             3 |    491500
+    24000 |     +0.0% |       1 |       2 |             3 |    490500
+    25000 |     +0.0% |       1 |       2 |             3 |    489500
+    26000 |     +0.0% |       1 |       2 |             3 |    488500
+    27000 |     +0.0% |       1 |       2 |             3 |    487500
+    28000 |     +0.0% |       1 |       2 |             3 |    486500
+    29000 |     +0.0% |       1 |       2 |             3 |    485500
+    30000 |     +0.0% |       1 |       2 |             3 |    484500
+    31000 |     +0.0% |       1 |       2 |             3 |    483500
+    32000 |     +0.0% |       1 |       2 |             3 |    482500
+    33000 |     +0.0% |       1 |       2 |             3 |    481500
+    34000 |     +0.0% |       1 |       2 |             3 |    480500
+    35000 |     +0.0% |       1 |       2 |             3 |    479500
+    36000 |     +0.0% |       1 |       2 |             3 |    478500
+    37000 |     +0.0% |       1 |       2 |             3 |    477500
+    38000 |     +0.0% |       1 |       2 |             3 |    476500
+    39000 |     +0.0% |       1 |       2 |             3 |    475500
+    40000 |     +0.0% |       1 |       2 |             3 |    474500
+    41000 |     +0.0% |       1 |       2 |             3 |    473500
+    42000 |     +0.0% |       1 |       2 |             3 |    472500
+    43000 |     +0.0% |       1 |       2 |             3 |    471500
+    44000 |     +0.0% |       1 |       2 |             3 |    470500
+    45000 |     +0.0% |       1 |       2 |             3 |    469500
+    46000 |     +0.0% |       1 |       2 |             3 |    468500
+    47000 |     +0.0% |       1 |       2 |             3 |    467500
+    48000 |     +0.0% |       1 |       2 |             3 |    466500
+    49000 |     +0.0% |       1 |       2 |             3 |    465500
+    50000 |     +0.0% |       1 |       2 |             3 |    464500
+    51000 |     +0.0% |       1 |       2 |             3 |    463500
+    52000 |     +0.0% |       1 |       2 |             3 |    462500
+    53000 |     +0.0% |       1 |       2 |             3 |    461500
+    54000 |     +0.0% |       1 |       2 |             3 |    460500
+    55000 |     +0.0% |       1 |       2 |             3 |    459500
+    56000 |     +0.0% |       1 |       2 |             3 |    458500
+    57000 |     +0.0% |       1 |       2 |             3 |    457500
+    58000 |     +0.0% |       1 |       2 |             3 |    456500
+    59000 |     +0.0% |       1 |       2 |             3 |    455500
+    60000 |     +0.0% |       1 |       2 |             3 |    454500
+    61000 |     +0.0% |       1 |       2 |             3 |    453500
+    62000 |     +0.0% |       1 |       2 |             3 |    452500
+    63000 |     +0.0% |       1 |       2 |             3 |    451500
+    64000 |     +0.0% |       1 |       2 |             3 |    450500
+    65000 |     +0.0% |       1 |       2 |             3 |    449500
+    66000 |     +0.0% |       1 |       2 |             3 |    448500
+    67000 |     +0.0% |       2 |       2 |             4 |    447500
+    68000 |     +0.0% |       2 |       2 |             4 |    446500
+    69000 |     +0.0% |       2 |       2 |             4 |    445500
+    70000 |     +0.0% |       2 |       2 |             4 |    444500
+    71000 |     +0.0% |       2 |       2 |             4 |    443500
+    72000 |     +0.0% |       2 |       2 |             4 |    442500
+    73000 |     +0.0% |       2 |       2 |             4 |    441500
+    74000 |     +0.0% |       2 |       2 |             4 |    440500
+    75000 |     +0.0% |       2 |       2 |             4 |    439500
+    76000 |     +0.0% |       2 |       2 |             4 |    438500
+    77000 |     +0.0% |       2 |       2 |             4 |    437500
+    78000 |     +0.0% |       2 |       2 |             4 |    436500
+    79000 |     +0.0% |       2 |       2 |             4 |    435500
+    80000 |     +0.0% |       2 |       2 |             4 |    434500
+    81000 |     +0.0% |       2 |       2 |             4 |    433500
+    82000 |     +0.0% |       2 |       2 |             4 |    432500
+    83000 |     +0.0% |       2 |       2 |             4 |    431500
+    84000 |     +0.0% |       2 |       2 |             4 |    430500
+    85000 |     +0.0% |       2 |       2 |             4 |    429500
+    86000 |     +0.0% |       2 |       2 |             4 |    428500
+    87000 |     +0.0% |       2 |       2 |             4 |    427500
+    88000 |     +0.0% |       3 |       2 |             5 |    426500
+    89000 |     +0.0% |       3 |       2 |             5 |    425500
+    90000 |     +0.0% |       4 |       2 |             6 |    424500
+    91000 |     +0.0% |       4 |       2 |             6 |    423500
+    92000 |     +0.0% |       4 |       3 |             7 |    422500
+    93000 |     +0.0% |       5 |       4 |             9 |    421500
+    94000 |     +0.0% |       5 |       4 |             9 |    420500
+    95000 |     +0.0% |       5 |       4 |             9 |    419500
+    96000 |     +0.0% |       7 |       5 |            11 |    418500
+    97000 |     +0.0% |       8 |       6 |            12 |    417500
+    98000 |     +0.0% |       8 |       6 |            12 |    416500
+    99000 |     +0.0% |       9 |       6 |            13 |    415500
+   100000 |     +0.0% |      10 |       6 |            14 |    414500
+   101000 |     +0.0% |      10 |       6 |            14 |    413500
+   102000 |     +0.0% |      12 |       8 |            16 |    412500
+   103000 |     +0.0% |      13 |       8 |            17 |    411500
+   104000 |     +0.0% |      14 |       8 |            18 |    410500
+   105000 |     +0.0% |      14 |       9 |            19 |    409500
+   106000 |     +0.0% |      14 |       9 |            19 |    408500
+   107000 |     +0.0% |      14 |       9 |            19 |    407500
+   108000 |     +0.0% |      14 |       9 |            19 |    406500
+   109000 |     +0.0% |      14 |       9 |            19 |    405500
+   110000 |     +0.0% |      14 |       9 |            19 |    404500
+   111000 |     +0.0% |      14 |       9 |            19 |    403500
+   112000 |     +0.0% |      14 |       9 |            19 |    402500
+   113000 |     +0.0% |      14 |       9 |            19 |    401500
+   114000 |     +0.0% |      14 |      10 |            20 |    400500
+   115000 |     +0.0% |      14 |      10 |            20 |    399500
+   116000 |     +0.0% |      14 |      10 |            20 |    398500
+   117000 |     +0.0% |      14 |      10 |            20 |    397500
+   118000 |     +0.0% |      14 |      10 |            20 |    396500
+   119000 |     +0.0% |      14 |      16 |            25 |    395500
+   120000 |     +0.0% |      14 |      16 |            25 |    394500
+   121000 |     +0.0% |      14 |      16 |            25 |    393500
+   122000 |     +0.0% |      14 |      16 |            25 |    392500
+   123000 |     +0.0% |      14 |      16 |            25 |    391500
+   124000 |     +0.0% |      14 |      16 |            25 |    390500
+   125000 |     +0.0% |      14 |      17 |            26 |    389500
+   126000 |     +0.0% |      14 |      17 |            26 |    388500
+   127000 |     +0.0% |      14 |      17 |            26 |    387500
+   128000 |     +0.0% |      15 |      17 |            27 |    386500
+   129000 |     +0.0% |      15 |      17 |            27 |    385500
+   130000 |     +0.0% |      15 |      17 |            27 |    384500
+   131000 |     +0.0% |      15 |      17 |            27 |    383500
+   132000 |     +0.0% |      15 |      17 |            27 |    382500
+   133000 |     +0.0% |      15 |      17 |            27 |    381500
+   134000 |     +0.0% |      15 |      17 |            27 |    380500
+   135000 |     +0.0% |      15 |      17 |            27 |    379500
+   136000 |     +0.0% |      15 |      17 |            27 |    378500
+   137000 |     +0.0% |      15 |      17 |            27 |    377500
+   138000 |     +0.0% |      15 |      17 |            27 |    376500
+   139000 |     +0.0% |      15 |      17 |            27 |    375500
+   140000 |     +0.0% |      15 |      17 |            27 |    374500
+   141000 |     +0.0% |      15 |      17 |            27 |    373500
+   142000 |     +0.0% |      15 |      17 |            27 |    372500
+   143000 |     +0.0% |      15 |      17 |            27 |    371500
+   144000 |     +0.0% |      15 |      17 |            27 |    370500
+   145000 |     +0.0% |      15 |      17 |            27 |    369500
+   146000 |     +0.0% |      15 |      17 |            27 |    368500
+   147000 |     +0.0% |      15 |      17 |            27 |    367500
+   148000 |     +0.0% |      15 |      17 |            27 |    366500
+   149000 |     +0.0% |      15 |      17 |            27 |    365500
+   150000 |     +0.0% |      15 |      17 |            27 |    364500
+   151000 |     +0.0% |      15 |      17 |            27 |    363500
+   152000 |     +0.0% |      15 |      17 |            27 |    362500
+   153000 |     +0.0% |      15 |      17 |            27 |    361500
+   154000 |     +0.0% |      17 |      22 |            32 |    360500
+   155000 |     +0.0% |      17 |      22 |            32 |    359500
+   156000 |     +0.0% |      17 |      22 |            32 |    358500
+   157000 |     +0.0% |      17 |      22 |            32 |    357500
+   158000 |     +0.0% |      18 |      30 |            41 |    356500
+   159000 |     +0.0% |      18 |      31 |            42 |    355500
+   160000 |     +0.0% |      18 |      31 |            42 |    354500
+   161000 |     +0.0% |      18 |      31 |            42 |    353500
+   162000 |     +0.0% |      18 |      40 |            51 |    352500
+   163000 |     +0.0% |      18 |      40 |            51 |    351500
+   164000 |     +0.0% |      18 |      40 |            51 |    350500
+   165000 |     +0.0% |      18 |      44 |            55 |    349500
+   166000 |     +0.0% |      18 |      45 |            56 |    348500
+   167000 |     +0.0% |      18 |      45 |            56 |    347500
+   168000 |     +0.0% |      19 |      45 |            57 |    346500
+   169000 |     +0.0% |      19 |      45 |            57 |    345500
+   170000 |     +0.0% |      19 |      46 |            58 |    344500
+   171000 |     +0.0% |      19 |      46 |            58 |    343500
+   172000 |     +0.0% |      19 |      46 |            58 |    342500
+   173000 |     +0.0% |      19 |      46 |            58 |    341500
+   174000 |     +0.0% |      19 |      46 |            58 |    340500
+   175000 |     +0.0% |      19 |      46 |            58 |    339500
+   176000 |     +0.0% |      19 |      47 |            59 |    338500
+   177000 |     +0.0% |      19 |      47 |            59 |    337500
+   178000 |     +0.0% |      19 |      47 |            59 |    336500
+   179000 |     +0.0% |      19 |      47 |            59 |    335500
+   180000 |     +0.0% |      19 |      47 |            59 |    334500
+   181000 |     +0.0% |      20 |      47 |            60 |    333500
+   182000 |     +0.0% |      20 |      47 |            60 |    332500
+   183000 |     +0.0% |      20 |      47 |            60 |    331500
+   184000 |     +0.0% |      20 |      47 |            60 |    330500
+   185000 |     +0.0% |      20 |      47 |            60 |    329500
+   186000 |     +0.0% |      20 |      47 |            60 |    328500
+   187000 |     +0.0% |      20 |      47 |            60 |    327500
+   188000 |     +0.0% |      20 |      47 |            60 |    326500
+   189000 |     +0.0% |      20 |      47 |            60 |    325500
+   190000 |     +0.0% |      20 |      47 |            60 |    324500
+   191000 |     +0.0% |      20 |      47 |            60 |    323500
+   192000 |     +0.0% |      20 |      47 |            60 |    322500
+   193000 |     +0.0% |      20 |      47 |            60 |    321500
+   194000 |     +0.0% |      20 |      47 |            60 |    320500
+   195000 |     +0.0% |      20 |      47 |            60 |    319500
+   196000 |     +0.0% |      20 |      47 |            60 |    318500
+   197000 |     +0.0% |      20 |      47 |            60 |    317500
+   198000 |     +0.0% |      20 |      47 |            60 |    316500
+   199000 |     +0.0% |      20 |      47 |            60 |    315500
+   200000 |     +0.0% |      20 |      47 |            60 |    314500
+   201000 |     +0.0% |      20 |      47 |            60 |    313500
+   202000 |     +0.0% |      20 |      47 |            60 |    312500
+   203000 |     +0.0% |      20 |      48 |            61 |    311500
+   204000 |     +0.0% |      20 |      48 |            61 |    310500
+   205000 |     +0.0% |      20 |      48 |            61 |    309500
+   206000 |     +0.0% |      20 |      48 |            61 |    308500
+   207000 |     +0.0% |      20 |      48 |            61 |    307500
+   208000 |     +0.0% |      20 |      48 |            61 |    306500
+   209000 |     +0.0% |      20 |      55 |            68 |    305500
+   210000 |     +0.0% |      20 |      61 |            74 |    304500
+   211000 |     +0.0% |      20 |      61 |            74 |    303500
+   212000 |     +0.0% |      20 |      61 |            74 |    302500
+   213000 |     +0.0% |      20 |      61 |            74 |    301500
+   214000 |     +0.0% |      20 |      61 |            74 |    300500
+   215000 |     +0.0% |      20 |      73 |            86 |    299500
+   216000 |     +0.0% |      20 |      80 |            93 |    298500
+   217000 |     +0.0% |      20 |      80 |            93 |    297500
+   218000 |     +0.0% |      20 |      80 |            93 |    296500
+   219000 |     +0.0% |      20 |      80 |            93 |    295500
+   220000 |     +0.0% |      20 |      80 |            93 |    294500
+   221000 |     +0.0% |      20 |      81 |            94 |    293500
+   222000 |     +0.0% |      20 |      82 |            95 |    292500
+   223000 |     +0.0% |      20 |      82 |            95 |    291500
+   224000 |     +0.0% |      20 |      82 |            95 |    290500
+   225000 |     +0.0% |      20 |      82 |            95 |    289500
+   226000 |     +0.0% |      20 |      91 |           104 |    288500
+   227000 |     +0.0% |      20 |      91 |           104 |    287500
+   228000 |     +0.0% |      20 |      91 |           104 |    286500
+   229000 |     +0.0% |      20 |      91 |           104 |    285500
+   230000 |     +0.0% |      20 |      91 |           104 |    284500
+   231000 |     +0.0% |      20 |      91 |           104 |    283500
+   232000 |     +0.0% |      20 |      94 |           107 |    282500
+   233000 |     +0.0% |      20 |      95 |           108 |    281500
+   234000 |     +0.0% |      20 |      95 |           108 |    280500
+   235000 |     +0.0% |      20 |      96 |           109 |    279500
+   236000 |     +0.0% |      20 |      96 |           109 |    278500
+   237000 |     +0.0% |      20 |      96 |           109 |    277500
+   238000 |     +0.0% |      20 |      96 |           109 |    276500
+   239000 |     +0.0% |      20 |      96 |           109 |    275500
+   240000 |     +0.0% |      20 |     109 |           122 |    274500
+   241000 |     +0.0% |      20 |     109 |           122 |    273500
+   242000 |     +0.0% |      20 |     112 |           125 |    272500
+   243000 |     +0.0% |      20 |     112 |           125 |    271500
+   244000 |     +0.0% |      20 |     112 |           125 |    270500
+   245000 |     +0.0% |      20 |     112 |           125 |    269500
+   246000 |     +0.0% |      21 |     112 |           126 |    268500
+   247000 |     +0.0% |      21 |     112 |           126 |    267500
+   248000 |     +0.0% |      21 |     112 |           126 |    266500
+   249000 |     +0.0% |      21 |     115 |           129 |    265500
+   250000 |     +0.0% |      21 |     125 |           139 |    264500
+   251000 |     +0.0% |      21 |     139 |           153 |    263500
+   252000 |     +0.0% |      21 |     146 |           160 |    262500
+   253000 |     +0.0% |      21 |     148 |           162 |    261500
+   254000 |     +0.0% |      21 |     148 |           162 |    260500
+   255000 |     +0.0% |      22 |     149 |           163 |    259500
+   256000 |     +0.0% |      22 |     149 |           163 |    258500
+   257000 |     +0.0% |      22 |     149 |           163 |    257500
+   258000 |     +0.1% |      22 |     173 |           187 |    256500
+   259000 |     +0.1% |      22 |     187 |           201 |    255500
+   260000 |     +0.1% |      22 |     199 |           213 |    254500
+   261000 |     +0.1% |      22 |     206 |           220 |    253500
+   262000 |     +0.1% |      22 |     206 |           220 |    252500
+   263000 |     +0.1% |      24 |     207 |           223 |    251500
+   264000 |     +0.1% |      24 |     207 |           223 |    250500
+   265000 |     +0.1% |      24 |     207 |           223 |    249500
+   266000 |     +0.1% |      24 |     220 |           236 |    248500
+   267000 |     +0.1% |      24 |     247 |           263 |    247500
+   268000 |     +0.1% |      24 |     282 |           298 |    246500
+   269000 |     +0.1% |      24 |     292 |           308 |    245500
+   270000 |     +0.1% |      24 |     296 |           311 |    244500
+   271000 |     +0.1% |      24 |     296 |           311 |    243500
+   272000 |     +0.1% |      24 |     296 |           311 |    242500
+   273000 |     +0.1% |      24 |     296 |           311 |    241500
+   274000 |     +0.1% |      24 |     300 |           315 |    240500
+   275000 |     +0.1% |      24 |     325 |           340 |    239500
+   276000 |     +0.1% |      24 |     354 |           369 |    238500
+   277000 |     +0.1% |      24 |     356 |           371 |    237500
+   278000 |     +0.1% |      24 |     360 |           375 |    236500
+   279000 |     +0.1% |      24 |     360 |           375 |    235500
+   280000 |     +0.1% |      24 |     360 |           375 |    234500
+   281000 |     +0.1% |      24 |     360 |           375 |    233500
+   282000 |     +0.1% |      24 |     360 |           375 |    232500
+   283000 |     +0.1% |      24 |     374 |           389 |    231500
+   284000 |     +0.1% |      24 |     397 |           412 |    230500
+   285000 |     +0.1% |      24 |     397 |           412 |    229500
+   286000 |     +0.1% |      24 |     401 |           416 |    228500
+   287000 |     +0.1% |      24 |     401 |           416 |    227500
+   288000 |     +0.1% |      24 |     401 |           416 |    226500
+   289000 |     +0.1% |      24 |     401 |           416 |    225500
+   290000 |     +0.1% |      24 |     401 |           416 |    224500
+   291000 |     +0.1% |      24 |     401 |           416 |    223500
+   292000 |     +0.1% |      24 |     414 |           429 |    222500
+   293000 |     +0.1% |      24 |     416 |           431 |    221500
+   294000 |     +0.1% |      24 |     420 |           435 |    220500
+   295000 |     +0.1% |      24 |     420 |           435 |    219500
+   296000 |     +0.1% |      24 |     420 |           435 |    218500
+   297000 |     +0.1% |      24 |     420 |           435 |    217500
+   298000 |     +0.1% |      25 |     420 |           436 |    216500
+   299000 |     +0.1% |      25 |     420 |           436 |    215500
+   300000 |     +0.1% |      25 |     420 |           436 |    214500
+   301000 |     +0.1% |      25 |     436 |           452 |    213500
+   302000 |     +0.1% |      25 |     438 |           454 |    212500
+   303000 |     +0.1% |      25 |     438 |           454 |    211500
+   304000 |     +0.1% |      25 |     439 |           455 |    210500
+   305000 |     +0.1% |      25 |     439 |           455 |    209500
+   306000 |     +0.1% |      25 |     439 |           455 |    208500
+   307000 |     +0.1% |      25 |     439 |           455 |    207500
+   308000 |     +0.1% |      25 |     439 |           455 |    206500
+   309000 |     +0.1% |      25 |     439 |           455 |    205500
+   310000 |     +0.1% |      25 |     443 |           459 |    204500
+   311000 |     +0.1% |      25 |     446 |           462 |    203500
+   312000 |     +0.1% |      25 |     446 |           462 |    202500
+   313000 |     +0.1% |      25 |     446 |           462 |    201500
+   314000 |     +0.1% |      25 |     446 |           462 |    200500
+   315000 |     +0.1% |      25 |     446 |           462 |    199500
+   316000 |     +0.1% |      25 |     446 |           462 |    198500
+   317000 |     +0.1% |      25 |     446 |           462 |    197500
+   318000 |     +0.1% |      25 |     446 |           462 |    196500
+   319000 |     +0.1% |      26 |     446 |           463 |    195500
+   320000 |     +0.1% |      26 |     448 |           465 |    194500
+   321000 |     +0.1% |      26 |     448 |           465 |    193500
+   322000 |     +0.1% |      26 |     448 |           465 |    192500
+   323000 |     +0.1% |      26 |     448 |           465 |    191500
+   324000 |     +0.1% |      26 |     448 |           465 |    190500
+   325000 |     +0.1% |      26 |     448 |           465 |    189500
+   326000 |     +0.1% |      27 |     448 |           466 |    188500
+   327000 |     +0.1% |      28 |     448 |           467 |    187500
+   328000 |     +0.1% |      28 |     448 |           467 |    186500
+   329000 |     +0.1% |      28 |     448 |           467 |    185500
+   330000 |     +0.1% |      28 |     451 |           470 |    184500
+   331000 |     +0.1% |      28 |     452 |           471 |    183500
+   332000 |     +0.1% |      28 |     452 |           471 |    182500
+   333000 |     +0.1% |      28 |     452 |           471 |    181500
+   334000 |     +0.1% |      28 |     452 |           471 |    180500
+   335000 |     +0.1% |      28 |     452 |           471 |    179500
+   336000 |     +0.1% |      28 |     452 |           471 |    178500
+   337000 |     +0.1% |      28 |     452 |           471 |    177500
+   338000 |     +0.1% |      28 |     452 |           471 |    176500
+   339000 |     +0.2% |      28 |     459 |           478 |    175500
+   340000 |     +0.2% |      28 |     462 |           481 |    174500
+   341000 |     +0.2% |      28 |     462 |           481 |    173500
+   342000 |     +0.2% |      28 |     462 |           481 |    172500
+   343000 |     +0.2% |      28 |     462 |           481 |    171500
+   344000 |     +0.2% |      28 |     462 |           481 |    170500
+   345000 |     +0.2% |      28 |     462 |           481 |    169500
+   346000 |     +0.2% |      28 |     463 |           482 |    168500
+   347000 |     +0.2% |      28 |     464 |           483 |    167500
+   348000 |     +0.2% |      28 |     464 |           483 |    166500
+   349000 |     +0.2% |      28 |     464 |           483 |    165500
+   350000 |     +0.2% |      28 |     464 |           483 |    164500
+   351000 |     +0.2% |      28 |     464 |           483 |    163500
+   352000 |     +0.2% |      28 |     467 |           486 |    162500
+   353000 |     +0.2% |      28 |     469 |           488 |    161500
+   354000 |     +0.2% |      28 |     469 |           488 |    160500
+   355000 |     +0.2% |      28 |     469 |           488 |    159500
+   356000 |     +0.2% |      28 |     469 |           488 |    158500
+   357000 |     +0.2% |      29 |     470 |           489 |    157500
+   358000 |     +0.2% |      29 |     474 |           493 |    156500
+   359000 |     +0.2% |      29 |     476 |           495 |    155500
+   360000 |     +0.2% |      29 |     477 |           496 |    154500
+   361000 |     +0.2% |      29 |     477 |           496 |    153500
+   362000 |     +0.2% |      29 |     477 |           496 |    152500
+   363000 |     +0.2% |      29 |     477 |           496 |    151500
+   364000 |     +0.2% |      29 |     477 |           496 |    150500
+   365000 |     +0.2% |      29 |     482 |           501 |    149500
+   366000 |     +0.2% |      29 |     483 |           502 |    148500
+   367000 |     +0.2% |      29 |     483 |           502 |    147500
+   368000 |     +0.2% |      29 |     483 |           502 |    146500
+   369000 |     +0.2% |      29 |     483 |           502 |    145500
+   370000 |     +0.2% |      29 |     483 |           502 |    144500
+   371000 |     +0.2% |      29 |     483 |           502 |    143500
+   372000 |     +0.2% |      29 |     502 |           521 |    142500
+   373000 |     +0.2% |      29 |     521 |           540 |    141500
+   374000 |     +0.2% |      29 |     527 |           546 |    140500
+   375000 |     +0.2% |      29 |     527 |           546 |    139500
+   376000 |     +0.2% |      29 |     528 |           547 |    138500
+   377000 |     +0.2% |      29 |     528 |           547 |    137500
+   378000 |     +0.2% |      30 |     529 |           548 |    136500
+   379000 |     +0.2% |      30 |     529 |           548 |    135500
+   380000 |     +0.2% |      30 |     529 |           548 |    134500
+   381000 |     +0.2% |      30 |     529 |           548 |    133500
+   382000 |     +0.2% |      30 |     529 |           548 |    132500
+   383000 |     +0.2% |      30 |     529 |           548 |    131500
+   384000 |     +0.2% |      30 |     529 |           548 |    130500
+   385000 |     +0.2% |      30 |     529 |           548 |    129500
+   386000 |     +0.2% |      30 |     529 |           548 |    128500
+   387000 |     +0.2% |      30 |     529 |           548 |    127500
+   388000 |     +0.2% |      30 |     529 |           548 |    126500
+   389000 |     +0.2% |      30 |     529 |           548 |    125500
+   390000 |     +0.2% |      30 |     529 |           548 |    124500
+   391000 |     +0.2% |      30 |     529 |           548 |    123500
+   392000 |     +0.2% |      30 |     529 |           548 |    122500
+   393000 |     +0.2% |      30 |     529 |           548 |    121500
+   394000 |     +0.2% |      30 |     529 |           548 |    120500
+   395000 |     +0.2% |      30 |     529 |           548 |    119500
+   396000 |     +0.2% |      30 |     529 |           548 |    118500
+   397000 |     +0.2% |      30 |     529 |           548 |    117500
+   398000 |     +0.2% |      30 |     529 |           548 |    116500
+   399000 |     +0.2% |      30 |     529 |           548 |    115500
+   400000 |     +0.2% |      30 |     529 |           548 |    114500
+   401000 |     +0.2% |      30 |     529 |           548 |    113500
+   402000 |     +0.2% |      30 |     529 |           548 |    112500
+   403000 |     +0.2% |      30 |     529 |           548 |    111500
+   404000 |     +0.2% |      30 |     529 |           548 |    110500
+   405000 |     +0.2% |      30 |     529 |           548 |    109500
+   406000 |     +0.2% |      30 |     529 |           548 |    108500
+   407000 |     +0.2% |      30 |     529 |           548 |    107500
+   408000 |     +0.2% |      30 |     529 |           548 |    106500
+   409000 |     +0.2% |      30 |     529 |           548 |    105500
+   410000 |     +0.2% |      30 |     529 |           548 |    104500
+   411000 |     +0.2% |      30 |     529 |           548 |    103500
+   412000 |     +0.2% |      30 |     529 |           548 |    102500
+   413000 |     +0.2% |      30 |     529 |           548 |    101500
+   414000 |     +0.2% |      30 |     529 |           548 |    100500
+   415000 |     +0.2% |      30 |     529 |           548 |     99500
+   416000 |     +0.2% |      30 |     529 |           548 |     98500
+   417000 |     +0.2% |      30 |     529 |           548 |     97500
+   418000 |     +0.2% |      30 |     529 |           548 |     96500
+   419000 |     +0.2% |      30 |     529 |           548 |     95500
+   420000 |     +0.2% |      30 |     529 |           548 |     94500
+   421000 |     +0.2% |      30 |     529 |           548 |     93500
+   422000 |     +0.2% |      30 |     529 |           548 |     92500
+   423000 |     +0.2% |      30 |     529 |           548 |     91500
+   424000 |     +0.2% |      30 |     529 |           548 |     90500
+   425000 |     +0.2% |      30 |     529 |           548 |     89500
+   426000 |     +0.2% |      30 |     529 |           548 |     88500
+   427000 |     +0.2% |      30 |     529 |           548 |     87500
+   428000 |     +0.2% |      30 |     529 |           548 |     86500
+   429000 |     +0.2% |      30 |     529 |           548 |     85500
+   430000 |     +0.2% |      30 |     529 |           548 |     84500
+   431000 |     +0.2% |      30 |     529 |           548 |     83500
+   432000 |     +0.2% |      30 |     529 |           548 |     82500
+   433000 |     +0.2% |      30 |     529 |           548 |     81500
+   434000 |     +0.2% |      30 |     529 |           548 |     80500
+   435000 |     +0.2% |      30 |     529 |           548 |     79500
+   436000 |     +0.2% |      30 |     529 |           548 |     78500
+   437000 |     +0.2% |      30 |     529 |           548 |     77500
+   438000 |     +0.2% |      30 |     529 |           548 |     76500
+   439000 |     +0.2% |      30 |     529 |           548 |     75500
+   440000 |     +0.2% |      30 |     529 |           548 |     74500
+   441000 |     +0.2% |      30 |     529 |           548 |     73500
+   442000 |     +0.2% |      30 |     529 |           548 |     72500
+   443000 |     +0.2% |      30 |     529 |           548 |     71500
+   444000 |     +0.2% |      30 |     529 |           548 |     70500
+   445000 |     +0.2% |      30 |     529 |           548 |     69500
+   446000 |     +0.2% |      30 |     529 |           548 |     68500
+   447000 |     +0.2% |      30 |     529 |           548 |     67500
+   448000 |     +0.2% |      30 |     529 |           548 |     66500
+   449000 |     +0.2% |      30 |     529 |           548 |     65500
+   450000 |     +0.2% |      30 |     529 |           548 |     64500
+   451000 |     +0.2% |      30 |     529 |           548 |     63500
+   452000 |     +0.2% |      30 |     529 |           548 |     62500
+   453000 |     +0.2% |      30 |     529 |           548 |     61500
+   454000 |     +0.2% |      30 |     529 |           548 |     60500
+   455000 |     +0.2% |      30 |     529 |           548 |     59500
+   456000 |     +0.2% |      30 |     529 |           548 |     58500
+   457000 |     +0.2% |      30 |     529 |           548 |     57500
+   458000 |     +0.2% |      30 |     529 |           548 |     56500
+   459000 |     +0.2% |      30 |     529 |           548 |     55500
+   460000 |     +0.2% |      30 |     529 |           548 |     54500
+   461000 |     +0.2% |      30 |     529 |           548 |     53500
+   462000 |     +0.2% |      30 |     529 |           548 |     52500
+   463000 |     +0.2% |      30 |     529 |           548 |     51500
+   464000 |     +0.2% |      30 |     529 |           548 |     50500
+   465000 |     +0.2% |      30 |     529 |           548 |     49500
+   466000 |     +0.2% |      30 |     529 |           548 |     48500
+   467000 |     +0.2% |      30 |     529 |           548 |     47500
+   468000 |     +0.2% |      30 |     529 |           548 |     46500
+   469000 |     +0.2% |      30 |     529 |           548 |     45500
+   470000 |     +0.2% |      30 |     529 |           548 |     44500
+   471000 |     +0.2% |      30 |     529 |           548 |     43500
+   472000 |     +0.2% |      30 |     529 |           548 |     42500
+   473000 |     +0.2% |      30 |     529 |           548 |     41500
+   474000 |     +0.2% |      30 |     529 |           548 |     40500
+   475000 |     +0.2% |      30 |     530 |           549 |     39500
+   476000 |     +0.2% |      30 |     530 |           549 |     38500
+   477000 |     +0.2% |      30 |     530 |           549 |     37500
+   478000 |     +0.2% |      30 |     530 |           549 |     36500
+   479000 |     +0.2% |      30 |     530 |           549 |     35500
+   480000 |     +0.2% |      30 |     530 |           549 |     34500
+   481000 |     +0.2% |      30 |     530 |           549 |     33500
+   482000 |     +0.2% |      30 |     530 |           549 |     32500
+   483000 |     +0.2% |      30 |     530 |           549 |     31500
+   484000 |     +0.2% |      30 |     530 |           549 |     30500
+   485000 |     +0.2% |      30 |     530 |           549 |     29500
+   486000 |     +0.2% |      30 |     530 |           549 |     28500
+   487000 |     +0.2% |      30 |     530 |           549 |     27500
+   488000 |     +0.2% |      30 |     530 |           549 |     26500
+   489000 |     +0.2% |      30 |     530 |           549 |     25500
+   490000 |     +0.2% |      30 |     530 |           549 |     24500
+   491000 |     +0.2% |      30 |     530 |           549 |     23500
+   492000 |     +0.2% |      30 |     530 |           549 |     22500
+   493000 |     +0.2% |      30 |     530 |           549 |     21500
+   494000 |     +0.2% |      30 |     530 |           549 |     20500
+   495000 |     +0.2% |      30 |     530 |           549 |     19500
+   496000 |     +0.2% |      30 |     530 |           549 |     18500
+   497000 |     +0.2% |      30 |     530 |           549 |     17500
+   498000 |     +0.2% |      30 |     530 |           549 |     16500
+   499000 |     +0.2% |      30 |     530 |           549 |     15500
+   500000 |     +0.2% |      30 |     530 |           549 |     14500
+   501000 |     +0.2% |      30 |     530 |           549 |     13500
+   502000 |     +0.2% |      30 |     530 |           549 |     12500
+   503000 |     +0.2% |      30 |     530 |           549 |     11500
+   504000 |     +0.2% |      30 |     530 |           549 |     10500
+   505000 |     +0.2% |      30 |     530 |           549 |      9500
+   506000 |     +0.2% |      30 |     530 |           549 |      8500
+   507000 |     +0.2% |      30 |     530 |           549 |      7500
+   508000 |     +0.2% |      30 |     530 |           549 |      6500
+   509000 |     +0.2% |      30 |     530 |           549 |      5500
+   510000 |     +0.2% |      30 |     530 |           549 |      4500
+   511000 |     +0.2% |      30 |     530 |           549 |      3500
+   512000 |     +0.2% |      30 |     530 |           549 |      2500
+   513000 |     +0.2% |      30 |     530 |           549 |      1500
+   514000 |     +0.2% |      30 |     530 |           549 |       500
+    final |     +0.2% |      30 |     530 |           549 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 31 slew violations.
+[INFO RSZ-0035] Found 8 fanout violations.
+[INFO RSZ-0036] Found 511 capacitance violations.
+[INFO RSZ-0039] Resized 30 instances.
+[INFO RSZ-0038] Inserted 530 buffers in 549 nets.
+[INFO RSZ-0504] Runtime: 44.67s
+Took 45 seconds: repair_design -verbose -match_cell_footprint
+Floating nets: 
+Instance count before 979374, after 979904
+Pin count before 1739699, after 1740759
+write_sdc -no_timestamp ./results/sky130hd/sim/base/3_4_place_resized.sdc
+write_db ./results/sky130hd/sim/base/3_4_place_resized.odb
+Elapsed time: 1:15.64[h:]min:sec. CPU time: user 83.74 sys 7.82 (121%). Peak memory: 3050908KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_4_place_resized      .odb         75       92     1.21     2979 bbfe19072d
+3_4_place_resized      .sdc                                       d61b33d65b
+/home/h18/orfs/flow/scripts/flow.sh 3_5_place_dp detail_place
+Running detail_place.tcl, stage 3_5_place_dp
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/3_4_place_resized.odb
+read_sdc ./results/sky130hd/sim/base/3_4_place_resized.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+detailed_placement
+[INFO DPL-0006] Core area: 38092909.12 um^2
+[INFO DPL-0007] Movable instances area: 7294245.76 um^2
+[INFO DPL-0008] Fixed instances area within core: 635030.29 um^2
+[INFO DPL-0009] Utilization: 20.8%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 979904 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |     352516 |    202746 |    149200
+        1 |      52575 |     25999 |     26570
+        2 |       4328 |      1952 |      2376
+        3 |        307 |       121 |       186
+        4 |         84 |        16 |        68
+        5 |          2 |         2 |         0
+        6 |          1 |         1 |         0
+        7 |          1 |         1 |         0
+        8 |         22 |         2 |        20
+        9 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 9.
+[INFO DPL-0500] Runtime: 44.99s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves              668936
+total displacement    1994178.7 u
+average displacement        2.0 u
+max displacement           19.8 u
+original HPWL        27597423.0 u
+legalized HPWL       29234941.7 u
+delta HPWL                    6 %
+
+Took 46 seconds: detailed_placement
+improve_placement -max_displacement "5 1"
+Detailed placement improvement.
+[INFO DPL-0401] Setting random seed to 1.
+[INFO DPL-0402] Setting maximum displacement 5 1 to 13600 2720 units.
+[INFO DPL-0320] Collected 507559 fixed cells.
+[INFO DPL-0318] Collected 472367 single height cells.
+[INFO DPL-0321] Collected 0 wide cells.
+[INFO DPL-0322] Image (20240, 21760) - (6579840, 5828960)
+[INFO DPL-0310] Assigned 472367 cells into segments.  Movement in X-direction is 0.000000, movement in Y-direction is 0.000000.
+[INFO DPL-0313] Found 0 cells in wrong regions.
+[INFO DPL-0315] Found 0 row alignment problems.
+[INFO DPL-0314] Found 0 site alignment problems.
+[INFO DPL-0311] Found 0 overlaps between adjacent cells.
+[INFO DPL-0312] Found 0 edge spacing violations and 0 padding violations.
+[INFO DPL-0303] Running algorithm for independent set matching.
+[INFO DPL-0300] Set matching objective is wirelength.
+[INFO DPL-0301] Pass   1 of matching; objective is 2.923163e+10.
+[INFO DPL-0302] End of matching; objective is 2.922415e+10, improvement is 0.03 percent.
+[INFO DPL-0303] Running algorithm for global swaps.
+[INFO DPL-0306] Pass   1 of global swaps; hpwl is 2.900065e+10.
+[INFO DPL-0307] End of global swaps; objective is 2.900065e+10, improvement is 0.76 percent.
+[INFO DPL-0303] Running algorithm for vertical swaps.
+[INFO DPL-0308] Pass   1 of vertical swaps; hpwl is 2.892443e+10.
+[INFO DPL-0309] End of vertical swaps; objective is 2.892443e+10, improvement is 0.26 percent.
+[INFO DPL-0303] Running algorithm for reordering.
+[INFO DPL-0304] Pass   1 of reordering; objective is 2.892327e+10.
+[INFO DPL-0305] End of reordering; objective is 2.892327e+10, improvement is 0.00 percent.
+[INFO DPL-0303] Running algorithm for random improvement.
+[INFO DPL-0324] Random improver is using random generator.
+[INFO DPL-0325] Random improver is using hpwl objective.
+[INFO DPL-0326] Random improver cost string is (a).
+[INFO DPL-0332] End of pass, Generator random called 9447340 times.
+[INFO DPL-0335] Generator random, Cumulative attempts 9447340, swaps 1067175, moves 2041815 since last reset.
+[INFO DPL-0333] End of pass, Objective hpwl, Initial cost 2.891093e+10, Scratch cost 2.871732e+10, Incremental cost 2.871732e+10, Mismatch? N
+[INFO DPL-0338] End of pass, Total cost is 2.871732e+10.
+[INFO DPL-0327] Pass   1 of random improver; improvement in cost is 0.67 percent.
+[INFO DPL-0328] End of random improver; improvement is 0.669690 percent.
+[INFO DPL-0380] Cell flipping.
+[INFO DPL-0382] Changed 0 cell orientations for row compatibility.
+[INFO DPL-0383] Performed 121924 cell flips.
+[INFO DPL-0384] End of flipping; objective is 2.846941e+10, improvement is 0.91 percent.
+[INFO DPL-0313] Found 0 cells in wrong regions.
+[INFO DPL-0315] Found 0 row alignment problems.
+[INFO DPL-0314] Found 0 site alignment problems.
+[INFO DPL-0311] Found 0 overlaps between adjacent cells.
+[INFO DPL-0312] Found 0 edge spacing violations and 0 padding violations.
+Place Optimization Analysis
+---------------------------------
+total attempts          9447340
+relocated cells          212601
+total displacement    1305345.2 u
+average displacement        6.1 u
+max displacement           16.1 u
+original HPWL        29234941.7 u
+improved HPWL        28470233.0 u
+delta HPWL                   -3 %
+
+Took 216 seconds: improve_placement -max_displacement "5 1"
+optimize_mirroring
+[INFO DPL-0020] Mirrored 25726 instances
+[INFO DPL-0021] HPWL before          28470233.0 u
+[INFO DPL-0022] HPWL after           28461718.4 u
+[INFO DPL-0023] HPWL delta               -0.0 %
+Took 14 seconds: optimize_mirroring
+[INFO FLW-0012] Placement violations .
+estimate_parasitics
+Took 19 seconds: estimate_parasitics
+write_sdc -no_timestamp ./results/sky130hd/sim/base/3_5_place_dp.sdc
+write_db ./results/sky130hd/sim/base/3_5_place_dp.odb
+Elapsed time: 5:05.33[h:]min:sec. CPU time: user 301.71 sys 8.01 (101%). Peak memory: 3904788KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_5_place_dp           .odb        305      310     1.01     3813 c81de0dab7
+3_5_place_dp           .sdc                                       d61b33d65b
+cp ./results/sky130hd/sim/base/3_5_place_dp.sdc ./results/sky130hd/sim/base/3_place.sdc
+cp ./results/sky130hd/sim/base/3_5_place_dp.odb ./results/sky130hd/sim/base/3_place.odb
+=== END place rc=0 11:55:11 ===
+=== BEGIN cts 11:55:11 :: make do-cts ===
+/home/h18/orfs/flow/scripts/flow.sh 4_1_cts cts
+Running cts.tcl, stage 4_1_cts
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/3_place.odb
+read_sdc ./results/sky130hd/sim/base/3_place.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+clock_tree_synthesis -sink_clustering_enable -repair_clock_nets
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_16
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0007] Net "sys_clk" found for clock "core_clock".
+[INFO CTS-0010]  Clock net "sys_clk" has 133879 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net sys_clk.
+[INFO CTS-0028]  Total number of sinks: 133879.
+[INFO CTS-0060]  Register sinks will be clustered in groups of up to 12 and based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from clustering size of 12 and max clustering diameter of 307.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 15538.
+[INFO CTS-0024]  Normalized sink region: [(17.6846, 2.74493), (479.36, 427.682)].
+[INFO CTS-0025]     Width:  461.6755.
+[INFO CTS-0026]     Height: 424.9369.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 7769
+    Sub-region size: 230.8378 X 424.9369
+[INFO CTS-0034]     Segment length (rounded): 116.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 3885
+    Sub-region size: 230.8378 X 212.4684
+[INFO CTS-0034]     Segment length (rounded): 106.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 1943
+    Sub-region size: 115.4189 X 212.4684
+[INFO CTS-0034]     Segment length (rounded): 58.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 972
+    Sub-region size: 115.4189 X 106.2342
+[INFO CTS-0034]     Segment length (rounded): 54.
+ Level 5
+    Direction: Horizontal
+    Sinks per sub-region: 486
+    Sub-region size: 57.7094 X 106.2342
+[INFO CTS-0034]     Segment length (rounded): 28.
+ Level 6
+    Direction: Vertical
+    Sinks per sub-region: 243
+    Sub-region size: 57.7094 X 53.1171
+[INFO CTS-0034]     Segment length (rounded): 26.
+ Level 7
+    Direction: Horizontal
+    Sinks per sub-region: 122
+    Sub-region size: 28.8547 X 53.1171
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 8
+    Direction: Vertical
+    Sinks per sub-region: 61
+    Sub-region size: 28.8547 X 26.5586
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 9
+    Direction: Horizontal
+    Sinks per sub-region: 31
+    Sub-region size: 14.4274 X 26.5586
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 10
+    Direction: Vertical
+    Sinks per sub-region: 16
+    Sub-region size: 14.4274 X 13.2793
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 11
+    Direction: Horizontal
+    Sinks per sub-region: 8
+    Sub-region size: 7.2137 X 13.2793
+[INFO CTS-0034]     Segment length (rounded): 4.
+ Level 12
+    Direction: Vertical
+    Sinks per sub-region: 4
+    Sub-region size: 7.2137 X 6.6396
+[INFO CTS-0034]     Segment length (rounded): 4.
+ Level 13
+    Direction: Horizontal
+    Sinks per sub-region: 2
+    Sub-region size: 3.6068 X 6.6396
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 14
+    Direction: Vertical
+    Sinks per sub-region: 1
+    Sub-region size: 3.6068 X 3.3198
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (1911.535 um) and max number of sinks is 12.
+[INFO CTS-0035]  Number of sinks covered: 15538.
+[INFO CTS-0018]     Created 34773 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 18.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 18.
+[INFO CTS-0015]     Created 34773 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 1:13894, 2:844, 3:48, 4:88, 5:207, 6:665, 7:1791, 8:3854, 9:4817, 10:3025, 11:910, 12:111..
+[INFO CTS-0017]     Max level of the clock tree: 14.
+[INFO CTS-0098] Clock net "sys_clk"
+[INFO CTS-0099]  Sinks 138120
+[INFO CTS-0100]  Leaf buffers 15538
+[INFO CTS-0101]  Average sink wire length 11907.60 um
+[INFO CTS-0102]  Path depth 16 - 18
+[INFO CTS-0207]  Dummy loads inserted 4241
+[INFO RSZ-0047] Found 4 long wires.
+[INFO RSZ-0048] Inserted 9 buffers in 4 nets.
+[INFO CTS-0500] Runtime: 27.96s
+Took 28 seconds: clock_tree_synthesis -sink_clustering_enable -repair_clock_nets
+detailed_placement -quiet
+[INFO DPL-0009] Utilization: 23.3%
+[INFO DPL-0501] Legalized with 379368 moves: displacement total 943649.9 u, max 134.5 u; HPWL 31681141.1 -> 32233097.5 u (+1.7 %).
+[INFO DPL-0500] Runtime: 121.35s
+Took 122 seconds: detailed_placement -quiet
+estimate_parasitics
+Took 7 seconds: estimate_parasitics
+write_sdc -no_timestamp ./results/sky130hd/sim/base/4_1_cts.sdc
+write_db ./results/sky130hd/sim/base/4_1_cts.odb
+Elapsed time: 2:44.67[h:]min:sec. CPU time: user 171.44 sys 6.97 (108%). Peak memory: 4901212KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+4_1_cts                .odb        164      178     1.08     4786 c85290c9dc
+4_1_cts                .sdc                                       d9c1c79ffe
+cp ./results/sky130hd/sim/base/4_1_cts.sdc ./results/sky130hd/sim/base/4_cts.sdc
+cp ./results/sky130hd/sim/base/4_1_cts.odb ./results/sky130hd/sim/base/4_cts.odb
+=== END cts rc=0 11:57:57 ===
+=== BEGIN cts-copy 11:57:57 :: make do-4_cts ===
+cp ./results/sky130hd/sim/base/4_1_cts.sdc ./results/sky130hd/sim/base/4_cts.sdc
+cp ./results/sky130hd/sim/base/4_1_cts.odb ./results/sky130hd/sim/base/4_cts.odb
+=== END cts-copy rc=0 11:57:58 ===
+=== BEGIN grt 11:57:58 :: make do-5_1_grt ===
+/home/h18/orfs/flow/scripts/flow.sh 5_1_grt global_route
+Running global_route.tcl, stage 5_1_grt
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/4_cts.odb
+read_sdc ./results/sky130hd/sim/base/4_cts.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+pin_access
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     441
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   sim
+Die area:                 ( 0 0 ) ( 6600000 5850000 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     1018927
+Number of terminals:      24
+Number of snets:          2
+Number of nets:           549756
+
+[INFO DRT-0167] List of default vias:
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+  Complete 100000 instances.
+  Complete 200000 instances.
+  Complete 300000 instances.
+  Complete 400000 instances.
+  Complete 500000 instances.
+  Complete 600000 instances.
+  Complete 700000 instances.
+  Complete 800000 instances.
+  Complete 900000 instances.
+  Complete 1000000 instances.
+[INFO DRT-0164] Number of unique instances = 414.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0018]   Complete 100000 insts.
+[INFO DRT-0018]   Complete 200000 insts.
+[INFO DRT-0018]   Complete 300000 insts.
+[INFO DRT-0018]   Complete 400000 insts.
+[INFO DRT-0018]   Complete 500000 insts.
+[INFO DRT-0018]   Complete 600000 insts.
+[INFO DRT-0018]   Complete 700000 insts.
+[INFO DRT-0018]   Complete 800000 insts.
+[INFO DRT-0018]   Complete 900000 insts.
+[INFO DRT-0019]   Complete 1000000 insts.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 24217466.
+[INFO DRT-0033] mcon shape region query size = 16101841.
+[INFO DRT-0033] met1 shape region query size = 5509858.
+[INFO DRT-0033] via shape region query size = 2579220.
+[INFO DRT-0033] met2 shape region query size = 1547552.
+[INFO DRT-0033] via2 shape region query size = 2063376.
+[INFO DRT-0033] met3 shape region query size = 1547534.
+[INFO DRT-0033] via3 shape region query size = 2063376.
+[INFO DRT-0033] met4 shape region query size = 619448.
+[INFO DRT-0033] via4 shape region query size = 103121.
+[INFO DRT-0033] met5 shape region query size = 103975.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0076]   Complete 2000 pins.
+[INFO DRT-0076]   Complete 3000 pins.
+[INFO DRT-0078]   Complete 3458 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0079]   Complete 200 unique inst patterns.
+[INFO DRT-0079]   Complete 300 unique inst patterns.
+[INFO DRT-0079]   Complete 400 unique inst patterns.
+[INFO DRT-0081]   Complete 414 unique inst patterns.
+[INFO DRT-0082]   Complete 10000 groups.
+[INFO DRT-0082]   Complete 20000 groups.
+[INFO DRT-0082]   Complete 30000 groups.
+[INFO DRT-0082]   Complete 40000 groups.
+[INFO DRT-0082]   Complete 50000 groups.
+[INFO DRT-0082]   Complete 60000 groups.
+[INFO DRT-0082]   Complete 70000 groups.
+[INFO DRT-0082]   Complete 80000 groups.
+[INFO DRT-0082]   Complete 90000 groups.
+[INFO DRT-0082]   Complete 100000 groups.
+[INFO DRT-0082]   Complete 200000 groups.
+[INFO DRT-0082]   Complete 300000 groups.
+[INFO DRT-0082]   Complete 400000 groups.
+[INFO DRT-0082]   Complete 500000 groups.
+[INFO DRT-0084]   Complete 511390 groups.
+#scanned instances     = 1018927
+#unique  instances     = 414
+#stdCellGenAp          = 15539
+#stdCellValidPlanarAp  = 200
+#stdCellValidViaAp     = 10340
+#stdCellPinNoAp        = 12
+#stdCellPinCnt         = 1814508
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:00:29, elapsed time = 00:00:16, memory = 5494.70 (MB), peak = 5949.40 (MB)
+Took 41 seconds: pin_access
+set_global_routing_layer_adjustment met2 0.10000000149011612
+set_global_routing_layer_adjustment met3 0.10000000149011612
+set_global_routing_layer_adjustment met4 0.10000000149011612
+set_global_routing_layer_adjustment met5 0.10000000149011612
+global_route -congestion_report_file ./reports/sky130hd/sim/base/congestion.rpt -congestion_iterations 10 -congestion_report_iter_step 5 -verbose -use_cugr
+[INFO GRT-0020] Min routing layer: met2
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 0
+[INFO GRT-0019] Found 34783 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 17
+Design statistics
+Nets:                549014
+Special nets:        2
+Routing layers:      6
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal          0             0          0.00%
+met2       Vertical     11431571      10288414          10.00%
+met3       Horizontal    7718422       6946579          10.00%
+met4       Vertical      4950765       4455689          10.00%
+met5       Horizontal     830361        787362          5.18%
+---------------------------------------------------------------
+
+Stage 1: Pattern routing.
+Stage 3: Pattern routing with detours.
+Stage 4: Maze routing on sparsified graph.
+Stage 5: Iterative rip-up and re-route.
+[INFO GRT-0117] Start extra iteration 1/10
+[INFO GRT-0117] Start extra iteration 2/10
+[INFO GRT-0117] Start extra iteration 3/10
+[INFO GRT-0117] Start extra iteration 4/10
+[INFO GRT-0117] Start extra iteration 5/10
+[INFO GRT-0117] Start extra iteration 6/10
+[INFO GRT-0117] Start extra iteration 7/10
+[INFO GRT-0117] Start extra iteration 8/10
+[INFO GRT-0117] Start extra iteration 9/10
+[INFO GRT-0117] Start extra iteration 10/10
+[WARNING GRT-0118] Iterative RRR finished with congestion remaining (110).
+Routing statistics
+Wire length:           123783202
+Total via count:       4770857
+Total congestion:      110.46
+Min resource:          -2.84
+Bottleneck:            (4, 562, 682)
+[INFO GRT-0130] CUGR congestion report:
+Layer   Dir     Resource     Wire Dmd      Via Dmd    Total Dmd  Usage (%)   Wire Ovf    Via Ovf  Max Edge Ovf
+--------------------------------------------------------------------------------------------------------------
+li1       V         0.00         0.00         0.00         0.00       0.00       0.00       0.00          0.00
+met1      H         0.00         0.00         0.00         0.00       0.00       0.00       0.00          0.00
+met2      V  10288413.97   3201483.00    221611.96   3423094.96      33.27       0.00       0.00          0.00
+met3      H   6946579.39   2471214.44    136620.58   2607835.02      37.54       1.61       0.07          0.14
+met4      V   4455688.72    426361.67      9705.73    436067.40       9.79     106.49       1.87          2.84
+met5      H    787361.64      2104.00       183.16      2287.16       0.29       0.34       0.07          0.21
+--------------------------------------------------------------------------------------------------------------
+Total        22478043.71   6101163.12    368121.43   6469284.54      28.78     108.44       2.01          2.84
+[INFO GRT-0018] Total wirelength: 53989960 um
+[INFO GRT-0014] Routed nets: 549014
+[WARNING GRT-0115] Global routing finished with congestion. Check the congestion regions in the DRC Viewer.
+[INFO GRT-0303] Global routing runtime = 00:07:26
+Took 447 seconds: global_route -congestion_report_file ./reports/sky130hd/sim/base/congestion.rpt -congestion_iterations 10 -congestion_report_iter_step 5 -verbose -use_cugr
+estimate_parasitics
+Took 9 seconds: estimate_parasitics
+report_congestion
+[INFO GRT-0130] CUGR congestion report:
+Layer   Dir     Resource     Wire Dmd      Via Dmd    Total Dmd  Usage (%)   Wire Ovf    Via Ovf  Max Edge Ovf
+--------------------------------------------------------------------------------------------------------------
+li1       V         0.00         0.00         0.00         0.00       0.00       0.00       0.00          0.00
+met1      H         0.00         0.00         0.00         0.00       0.00       0.00       0.00          0.00
+met2      V  10288413.97   3201483.00    221611.96   3423094.96      33.27       0.00       0.00          0.00
+met3      H   6946579.39   2471214.44    136620.58   2607835.02      37.54       1.61       0.07          0.14
+met4      V   4455688.72    426361.67      9705.73    436067.40       9.79     106.49       1.87          2.84
+met5      H    787361.64      2104.00       183.16      2287.16       0.29       0.34       0.07          0.21
+--------------------------------------------------------------------------------------------------------------
+Total        22478043.71   6101163.12    368121.43   6469284.54      28.78     108.44       2.01          2.84
+Report metrics stage 5, global route...
+/home/h18/orfs/flow/scripts/flow.sh: line 30:  7545 Killed                     /usr/bin/python3 /home/h18/orfs/flow/scripts/run_command.py --log "$log" --append --tee -- /opt/ord/bin/openroad -exit -no_init -threads 2 -no_splash "$SCRIPTS_DIR/run_step.tcl" -metrics "$LOG_DIR/$1.json"

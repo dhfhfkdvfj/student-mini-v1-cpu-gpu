@@ -1,0 +1,39 @@
+[WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.
+{
+  "Sequential": {
+    "internal": 4.762121941894293e-03,
+    "switching": 3.408010234124959e-04,
+    "leakage": 3.277422422343079e-08,
+    "total": 5.102955736219883e-03
+  },
+  "Combinational": {
+    "internal": 1.976179191842675e-03,
+    "switching": 3.603754099458456e-03,
+    "leakage": 1.008896077792087e-07,
+    "total": 5.580034572631121e-03
+  },
+  "Clock": {
+    "internal": 3.271677298471332e-03,
+    "switching": 2.257396699860692e-03,
+    "leakage": 6.033397337290580e-09,
+    "total": 5.529080051928759e-03
+  },
+  "Macro": {
+    "internal": 0.000000000000000e+00,
+    "switching": 0.000000000000000e+00,
+    "leakage": 0.000000000000000e+00,
+    "total": 0.000000000000000e+00
+  },
+  "Pad": {
+    "internal": 0.000000000000000e+00,
+    "switching": 0.000000000000000e+00,
+    "leakage": 0.000000000000000e+00,
+    "total": 0.000000000000000e+00
+  },
+  "Total": {
+    "internal": 1.000993605703115e-02,
+    "switching": 6.201917771250010e-03,
+    "leakage": 1.396995372715537e-07,
+    "total": 1.621199399232864e-02
+  }
+}

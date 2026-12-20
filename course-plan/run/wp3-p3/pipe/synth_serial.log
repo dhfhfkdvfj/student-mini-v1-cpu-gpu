@@ -1,0 +1,1176 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Running command `read_verilog -sv fp32_positive_mul_rne_serial.sv; synth -top fp32_positive_mul_rne_serial -flatten; dfflibmap -liberty /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib; abc -liberty /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib -D 10000; opt_clean; stat; write_verilog -noattr fp32_positive_mul_rne_serial_netlist.v' --
+
+1. Executing Verilog-2005 frontend: fp32_positive_mul_rne_serial.sv
+Parsing SystemVerilog input from `fp32_positive_mul_rne_serial.sv' to AST representation.
+Generating RTLIL representation for module `\fp32_positive_mul_rne_serial'.
+Successfully finished Verilog frontend.
+
+2. Executing SYNTH pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \fp32_positive_mul_rne_serial
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \fp32_positive_mul_rne_serial
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed 1 dead cases from process $proc$fp32_positive_mul_rne_serial.sv:41$3 in module fp32_positive_mul_rne_serial.
+Marked 7 switch rules as full_case in process $proc$fp32_positive_mul_rne_serial.sv:41$3 in module fp32_positive_mul_rne_serial.
+Removed a total of 1 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 5 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~9 debug messages>
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+     1/35: $5\exponent[31:0]
+     2/35: $5\kept[23:0]
+     3/35: $4\exponent[31:0]
+     4/35: $4\sticky[0:0]
+     5/35: $4\guard[0:0]
+     6/35: $4\kept[23:0]
+     7/35: $3\exponent[31:0]
+     8/35: $3\kept[23:0]
+     9/35: $3\rounded[24:0]
+    10/35: $3\sticky[0:0]
+    11/35: $3\guard[0:0]
+    12/35: $2\exponent[31:0]
+    13/35: $2\sticky[0:0]
+    14/35: $2\guard[0:0]
+    15/35: $2\kept[23:0]
+    16/35: $2\rounded[24:0]
+    17/35: $0\done_o[0:0]
+    18/35: $1\exponent[31:0]
+    19/35: $1\sticky[0:0]
+    20/35: $1\guard[0:0]
+    21/35: $1\kept[23:0]
+    22/35: $1\rounded[24:0]
+    23/35: $0\invalid_n[0:0]
+    24/35: $0\b_exp_n[7:0]
+    25/35: $0\a_exp_n[7:0]
+    26/35: $0\raw_q[47:0]
+    27/35: $0\step[4:0]
+    28/35: $0\acc[47:0]
+    29/35: $0\mplier[23:0]
+    30/35: $0\mcand[23:0]
+    31/35: $0\b_exp_q[7:0]
+    32/35: $0\a_exp_q[7:0]
+    33/35: $0\state[1:0]
+    34/35: $0\invalid_o[0:0]
+    35/35: $0\product_o[31:0]
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\fp32_positive_mul_rne_serial.\product_o' using process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+  created $dff cell `$procdff$362' with positive edge clock.
+Creating register for signal `\fp32_positive_mul_rne_serial.\invalid_o' using process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+  created $dff cell `$procdff$363' with positive edge clock.
+Creating register for signal `\fp32_positive_mul_rne_serial.\done_o' using process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+  created $dff cell `$procdff$364' with positive edge clock.
+Creating register for signal `\fp32_positive_mul_rne_serial.\state' using process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+  created $dff cell `$procdff$365' with positive edge clock.
+Creating register for signal `\fp32_positive_mul_rne_serial.\a_exp_q' using process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+  created $dff cell `$procdff$366' with positive edge clock.
+Creating register for signal `\fp32_positive_mul_rne_serial.\b_exp_q' using process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+  created $dff cell `$procdff$367' with positive edge clock.
+Creating register for signal `\fp32_positive_mul_rne_serial.\mcand' using process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+  created $dff cell `$procdff$368' with positive edge clock.
+Creating register for signal `\fp32_positive_mul_rne_serial.\mplier' using process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+  created $dff cell `$procdff$369' with positive edge clock.
+Creating register for signal `\fp32_positive_mul_rne_serial.\acc' using process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+  created $dff cell `$procdff$370' with positive edge clock.
+Creating register for signal `\fp32_positive_mul_rne_serial.\step' using process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+  created $dff cell `$procdff$371' with positive edge clock.
+Creating register for signal `\fp32_positive_mul_rne_serial.\raw_q' using process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+  created $dff cell `$procdff$372' with positive edge clock.
+Creating register for signal `\fp32_positive_mul_rne_serial.\a_exp_n' using process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+  created $dff cell `$procdff$373' with positive edge clock.
+Creating register for signal `\fp32_positive_mul_rne_serial.\b_exp_n' using process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+  created $dff cell `$procdff$374' with positive edge clock.
+Creating register for signal `\fp32_positive_mul_rne_serial.\invalid_n' using process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+  created $dff cell `$procdff$375' with positive edge clock.
+Creating register for signal `\fp32_positive_mul_rne_serial.\rounded' using process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+  created $dff cell `$procdff$376' with positive edge clock.
+Creating register for signal `\fp32_positive_mul_rne_serial.\kept' using process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+  created $dff cell `$procdff$377' with positive edge clock.
+Creating register for signal `\fp32_positive_mul_rne_serial.\guard' using process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+  created $dff cell `$procdff$378' with positive edge clock.
+Creating register for signal `\fp32_positive_mul_rne_serial.\sticky' using process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+  created $dff cell `$procdff$379' with positive edge clock.
+Creating register for signal `\fp32_positive_mul_rne_serial.\exponent' using process `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+  created $dff cell `$procdff$380' with positive edge clock.
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 9 empty switches in `\fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+Removing empty process `fp32_positive_mul_rne_serial.$proc$fp32_positive_mul_rne_serial.sv:41$3'.
+Cleaned up 9 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne_serial.
+<suppressed ~67 debug messages>
+
+2.3. Executing FLATTEN pass (flatten design).
+
+2.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne_serial.
+
+2.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne_serial..
+Removed 72 unused cells and 186 unused wires.
+<suppressed ~80 debug messages>
+
+2.6. Executing CHECK pass (checking for obvious problems).
+Checking module fp32_positive_mul_rne_serial...
+Found and reported 0 problems.
+
+2.7. Executing OPT pass (performing simple optimizations).
+
+2.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne_serial.
+
+2.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne_serial'.
+<suppressed ~66 debug messages>
+Removed a total of 22 cells.
+
+2.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fp32_positive_mul_rne_serial..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port B of cell $procmux$96: \raw_q [47:24] -> { 1'1 \raw_q [46:24] }
+      Replacing known input bits on port B of cell $procmux$340: \invalid_n -> 1'1
+      Replacing known input bits on port A of cell $procmux$335: \invalid_n -> 1'0
+      Replacing known input bits on port B of cell $procmux$48: $add$fp32_positive_mul_rne_serial.sv:99$29_Y [24:1] -> { 1'1 $add$fp32_positive_mul_rne_serial.sv:99$29_Y [23:1] }
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$50.
+    dead port 2/2 on $mux $procmux$52.
+    dead port 2/2 on $mux $procmux$55.
+Removed 3 multiplexer ports.
+<suppressed ~18 debug messages>
+
+2.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fp32_positive_mul_rne_serial.
+Performed a total of 0 changes.
+
+2.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne_serial'.
+Removed a total of 0 cells.
+
+2.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne_serial..
+Removed 0 unused cells and 25 unused wires.
+<suppressed ~1 debug messages>
+
+2.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne_serial.
+
+2.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fp32_positive_mul_rne_serial..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~18 debug messages>
+
+2.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fp32_positive_mul_rne_serial.
+Performed a total of 0 changes.
+
+2.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne_serial'.
+Removed a total of 0 cells.
+
+2.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne_serial..
+
+2.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne_serial.
+
+2.7.16. Finished OPT passes. (There is nothing left to do.)
+
+2.8. Executing FSM pass (extract and optimize FSM).
+
+2.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+Found FSM state register fp32_positive_mul_rne_serial.state.
+
+2.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+Extracting FSM `\state' from module `\fp32_positive_mul_rne_serial'.
+  found $dff cell for state register: $procdff$365
+  root of input selection tree: $0\state[1:0]
+  found reset state: 2'00 (guessed from mux tree)
+  found ctrl input: \rst_n
+  found state code: 2'00
+  found ctrl input: $procmux$191_CMP
+  found ctrl input: $procmux$101_CMP
+  found ctrl input: $procmux$246_CMP
+  found ctrl input: $procmux$216_CMP
+  found state code: 2'11
+  found ctrl input: $eq$fp32_positive_mul_rne_serial.sv:77$18_Y
+  found state code: 2'10
+  found ctrl input: \start_i
+  found state code: 2'01
+  found ctrl output: $procmux$101_CMP
+  found ctrl output: $procmux$191_CMP
+  found ctrl output: $procmux$216_CMP
+  found ctrl output: $procmux$246_CMP
+  ctrl inputs: { $eq$fp32_positive_mul_rne_serial.sv:77$18_Y \start_i \rst_n }
+  ctrl outputs: { $procmux$246_CMP $procmux$216_CMP $procmux$191_CMP $procmux$101_CMP $0\state[1:0] }
+  transition:       2'00 3'--0 ->       2'00 6'010000
+  transition:       2'00 3'-01 ->       2'00 6'010000
+  transition:       2'00 3'-11 ->       2'01 6'010001
+  transition:       2'10 3'--0 ->       2'00 6'000100
+  transition:       2'10 3'--1 ->       2'11 6'000111
+  transition:       2'01 3'--0 ->       2'00 6'100000
+  transition:       2'01 3'0-1 ->       2'01 6'100001
+  transition:       2'01 3'1-1 ->       2'10 6'100010
+  transition:       2'11 3'--0 ->       2'00 6'001000
+  transition:       2'11 3'--1 ->       2'00 6'001000
+
+2.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\state$381' from module `\fp32_positive_mul_rne_serial'.
+  Merging pattern 3'--0 and 3'--1 from group (3 0 6'001000).
+  Merging pattern 3'--1 and 3'--0 from group (3 0 6'001000).
+
+2.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne_serial..
+Removed 9 unused cells and 9 unused wires.
+<suppressed ~10 debug messages>
+
+2.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\state$381' from module `\fp32_positive_mul_rne_serial'.
+  Removing unused output signal $0\state[1:0] [0].
+  Removing unused output signal $0\state[1:0] [1].
+
+2.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+Recoding FSM `$fsm$\state$381' from module `\fp32_positive_mul_rne_serial' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  00 -> ---1
+  10 -> --1-
+  01 -> -1--
+  11 -> 1---
+
+2.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+FSM `$fsm$\state$381' from module `fp32_positive_mul_rne_serial':
+-------------------------------------
+
+  Information on FSM $fsm$\state$381 (\state):
+
+  Number of input signals:    3
+  Number of output signals:   4
+  Number of state bits:       4
+
+  Input signals:
+    0: \rst_n
+    1: \start_i
+    2: $eq$fp32_positive_mul_rne_serial.sv:77$18_Y
+
+  Output signals:
+    0: $procmux$101_CMP
+    1: $procmux$191_CMP
+    2: $procmux$216_CMP
+    3: $procmux$246_CMP
+
+  State encoding:
+    0:     4'---1  <RESET STATE>
+    1:     4'--1-
+    2:     4'-1--
+    3:     4'1---
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 3'--0   ->     0 4'0100
+      1:     0 3'-01   ->     0 4'0100
+      2:     0 3'-11   ->     2 4'0100
+      3:     1 3'--0   ->     0 4'0001
+      4:     1 3'--1   ->     3 4'0001
+      5:     2 3'--0   ->     0 4'1000
+      6:     2 3'1-1   ->     1 4'1000
+      7:     2 3'0-1   ->     2 4'1000
+      8:     3 3'---   ->     0 4'0010
+
+-------------------------------------
+
+2.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+Mapping FSM `$fsm$\state$381' from module `\fp32_positive_mul_rne_serial'.
+
+2.9. Executing OPT pass (performing simple optimizations).
+
+2.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne_serial.
+<suppressed ~2 debug messages>
+
+2.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne_serial'.
+Removed a total of 0 cells.
+
+2.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fp32_positive_mul_rne_serial..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~17 debug messages>
+
+2.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fp32_positive_mul_rne_serial.
+Performed a total of 0 changes.
+
+2.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne_serial'.
+Removed a total of 0 cells.
+
+2.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$375 ($dff) from module fp32_positive_mul_rne_serial (D = $procmux$215_Y, Q = \invalid_n, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$415 ($sdff) from module fp32_positive_mul_rne_serial (D = $logic_or$fp32_positive_mul_rne_serial.sv:64$17_Y, Q = \invalid_n).
+Adding SRST signal on $procdff$374 ($dff) from module fp32_positive_mul_rne_serial (D = $procmux$225_Y, Q = \b_exp_n, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:266:slice$419 ($sdff) from module fp32_positive_mul_rne_serial (D = \b_i [30:23], Q = \b_exp_n).
+Adding SRST signal on $procdff$373 ($dff) from module fp32_positive_mul_rne_serial (D = $procmux$235_Y, Q = \a_exp_n, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:266:slice$423 ($sdff) from module fp32_positive_mul_rne_serial (D = \a_i [30:23], Q = \a_exp_n).
+Adding SRST signal on $procdff$372 ($dff) from module fp32_positive_mul_rne_serial (D = $procmux$245_Y, Q = \raw_q, rval = 48'000000000000000000000000000000000000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$427 ($sdff) from module fp32_positive_mul_rne_serial (D = \acc_next, Q = \raw_q).
+Adding SRST signal on $procdff$371 ($dff) from module fp32_positive_mul_rne_serial (D = $procmux$255_Y, Q = \step, rval = 5'00000).
+Adding EN signal on $auto$ff.cc:266:slice$431 ($sdff) from module fp32_positive_mul_rne_serial (D = $procmux$255_Y, Q = \step).
+Adding SRST signal on $procdff$370 ($dff) from module fp32_positive_mul_rne_serial (D = $procmux$265_Y, Q = \acc, rval = 48'000000000000000000000000000000000000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$441 ($sdff) from module fp32_positive_mul_rne_serial (D = $procmux$265_Y, Q = \acc).
+Adding SRST signal on $procdff$369 ($dff) from module fp32_positive_mul_rne_serial (D = $procmux$278_Y, Q = \mplier, rval = 24'000000000000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$449 ($sdff) from module fp32_positive_mul_rne_serial (D = $procmux$278_Y, Q = \mplier).
+Adding SRST signal on $procdff$368 ($dff) from module fp32_positive_mul_rne_serial (D = $procmux$291_Y, Q = \mcand, rval = 24'000000000000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$459 ($sdff) from module fp32_positive_mul_rne_serial (D = $procmux$291_Y, Q = \mcand).
+Adding SRST signal on $procdff$364 ($dff) from module fp32_positive_mul_rne_serial (D = $procmux$190_Y, Q = \done_o, rval = 1'0).
+Adding SRST signal on $procdff$363 ($dff) from module fp32_positive_mul_rne_serial (D = $procmux$342_Y, Q = \invalid_o, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$470 ($sdff) from module fp32_positive_mul_rne_serial (D = $procmux$340_Y, Q = \invalid_o).
+Adding SRST signal on $procdff$362 ($dff) from module fp32_positive_mul_rne_serial (D = $procmux$357_Y, Q = \product_o, rval = 0).
+Adding EN signal on $auto$ff.cc:266:slice$472 ($sdff) from module fp32_positive_mul_rne_serial (D = $procmux$355_Y, Q = \product_o).
+
+2.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne_serial..
+Removed 21 unused cells and 29 unused wires.
+<suppressed ~22 debug messages>
+
+2.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne_serial.
+<suppressed ~4 debug messages>
+
+2.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fp32_positive_mul_rne_serial..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~13 debug messages>
+
+2.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fp32_positive_mul_rne_serial.
+Performed a total of 0 changes.
+
+2.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne_serial'.
+<suppressed ~36 debug messages>
+Removed a total of 12 cells.
+
+2.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne_serial..
+Removed 0 unused cells and 12 unused wires.
+<suppressed ~1 debug messages>
+
+2.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne_serial.
+
+2.9.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.9.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fp32_positive_mul_rne_serial..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~13 debug messages>
+
+2.9.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fp32_positive_mul_rne_serial.
+Performed a total of 0 changes.
+
+2.9.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne_serial'.
+Removed a total of 0 cells.
+
+2.9.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.9.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne_serial..
+
+2.9.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne_serial.
+
+2.9.23. Finished OPT passes. (There is nothing left to do.)
+
+2.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 24 bits (of 48) from port B of cell fp32_positive_mul_rne_serial.$add$fp32_positive_mul_rne_serial.sv:39$1 ($add).
+Removed top 4 bits (of 5) from port B of cell fp32_positive_mul_rne_serial.$add$fp32_positive_mul_rne_serial.sv:82$19 ($add).
+Removed top 24 bits (of 32) from port A of cell fp32_positive_mul_rne_serial.$add$fp32_positive_mul_rne_serial.sv:94$22 ($add).
+Removed top 24 bits (of 32) from port B of cell fp32_positive_mul_rne_serial.$add$fp32_positive_mul_rne_serial.sv:94$22 ($add).
+Removed top 23 bits (of 32) from port Y of cell fp32_positive_mul_rne_serial.$add$fp32_positive_mul_rne_serial.sv:94$22 ($add).
+Removed top 23 bits (of 32) from port A of cell fp32_positive_mul_rne_serial.$sub$fp32_positive_mul_rne_serial.sv:94$23 ($sub).
+Removed top 25 bits (of 32) from port B of cell fp32_positive_mul_rne_serial.$sub$fp32_positive_mul_rne_serial.sv:94$23 ($sub).
+Removed top 22 bits (of 32) from port Y of cell fp32_positive_mul_rne_serial.$sub$fp32_positive_mul_rne_serial.sv:94$23 ($sub).
+Removed top 23 bits (of 32) from port A of cell fp32_positive_mul_rne_serial.$sub$fp32_positive_mul_rne_serial.sv:97$26 ($sub).
+Removed top 25 bits (of 32) from port B of cell fp32_positive_mul_rne_serial.$sub$fp32_positive_mul_rne_serial.sv:97$26 ($sub).
+Removed top 22 bits (of 32) from port Y of cell fp32_positive_mul_rne_serial.$sub$fp32_positive_mul_rne_serial.sv:97$26 ($sub).
+Removed top 1 bits (of 25) from port A of cell fp32_positive_mul_rne_serial.$add$fp32_positive_mul_rne_serial.sv:99$29 ($add).
+Removed top 24 bits (of 25) from port B of cell fp32_positive_mul_rne_serial.$add$fp32_positive_mul_rne_serial.sv:99$29 ($add).
+Removed top 30 bits (of 32) from port B of cell fp32_positive_mul_rne_serial.$add$fp32_positive_mul_rne_serial.sv:101$30 ($add).
+Removed top 23 bits (of 32) from port B of cell fp32_positive_mul_rne_serial.$ge$fp32_positive_mul_rne_serial.sv:103$31 ($ge).
+Removed top 31 bits (of 32) from port B of cell fp32_positive_mul_rne_serial.$le$fp32_positive_mul_rne_serial.sv:106$32 ($le).
+Removed top 1 bits (of 24) from mux cell fp32_positive_mul_rne_serial.$procmux$48 ($mux).
+Removed top 1 bits (of 2) from port B of cell fp32_positive_mul_rne_serial.$auto$fsm_map.cc:77:implement_pattern_cache$407 ($eq).
+Removed top 1 bits (of 2) from port B of cell fp32_positive_mul_rne_serial.$auto$fsm_map.cc:77:implement_pattern_cache$394 ($eq).
+Removed top 1 bits (of 32) from mux cell fp32_positive_mul_rne_serial.$procmux$350 ($mux).
+Removed top 1 bits (of 32) from mux cell fp32_positive_mul_rne_serial.$procmux$353 ($mux).
+Removed top 1 bits (of 32) from mux cell fp32_positive_mul_rne_serial.$procmux$355 ($mux).
+Removed top 1 bits (of 32) from FF cell fp32_positive_mul_rne_serial.$auto$ff.cc:266:slice$473 ($sdffe).
+Removed top 1 bits (of 24) from wire fp32_positive_mul_rne_serial.$5\kept[23:0].
+Removed top 23 bits (of 32) from wire fp32_positive_mul_rne_serial.$add$fp32_positive_mul_rne_serial.sv:94$22_Y.
+Removed top 24 bits (of 25) from wire fp32_positive_mul_rne_serial.$logic_and$fp32_positive_mul_rne_serial.sv:99$28_Y.
+Removed top 1 bits (of 32) from wire fp32_positive_mul_rne_serial.$procmux$350_Y.
+Removed top 1 bits (of 32) from wire fp32_positive_mul_rne_serial.$procmux$353_Y.
+Removed top 1 bits (of 32) from wire fp32_positive_mul_rne_serial.$procmux$355_Y.
+
+2.11. Executing PEEPOPT pass (run peephole optimizers).
+
+2.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne_serial..
+Removed 0 unused cells and 6 unused wires.
+<suppressed ~1 debug messages>
+
+2.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module fp32_positive_mul_rne_serial:
+  creating $macc model for $add$fp32_positive_mul_rne_serial.sv:101$30 ($add).
+  creating $macc model for $add$fp32_positive_mul_rne_serial.sv:39$1 ($add).
+  creating $macc model for $add$fp32_positive_mul_rne_serial.sv:82$19 ($add).
+  creating $macc model for $add$fp32_positive_mul_rne_serial.sv:94$22 ($add).
+  creating $macc model for $add$fp32_positive_mul_rne_serial.sv:99$29 ($add).
+  creating $macc model for $sub$fp32_positive_mul_rne_serial.sv:94$23 ($sub).
+  creating $macc model for $sub$fp32_positive_mul_rne_serial.sv:97$26 ($sub).
+  creating $alu model for $macc $sub$fp32_positive_mul_rne_serial.sv:97$26.
+  creating $alu model for $macc $sub$fp32_positive_mul_rne_serial.sv:94$23.
+  creating $alu model for $macc $add$fp32_positive_mul_rne_serial.sv:99$29.
+  creating $alu model for $macc $add$fp32_positive_mul_rne_serial.sv:94$22.
+  creating $alu model for $macc $add$fp32_positive_mul_rne_serial.sv:82$19.
+  creating $alu model for $macc $add$fp32_positive_mul_rne_serial.sv:39$1.
+  creating $alu model for $macc $add$fp32_positive_mul_rne_serial.sv:101$30.
+  creating $alu model for $ge$fp32_positive_mul_rne_serial.sv:103$31 ($ge): new $alu
+  creating $alu model for $le$fp32_positive_mul_rne_serial.sv:106$32 ($le): new $alu
+  creating $alu cell for $le$fp32_positive_mul_rne_serial.sv:106$32: $auto$alumacc.cc:495:replace_alu$482
+  creating $alu cell for $ge$fp32_positive_mul_rne_serial.sv:103$31: $auto$alumacc.cc:495:replace_alu$493
+  creating $alu cell for $add$fp32_positive_mul_rne_serial.sv:101$30: $auto$alumacc.cc:495:replace_alu$508
+  creating $alu cell for $add$fp32_positive_mul_rne_serial.sv:39$1: $auto$alumacc.cc:495:replace_alu$511
+  creating $alu cell for $add$fp32_positive_mul_rne_serial.sv:82$19: $auto$alumacc.cc:495:replace_alu$514
+  creating $alu cell for $add$fp32_positive_mul_rne_serial.sv:94$22: $auto$alumacc.cc:495:replace_alu$517
+  creating $alu cell for $add$fp32_positive_mul_rne_serial.sv:99$29: $auto$alumacc.cc:495:replace_alu$520
+  creating $alu cell for $sub$fp32_positive_mul_rne_serial.sv:94$23: $auto$alumacc.cc:495:replace_alu$523
+  creating $alu cell for $sub$fp32_positive_mul_rne_serial.sv:97$26: $auto$alumacc.cc:495:replace_alu$526
+  created 9 $alu and 0 $macc cells.
+
+2.14. Executing SHARE pass (SAT-based resource sharing).
+
+2.15. Executing OPT pass (performing simple optimizations).
+
+2.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne_serial.
+<suppressed ~3 debug messages>
+
+2.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne_serial'.
+Removed a total of 0 cells.
+
+2.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fp32_positive_mul_rne_serial..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~13 debug messages>
+
+2.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fp32_positive_mul_rne_serial.
+Performed a total of 0 changes.
+
+2.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne_serial'.
+Removed a total of 0 cells.
+
+2.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne_serial..
+Removed 0 unused cells and 7 unused wires.
+<suppressed ~2 debug messages>
+
+2.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne_serial.
+
+2.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fp32_positive_mul_rne_serial..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~13 debug messages>
+
+2.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fp32_positive_mul_rne_serial.
+Performed a total of 0 changes.
+
+2.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne_serial'.
+Removed a total of 0 cells.
+
+2.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne_serial..
+
+2.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne_serial.
+
+2.15.16. Finished OPT passes. (There is nothing left to do.)
+
+2.16. Executing MEMORY pass.
+
+2.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+2.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+2.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+2.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+2.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+2.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne_serial..
+
+2.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+2.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+2.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne_serial..
+
+2.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne_serial..
+
+2.18. Executing OPT pass (performing simple optimizations).
+
+2.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne_serial.
+<suppressed ~31 debug messages>
+
+2.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne_serial'.
+Removed a total of 0 cells.
+
+2.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne_serial..
+Removed 1 unused cells and 25 unused wires.
+<suppressed ~2 debug messages>
+
+2.18.5. Finished fast OPT passes.
+
+2.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+2.20. Executing OPT pass (performing simple optimizations).
+
+2.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne_serial.
+
+2.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne_serial'.
+Removed a total of 0 cells.
+
+2.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fp32_positive_mul_rne_serial..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~11 debug messages>
+
+2.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fp32_positive_mul_rne_serial.
+    Consolidated identical input bits for $mux cell $procmux$60:
+      Old ports: A={ $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [8:0] }, B={ $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [8:1] $add$fp32_positive_mul_rne_serial.sv:94$22_Y [0] }, Y=$4\exponent[31:0]
+      New ports: A={ $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [31] $sub$fp32_positive_mul_rne_serial.sv:97$26_Y [8:0] }, B={ $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [31] $sub$fp32_positive_mul_rne_serial.sv:94$23_Y [8:1] $add$fp32_positive_mul_rne_serial.sv:94$22_Y [0] }, Y=$4\exponent[31:0] [9:0]
+      New connections: $4\exponent[31:0] [31:10] = { $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] $4\exponent[31:0] [9] }
+  Optimizing cells in module \fp32_positive_mul_rne_serial.
+Performed a total of 1 changes.
+
+2.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne_serial'.
+Removed a total of 0 cells.
+
+2.20.6. Executing OPT_SHARE pass.
+
+2.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne_serial..
+
+2.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne_serial.
+
+2.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fp32_positive_mul_rne_serial..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~11 debug messages>
+
+2.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fp32_positive_mul_rne_serial.
+Performed a total of 0 changes.
+
+2.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne_serial'.
+Removed a total of 0 cells.
+
+2.20.14. Executing OPT_SHARE pass.
+
+2.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne_serial..
+
+2.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne_serial.
+
+2.20.18. Finished OPT passes. (There is nothing left to do.)
+
+2.21. Executing TECHMAP pass (map to technology primitives).
+
+2.21.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+2.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $reduce_or.
+Using template $paramod$672a140277c71df8314410f22acc08d55222c3c7\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $logic_and.
+Using template $paramod$4ccbe221165818e15f326ddee3d1183c7924e12f\_90_alu for cells of type $alu.
+Using template $paramod$f137a8bfbd1456d75171dc760be33d0c1f0b83ab\_90_alu for cells of type $alu.
+Using template $paramod$85eeb8e7bd166e78c6631e277d66d3fbd038b41a\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod$78442a4931486f0e57f68961ac105d7345d17183\_90_alu for cells of type $alu.
+Using template $paramod$e3e34c1532e03e9b06469b7e03caa612c12789cb\_90_alu for cells of type $alu.
+Using template $paramod$6412f7f13655de512a17af2c71a87b50b4a57324\_90_alu for cells of type $alu.
+Using template $paramod$251dce7c157e9048c4b59aa3ffe9da5b787c11e7\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $dff.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000101 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001001 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011001 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001010 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000110000 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~1847 debug messages>
+
+2.22. Executing OPT pass (performing simple optimizations).
+
+2.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne_serial.
+<suppressed ~852 debug messages>
+
+2.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne_serial'.
+<suppressed ~591 debug messages>
+Removed a total of 197 cells.
+
+2.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne_serial..
+Removed 166 unused cells and 626 unused wires.
+<suppressed ~167 debug messages>
+
+2.22.5. Finished fast OPT passes.
+
+2.23. Executing ABC pass (technology mapping using ABC).
+
+2.23.1. Extracting gate netlist of module `\fp32_positive_mul_rne_serial' to `<abc-temp-dir>/input.blif'..
+Extracted 1048 gates and 1286 wires to a netlist network with 236 inputs and 190 outputs.
+
+2.23.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+2.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       21
+ABC RESULTS:            ANDNOT cells:      320
+ABC RESULTS:               MUX cells:      169
+ABC RESULTS:              NAND cells:       66
+ABC RESULTS:               NOR cells:       65
+ABC RESULTS:               NOT cells:      120
+ABC RESULTS:                OR cells:      145
+ABC RESULTS:             ORNOT cells:       28
+ABC RESULTS:              XNOR cells:       44
+ABC RESULTS:               XOR cells:      101
+ABC RESULTS:        internal signals:      860
+ABC RESULTS:           input signals:      236
+ABC RESULTS:          output signals:      190
+Removing temp directory.
+
+2.24. Executing OPT pass (performing simple optimizations).
+
+2.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_positive_mul_rne_serial.
+<suppressed ~57 debug messages>
+
+2.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fp32_positive_mul_rne_serial'.
+<suppressed ~75 debug messages>
+Removed a total of 25 cells.
+
+2.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne_serial..
+Removed 1 unused cells and 655 unused wires.
+<suppressed ~2 debug messages>
+
+2.24.5. Finished fast OPT passes.
+
+2.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `fp32_positive_mul_rne_serial'. Setting top module to fp32_positive_mul_rne_serial.
+
+2.25.1. Analyzing design hierarchy..
+Top module:  \fp32_positive_mul_rne_serial
+
+2.25.2. Analyzing design hierarchy..
+Top module:  \fp32_positive_mul_rne_serial
+Removed 0 unused modules.
+
+2.26. Printing statistics.
+
+=== fp32_positive_mul_rne_serial ===
+
+   Number of wires:               1023
+   Number of wire bits:           1324
+   Number of public wires:          18
+   Number of public wire bits:     319
+   Number of ports:                  8
+   Number of port bits:            101
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1256
+     $_ANDNOT_                     309
+     $_AND_                         21
+     $_DFF_P_                        4
+     $_MUX_                        163
+     $_NAND_                        66
+     $_NOR_                         63
+     $_NOT_                        119
+     $_ORNOT_                       28
+     $_OR_                         141
+     $_SDFFE_PN0P_                 198
+     $_SDFF_PN0_                     1
+     $_XNOR_                        44
+     $_XOR_                         99
+
+2.27. Executing CHECK pass (checking for obvious problems).
+Checking module fp32_positive_mul_rne_serial...
+Found and reported 0 problems.
+
+3. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_1 (noninv, pins=3, area=20.02) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtn_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_NN0_.
+  cell sky130_fd_sc_hd__dfrtp_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__edfxtp_1 (noninv, pins=4, area=30.03) is a direct match for cell type $_DFFE_PP_.
+  cell sky130_fd_sc_hd__dfbbn_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_NNN_.
+  cell sky130_fd_sc_hd__dfbbp_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_1 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    \sky130_fd_sc_hd__dfrtn_1 _DFF_NN0_ (.CLK_N( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    \sky130_fd_sc_hd__edfxtp_1 _DFFE_PP_ (.CLK( C), .D( D), .DE( E), .Q( Q));
+    \sky130_fd_sc_hd__dfbbn_1 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \sky130_fd_sc_hd__dfbbp_1 _DFFSR_PNN_ (.CLK( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+3.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~24 debug messages>
+Mapping DFF cells in module `\fp32_positive_mul_rne_serial':
+  mapped 203 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_1 cells.
+
+4. Executing ABC pass (technology mapping using ABC).
+
+4.1. Extracting gate netlist of module `\fp32_positive_mul_rne_serial' to `<abc-temp-dir>/input.blif'..
+Extracted 1450 gates and 1719 wires to a netlist network with 268 inputs and 203 outputs.
+
+4.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.05 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__diode_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_0".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_8".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_bleeder_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__lpflow_inputisolatch_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "/home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use).  Time =     0.07 sec
+ABC: Memory =   19.81 MB. Time =     0.07 sec
+ABC: Warning: Detected 9 multi-output gates (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + retime -o -D 10000 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf -D 10000 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a211o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a21boi_0 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__a21o_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_1 cells:       88
+ABC RESULTS:   sky130_fd_sc_hd__a221o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a221oi_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a222oi_1 cells:       38
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_1 cells:       15
+ABC RESULTS:   sky130_fd_sc_hd__a311oi_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a31o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_1 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__a32oi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a41o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and2_0 cells:       62
+ABC RESULTS:   sky130_fd_sc_hd__and3_1 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__and4_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__and4b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__clkinv_1 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_inputiso1p_1 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_isobufsrc_1 cells:      107
+ABC RESULTS:   sky130_fd_sc_hd__maj3_1 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__mux2i_1 cells:       25
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:      108
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_1 cells:       11
+ABC RESULTS:   sky130_fd_sc_hd__nand3_1 cells:       13
+ABC RESULTS:   sky130_fd_sc_hd__nand3b_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__nand4_1 cells:       13
+ABC RESULTS:   sky130_fd_sc_hd__nand4b_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:       82
+ABC RESULTS:   sky130_fd_sc_hd__nor2b_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__nor3_1 cells:       17
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_1 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__nor4_1 cells:       23
+ABC RESULTS:   sky130_fd_sc_hd__o2111ai_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o211a_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o211ai_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__o21a_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_0 cells:      158
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o221a_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o22ai_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__o311a_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o311ai_0 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o31a_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o31ai_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__or3_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__or4_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_1 cells:       49
+ABC RESULTS:   sky130_fd_sc_hd__xor2_1 cells:       46
+ABC RESULTS:        internal signals:     1248
+ABC RESULTS:           input signals:      268
+ABC RESULTS:          output signals:      203
+Removing temp directory.
+
+5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fp32_positive_mul_rne_serial..
+Removed 0 unused cells and 1671 unused wires.
+<suppressed ~2 debug messages>
+
+6. Printing statistics.
+
+=== fp32_positive_mul_rne_serial ===
+
+   Number of wires:                981
+   Number of wire bits:           1235
+   Number of public wires:          17
+   Number of public wire bits:     271
+   Number of ports:                  8
+   Number of port bits:            101
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1167
+     sky130_fd_sc_hd__a211o_1        1
+     sky130_fd_sc_hd__a211oi_1       1
+     sky130_fd_sc_hd__a21boi_0       8
+     sky130_fd_sc_hd__a21o_1         3
+     sky130_fd_sc_hd__a21oi_1       88
+     sky130_fd_sc_hd__a221o_1        1
+     sky130_fd_sc_hd__a221oi_1       2
+     sky130_fd_sc_hd__a222oi_1      38
+     sky130_fd_sc_hd__a22oi_1       15
+     sky130_fd_sc_hd__a311oi_1       2
+     sky130_fd_sc_hd__a31o_1         1
+     sky130_fd_sc_hd__a31oi_1        7
+     sky130_fd_sc_hd__a32oi_1        1
+     sky130_fd_sc_hd__a41o_1         1
+     sky130_fd_sc_hd__and2_0        62
+     sky130_fd_sc_hd__and3_1         8
+     sky130_fd_sc_hd__and4_1         5
+     sky130_fd_sc_hd__and4b_1        1
+     sky130_fd_sc_hd__clkinv_1      10
+     sky130_fd_sc_hd__dfxtp_1      203
+     sky130_fd_sc_hd__lpflow_inputiso1p_1      6
+     sky130_fd_sc_hd__lpflow_isobufsrc_1    107
+     sky130_fd_sc_hd__maj3_1         7
+     sky130_fd_sc_hd__mux2i_1       25
+     sky130_fd_sc_hd__nand2_1      108
+     sky130_fd_sc_hd__nand2b_1      11
+     sky130_fd_sc_hd__nand3_1       13
+     sky130_fd_sc_hd__nand3b_1       3
+     sky130_fd_sc_hd__nand4_1       13
+     sky130_fd_sc_hd__nand4b_1       2
+     sky130_fd_sc_hd__nor2_1        82
+     sky130_fd_sc_hd__nor2b_1        4
+     sky130_fd_sc_hd__nor3_1        17
+     sky130_fd_sc_hd__nor3b_1        9
+     sky130_fd_sc_hd__nor4_1        23
+     sky130_fd_sc_hd__o2111ai_1      1
+     sky130_fd_sc_hd__o211a_1        1
+     sky130_fd_sc_hd__o211ai_1       4
+     sky130_fd_sc_hd__o21a_1         4
+     sky130_fd_sc_hd__o21ai_0      158
+     sky130_fd_sc_hd__o21bai_1       1
+     sky130_fd_sc_hd__o221a_1        1
+     sky130_fd_sc_hd__o22ai_1        4
+     sky130_fd_sc_hd__o311a_1        1
+     sky130_fd_sc_hd__o311ai_0       1
+     sky130_fd_sc_hd__o31a_1         1
+     sky130_fd_sc_hd__o31ai_1        2
+     sky130_fd_sc_hd__or3_1          4
+     sky130_fd_sc_hd__or4_1          1
+     sky130_fd_sc_hd__xnor2_1       49
+     sky130_fd_sc_hd__xor2_1        46
+
+7. Executing Verilog backend.
+
+7.1. Executing BMUXMAP pass.
+
+7.2. Executing DEMUXMAP pass.
+Dumping module `\fp32_positive_mul_rne_serial'.
+
+End of script. Logfile hash: 1e5fccb190, CPU: user 0.39s system 0.06s, MEM: 45.64 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 53% 2x abc (0 sec), 7% 30x opt_expr (0 sec), ...

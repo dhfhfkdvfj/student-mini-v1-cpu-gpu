@@ -1,0 +1,12 @@
+write_sdc -no_timestamp ./results/sky130hd/sim/base/6_final.sdc
+write_db ./results/sky130hd/sim/base/6_final.odb
+Took 17 seconds: write_db ./results/sky130hd/sim/base/6_final.odb
+[19:34:14] END report rc=0
+read_db ./results/sky130hd/sim/base/6_final.odb
+Took 32 seconds: read_db ./results/sky130hd/sim/base/6_final.odb
+read_sdc ./results/sky130hd/sim/base/6_final.sdc
+/usr/bin/python3 /home/h18/orfs/flow/scripts/run_command.py --log /home/h18/orfs/flow/logs/sky130hd/sim/base/6_gds.log --tee -- /usr/bin/python3 /home/h18/orfs/flow/util/def2stream.py --design-name=sim --in-def=./results/sky130hd/sim/base/6_final.def --in-files="/home/h18/orfs/flow/platforms/sky130hd/gds/sky130_fd_sc_hd.gds " --out-file=/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.gds --tech-file=/home/h18/orfs/flow/objects/sky130hd/sim/base/klayout.lyt --layer-map=
+N8: DONE 19:36:07
+-rw-r--r-- 1 h18 h18  338643506 Dec 12 19:34 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.cdl
+-rw-r--r-- 1 h18 h18 1040261456 Dec 12 19:36 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.gds
+-rw-r--r-- 1 h18 h18 2366812837 Dec 12 18:44 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.odb

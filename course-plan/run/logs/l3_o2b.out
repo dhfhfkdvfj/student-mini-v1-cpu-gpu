@@ -1,0 +1,24 @@
+[16:33:03] BEGIN L3 build (-O2 BIOS)
+[16:33:24] build rc=0
+[16:33:24] gateware ok; bios.bin=88892 2026-12-13 16:33:08.314133360 +0800
+[16:33:24] sim.v=606409 2026-12-13 16:33:08.629249917 +0800
+[16:35:25] ordinal count=1000 -> stop sim
+ordinals=1000
+ACCEL_SELECT wpath=1 dpath=0
+=== bit-exactness (p1/p2/p3) ===
+p1: n= 330 bits_ok= 330 status_ok= 330
+p2: n= 340 bits_ok= 340 status_ok= 340
+p3: n= 330 bits_ok= 330 status_ok= 330
+TOTAL: matched=1000 bits_ok=1000/1000
+wrote /mnt/c/1/course-plan/run/wp5-cpu-platform-1000.json
+=== speedups vs baseline ===
+baseline records 1000 accel records 1000
+missing in accel 0 []
+cases compared 1000
+geomean speedup all   1.6256
+  p1 n=330 geomean 0.9870  min 0.798  max 1.175
+  p2 n=340 geomean 1.0053  min 0.800  max 1.178
+  p3 n=330 geomean 4.3930  min 0.449  max 6.214
+total cycles baseline 37912561  accel 18657124  ratio 2.0321
+improvement over baseline: 62.56%
+[16:35:28] END L3

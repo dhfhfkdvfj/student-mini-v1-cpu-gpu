@@ -1,0 +1,7 @@
+{"ordinal": 0, "counter_class": 0, "complete": true, "device_fault": 0, "cycles": 97792, "seconds": 2.623250611000003, "startup_crash_retries": null}
+{"ordinal": 0, "counter_class": 4, "complete": true, "device_fault": 0, "cycles": 97792, "seconds": 2.421844860999954, "startup_crash_retries": null}
+{"ordinal": 0, "counter_class": 7, "complete": true, "device_fault": 0, "cycles": 97792, "seconds": 2.471759853000094, "startup_crash_retries": null}
+{"ordinal": 290, "counter_class": 0, "complete": true, "device_fault": 1, "cycles": 27596, "seconds": 1.9201223420000133, "startup_crash_retries": null}
+{"ordinal": 290, "counter_class": 4, "complete": true, "device_fault": 1, "cycles": 27596, "seconds": 1.8695067510000172, "startup_crash_retries": null}
+{"ordinal": 290, "counter_class": 7, "complete": true, "device_fault": 1, "cycles": 27596, "seconds": 1.9202433790001123, "startup_crash_retries": null}
+{"work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/206dede404dc431be6fe7a78a57a25213f243a3ae5d9f2895229ffeecc670d2e", "shard": 0, "shards": 1, "runs": 6, "incomplete": 0, "startup_crash_retries": 0, "elapsed_seconds": 17.535096924999834}

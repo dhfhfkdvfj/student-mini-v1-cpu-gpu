@@ -1,0 +1,23 @@
+1847:    parser.add_argument("--check", action="store_true", help="validate pins and memory budgets without LiteX")
+1848:    parser.add_argument("--build", action="store_true", help="generate BIOS/gateware and compile the Verilator SoC")
+1849:    parser.add_argument(
+1853:    parser.add_argument("--run-smoke", action="store_true", help="build and run the LiteX BIOS/SDRAM smoke simulation")
+1854:    parser.add_argument(
+1859:    parser.add_argument(
+1863:    parser.add_argument(
+1867:    parser.add_argument(
+1871:    parser.add_argument(
+1875:    parser.add_argument("--output-dir", type=Path, default=ROOT / "build" / "litex")
+1876:    parser.add_argument(
+1880:    parser.add_argument(
+1884:    parser.add_argument(
+1888:    parser.add_argument(
+1892:    parser.add_argument(
+362:            "candidate": candidate,
+1798:            "candidate": candidate,
+1838:            execution=execution,
+1850:        "--build-p123", action="store_true",
+1886:        help="preload a deterministic nano-sdram.bin during --build-p123 or --run-numeric-smoke",
+1939:            parser.error("--nano-image is only valid with --build-p123, --run-numeric-smoke, or --run-nano")
+1953:            execution=args.execution,
+1956:        parser.error("choose --check, --build, --build-p123, --run-smoke, --run-control-smoke, --run-numeric-smoke, --run-nano, --run-chat, or --run-cpu-b0-directed")

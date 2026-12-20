@@ -1,0 +1,23 @@
+== start 21:34:55 PAR=6 ==
+SKIP llvm-vortex.tar.bz2.partac
+SKIP llvm-vortex.tar.bz2.partab
+SKIP llvm-vortex.tar.bz2.partaa
+OK riscv32-gnu-toolchain.tar.bz2.partab 52428800
+OK riscv32-gnu-toolchain.tar.bz2.partad 52428800
+NOLEN riscv32-gnu-toolchain.tar.bz2.partae
+curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)
+BAD riscv32-gnu-toolchain.tar.bz2.partac 20905986/52428800
+BAD riscv32-gnu-toolchain.tar.bz2.partaa 67080192/52428800
+OK riscv32-gnu-toolchain.tar.bz2.partai 52428800
+OK riscv32-gnu-toolchain.tar.bz2.partag 52428800
+OK riscv32-gnu-toolchain.tar.bz2.partak 11010801
+curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)
+BAD riscv32-gnu-toolchain.tar.bz2.partah 20905986/52428800
+OK pocl.tar.bz2 4311126
+OK riscv32-gnu-toolchain.tar.bz2.partaj 52428800
+curl: (28) Failed to connect to ghproxy.net port 443 after 136297 ms:: ouud  no cconeccttt  ervvrr
+OK riscv32-gnu-toolchain.tar.bz2.partaf 52428800
+OK libc32.tar.bz2 842208
+BAD riscv32-gnu-toolchain.tar.bz2.partaa 67080192/52428800
+BAD riscv32-gnu-toolchain.tar.bz2.partaa 67080192/52428800
+ERR riscv32-gnu-toolchain.tar.bz2.partaa

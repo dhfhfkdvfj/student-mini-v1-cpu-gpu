@@ -1,0 +1,22 @@
+{
+  "n": 1000,
+  "mismatches": {
+    "cycles": 1000,
+    "instructions": 800,
+    "ibus_bytes": 991,
+    "dbus_bytes": 885,
+    "status": 0,
+    "bits": 0,
+    "selected": 0,
+    "dma_bytes": 0
+  },
+  "per_op": {
+    "p1:cycles": 0.8294512754711191,
+    "p1:instructions": 1.0068518518105203,
+    "p2:cycles": 0.8328960710166509,
+    "p2:instructions": 1.014243380945489,
+    "p3:cycles": 0.9429053143779588,
+    "p3:instructions": 0.9972969980200641
+  },
+  "cycles_geomean": 0.8665154972554392
+}

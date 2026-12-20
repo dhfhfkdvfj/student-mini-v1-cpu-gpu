@@ -1,0 +1,6 @@
+{
+  "original_bytes": 1745426453,
+  "original_sha256": "87a67062723c780f1863d6c33b3621f23071578698c0b59872f6670b5fcc224d",
+  "filtered_sha256": "b7a3e4f6d0a03b99fc18d456af68c83cbd7295f7822681bd9527904103328879",
+  "removed_repeated_sram_warning_lines": 16780759
+}

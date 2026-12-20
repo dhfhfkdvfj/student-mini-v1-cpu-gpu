@@ -1,0 +1,22 @@
+{
+  "status": "HOLD",
+  "input_sha256": "13df1469c4afe4af04124c496a45cfb79940a1b1312cade3c295aac27ed95dfc",
+  "bindings": {
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/scripts/prepare_student_mini_gpu.py": "856df3a6b694888db34f62ecaed117a3a5660469591ead204ca4a6d974eff1c8",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/vortex/platform_full.cu": "a782df1ff5c418c2fbf7170f6841413a3228fe33498b943b62eeb6765684d62a",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/vortex/student_mini_host.inc": "3840d4974a1b454a4471af9e081aa40e4e3357d2f8affd90e8f173cf16a6f834",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/vortex/device_compat.cc": "bd9321e71ddad2c6932558fa5f22dac4d4ed3b88c3e03e64481d958099e23761",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/software/student_mini_scalar.c": "f2a3e9aebd71e89845842776f75cdd9bd1904219f27c45a13a1d87588d3202f9",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/software/include/student_mini_scalar.h": "293c697925faaafabc729fd580a202f718b0f8d48b94226b0d26ad1683f3a688",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/software/include/numeric_luts.h": "e1772efaff856eeccf195157bd7940fb965a9a7ffaac99cac4cb81c2db39da17",
+    "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/input-images/6d29f203b897980ecf46f3c99525d3bb582298ca32fe597e0dd95bc24e5df94a/inputs.bin": "baafeaeb6b75e03a6df72a6841d043140154d74bfcbede6011eaf69948c83bf6"
+  },
+  "input_directory": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/input-images/6d29f203b897980ecf46f3c99525d3bb582298ca32fe597e0dd95bc24e5df94a",
+  "config": {
+    "cores": 1,
+    "warps": 2,
+    "threads": 4,
+    "l2": false
+  },
+  "source_only": true
+}

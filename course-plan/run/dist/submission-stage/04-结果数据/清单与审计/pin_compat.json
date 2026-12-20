@@ -1,0 +1,197 @@
+{
+ "A_sim": {
+  "path": "/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.def",
+  "die_um": {
+   "w": 6.6,
+   "h": 5.85
+  },
+  "die_area_um2": 38.61,
+  "n_pins": 24,
+  "n_components": 5204772,
+  "macro_masters": {},
+  "n_macro_instances": 0,
+  "n_stdcell_instances": 5204772,
+  "distinct_masters": 227
+ },
+ "B_pkg_cpu_top": {
+  "path": "/home/h18/course/student-mini-v1-cpu-gpu/physical/cpu/top/6_final.def.gz",
+  "die_um": {
+   "w": 5.2,
+   "h": 4.6
+  },
+  "die_area_um2": 23.92,
+  "n_pins": 323,
+  "n_components": 2077278,
+  "macro_masters": {
+   "student_mini_cpu_rom_bank_00": 1,
+   "student_mini_cpu_rom_bank_01": 1,
+   "student_mini_cpu_rom_bank_02": 1,
+   "student_mini_cpu_rom_bank_03": 1,
+   "student_mini_cpu_rom_bank_04": 1,
+   "student_mini_cpu_rom_bank_05": 1,
+   "student_mini_cpu_rom_bank_06": 1,
+   "student_mini_cpu_rom_bank_07": 1,
+   "student_mini_cpu_rom_bank_08": 1,
+   "student_mini_cpu_rom_bank_09": 1,
+   "student_mini_cpu_rom_bank_10": 1,
+   "student_mini_cpu_rom_bank_11": 1,
+   "student_mini_cpu_rom_bank_12": 1,
+   "student_mini_cpu_rom_bank_13": 1,
+   "student_mini_cpu_rom_bank_14": 1,
+   "student_mini_cpu_rom_bank_15": 1,
+   "student_mini_cpu_rom_bank_16": 1,
+   "student_mini_cpu_rom_bank_17": 1,
+   "student_mini_cpu_rom_bank_18": 1,
+   "student_mini_cpu_rom_bank_19": 1,
+   "student_mini_cpu_rom_bank_20": 1,
+   "student_mini_cpu_rom_bank_21": 1,
+   "student_mini_cpu_rom_bank_22": 1,
+   "student_mini_cpu_rom_bank_23": 1,
+   "student_mini_cpu_rom_bank_24": 1,
+   "vortex_sp_32x1024_w4": 12
+  },
+  "n_macro_instances": 37,
+  "n_stdcell_instances": 2077241,
+  "distinct_masters": 216
+ },
+ "pin_missing_in_sim": [
+  "asic_reset_i",
+  "build_soc_coursesimsoc_dfi_p0_act_n",
+  "build_soc_coursesimsoc_dfi_p0_address[0]",
+  "build_soc_coursesimsoc_dfi_p0_address[10]",
+  "build_soc_coursesimsoc_dfi_p0_address[11]",
+  "build_soc_coursesimsoc_dfi_p0_address[12]",
+  "build_soc_coursesimsoc_dfi_p0_address[1]",
+  "build_soc_coursesimsoc_dfi_p0_address[2]",
+  "build_soc_coursesimsoc_dfi_p0_address[3]",
+  "build_soc_coursesimsoc_dfi_p0_address[4]",
+  "build_soc_coursesimsoc_dfi_p0_address[5]",
+  "build_soc_coursesimsoc_dfi_p0_address[6]",
+  "build_soc_coursesimsoc_dfi_p0_address[7]",
+  "build_soc_coursesimsoc_dfi_p0_address[8]",
+  "build_soc_coursesimsoc_dfi_p0_address[9]",
+  "build_soc_coursesimsoc_dfi_p0_bank[0]",
+  "build_soc_coursesimsoc_dfi_p0_bank[1]",
+  "build_soc_coursesimsoc_dfi_p0_cas_n",
+  "build_soc_coursesimsoc_dfi_p0_cke",
+  "build_soc_coursesimsoc_dfi_p0_cs_n",
+  "build_soc_coursesimsoc_dfi_p0_odt",
+  "build_soc_coursesimsoc_dfi_p0_ras_n",
+  "build_soc_coursesimsoc_dfi_p0_rddata[0]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[100]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[101]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[102]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[103]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[104]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[105]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[106]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[107]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[108]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[109]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[10]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[110]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[111]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[112]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[113]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[114]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[115]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[116]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[117]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[118]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[119]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[11]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[120]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[121]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[122]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[123]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[124]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[125]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[126]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[127]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[12]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[13]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[14]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[15]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[16]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[17]",
+  "build_soc_coursesimsoc_dfi_p0_rddata[18]"
+ ],
+ "pin_extra_in_sim": [],
+ "n_pin_missing_in_sim": 299,
+ "n_pin_extra_in_sim": 0,
+ "stem_width_gap": {
+  "asic_reset_i": {
+   "sim": 0,
+   "pkg": 1
+  },
+  "build_soc_coursesimsoc_dfi_p0_act_n": {
+   "sim": 0,
+   "pkg": 1
+  },
+  "build_soc_coursesimsoc_dfi_p0_address": {
+   "sim": 0,
+   "pkg": 13
+  },
+  "build_soc_coursesimsoc_dfi_p0_bank": {
+   "sim": 0,
+   "pkg": 2
+  },
+  "build_soc_coursesimsoc_dfi_p0_cas_n": {
+   "sim": 0,
+   "pkg": 1
+  },
+  "build_soc_coursesimsoc_dfi_p0_cke": {
+   "sim": 0,
+   "pkg": 1
+  },
+  "build_soc_coursesimsoc_dfi_p0_cs_n": {
+   "sim": 0,
+   "pkg": 1
+  },
+  "build_soc_coursesimsoc_dfi_p0_odt": {
+   "sim": 0,
+   "pkg": 1
+  },
+  "build_soc_coursesimsoc_dfi_p0_ras_n": {
+   "sim": 0,
+   "pkg": 1
+  },
+  "build_soc_coursesimsoc_dfi_p0_rddata": {
+   "sim": 0,
+   "pkg": 128
+  },
+  "build_soc_coursesimsoc_dfi_p0_rddata_en": {
+   "sim": 0,
+   "pkg": 1
+  },
+  "build_soc_coursesimsoc_dfi_p0_rddata_valid": {
+   "sim": 0,
+   "pkg": 1
+  },
+  "build_soc_coursesimsoc_dfi_p0_reset_n": {
+   "sim": 0,
+   "pkg": 1
+  },
+  "build_soc_coursesimsoc_dfi_p0_we_n": {
+   "sim": 0,
+   "pkg": 1
+  },
+  "build_soc_coursesimsoc_dfi_p0_wrdata": {
+   "sim": 0,
+   "pkg": 128
+  },
+  "build_soc_coursesimsoc_dfi_p0_wrdata_en": {
+   "sim": 0,
+   "pkg": 1
+  },
+  "build_soc_coursesimsoc_dfi_p0_wrdata_mask": {
+   "sim": 0,
+   "pkg": 16
+  }
+ },
+ "sim_pin_use": {
+  "null": 24
+ },
+ "verdict": "FAIL",
+ "verdict_note": "sim 只有 24 个 IO 且无宏，包内 CPU 顶层是 305 个 IO + 37 宏 ⇒ 引脚兼容不成立；本项不能记 PASS，只能记 FAIL 并给出缺口清单"
+}

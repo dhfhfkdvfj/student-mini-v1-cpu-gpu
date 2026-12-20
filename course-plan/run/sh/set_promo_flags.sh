@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -e
+F=/home/h18/course/student-mini-v1-cpu-gpu/sources/integration/litex/native_nano_bios/Makefile
+grep -q COURSE_PROMOTION_RUNTIME_INLINE "$F" || echo 'CFLAGS += -DCOURSE_PROMOTION_RUNTIME_INLINE=1 -DCOURSE_PROMOTION_P1_STREAM_TOPK=1 -DCOURSE_PROMOTION_P2_RADIX16_CANONICAL=1 -DCOURSE_PROMOTION_P3_EXPERT_GROUP_SKIP=1 -DCOURSE_PROMOTION_P3_WEIGHT_STATIONARY_BLOCKING=1' >> "$F"
+tail -3 "$F"

@@ -1,0 +1,13 @@
+== start 2026-12-13T22:23:24+08:00 ==
+Get:1 http://mirrors.aliyun.com/ubuntu resolute/main amd64 libyaml-cpp-dev amd64 0.8.0+dfsg-9 [185 kB]
+Get:2 http://mirrors.aliyun.com/ubuntu resolute/main amd64 libyaml-cpp0.8 amd64 0.8.0+dfsg-9 [118 kB]
+Fetched 304 kB in 21s (14.3 kB/s)
+-rw-r--r-- 1 h18 h18 182K Oct 19  2025 libyaml-cpp-dev_0.8.0+dfsg-9_amd64.deb
+-rw-r--r-- 1 h18 h18 116K Oct 19  2025 libyaml-cpp0.8_0.8.0+dfsg-9_amd64.deb
+/home/h18/course/vortex-dl/yamlcpp/root/usr/include/yaml-cpp/yaml.h
+/home/h18/course/vortex-dl/yamlcpp/root/usr/lib/x86_64-linux-gnu/libyaml-cpp.so
+/home/h18/course/vortex-dl/yamlcpp/root/usr/lib/x86_64-linux-gnu/libyaml-cpp.so.0.8.0
+/home/h18/course/vortex-dl/yamlcpp/root/usr/lib/x86_64-linux-gnu/libyaml-cpp.so.0.8
+/home/h18/course/vortex-dl/yamlcpp/root/usr/lib/x86_64-linux-gnu/libyaml-cpp.a
+/home/h18/course/vortex-dl/yamlcpp/root/usr/share/doc/libyaml-cpp0.8
+== done 2026-12-13T22:23:46+08:00 ==

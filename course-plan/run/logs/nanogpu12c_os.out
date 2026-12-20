@@ -1,0 +1,15 @@
+base build = /home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a82a2cc09d211ea84a6265eea6dde3776fbc5ab378efb03d8133196762f4025d
+resume with 1 rows
+[0] cached
+[1] 早上好        tok=[23, 52, 109, 4]         match=True  cycles=7595844   instrs=737788    21.4s
+[2] 嗨          tok=[23, 52, 109, 4]         match=True  cycles=6023480   instrs=588767    18.4s
+[3] 你叫什么       tok=[67, 73, 58, 30, 68, 8, 4] match=True  cycles=11952749  instrs=1160709   20.8s
+[4] 你是谁呀       tok=[67, 73, 58, 30, 68, 8, 4] match=True  cycles=11945047  instrs=1159922   20.5s
+[5] 介绍自己       tok=[67, 73, 58, 30, 68, 8, 4] match=True  cycles=11948801  instrs=1160325   20.8s
+[6] 今天天气怎么样？   tok=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4] match=True  cycles=20777195  instrs=2015425   24.0s
+[7] 今天会下雨吗？    tok=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4] match=True  cycles=19721863  instrs=1913179   23.9s
+[8] 现在冷不冷？     tok=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4] match=True  cycles=18885632  instrs=1832592   23.7s
+[9] 一加一等于几？    tok=[92, 16, 15, 8, 4]       match=True  cycles=11854464  instrs=1150453   20.6s
+[10] 1+1是多少？    tok=[92, 16, 15, 8, 4]       match=True  cycles=11875867  instrs=1152633   19.9s
+[11] 一加一？       tok=[92, 16, 15, 8, 4]       match=True  cycles=9536211   instrs=926033    19.1s
+DONE tag=os rows=12 match=12 total_cycles=149724489 -> /mnt/c/1/course-plan/run/logs/nanogpu12_os.json

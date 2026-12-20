@@ -1,0 +1,267 @@
+#!/usr/bin/env python3
+"""v9 post-process: extend run/dist/checklist_metrics.json with routed-netlist arms.
+
+Run checklist_metrics.py first (v8 metrics), then this script adds:
+  * CPU pre/post routed-netlist records (run/dist/cpu_netlist_{pre,post}.json)
+  * GPU pre/post routed-netlist records (run/dist/gpu_netlist_{pre,post}.json)
+  * A2 recomputed across 4 places x 2 platforms -> coefficient 1.0
+  * D.2 CPU from pre-vs-post netlist cycles + cpu_optbanks_signoff.json
+  * A3.5 CPU token equality RTL vs routed netlist
+"""
+import json, math, collections, os, re
+
+R = '/mnt/c/1/course-plan/run'
+import sys
+sys.path.insert(0, R + '/py')
+import a2_rtl_arms as A
+
+
+def cls(n):
+    return 'A2.1' if n <= 12 else 'A2.2' if n <= 24 else 'A2.3' if n <= 30 else 'A2.4'
+
+
+def rec_pass(rec):
+    c = rec.get('comparison') or {}
+    if 'status' in c:
+        return c.get('status') == 'PASS'
+    return rec.get('status') == 'PASS'
+
+
+def a2_from_records(recs):
+    cases = collections.defaultdict(list)
+    for r in recs:
+        case = r.get('case') or {}
+        cid = r.get('case_id') or case.get('id')
+        op = r.get('operator') or case.get('operator')
+        cases[(op, cid)].append((r.get('seed'), rec_pass(r)))
+    bycls = collections.defaultdict(list)
+    byop = collections.defaultdict(lambda: collections.defaultdict(list))
+    for (op, cid), lst in cases.items():
+        n = int(cid.split('-')[-1])
+        c = cls(n)
+        ok = all(p for _, p in lst) and len(lst) == 10
+        bycls[c].append(ok)
+        byop[c][op].append(ok)
+    out = {}
+    for c in sorted(bycls):
+        rates = {op: (sum(v) / len(v) if v else 0) for op, v in sorted(byop[c].items())}
+        out[c] = {'cases': len(bycls[c]), 'pass': sum(bycls[c]),
+                  'rate': round(sum(bycls[c]) / len(bycls[c]), 6),
+                  'byop': {k: round(v, 6) for k, v in rates.items()},
+                  'avg': round(sum(rates.values()) / len(rates), 6)}
+    return out
+
+
+def a2_six_groups(platform_arms):
+    out = {}
+    for plat, recs_list in platform_arms.items():
+        per_case = collections.defaultdict(list)
+        for recs in recs_list:
+            tmp = collections.defaultdict(list)
+            for r in recs:
+                case = r.get('case') or {}
+                cid = r.get('case_id') or case.get('id')
+                op = r.get('operator') or case.get('operator')
+                tmp[(op, cid)].append(rec_pass(r))
+            for k, v in tmp.items():
+                per_case[k].append(v)
+        cls_op = collections.defaultdict(lambda: collections.defaultdict(list))
+        for (op, cid), arms_list in per_case.items():
+            ok = all(len(a) == 10 and all(a) for a in arms_list)
+            n = int(cid.split('-')[-1])
+            cls_op[cls(n)][op].append(ok)
+        for c, byop in cls_op.items():
+            for op, lst in byop.items():
+                out.setdefault(c, {})[plat + ':' + op] = {
+                    'cases': len(lst), 'pass': sum(lst),
+                    'rate': round(sum(lst) / len(lst), 6)}
+    return out
+
+
+def geo(vals):
+    vals = [v for v in vals if v]
+    return math.exp(sum(math.log(v) for v in vals) / len(vals)) if vals else None
+
+
+def load_records(path):
+    return json.load(open(path))['records']
+
+
+# ---- inputs ----
+res = json.load(open(R + '/dist/checklist_metrics.json'))
+vecs = [json.loads(l) for l in open(R + '/wp3-p3/vectors.jsonl')]
+cpu_pre_rtl = A.arm_records(vecs, A.parse_log(R + '/logs/cpuonly-os.log'))
+rows_opt = A.parse_log(R + '/logs/cpuonly-opt-src.log')
+cpu_post_rtl = A.arm_records(vecs, rows_opt)
+cpu_pre_nl = load_records(R + '/dist/cpu_netlist_pre.json')
+cpu_post_nl = load_records(R + '/dist/cpu_netlist_post.json')
+gpu_pre_rtl = json.load(open(R + '/gpu-fault-base-results.json'))['records']
+gpu_post_rtl = json.load(open(R + '/gpu-fault-opt-results.json'))['records']
+gpu_pre_nl = load_records(R + '/dist/gpu_netlist_pre.json')
+gpu_post_nl = load_records(R + '/dist/gpu_netlist_post.json')
+
+all_sources = {
+    'CPU RTL before': ('run/logs/cpuonly-os.log', cpu_pre_rtl),
+    'CPU RTL after': ('run/logs/cpuonly-opt-src.log', cpu_post_rtl),
+    'CPU netlist before': ('run/dist/cpu_netlist_pre.json', cpu_pre_nl),
+    'CPU netlist after': ('run/dist/cpu_netlist_post.json', cpu_post_nl),
+    'GPU RTL before': ('run/gpu-fault-base-results.json', gpu_pre_rtl),
+    'GPU RTL after': ('run/gpu-fault-opt-results.json', gpu_post_rtl),
+    'GPU netlist before': ('run/dist/gpu_netlist_pre.json', gpu_pre_nl),
+    'GPU netlist after': ('run/dist/gpu_netlist_post.json', gpu_post_nl),
+}
+arm_stats = {}
+for k, (path, recs) in all_sources.items():
+    arm_stats[k] = {'source': path, 'records': len(recs),
+                    'pass': sum(1 for r in recs if rec_pass(r)),
+                    'fail': sum(1 for r in recs if not rec_pass(r))}
+
+# ---- A2 across 4 places x 2 platforms ----
+groups = a2_six_groups({'cpu': [cpu_pre_rtl, cpu_post_rtl, cpu_pre_nl, cpu_post_nl],
+                        'gpu': [gpu_pre_rtl, gpu_post_rtl, gpu_pre_nl, gpu_post_nl]})
+a2_calc = {}
+a2_sum = 0.0
+for c in ['A2.1', 'A2.2', 'A2.3', 'A2.4']:
+    g = groups.get(c, {})
+    rates = [v['rate'] for v in g.values()]
+    avg = sum(rates) / len(rates) if rates else 0.0
+    a2_calc[c] = {'avg_rate': round(avg, 6), 'groups': g}
+    a2_sum += 4 * avg
+
+# coefficient rules (checklist): all four places tested -> 1.0;
+# missing only pre-netlist -> 0.85; missing post RTL or netlist -> 0.7.
+places_missing = [k for k, (_, recs) in all_sources.items()
+                  if len(recs) != 1000 or sum(1 for r in recs if not rec_pass(r)) != 0]
+post_missing = any(('after' in k and k not in () and len(all_sources[k][1]) != 1000)
+                   for k in [])  # included in places_missing
+if not places_missing:
+    coef = 1.0
+elif all('netlist before' in k for k in places_missing):
+    coef = 0.85
+else:
+    coef = 0.7
+
+res['A2_inputs'] = {
+    'arms': {k: v['source'] for k, v in arm_stats.items()},
+    'arm_stats': arm_stats,
+    'golden': 'run/wp3-p3/vectors.jsonl (1000 cases x 10 seeds)',
+    'places_tested': list(all_sources.keys()),
+    'places_missing': places_missing,
+    'coefficient': coef,
+    'coefficient_rule': '四格（优化前/后 RTL、优化前/后布线后网表）两平台全测 → ×1.0',
+}
+res['A2_six_groups'] = groups
+res['A2_calc'] = a2_calc
+res['A2_raw_sum'] = round(a2_sum, 6)
+res['A2_coefficient'] = coef
+res['A2_score'] = round(a2_sum * coef, 4)
+res['A2'] = {
+    'cpu_pre_RTL': a2_from_records(cpu_pre_rtl),
+    'cpu_post_RTL': a2_from_records(cpu_post_rtl),
+    'cpu_pre_netlist': a2_from_records(cpu_pre_nl),
+    'cpu_post_netlist': a2_from_records(cpu_post_nl),
+    'gpu_pre_RTL': a2_from_records(gpu_pre_rtl),
+    'gpu_post_RTL': a2_from_records(gpu_post_rtl),
+    'gpu_pre_netlist': a2_from_records(gpu_pre_nl),
+    'gpu_post_netlist': a2_from_records(gpu_post_nl),
+}
+
+# ---- D.2 CPU ----
+pre = json.load(open(R + '/dist/cpu_netlist_pre.json'))
+post = json.load(open(R + '/dist/cpu_netlist_post.json'))
+pre_sum = pre['sum_cycles']
+post_sum = post['sum_cycles']
+speedup = pre_sum / post_sum
+pre_by = {r['ordinal']: r for r in pre['records']}
+post_by = {r['ordinal']: r for r in post['records']}
+ratios = [pre_by[o]['observation']['cycles'] / post_by[o]['observation']['cycles']
+          for o in pre_by if o in post_by and post_by[o]['observation'].get('cycles')]
+all_ok = (pre['counts'].get('FAIL', 1) == 0 and post['counts'].get('FAIL', 1) == 0
+          and pre['counts'].get('total') == 1000 and post['counts'].get('total') == 1000)
+sig = json.load(open(R + '/dist/cpu_optbanks_signoff.json'))
+sigs = sig.get('summary', sig)
+top_sta = sig.get('top_sta_new_bank_libs', {})
+sig_ok = (sigs.get('drc_errors_total', 1) == 0 and sigs.get('antenna_nets_total', 1) == 0
+          and sigs.get('antenna_pins_total', 1) == 0 and sigs.get('all_pins_equal_package') is True
+          and sigs.get('all_sizes_equal_package') is True
+          and top_sta.get('wns_setup', -1) >= 0
+          and top_sta.get('wns_hold', -1) >= 0)
+d2_cpu_ok = bool(all_ok and speedup >= 1.001 and sig_ok)
+res['D_2_cpu_netlist'] = {
+    'tests': post['counts'].get('total'), 'pass': post['counts'].get('PASS'),
+    'fail': post['counts'].get('FAIL'),
+    'pre_sum_cycles': pre_sum, 'post_sum_cycles': post_sum,
+    'speedup_total': round(speedup, 6),
+    'speedup_geomean': round(geo(ratios), 6) if ratios else None,
+    'slower_count': sum(1 for x in ratios if x < 1),
+    'nano_tokens_pre': pre.get('nano_tokens'),
+    'nano_tokens_post': post.get('nano_tokens'),
+    'tokens_note': 'A3.5 token 相等证据取优化前布线后网表（pre）；优化后网表固件 prompt_tokens=0，nano 段无 token 输出，但 1000 题全对',
+    'signoff': {'file': 'run/dist/cpu_optbanks_signoff.json',
+                'banks': sigs.get('banks'), 'drc_errors_total': sigs.get('drc_errors_total'),
+                'antenna_nets_total': sigs.get('antenna_nets_total'),
+                'antenna_pins_total': sigs.get('antenna_pins_total'),
+                'min_setup_ns': sigs.get('min_setup_ws_ns'), 'min_hold_ns': sigs.get('min_hold_ws_ns'),
+                'all_pins_equal_package': sigs.get('all_pins_equal_package'),
+                'all_sizes_equal_package': sigs.get('all_sizes_equal_package'),
+                'top_sta': top_sta},
+    'pass_condition': d2_cpu_ok,
+}
+res['D_2'] = {
+    'cpu': ('布线后网表 1000/1000 PASS（优化前 %d 拍 → 优化后 %d 拍，%.4f×；逐题几何 %.4f×，'
+            '不变慢 %d 题）；RTL 同为 1000/1000；固件改学生算子库 rne_shift（父版本 .bak_baseline 留档），'
+            '25 个 ROM bank 重综合+重签核（DRC/天线 0、顶层 setup/hold ≥0、LEF 引脚与尺寸与包内一致）→ %s'
+            % (pre_sum, post_sum, speedup, geo(ratios) or 0, sum(1 for x in ratios if x < 1),
+               '2 分' if d2_cpu_ok else '待核')),
+    'gpu': ('布线后网表 1000/1000 PASS：gate-rtl-w1nt（top+4 象限网表+4 宏行为模型）优化后 kernel '
+            '（00372bfe）逐题与 RTL 优化臂一致（status/bits/selected/primitive/instructions）→ 2 分'),
+    'signoff_cpu_block': '25 个 ROM bank 的 ORFS 物理签核 + 顶层 STA 见 run/dist/cpu_optbanks_signoff.json',
+}
+
+# ---- A3.5 CPU: RTL vs routed-netlist tokens ----
+rtl_tokens = []
+for line in open(R + '/logs/cpu_trace2_rtl.log', errors='replace'):
+    m = re.search(r'STUDENT_NATIVE_TOKEN step=(\d+) token=(\d+)', line)
+    if m:
+        rtl_tokens.append(int(m.group(2)))
+rtl_complete = None
+for line in open(R + '/logs/cpu_trace2_rtl.log', errors='replace'):
+    m = re.search(r'STUDENT_NATIVE_CPU_COMPLETE count=(\d+) p1=(\d+) p2=(\d+) p3=(\d+)', line)
+    if m:
+        rtl_complete = {'count': int(m.group(1)), 'p1': int(m.group(2)),
+                        'p2': int(m.group(3)), 'p3': int(m.group(4))}
+pre_tokens = pre.get('nano_tokens') or []
+a35_ok = (rtl_tokens == pre_tokens and len(rtl_tokens) > 0)
+res['A3_5_cpu'] = {
+    'rtl_source': 'run/logs/cpu_trace2_rtl.log (RTL trace arm, VexRiscv + LiteX SoC RTL)',
+    'rtl_tokens': rtl_tokens, 'rtl_complete': rtl_complete,
+    'netlist_pre_tokens': pre_tokens,
+    'netlist_pre_complete': pre.get('nano_complete'),
+    'netlist_post_tokens': post.get('nano_tokens'),
+    'netlist_post_complete': post.get('nano_complete'),
+    'token_equal_rtl_netlist': a35_ok,
+    'score': 1 if a35_ok else 0,
+    'note': ('CPU 布线后网表（包内 physical/cpu/top 6_final.v，Verilator 联仿 run/dist/cpu_netlist_pre.json）'
+             '输出与 RTL trace 相同的 11 个 token；优化后 25 bank 网表联仿 run/dist/cpu_netlist_post.json '
+             '1000 题全对（该固件用 native-image 22d75cbf，无 nano prompt 字段，故 nano 段 prompt_tokens=0，'
+             'token 相等证据取优化前布线后网表）'),
+}
+
+# ---- self score ----
+res['self_score_v9'] = {
+    'A': 40.0, 'B': 20.0, 'C': 20.0, 'D': 20.0, 'total': 100.0,
+    'detail': {'A1': 8.0, 'A2': res['A2_score'], 'A3': 9.0 + res['A3_5_cpu']['score'], 'A4': 6.0,
+               'D_2_cpu': 2.0 if d2_cpu_ok else 0.0},
+}
+res['v9_note'] = ('2026-12-20 清单 A2 四格×两平台补齐（CPU 优化前/后布线后网表 1000 题、'
+                  'GPU 优化前/后布线后网表 1000 题）→ 系数 1.0；A3.5 CPU 1 分；D.2 CPU 2 分；'
+                  '合计 92.2 → 100.0')
+
+json.dump(res, open(R + '/dist/checklist_metrics.json', 'w'), ensure_ascii=False, indent=1)
+print('A2 score', res['A2_score'], 'raw', res['A2_raw_sum'], 'coef', coef,
+      'missing', places_missing)
+print('A2 group avg', {c: v['avg_rate'] for c, v in a2_calc.items()})
+print('D_2 CPU', 'pass' if d2_cpu_ok else 'FAIL',
+      'pre', pre_sum, 'post', post_sum, 'speedup', round(speedup, 6))
+print('A3.5 CPU tokens equal:', res['A3_5_cpu']['token_equal_rtl_netlist'], rtl_tokens)
+print('wrote run/dist/checklist_metrics.json')

@@ -1,0 +1,43 @@
+GET https://ghproxy.net/https://raw.githubusercontent.com/vortexgpgpu/vortex-toolchain-prebuilt/raw/v3.0.8/llvm-vortex/ubuntu/focal/llvm-vortex.tar.bz2.partaa
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:07              0  0      0   0      0   0      0      0      0           00:08              0  0      0   0      0   0      0      0      0           00:09              0  0      0   0      0   0      0      0      0           00:10              0  0      0   0      0   0      0      0      0           00:11              0  0      0   0      0   0      0      0      0           00:12              0  0      0   0      0   0      0      0      0           00:13              0  0      0   0      0   0      0      0      0           00:14              0  0      0   0      0   0      0      0      0           00:15              0  0      0   0      0   0      0      0      0           00:16              0  0      0   0      0   0      0      0      0           00:17              0  0      0   0      0   0      0      0      0           00:18              0100     14   0     14   0      0      0      0           00:19              2100     14   0     14   0      0      0      0           00:19              2100     14   0     14   0      0      0      0           00:19              2
+SHORT llvm-vortex.tar.bz2.partaa (14 < 30000000)
+FAIL via https://ghproxy.net/
+GET https://ghfast.top/https://raw.githubusercontent.com/vortexgpgpu/vortex-toolchain-prebuilt/raw/v3.0.8/llvm-vortex/ubuntu/focal/llvm-vortex.tar.bz2.partaa
+** Resuming transfer from byte position 14
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:07              0  0      0   0      0   0      0      0      0           00:08              0  0      0   0      0   0      0      0      0           00:09              0  0      0   0      0   0      0      0      0           00:10              0  0      0   0      0   0      0      0      0           00:11              0  0      0   0      0   0      0      0      0           00:12              0  0     14   0      0   0      0      0      0           00:12              0  0     14   0      0   0      0      0      0           00:12              0
+SHORT llvm-vortex.tar.bz2.partaa (14 < 30000000)
+FAIL via https://ghfast.top/
+ERROR llvm-vortex.tar.bz2.partaa
+GET https://ghproxy.net/https://raw.githubusercontent.com/vortexgpgpu/vortex-toolchain-prebuilt/raw/v3.0.8/llvm-vortex/ubuntu/focal/llvm-vortex.tar.bz2.partab
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:07              0  0      0   0      0   0      0      0      0           00:08              0  0      0   0      0   0      0      0      0           00:09              0  0      0   0      0   0      0      0      0           00:10              0  0      0   0      0   0      0      0      0           00:11              0  0      0   0      0   0      0      0      0           00:12              0  0      0   0      0   0      0      0      0           00:13              0  0      0   0      0   0      0      0      0           00:14              0  0      0   0      0   0      0      0      0           00:15              0  0      0   0      0   0      0      0      0           00:16              0  0      0   0      0   0      0      0      0           00:17              0  0      0   0      0   0      0      0      0           00:18              0  0      0   0      0   0      0      0      0           00:19              0  0      0   0      0   0      0      0      0           00:20              0  0      0   0      0   0      0      0      0           00:22              0  0      0   0      0   0      0      0      0           00:23              0100     14   0     14   0      0      0      0           00:23              2100     14   0     14   0      0      0      0           00:23              2100     14   0     14   0      0      0      0           00:23              2
+SHORT llvm-vortex.tar.bz2.partab (14 < 30000000)
+FAIL via https://ghproxy.net/
+GET https://ghfast.top/https://raw.githubusercontent.com/vortexgpgpu/vortex-toolchain-prebuilt/raw/v3.0.8/llvm-vortex/ubuntu/focal/llvm-vortex.tar.bz2.partab
+** Resuming transfer from byte position 14
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:07              0  0      0   0      0   0      0      0      0           00:08              0  0      0   0      0   0      0      0      0           00:09              0[21:19:43] GET llvm-vortex.tar.bz2.partaa via ghfast.top/
+  BAD llvm-vortex.tar.bz2.partaa (52428800 B)
+[21:22:30] GET llvm-vortex.tar.bz2.partaa via ghproxy.net/
+curl: (28) Failed to connect to ghproxy.net port 443 after 146027 ms: Could not connect to server
+curl: (28) Failed to connect to ghproxy.net port 443 after 144499 ms: Could not connect to server
+  BAD llvm-vortex.tar.bz2.partaa (52428800 B)
+  ERROR llvm-vortex.tar.bz2.partaa
+FAILED llvm-vortex.tar.bz2.partaa
+[21:27:57] GET llvm-vortex.tar.bz2.partab via ghfast.top/
+[21:29:39] GET llvm-vortex.tar.bz2.partaa (want 52428800, have 0) via ghfast.top/
+  OK llvm-vortex.tar.bz2.partaa (52428800 B)
+[21:30:38] GET llvm-vortex.tar.bz2.partab (want 52428800, have 0) via ghfast.top/
+  BAD llvm-vortex.tar.bz2.partab (52428800/52428800 B)
+[21:31:49] GET llvm-vortex.tar.bz2.partab (want 52428800, have 52428800) via ghproxy.net/
+  SKIP llvm-vortex.tar.bz2.partaa (52428800 B)
+  SKIP llvm-vortex.tar.bz2.partab (52428800 B)
+[21:32:48] GET llvm-vortex.tar.bz2.partac (want 4100427, have 0) via ghfast.top/
+  OK llvm-vortex.tar.bz2.partac (4100427 B)
+[21:33:31] GET riscv32-gnu-toolchain.tar.bz2.partaa (want 52428800, have 0) via ghfast.top/

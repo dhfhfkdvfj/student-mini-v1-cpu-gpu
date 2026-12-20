@@ -1,0 +1,4 @@
+[19:01:55] BEGIN cell-lvs sky130_fd_sc_hd__dfxtp_1
+Reading /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.gds ..
+   11.3s Reading netlist: /home/h18/orfs/flow/platforms/sky130hd/cdl/sky130hd.cdl ..
+[19:17:59] END cell-lvs rc=137

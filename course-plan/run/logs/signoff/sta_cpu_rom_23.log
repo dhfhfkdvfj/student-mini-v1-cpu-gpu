@@ -1,0 +1,44 @@
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 13164, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 19582, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 24935, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 26625, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 30306, instance ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 30311, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 30383, net ANTENNA_1 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 35300, instance ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 35305, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 35310, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 35311, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 35324, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 35325, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 35326, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 35337, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 35345, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 35365, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 35366, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 37714, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 44579, net ANTENNA_2 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 62623, instance ANTENNA_3 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 62628, net ANTENNA_3 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 62643, net ANTENNA_3 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 62644, net ANTENNA_3 not found.
+Warning: /home/h18/sta-tmp/6_final.spef_6150 line 63642, net ANTENNA_2 not found.
+MEASURE wns_setup 2.5376066410878675
+MEASURE tns_setup 0.0
+MEASURE wns_hold 3.3896537647275253
+MEASURE tns_hold 0.0
+MEASURE clocks 1
+MEASURE registers 32
+MEASURE instances 1052
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power
+----------------------------------------------------------------
+Sequential             1.34e-04   4.11e-06   2.70e-10   1.38e-04  18.6%
+Combinational          2.32e-04   3.76e-04   2.13e-09   6.07e-04  81.4%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  3.66e-04   3.80e-04   2.40e-09   7.46e-04 100.0%
+                          49.1%      50.9%       0.0%
+No paths found.
+No paths found.

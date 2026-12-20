@@ -1,0 +1,17 @@
+  ERROR: Error [Errno 2] No such file or directory: '/home/h18/course/cpu-src/litedram' while executing command Building editable for litedram (pyproject.toml)
+  ERROR: Failed building editable for litedram
+
+[notice] A new release of pip is available: 26.2 -> 26.3
+[notice] To update, run: /home/h18/course/student-mini-v1-cpu-gpu/sources/.venv/bin/python -m pip install --upgrade pip
+error: failed-wheel-build-for-install
+
+× Failed to build installable wheels for some pyproject.toml based projects
+╰─> litedram
+PIP_EXIT=0
+
+[notice] A new release of pip is available: 26.2 -> 26.3
+[notice] To update, run: /home/h18/course/student-mini-v1-cpu-gpu/sources/.venv/bin/python -m pip install --upgrade pip
+--------------------
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ModuleNotFoundError: No module named 'litedram'

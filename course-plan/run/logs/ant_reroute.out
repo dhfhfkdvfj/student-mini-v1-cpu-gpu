@@ -1,0 +1,1 @@
+Terminated                 LOG_DIR=/mnt/c/1/course-plan/run/logs RES=$RES PLAT=$PLAT /opt/ord/bin/openroad -no_init -exit "$TCL" >> "$LOG" 2>&1

@@ -1,0 +1,38 @@
+{
+ "question": "根号5=？",
+ "target": "run-simx",
+ "tokens": [
+  67,
+  69,
+  84,
+  97,
+  90,
+  56,
+  71,
+  51,
+  82,
+  8,
+  4
+ ],
+ "expected_cpu": [
+  67,
+  69,
+  84,
+  97,
+  90,
+  56,
+  71,
+  51,
+  82,
+  8,
+  4
+ ],
+ "match_cpu": true,
+ "rc": 0,
+ "complete": true,
+ "instrs": 1738834,
+ "cycles": 17914216,
+ "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e8e8fbc02cde8d43f7b4f8e77662abf7dc4f53955e2041720a98dd877dbcbbcc",
+ "seconds": 26.1,
+ "text": ":format_string<T ...>, Args&& ...) [with Args = {std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&}; fmt::v9::format_string<T ...> = fmt::v9::basic_format_string<char, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&>]’\n   19 |   ConfigurationError(fmt::format_string<Args...> format_str, Args&&... args) : std::runtime_error(fmt::format(format_str, std::forward<Args>(args)...)){};\n      |                                                                                                   ~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/mnt/d/open-soc-ai-labs-vortex/third_party/ramulator/src/base/param.h:38:121:   required from here\n   38 |         throw ConfigurationError(\"ParamGroup \\\"{}\\\" is not specified for implementation \\\"{}\\\".\", group_name, _impl_name);\n      |                                                                                                                         ^\n/mnt/d/open-soc-ai-labs-vortex/third_party/ramulator/ext/spdlog/include/spdlog/fmt/bundled/core.h:1735:15: warning: possibly dangling reference to a temporary [-Wdangling-reference]\n 1735 |   const auto& arg = arg_mapper<Context>().map(FMT_FORWARD(val));\n      |               ^~~\n/mnt/d/open-soc-ai-labs-vortex/third_party/ramulator/ext/spdlog/include/spdlog/fmt/bundled/core.h:1735:21: note: ‘fmt::v9::detail::arg_mapper<fmt::v9::basic_format_context<fmt::v9::appender, char> >’ temporary created here\n 1735 |   const auto& arg = arg_mapper<Context>().map(FMT_FORWARD(val));\n      |                     ^~~~~~~~~~~~~~~~~~~~~\nCHIP info [TID 625] [1797272351.496834871] : CHIP_PLATFORM=0\nCHIP info [TID 625] [1797272351.496918830] : CHIP_DEVICE_TYPE=gpu\nCHIP info [TID 625] [1797272351.496922096] : CHIP_DEVICE=0\nCHIP info [TID 625] [1797272351.496925012] : CHIP_BE=default\nCHIP info [TID 625] [1797272351.496925843] : CHIP_DUMP_SPIRV=off\nCHIP info [TID 625] [1797272351.496926484] : CHIP_RTC_SAVE_TEMPS=off\nCHIP info [TID 625] [1797272351.496928478] : CHIP_JIT_FLAGS_OVERRIDE=\nCHIP info [TID 625] [1797272351.496929440] : CHIP_L0_COLLECT_EVENTS_TIMEOUT=0\nCHIP info [TID 625] [1797272351.496931805] : CHIP_L0_EVENT_TIMEOUT=0\nCHIP info [TID 625] [1797272351.496932496] : CHIP_SKIP_UNINIT=off\nCHIP info [TID 625] [1797272351.496933207] : CHIP_LAZY_JIT=on\nCHIP info [TID 625] [1797272351.496933959] : CHIP_OCL_DISABLE_QUEUE_PROFILING=off\nCHIP info [TID 625] [1797272351.496934670] : CHIP_OCL_USE_ALLOC_STRATEGY=off\nCHIP info [TID 625] [1797272351.496935522] : CHIP_MODULE_CACHE_DIR=/home/h18/.cache/chipStar\nCHIP info [TID 625] [1797272351.496936213] : CHIP_DUMP_PROCESSED_SPIRV=off\nCHIP debug [TID 625] [1797272351.497111435] : CHIPDriver Initialize\nCHIP debug [TID 625] [1797272351.497130782] : CHIPBE=default... trying OpenCL Backend\nCHIP info [TID 625] [1797272351.837892662] : OpenCL Devices of type gpu with SPIR-V_1 support across all platforms:\nPlatform 0: Vortex OpenGPU  is supported.\n\nCHIP warning [TID 625] [1797272351.839801635] : The device might not support subgroup size 32, warp-size sensitive kernels might not work correctly.\nCHIP info [TID 625] [1797272351.847156430] : No rtdevlib imports, building directly\nwarning: overriding the module target triple with riscv32-unknown-unknown-elf [-Woverride-module]\n1 warning generated.\nCHIP info [TID 625] [1797272353.901580481] : Program LOG for device #0:Vortex OpenGPU:\n\n\nCHIP info [TID 625] [1797272353.901983345] : Kernel compilation took 2.05537 seconds\nCHIP info [TID 625] [1797272353.902017440] : Module compilation took 2055451 microseconds\nCHIP info [TID 625] [1797272353.902039412] : initDeviceHeap() device_heap: 0x0\nCHIP info [TID 625] [1797272353.902065732] : initDeviceHeap() allocated init_device_heap_ptr: 0x10880\nCHIP debug [TID 625] [1797272360.670536010] : Uninitializing CHIP...\n"
+}

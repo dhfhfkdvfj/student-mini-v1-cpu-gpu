@@ -1,0 +1,22 @@
+== WORST SETUP ==
+worst slack -30.64
+== WORST HOLD ==
+worst slack -3.41
+== HOLD PATHS ==
+Startpoint                           Endpoint                                Slack
+---------------------------------------------------------------------------------
+build_soc_coursesimsoc_int_rst$_DFF_P_/Q (sky130_fd_sc_hd__dfrtp_1) litex_p123_actcache_top.u_dispatcher.u_descriptor.descriptor_q[158]$_DFFE_PP0P_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    0.871
+build_soc_coursesimsoc_int_rst$_DFF_P_/Q (sky130_fd_sc_hd__dfrtp_1) litex_p123_actcache_top.u_dispatcher.descriptor_q[158]$_DFFE_PP0P_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    0.872
+serial_sink_data[0] (input)          storage_1[4][0]$_DFFE_PP_/D (sky130_fd_sc_hd__edfxtp_1)   -3.409
+serial_sink_data[7] (input)          storage_1[5][7]$_DFFE_PP_/D (sky130_fd_sc_hd__edfxtp_1)   -3.399
+
+== SETUP PATHS ==
+Startpoint                           Endpoint                                Slack
+---------------------------------------------------------------------------------
+build_soc_coursesimsoc_int_rst$_DFF_P_/Q (sky130_fd_sc_hd__dfrtp_1) litex_p123_actcache_top.u_p1.u_core.selected_tokens_o[272]$_DFFE_PP0P_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    5.473
+litex_p123_actcache_top.u_p3.intermediate_scale_q[4]$_DFFE_PP0P_/Q (sky130_fd_sc_hd__dfrtp_1) litex_p123_actcache_top.u_p3.u_core.status_q[2]$_DFFE_PP0P_/D (sky130_fd_sc_hd__dfrtp_1)  -30.639
+
+== HOLDS VIOLATING COUNT ==
+Error: sta_indep3.tcl line 15, -format endpoint not recognized.
+rc=0
+11:55:15

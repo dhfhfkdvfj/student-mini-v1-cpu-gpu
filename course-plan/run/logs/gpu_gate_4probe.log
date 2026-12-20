@@ -1,0 +1,5 @@
+ordinals=4 todo=3 workers=4
+[1/3] ord=0 complete=True cycles=101398 elapsed=61.09s
+[2/3] ord=4 complete=True cycles=102050 elapsed=61.45s
+[3/3] ord=3 complete=True cycles=109359 elapsed=65.85s
+PROBE_RC=True

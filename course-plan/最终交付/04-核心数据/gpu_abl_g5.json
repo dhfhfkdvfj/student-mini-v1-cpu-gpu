@@ -1,0 +1,571 @@
+{
+ "variant": "g5",
+ "desc": "revert G5 dot() dual accumulator (back to single sum)",
+ "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/3102c1808b40948741c7cd608e108c3be1024d22f82c28d3ca66cb2604a79911",
+ "ordinals": 100,
+ "complete": 100,
+ "missing": [],
+ "ops": {
+  "p1": {
+   "n": 33,
+   "variant_cycles": 3243166,
+   "base_cycles": 3530242,
+   "opt_cycles": 3250164,
+   "geo_vs_opt": 0.9965131528761244,
+   "geo_vs_base": 0.9316228352918113,
+   "pct_vs_opt": -0.34868471238755916,
+   "pct_vs_base": -6.837716470818867,
+   "identical_to_opt": false
+  },
+  "p2": {
+   "n": 34,
+   "variant_cycles": 3394231,
+   "base_cycles": 4227262,
+   "opt_cycles": 3402825,
+   "geo_vs_opt": 0.9962290573923186,
+   "geo_vs_base": 0.8400129099301985,
+   "pct_vs_opt": -0.37709426076814045,
+   "pct_vs_base": -15.99870900698015,
+   "identical_to_opt": false
+  },
+  "p3": {
+   "n": 33,
+   "variant_cycles": 6714856,
+   "base_cycles": 10890641,
+   "opt_cycles": 6779652,
+   "geo_vs_opt": 0.9906213437881908,
+   "geo_vs_base": 0.683222645201695,
+   "pct_vs_opt": -0.9378656211809222,
+   "pct_vs_base": -31.677735479830503,
+   "identical_to_opt": false
+  },
+  "all": {
+   "n": 100,
+   "variant_cycles": 13352253,
+   "base_cycles": 18648145,
+   "opt_cycles": 13432641,
+   "geo_vs_opt": 0.9944685794570434,
+   "geo_vs_base": 0.8119177037393661,
+   "pct_vs_opt": -0.5531420542956633,
+   "pct_vs_base": -18.808229626063387,
+   "identical_to_opt": false
+  }
+ },
+ "records": {
+  "0": {
+   "cycles": 93004,
+   "instructions": 8543,
+   "device_fault": 0
+  },
+  "10": {
+   "cycles": 107761,
+   "instructions": 9999,
+   "device_fault": 0
+  },
+  "20": {
+   "cycles": 110166,
+   "instructions": 10221,
+   "device_fault": 0
+  },
+  "30": {
+   "cycles": 188755,
+   "instructions": 18332,
+   "device_fault": 0
+  },
+  "40": {
+   "cycles": 190544,
+   "instructions": 18488,
+   "device_fault": 0
+  },
+  "50": {
+   "cycles": 96520,
+   "instructions": 8856,
+   "device_fault": 0
+  },
+  "60": {
+   "cycles": 110503,
+   "instructions": 10252,
+   "device_fault": 0
+  },
+  "70": {
+   "cycles": 93013,
+   "instructions": 8544,
+   "device_fault": 0
+  },
+  "80": {
+   "cycles": 110166,
+   "instructions": 10221,
+   "device_fault": 0
+  },
+  "90": {
+   "cycles": 110166,
+   "instructions": 10221,
+   "device_fault": 0
+  },
+  "100": {
+   "cycles": 217893,
+   "instructions": 21107,
+   "device_fault": 0
+  },
+  "110": {
+   "cycles": 25429,
+   "instructions": 1720,
+   "device_fault": 0
+  },
+  "120": {
+   "cycles": 57412,
+   "instructions": 4676,
+   "device_fault": 0
+  },
+  "130": {
+   "cycles": 122268,
+   "instructions": 11500,
+   "device_fault": 0
+  },
+  "140": {
+   "cycles": 119908,
+   "instructions": 11252,
+   "device_fault": 0
+  },
+  "150": {
+   "cycles": 121088,
+   "instructions": 11376,
+   "device_fault": 0
+  },
+  "160": {
+   "cycles": 108692,
+   "instructions": 10068,
+   "device_fault": 0
+  },
+  "170": {
+   "cycles": 108324,
+   "instructions": 10028,
+   "device_fault": 0
+  },
+  "180": {
+   "cycles": 110582,
+   "instructions": 10259,
+   "device_fault": 0
+  },
+  "190": {
+   "cycles": 110591,
+   "instructions": 10260,
+   "device_fault": 0
+  },
+  "200": {
+   "cycles": 110582,
+   "instructions": 10259,
+   "device_fault": 0
+  },
+  "210": {
+   "cycles": 110591,
+   "instructions": 10260,
+   "device_fault": 0
+  },
+  "220": {
+   "cycles": 110274,
+   "instructions": 10233,
+   "device_fault": 0
+  },
+  "230": {
+   "cycles": 110274,
+   "instructions": 10233,
+   "device_fault": 0
+  },
+  "240": {
+   "cycles": 26333,
+   "instructions": 1785,
+   "device_fault": 0
+  },
+  "250": {
+   "cycles": 26333,
+   "instructions": 1785,
+   "device_fault": 0
+  },
+  "260": {
+   "cycles": 26333,
+   "instructions": 1785,
+   "device_fault": 0
+  },
+  "270": {
+   "cycles": 26333,
+   "instructions": 1785,
+   "device_fault": 0
+  },
+  "280": {
+   "cycles": 26333,
+   "instructions": 1785,
+   "device_fault": 0
+  },
+  "290": {
+   "cycles": 26497,
+   "instructions": 1800,
+   "device_fault": 0
+  },
+  "300": {
+   "cycles": 110166,
+   "instructions": 10221,
+   "device_fault": 0
+  },
+  "310": {
+   "cycles": 110166,
+   "instructions": 10221,
+   "device_fault": 0
+  },
+  "320": {
+   "cycles": 110166,
+   "instructions": 10221,
+   "device_fault": 0
+  },
+  "330": {
+   "cycles": 100382,
+   "instructions": 9321,
+   "device_fault": 0
+  },
+  "340": {
+   "cycles": 107371,
+   "instructions": 9981,
+   "device_fault": 0
+  },
+  "350": {
+   "cycles": 109452,
+   "instructions": 10257,
+   "device_fault": 0
+  },
+  "360": {
+   "cycles": 115858,
+   "instructions": 10862,
+   "device_fault": 0
+  },
+  "370": {
+   "cycles": 137609,
+   "instructions": 13113,
+   "device_fault": 0
+  },
+  "380": {
+   "cycles": 119988,
+   "instructions": 11300,
+   "device_fault": 0
+  },
+  "390": {
+   "cycles": 120913,
+   "instructions": 11401,
+   "device_fault": 0
+  },
+  "400": {
+   "cycles": 137609,
+   "instructions": 13113,
+   "device_fault": 0
+  },
+  "410": {
+   "cycles": 115858,
+   "instructions": 10862,
+   "device_fault": 0
+  },
+  "420": {
+   "cycles": 115858,
+   "instructions": 10862,
+   "device_fault": 0
+  },
+  "430": {
+   "cycles": 25429,
+   "instructions": 1720,
+   "device_fault": 0
+  },
+  "440": {
+   "cycles": 26481,
+   "instructions": 1791,
+   "device_fault": 0
+  },
+  "450": {
+   "cycles": 69332,
+   "instructions": 5972,
+   "device_fault": 0
+  },
+  "460": {
+   "cycles": 134188,
+   "instructions": 12796,
+   "device_fault": 0
+  },
+  "470": {
+   "cycles": 134188,
+   "instructions": 12796,
+   "device_fault": 0
+  },
+  "480": {
+   "cycles": 134188,
+   "instructions": 12796,
+   "device_fault": 0
+  },
+  "490": {
+   "cycles": 118798,
+   "instructions": 11174,
+   "device_fault": 0
+  },
+  "500": {
+   "cycles": 116205,
+   "instructions": 10898,
+   "device_fault": 0
+  },
+  "510": {
+   "cycles": 116274,
+   "instructions": 10900,
+   "device_fault": 0
+  },
+  "520": {
+   "cycles": 116283,
+   "instructions": 10901,
+   "device_fault": 0
+  },
+  "530": {
+   "cycles": 116274,
+   "instructions": 10900,
+   "device_fault": 0
+  },
+  "540": {
+   "cycles": 116283,
+   "instructions": 10901,
+   "device_fault": 0
+  },
+  "550": {
+   "cycles": 115966,
+   "instructions": 10874,
+   "device_fault": 0
+  },
+  "560": {
+   "cycles": 115966,
+   "instructions": 10874,
+   "device_fault": 0
+  },
+  "570": {
+   "cycles": 26704,
+   "instructions": 1813,
+   "device_fault": 0
+  },
+  "580": {
+   "cycles": 26704,
+   "instructions": 1813,
+   "device_fault": 0
+  },
+  "590": {
+   "cycles": 26704,
+   "instructions": 1813,
+   "device_fault": 0
+  },
+  "600": {
+   "cycles": 26704,
+   "instructions": 1813,
+   "device_fault": 0
+  },
+  "610": {
+   "cycles": 26704,
+   "instructions": 1813,
+   "device_fault": 0
+  },
+  "620": {
+   "cycles": 26868,
+   "instructions": 1828,
+   "device_fault": 0
+  },
+  "630": {
+   "cycles": 115858,
+   "instructions": 10862,
+   "device_fault": 0
+  },
+  "640": {
+   "cycles": 115858,
+   "instructions": 10862,
+   "device_fault": 0
+  },
+  "650": {
+   "cycles": 115858,
+   "instructions": 10862,
+   "device_fault": 0
+  },
+  "660": {
+   "cycles": 147600,
+   "instructions": 13747,
+   "device_fault": 0
+  },
+  "670": {
+   "cycles": 265534,
+   "instructions": 25504,
+   "device_fault": 0
+  },
+  "680": {
+   "cycles": 265552,
+   "instructions": 25505,
+   "device_fault": 0
+  },
+  "690": {
+   "cycles": 265552,
+   "instructions": 25505,
+   "device_fault": 0
+  },
+  "700": {
+   "cycles": 265552,
+   "instructions": 25505,
+   "device_fault": 0
+  },
+  "710": {
+   "cycles": 244098,
+   "instructions": 23168,
+   "device_fault": 0
+  },
+  "720": {
+   "cycles": 265534,
+   "instructions": 25504,
+   "device_fault": 0
+  },
+  "730": {
+   "cycles": 265534,
+   "instructions": 25504,
+   "device_fault": 0
+  },
+  "740": {
+   "cycles": 265534,
+   "instructions": 25504,
+   "device_fault": 0
+  },
+  "750": {
+   "cycles": 265913,
+   "instructions": 25541,
+   "device_fault": 0
+  },
+  "760": {
+   "cycles": 26106,
+   "instructions": 1764,
+   "device_fault": 0
+  },
+  "770": {
+   "cycles": 25548,
+   "instructions": 1726,
+   "device_fault": 0
+  },
+  "780": {
+   "cycles": 265913,
+   "instructions": 25541,
+   "device_fault": 0
+  },
+  "790": {
+   "cycles": 265913,
+   "instructions": 25541,
+   "device_fault": 0
+  },
+  "800": {
+   "cycles": 265913,
+   "instructions": 25541,
+   "device_fault": 0
+  },
+  "810": {
+   "cycles": 265913,
+   "instructions": 25541,
+   "device_fault": 0
+  },
+  "820": {
+   "cycles": 265534,
+   "instructions": 25504,
+   "device_fault": 0
+  },
+  "830": {
+   "cycles": 265534,
+   "instructions": 25504,
+   "device_fault": 0
+  },
+  "840": {
+   "cycles": 265950,
+   "instructions": 25542,
+   "device_fault": 0
+  },
+  "850": {
+   "cycles": 265959,
+   "instructions": 25543,
+   "device_fault": 0
+  },
+  "860": {
+   "cycles": 265950,
+   "instructions": 25542,
+   "device_fault": 0
+  },
+  "870": {
+   "cycles": 265959,
+   "instructions": 25543,
+   "device_fault": 0
+  },
+  "880": {
+   "cycles": 265642,
+   "instructions": 25516,
+   "device_fault": 0
+  },
+  "890": {
+   "cycles": 265642,
+   "instructions": 25516,
+   "device_fault": 0
+  },
+  "900": {
+   "cycles": 26600,
+   "instructions": 1801,
+   "device_fault": 0
+  },
+  "910": {
+   "cycles": 26600,
+   "instructions": 1801,
+   "device_fault": 0
+  },
+  "920": {
+   "cycles": 26600,
+   "instructions": 1801,
+   "device_fault": 0
+  },
+  "930": {
+   "cycles": 26600,
+   "instructions": 1801,
+   "device_fault": 0
+  },
+  "940": {
+   "cycles": 26600,
+   "instructions": 1801,
+   "device_fault": 0
+  },
+  "950": {
+   "cycles": 27375,
+   "instructions": 1861,
+   "device_fault": 0
+  },
+  "960": {
+   "cycles": 265534,
+   "instructions": 25504,
+   "device_fault": 0
+  },
+  "970": {
+   "cycles": 265534,
+   "instructions": 25504,
+   "device_fault": 0
+  },
+  "980": {
+   "cycles": 265534,
+   "instructions": 25504,
+   "device_fault": 0
+  },
+  "990": {
+   "cycles": 249516,
+   "instructions": 24759,
+   "device_fault": 0
+  }
+ },
+ "compare_keys": [
+  "base_cycles",
+  "base_fault",
+  "base_instr",
+  "identical",
+  "operator",
+  "opt_cycles",
+  "opt_fault",
+  "opt_instr",
+  "ordinal",
+  "ratio"
+ ],
+ "output_identical": 100,
+ "output_mismatch": [],
+ "outputs_checked": 100
+}

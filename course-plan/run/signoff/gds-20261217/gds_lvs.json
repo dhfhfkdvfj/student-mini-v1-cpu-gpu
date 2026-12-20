@@ -1,0 +1,102 @@
+{
+ "generated": "2026-12-17T05:46:13Z",
+ "gds": {
+  "cpu": {
+   "top_cell": "cpu_student_mini_physical_top_asic",
+   "cells": 228,
+   "top_instances": 3306825,
+   "bbox_dbu": [
+    0,
+    0,
+    5200000,
+    4600000
+   ],
+   "dbu": 0.0009999999999999998,
+   "bbox_um": [
+    0.0,
+    0.0,
+    5200.0,
+    4600.0
+   ],
+   "path": "/home/h18/sta-tmp/gds/cpu_top.gds",
+   "bytes": 301692028,
+   "sha256": "ac5f1e4c82ad65f0cdf36afe98330fd571ef87121b4f1b5fd06ff08209700d2a",
+   "def_components": 2077278,
+   "empty_macro_cells": [
+    "student_mini_cpu_rom_bank_00..24",
+    "vortex_sp_32x1024_w4"
+   ],
+   "note": "由包内 physical/cpu/top/6_final.def.gz + sky130 标准单元 GDS + abstract LEF 用 ORFS util/def2stream.py 重构；宏单元为空占位（无宏内部版图；发包方原始 GDS 仍然缺失）"
+  },
+  "gpu": {
+   "top_cell": "vortex_physical_top",
+   "cells": 32,
+   "top_instances": 319386,
+   "bbox_dbu": [
+    -500,
+    0,
+    7400000,
+    7400000
+   ],
+   "dbu": 0.0009999999999999998,
+   "bbox_um": [
+    -0.5,
+    0.0,
+    7400.0,
+    7400.0
+   ],
+   "path": "/home/h18/sta-tmp/gds/gpu_top.gds",
+   "bytes": 34141506,
+   "sha256": "fdaf6491a9f991611009e5436e67e42e64b5dff948a55bd74507351733c07b09",
+   "def_components": 217740,
+   "empty_macro_cells": [
+    "vortex_physical_top_q0",
+    "vortex_physical_top_q1",
+    "vortex_physical_top_q2",
+    "vortex_physical_top_q3"
+   ],
+   "note": "由包内 physical/gpu/top/6_final.def.gz + sky130 标准单元 GDS + 4 象限 abstract LEF 重构；4 个象限宏单元为空占位（无宏内部版图）"
+  }
+ },
+ "drc": {
+  "gpu_top": {
+   "deck": "/home/h18/orfs/flow/platforms/sky130hd/drc/sky130hd_drc.py",
+   "feol": false,
+   "violations": 0,
+   "elapsed": "3:49.13",
+   "peak_rss_kb": 6893304,
+   "report": "/home/h18/sta-tmp/gds/gpu_drc.lyrdb",
+   "log": "/home/h18/sta-tmp/gds/gpu_drc.log",
+   "log_tail": "\tSwaps: 0\n\tFile system inputs: 448\n\tFile system outputs: 64\n\tSocket messages sent: 0\n\tSocket messages received: 0\n\tSignals delivered: 0\n\tPage size (bytes): 4096\n\tExit status: 0",
+   "scope": "顶层标准单元/布线 BEOL；4 个象限宏单元为空，宏内部未检查；FEOL 规则关闭"
+  },
+  "cpu_top": {
+   "deck": "/home/h18/orfs/flow/platforms/sky130hd/drc/sky130hd_drc.py",
+   "feol": false,
+   "status": "failed_bad_alloc",
+   "rc": 1,
+   "seconds": 362,
+   "violations": null,
+   "memory_limit_kb": 9500000,
+   "error": "RuntimeError: std::bad_alloc in Edges.with_length (klayout_drc.py:664, sky130hd_drc.py:845)",
+   "log": "/home/h18/sta-tmp/gds/cpu_drc.log",
+   "scope": "顶层标准单元/布线 BEOL；25 ROM bank + SRAM 宏单元为空，宏内部未检查；FEOL 规则关闭"
+  }
+ },
+ "lvs": {
+  "gpu_top": {
+   "log": "/home/h18/sta-tmp/gds/gpu_lvs.log",
+   "report": "/home/h18/sta-tmp/gds/gpu_lvs.lvsdb",
+   "match": false,
+   "completed": true,
+   "seconds": 1253,
+   "report_bytes": 163719110,
+   "log_tail": "   13.4s Flatten schematic circuit (no layout): SKY130_FD_SC_HD__XOR2_4\n   13.4s Flatten schematic circuit (no layout): SKY130_FD_SC_HD__XOR3_1\n   13.4s Flatten schematic circuit (no layout): SKY130_FD_SC_HD__XOR3_2\n   13.4s Flatten schematic circuit (no layout): SKY130_FD_SC_HD__XOR3_4\n 1247.2s Writing LVS database: /home/h18/sta-tmp/gds/gpu_lvs.lvsdb ..\nERROR : Netlists don't match",
+   "note": "OpenROAD write_cdl 从 DEF 生成顶层 CDL（15.5 MB，含 4 象限黑盒子电路 stub）；GDS 中象限单元为空 ⇒ 版图/原理图网表不可比，结果 Netlists don't match"
+  },
+  "cpu_top": {
+   "attempted": false,
+   "note": "CPU 顶层 301 MB GDS / 3.31M 实例，LVS 未在本轮尝试（GPU 单次 LVS 已耗时 >14 min 未完成）"
+  }
+ }
+}

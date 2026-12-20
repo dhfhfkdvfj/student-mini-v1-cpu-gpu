@@ -1,0 +1,3 @@
+violation type: Metal Spacing
+	srcs: net:litex_p123_actcache_top.u_p1.u_core.u_topk.token_q\[6\]\[5\] net:net228709
+	bbox = (4114.0800, 3344.4000) - (4114.1750, 3344.4800) on Layer met1

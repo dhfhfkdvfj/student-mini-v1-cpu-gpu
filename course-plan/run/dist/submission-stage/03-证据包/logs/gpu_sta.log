@@ -1,0 +1,355 @@
+OpenSTA 2.3.1 4f13a213e1 Copyright (c) 2021, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 229361, instance ANTENNA_1 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 229366, net ANTENNA_1 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 229397, net ANTENNA_1 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 229515, instance ANTENNA_41 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 229520, net ANTENNA_41 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 229551, net ANTENNA_41 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 230079, net ANTENNA_9 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 230159, net ANTENNA_16 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 230548, net ANTENNA_11 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 230853, net ANTENNA_5 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 231091, net ANTENNA_18 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 231825, net ANTENNA_6 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 250149, net ANTENNA_10 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 250563, net ANTENNA_8 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 250594, net ANTENNA_12 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 250674, net ANTENNA_4 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 250704, net ANTENNA_2 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 250766, net ANTENNA_13 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 250845, net ANTENNA_4 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 251070, net ANTENNA_14 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 251101, net ANTENNA_10 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267709, instance ANTENNA_16 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267710, instance ANTENNA_27 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267711, instance ANTENNA_38 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267712, instance ANTENNA_14 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267713, instance ANTENNA_25 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267714, instance ANTENNA_36 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267716, instance ANTENNA_13 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267717, instance ANTENNA_24 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267718, instance ANTENNA_35 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267719, instance ANTENNA_4 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267720, instance ANTENNA_26 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267721, instance ANTENNA_37 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267722, instance ANTENNA_2 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267723, instance ANTENNA_28 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267724, instance ANTENNA_39 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267725, instance ANTENNA_8 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267726, instance ANTENNA_19 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267727, instance ANTENNA_30 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267728, instance ANTENNA_10 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267729, instance ANTENNA_21 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267730, instance ANTENNA_32 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267731, instance ANTENNA_12 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267732, instance ANTENNA_23 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267733, instance ANTENNA_34 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267734, instance ANTENNA_6 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267735, instance ANTENNA_15 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267736, instance ANTENNA_17 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267737, instance ANTENNA_5 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267738, instance ANTENNA_7 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267739, instance ANTENNA_3 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267740, instance ANTENNA_11 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267741, instance ANTENNA_22 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267742, instance ANTENNA_33 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267743, instance ANTENNA_9 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267744, instance ANTENNA_20 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267745, instance ANTENNA_31 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267746, instance ANTENNA_18 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267747, instance ANTENNA_29 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267748, instance ANTENNA_40 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267752, net ANTENNA_16 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267753, net ANTENNA_27 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267754, net ANTENNA_38 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267755, net ANTENNA_14 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267756, net ANTENNA_25 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267757, net ANTENNA_36 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267759, net ANTENNA_13 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267760, net ANTENNA_24 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267761, net ANTENNA_35 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267762, net ANTENNA_4 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267763, net ANTENNA_26 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267764, net ANTENNA_37 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267765, net ANTENNA_2 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267766, net ANTENNA_28 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267767, net ANTENNA_39 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267768, net ANTENNA_8 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267769, net ANTENNA_19 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267770, net ANTENNA_30 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267771, net ANTENNA_10 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267772, net ANTENNA_21 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267773, net ANTENNA_32 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267774, net ANTENNA_12 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267775, net ANTENNA_23 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267776, net ANTENNA_34 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267777, net ANTENNA_6 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267778, net ANTENNA_15 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267779, net ANTENNA_17 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267780, net ANTENNA_5 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267781, net ANTENNA_7 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267782, net ANTENNA_3 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267783, net ANTENNA_11 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267784, net ANTENNA_22 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267785, net ANTENNA_33 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267786, net ANTENNA_9 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267787, net ANTENNA_20 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267788, net ANTENNA_31 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267789, net ANTENNA_18 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267790, net ANTENNA_29 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267791, net ANTENNA_40 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267836, net ANTENNA_11 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267841, net ANTENNA_5 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267845, net ANTENNA_18 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267849, net ANTENNA_6 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267854, net ANTENNA_9 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267857, net ANTENNA_16 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267865, net ANTENNA_10 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267868, net ANTENNA_8 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267870, net ANTENNA_12 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267872, net ANTENNA_4 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267874, net ANTENNA_2 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267876, net ANTENNA_13 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267881, net ANTENNA_4 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267885, net ANTENNA_14 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267888, net ANTENNA_10 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267907, net ANTENNA_40 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267909, net ANTENNA_29 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267910, net ANTENNA_18 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267912, net ANTENNA_31 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267914, net ANTENNA_20 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267915, net ANTENNA_9 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267917, net ANTENNA_33 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267919, net ANTENNA_22 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267920, net ANTENNA_11 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267922, net ANTENNA_3 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267924, net ANTENNA_7 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267925, net ANTENNA_5 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267926, net ANTENNA_40 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267936, net ANTENNA_17 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267938, net ANTENNA_15 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267939, net ANTENNA_6 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267941, net ANTENNA_34 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267943, net ANTENNA_23 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267944, net ANTENNA_12 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267946, net ANTENNA_32 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267948, net ANTENNA_21 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267949, net ANTENNA_10 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267951, net ANTENNA_30 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267953, net ANTENNA_19 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267954, net ANTENNA_8 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267956, net ANTENNA_39 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267958, net ANTENNA_28 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267959, net ANTENNA_2 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267961, net ANTENNA_37 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267963, net ANTENNA_26 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267964, net ANTENNA_4 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267966, net ANTENNA_35 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267968, net ANTENNA_24 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267969, net ANTENNA_13 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267972, net ANTENNA_36 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267974, net ANTENNA_25 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267975, net ANTENNA_14 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267977, net ANTENNA_38 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267979, net ANTENNA_27 not found.
+Warning: /mnt/c/1/course-plan/run/signoff/gpu_final.spef line 267980, net ANTENNA_16 not found.
+CLOCKS=_f007065726650000_p_Clock _3009065726650000_p_Clock
+WNS_SETUP=-0.04149924965574758
+WNS_HOLD=0.48473804120459646
+Startpoint: vortex_physical_top_q2_inst
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: vortex_physical_top_q2_inst
+          (positive level-sensitive latch clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   1.4667    1.4667   clock network delay (propagated)
+   0.0000    1.4667 ^ vortex_physical_top_q2_inst/clk_i (vortex_physical_top_q2)
+   4.7096    6.1763 ^ vortex_physical_top_q2_inst/part__054304_ (vortex_physical_top_q2)
+   0.4488    6.6251 ^ vortex_physical_top_q3_inst/part_net113625 (vortex_physical_top_q3)
+   0.2873    6.9124 ^ place87/X (sky130_fd_sc_hd__buf_12)
+   0.0174    6.9298 ^ vortex_physical_top_q2_inst/part_net113625 (vortex_physical_top_q2)
+             6.9298   data arrival time
+
+   5.0000    5.0000   clock core_clock (fall edge)
+   1.4010    6.4010   clock network delay (propagated)
+   0.0000    6.4010   clock reconvergence pessimism
+             6.4010 v vortex_physical_top_q2_inst/clk_i (vortex_physical_top_q2)
+   0.4873    6.8883   time borrowed from endpoint
+             6.8883   data required time
+-------------------------------------------------------------
+             6.8883   data required time
+            -6.9298   data arrival time
+-------------------------------------------------------------
+            -0.0415   slack (VIOLATED)
+
+Time Borrowing Information
+----------------------------------------------
+core_clock nominal pulse width          5.0000
+clock latency difference                0.0657
+library setup time                     -4.5784
+----------------------------------------------
+max time borrow                         0.4873
+actual time borrow                      0.4873
+----------------------------------------------
+
+
+Startpoint: vortex_physical_top_q3_inst
+            (falling edge-triggered flip-flop clocked by core_clock)
+Endpoint: vortex_physical_top_q2_inst
+          (positive level-sensitive latch clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   5.0000    5.0000   clock core_clock (fall edge)
+   1.3810    6.3810   clock network delay (propagated)
+   0.0000    6.3810 v vortex_physical_top_q3_inst/clk_i (vortex_physical_top_q3)
+   4.9777   11.3588 ^ vortex_physical_top_q3_inst/part_net116155 (vortex_physical_top_q3)
+   0.0008   11.3596 ^ vortex_physical_top_q2_inst/part_net116155 (vortex_physical_top_q2)
+            11.3596   data arrival time
+
+   5.0000    5.0000   clock core_clock (fall edge)
+   1.4010    6.4010   clock network delay (propagated)
+   0.0000    6.4010   clock reconvergence pessimism
+             6.4010 v vortex_physical_top_q2_inst/clk_i (vortex_physical_top_q2)
+   4.9585   11.3596   time borrowed from endpoint
+            11.3596   data required time
+-------------------------------------------------------------
+            11.3596   data required time
+           -11.3596   data arrival time
+-------------------------------------------------------------
+             0.0000   slack (MET)
+
+Time Borrowing Information
+----------------------------------------------
+core_clock nominal pulse width          5.0000
+clock latency difference                0.0657
+library setup time                      1.6013
+----------------------------------------------
+max time borrow                         6.6669
+actual time borrow                      4.9585
+----------------------------------------------
+
+
+Startpoint: vortex_physical_top_q0_inst
+            (positive level-sensitive latch clocked by core_clock)
+Endpoint: busy_o (output port clocked by io_clock)
+Path Group: io_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   1.7405    1.7405   clock network delay (propagated)
+   4.6691    6.4096   time given to startpoint
+   0.0000    6.4096 v vortex_physical_top_q0_inst/part_net117415 (vortex_physical_top_q0)
+   3.3291    9.7387 v vortex_physical_top_q0_inst/busy_o (vortex_physical_top_q0)
+   0.0001    9.7387 v busy_o (out)
+             9.7387   data arrival time
+
+  10.0000   10.0000   clock io_clock (rise edge)
+   4.5000   14.5000   clock network delay (ideal)
+   0.0000   14.5000   clock reconvergence pessimism
+  -0.5000   14.0000   output external delay
+            14.0000   data required time
+-------------------------------------------------------------
+            14.0000   data required time
+            -9.7387   data arrival time
+-------------------------------------------------------------
+             4.2613   slack (MET)
+
+
+Startpoint: vortex_physical_top_q0_inst
+            (positive level-sensitive latch clocked by core_clock)
+Endpoint: host_cmd_ready_o (output port clocked by io_clock)
+Path Group: io_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   1.7405    1.7405   clock network delay (propagated)
+   4.6691    6.4096   time given to startpoint
+   0.0000    6.4096 v vortex_physical_top_q0_inst/part_net117415 (vortex_physical_top_q0)
+   3.1473    9.5568 ^ vortex_physical_top_q0_inst/host_cmd_ready_o (vortex_physical_top_q0)
+   0.0001    9.5569 ^ host_cmd_ready_o (out)
+             9.5569   data arrival time
+
+  10.0000   10.0000   clock io_clock (rise edge)
+   4.5000   14.5000   clock network delay (ideal)
+   0.0000   14.5000   clock reconvergence pessimism
+  -0.5000   14.0000   output external delay
+            14.0000   data required time
+-------------------------------------------------------------
+            14.0000   data required time
+            -9.5569   data arrival time
+-------------------------------------------------------------
+             4.4431   slack (MET)
+
+
+Startpoint: vortex_physical_top_q3_inst
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: vortex_physical_top_q2_inst
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   1.4336    1.4336   clock network delay (propagated)
+   0.0000    1.4336 ^ vortex_physical_top_q3_inst/clk_i (vortex_physical_top_q3)
+   2.9294    4.3630 v vortex_physical_top_q3_inst/part_net120917 (vortex_physical_top_q3)
+   0.0003    4.3633 v vortex_physical_top_q2_inst/part_net120917 (vortex_physical_top_q2)
+             4.3633   data arrival time
+
+   0.0000    0.0000   clock core_clock (rise edge)
+   1.4667    1.4667   clock network delay (propagated)
+   0.0000    1.4667   clock reconvergence pessimism
+             1.4667 ^ vortex_physical_top_q2_inst/clk_i (vortex_physical_top_q2)
+   2.4118    3.8785   library hold time
+             3.8785   data required time
+-------------------------------------------------------------
+             3.8785   data required time
+            -4.3633   data arrival time
+-------------------------------------------------------------
+             0.4847   slack (MET)
+
+
+Startpoint: vortex_physical_top_q0_inst
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: mem_req_data_o[554] (output port clocked by io_clock)
+Path Group: io_clock
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   1.7405    1.7405   clock network delay (propagated)
+   0.0000    1.7405 ^ vortex_physical_top_q0_inst/clk_i (vortex_physical_top_q0)
+   3.5956    5.3360 v vortex_physical_top_q0_inst/mem_req_data_o[554] (vortex_physical_top_q0)
+   0.0001    5.3361 v mem_req_data_o[554] (out)
+             5.3361   data arrival time
+
+   0.0000    0.0000   clock io_clock (rise edge)
+   4.5000    4.5000   clock network delay (ideal)
+   0.0000    4.5000   clock reconvergence pessimism
+  -0.5000    4.0000   output external delay
+             4.0000   data required time
+-------------------------------------------------------------
+             4.0000   data required time
+            -5.3361   data arrival time
+-------------------------------------------------------------
+             1.3361   slack (MET)
+
+

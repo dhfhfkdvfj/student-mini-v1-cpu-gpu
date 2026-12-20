@@ -1,0 +1,1335 @@
+{
+  "status": "CPU_VECTORLESS_COMPARISON_PASS",
+  "method": "uniform activity estimate on SPEF and placed netlists",
+  "activity_per_cycle": 0.1,
+  "duty": 0.5,
+  "clock_period_ns": 10,
+  "voltage_v": 1.8,
+  "temperature_c": 25,
+  "note": "SRAM internal access energy excluded by the course library policy",
+  "reports": {
+    "top-before": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0805947333574295,
+          "switching": 0.003114040708169341,
+          "leakage": 1.633870851946995e-07,
+          "total": 0.08370893448591232
+        },
+        "Combinational": {
+          "internal": 0.005667608231306076,
+          "switching": 0.02038268744945526,
+          "leakage": 1.220269183477285e-07,
+          "total": 0.02605041861534119
+        },
+        "Clock": {
+          "internal": 0.04258295521140099,
+          "switching": 0.03632117807865143,
+          "leakage": 3.167604489817677e-08,
+          "total": 0.0789041668176651
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 6.010288416291587e-05,
+          "leakage": 0.0004216920642647892,
+          "total": 0.0004817949375137687
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.128843829035759,
+          "switching": 0.05987787246704102,
+          "leakage": 0.0004218143876641989,
+          "total": 0.1891435086727142
+        }
+      },
+      "report_sha256": "b4c698dc77c787d669f9e228c87c801e0e812b1178c14771b7135c4e588f16a6",
+      "log_sha256": "09d915d239ac4acbad28d8f0c812e37befb3cd7a31d257ab030c84ebd0d8df89"
+    },
+    "top-after": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0805947333574295,
+          "switching": 0.003114040708169341,
+          "leakage": 1.633870851946995e-07,
+          "total": 0.08370893448591232
+        },
+        "Combinational": {
+          "internal": 0.005667580291628838,
+          "switching": 0.02039005234837532,
+          "leakage": 1.220269183477285e-07,
+          "total": 0.02605775557458401
+        },
+        "Clock": {
+          "internal": 0.04258295521140099,
+          "switching": 0.03632127493619919,
+          "leakage": 3.167604489817677e-08,
+          "total": 0.07890425622463226
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 6.010288416291587e-05,
+          "leakage": 0.0004216920642647892,
+          "total": 0.0004817949375137687
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.1288437843322754,
+          "switching": 0.05988533049821854,
+          "leakage": 0.0004218143876641989,
+          "total": 0.1891509145498276
+        }
+      },
+      "report_sha256": "ece2a2891a17023037495c35f8431db2ba98178d4752f480d74c13024a42242d",
+      "log_sha256": "3c656e19f53c387143602f00b8d9e8206c5d87578bee0bb723a26c128112e30f"
+    },
+    "rom-bank-00": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001259563287021592,
+          "switching": 8.02229897090001e-06,
+          "leakage": 2.53158771723605e-10,
+          "total": 0.000133978872327134
+        },
+        "Combinational": {
+          "internal": 0.000232296108151786,
+          "switching": 0.0009608437540009618,
+          "leakage": 4.691515620436348e-09,
+          "total": 0.001193144475109875
+        },
+        "Clock": {
+          "internal": 9.160551417153329e-05,
+          "switching": 0.0001079711873899214,
+          "leakage": 6.943579738960537e-11,
+          "total": 0.0001995767670450732
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0004498577327467501,
+          "switching": 0.001076836604624987,
+          "leakage": 5.014108683809582e-09,
+          "total": 0.001526699285022914
+        }
+      },
+      "report_sha256": "9717a6baebd5d2609a16ba4e9b0cf0f1232f9b96d9a34d2fb09cfed9fb6cc810",
+      "log_sha256": "88cf429bebdea3adfddb7e086ebade5e9305a2b1a96651dcb468c6f5c9fdac25"
+    },
+    "rom-bank-01": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001259718992514536,
+          "switching": 6.920176474523032e-06,
+          "leakage": 2.53158771723605e-10,
+          "total": 0.0001328923244727775
+        },
+        "Combinational": {
+          "internal": 0.0002201533789047971,
+          "switching": 0.0009303725673817098,
+          "leakage": 4.581121704205771e-09,
+          "total": 0.001150530530139804
+        },
+        "Clock": {
+          "internal": 0.0001003200522973202,
+          "switching": 0.0001128572475863621,
+          "leakage": 7.286237585502064e-11,
+          "total": 0.0002131773653673008
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0004464452213142067,
+          "switching": 0.001050150371156633,
+          "leakage": 4.907140915832997e-09,
+          "total": 0.001496600452810526
+        }
+      },
+      "report_sha256": "820d99cc7cb1b69b5045934d8dea4f6013727ee379c21e4222d571fa9c14a98b",
+      "log_sha256": "1d940fd6a3f1d012927e9b8f999efbe452bfd72264852fd385216afaf653eb9c"
+    },
+    "rom-bank-02": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001259473792742938,
+          "switching": 8.701214028405957e-06,
+          "leakage": 2.53158771723605e-10,
+          "total": 0.000134648842504248
+        },
+        "Combinational": {
+          "internal": 0.0002215174899902195,
+          "switching": 0.0009625732782296836,
+          "leakage": 4.685443144580859e-09,
+          "total": 0.001184095395728946
+        },
+        "Clock": {
+          "internal": 0.0001006068559945561,
+          "switching": 0.0001183752901852131,
+          "leakage": 7.286237585502064e-11,
+          "total": 0.0002189822116633877
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.000448071543360129,
+          "switching": 0.001089649624191225,
+          "leakage": 5.011462356208085e-09,
+          "total": 0.001537726144306362
+        }
+      },
+      "report_sha256": "fbb2a4f21c586af7f8bdde442f9709339045dedcedbac4ee3e73cea446ca38b2",
+      "log_sha256": "bb46ae9b9756d7e58c948e1a7427f78cad4fd5a645a3c3daca7f5e376a33059d"
+    },
+    "rom-bank-03": {
+      "power": {
+        "Sequential": {
+          "internal": 0.000125932288938202,
+          "switching": 7.57841871745768e-06,
+          "leakage": 2.53158771723605e-10,
+          "total": 0.0001335109554929659
+        },
+        "Combinational": {
+          "internal": 0.0002318886836292222,
+          "switching": 0.0009646678226999938,
+          "leakage": 4.67003680171274e-09,
+          "total": 0.001196561148390174
+        },
+        "Clock": {
+          "internal": 0.0001000296324491501,
+          "switching": 0.0001037078691297211,
+          "leakage": 7.286237585502064e-11,
+          "total": 0.0002037375670624897
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0004578508087433875,
+          "switching": 0.001075953477993608,
+          "leakage": 4.996056457429177e-09,
+          "total": 0.001533809234388173
+        }
+      },
+      "report_sha256": "ad5c9aaf1327cc117f6945efa14727c34103685510c392f637cf691d9d160f1f",
+      "log_sha256": "c88e5ad2d45e0643b5d07a99470854b80b0a75f7131cb3ec21dfacb44eee95b3"
+    },
+    "rom-bank-04": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001258902630070224,
+          "switching": 1.191320734506007e-05,
+          "leakage": 2.53158771723605e-10,
+          "total": 0.0001378037122776732
+        },
+        "Combinational": {
+          "internal": 0.0002450862375553697,
+          "switching": 0.001032171072438359,
+          "leakage": 4.896365091155985e-09,
+          "total": 0.001277262228541076
+        },
+        "Clock": {
+          "internal": 0.0001510536967543885,
+          "switching": 0.0001053789601428434,
+          "leakage": 9.70725930193872e-11,
+          "total": 0.0002564327442087233
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0005220302846282721,
+          "switching": 0.001149463816545904,
+          "leakage": 5.246594714236608e-09,
+          "total": 0.001671499339863658
+        }
+      },
+      "report_sha256": "42ce903a4dd9b5a42b1edbe6424c74b7e124275886cef1d64a02ae9ad2c15982",
+      "log_sha256": "8e157c498cead998407b4445d529399d3924c2483f65eea0f1fc2b8371f69d11"
+    },
+    "rom-bank-05": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001258923148270696,
+          "switching": 7.078661383275175e-06,
+          "leakage": 2.53158771723605e-10,
+          "total": 0.0001329712249571458
+        },
+        "Combinational": {
+          "internal": 0.0002088732435368001,
+          "switching": 0.0009339717216789722,
+          "leakage": 4.424291155658011e-09,
+          "total": 0.001142849447205663
+        },
+        "Clock": {
+          "internal": 0.0001515417970949784,
+          "switching": 0.0001185121000162326,
+          "leakage": 9.70725930193872e-11,
+          "total": 0.0002700539771467447
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.000486307340906933,
+          "switching": 0.001059562549926341,
+          "leakage": 4.774520334649424e-09,
+          "total": 0.001545874634757638
+        }
+      },
+      "report_sha256": "e5f2a5bbed17225168da91d415fc09c1bc6e652b422d6fc34da5d72af012e6a3",
+      "log_sha256": "650521f26830a680f3a2f1a72bcff6e7cb7b7aa022175c86f0d52e526494fb8c"
+    },
+    "rom-bank-06": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001259196869796142,
+          "switching": 1.137978961196495e-05,
+          "leakage": 2.53158771723605e-10,
+          "total": 0.0001372997212456539
+        },
+        "Combinational": {
+          "internal": 0.0002403422695351765,
+          "switching": 0.000995253212749958,
+          "leakage": 4.902306116605359e-09,
+          "total": 0.001235600328072906
+        },
+        "Clock": {
+          "internal": 0.000151373926200904,
+          "switching": 0.0001142526962212287,
+          "leakage": 9.70725930193872e-11,
+          "total": 0.0002656267024576664
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0005176359554752707,
+          "switching": 0.001120885135605931,
+          "leakage": 5.252536183775192e-09,
+          "total": 0.001638526329770684
+        }
+      },
+      "report_sha256": "5da87c02078f494c62e330dc827728cfd9387d94a1fb86aaad8a195c65e8fe0b",
+      "log_sha256": "0421f8fb7aec9f564dff7556502e3bc461603f182d3436a754296ec731a854ef"
+    },
+    "rom-bank-07": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001259051059605554,
+          "switching": 9.151043741439935e-06,
+          "leakage": 2.53158771723605e-10,
+          "total": 0.0001350563979940489
+        },
+        "Combinational": {
+          "internal": 0.0002299939951626584,
+          "switching": 0.0009580036858096719,
+          "leakage": 4.616728332962339e-09,
+          "total": 0.001188002293929458
+        },
+        "Clock": {
+          "internal": 9.202040382660925e-05,
+          "switching": 0.0001176577352453023,
+          "leakage": 6.943579738960537e-11,
+          "total": 0.0002096782118314877
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0004479193012230098,
+          "switching": 0.001084811869077384,
+          "leakage": 4.939321396335572e-09,
+          "total": 0.00153273600153625
+        }
+      },
+      "report_sha256": "2dcf254303a70b7d4bfdc6c6a82707616a52789881012f9d537864b04d4024eb",
+      "log_sha256": "15813888bb3ed2971fdb46c6586620f930c28e6d9368f38ba609ac6cd54b6917"
+    },
+    "rom-bank-08": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001259850832866505,
+          "switching": 7.946837285999209e-06,
+          "leakage": 2.53158771723605e-10,
+          "total": 0.0001339321752311662
+        },
+        "Combinational": {
+          "internal": 0.0002145978942280635,
+          "switching": 0.0008786441176198423,
+          "leakage": 4.352457505518714e-09,
+          "total": 0.001093246275559068
+        },
+        "Clock": {
+          "internal": 0.0001507256383774802,
+          "switching": 9.593237336957827e-05,
+          "leakage": 9.70725930193872e-11,
+          "total": 0.0002466581063345075
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0004913085722364485,
+          "switching": 0.0009825234301388264,
+          "leakage": 4.702687128599337e-09,
+          "total": 0.001473836600780487
+        }
+      },
+      "report_sha256": "8b3db3791cc83e0933160573553cc90be21cccdaabad37a23d9c310766c1ea84",
+      "log_sha256": "9808bc5a80a15181664f46b91ae493029d8a61c9837e8e4b45eaafc4d2533ae5"
+    },
+    "rom-bank-09": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001259813288925216,
+          "switching": 6.676807061012369e-06,
+          "leakage": 2.53158771723605e-10,
+          "total": 0.0001326583878835663
+        },
+        "Combinational": {
+          "internal": 0.0002158924617106095,
+          "switching": 0.000872908451128751,
+          "leakage": 4.34992175613047e-09,
+          "total": 0.001088805263862014
+        },
+        "Clock": {
+          "internal": 0.0001001257987809367,
+          "switching": 9.613731526769698e-05,
+          "leakage": 7.389654860245898e-11,
+          "total": 0.0001962631795322523
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0004419994947966188,
+          "switching": 0.0009757225052453578,
+          "leakage": 4.676975695616647e-09,
+          "total": 0.001417726627551019
+        }
+      },
+      "report_sha256": "150b3fbfa1e1f3bba3be1de458e5cf7061da14cae3cf54e68b89185a554789b0",
+      "log_sha256": "e0cc381bece4c9c106d1c16892bb68fb2e31eec5e5bb28455feae4c8fd2ef8e9"
+    },
+    "rom-bank-10": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001259421405848116,
+          "switching": 7.883995749580208e-06,
+          "leakage": 2.53158771723605e-10,
+          "total": 0.000133826382807456
+        },
+        "Combinational": {
+          "internal": 0.0002245513896923512,
+          "switching": 0.0009270395385101438,
+          "leakage": 4.577377588077525e-09,
+          "total": 0.001151595497503877
+        },
+        "Clock": {
+          "internal": 9.365064033772796e-05,
+          "switching": 0.0001058225680026226,
+          "leakage": 6.979077732394146e-11,
+          "total": 0.0001994732738239691
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0004441442142706364,
+          "switching": 0.001040745875798166,
+          "leakage": 4.900325478729428e-09,
+          "total": 0.001484895008616149
+        }
+      },
+      "report_sha256": "36ce241a9e2c5ef074854a4750e50f42e3473831c0ef57dca719343afde2d1f9",
+      "log_sha256": "0f74907411a57f2e2594fe053dffd7d1252842af13ed654181f23122bf05d726"
+    },
+    "rom-bank-11": {
+      "power": {
+        "Sequential": {
+          "internal": 0.000125905338791199,
+          "switching": 1.031405827234266e-05,
+          "leakage": 2.53158771723605e-10,
+          "total": 0.0001362196489935741
+        },
+        "Combinational": {
+          "internal": 0.0002314807206857949,
+          "switching": 0.0009639885392971337,
+          "leakage": 4.690864585654708e-09,
+          "total": 0.001195473945699632
+        },
+        "Clock": {
+          "internal": 0.0001005610174615867,
+          "switching": 0.0001260140561498702,
+          "leakage": 7.286237585502064e-11,
+          "total": 0.0002265751390950754
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0004579471424221992,
+          "switching": 0.001100316410884261,
+          "leakage": 5.016883797281935e-09,
+          "total": 0.001558268559165299
+        }
+      },
+      "report_sha256": "3ff847dc69b144d05923329c987149687fdad8ab5d08302b8db6332fef180e86",
+      "log_sha256": "146735831cc6e2561037de8872832b426a4c16f154e330d1fc8fa61f750e99cf"
+    },
+    "rom-bank-11-after": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001259677665075287,
+          "switching": 1.284417703573126e-05,
+          "leakage": 2.53158771723605e-10,
+          "total": 0.0001388121891068295
+        },
+        "Combinational": {
+          "internal": 0.0002618067373987287,
+          "switching": 0.001232217182405293,
+          "leakage": 5.256880708515155e-09,
+          "total": 0.001494029187597334
+        },
+        "Clock": {
+          "internal": 0.0001007351165753789,
+          "switching": 0.0001330758532276377,
+          "leakage": 7.382582045689645e-11,
+          "total": 0.0002338110498385504
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0004885095986537635,
+          "switching": 0.001378136919811368,
+          "leakage": 5.583864481906176e-09,
+          "total": 0.00186665216460824
+        }
+      },
+      "report_sha256": "2e121822d58eb44fc4fde6d84d3915e45177264cb1c96b0c84d32af49d7ba62f",
+      "log_sha256": "c3b345d32e2b7e050bf17e1ba054099cb53be2c8b6cf26b057018872e70fca97"
+    },
+    "rom-bank-12": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001259511336684227,
+          "switching": 9.190329365083016e-06,
+          "leakage": 2.53158771723605e-10,
+          "total": 0.0001351417158730328
+        },
+        "Combinational": {
+          "internal": 0.0002171932137571275,
+          "switching": 0.0009052915847860277,
+          "leakage": 4.528111219315178e-09,
+          "total": 0.001122489338740706
+        },
+        "Clock": {
+          "internal": 0.000118636671686545,
+          "switching": 0.0001047231926349923,
+          "leakage": 7.604274848693748e-11,
+          "total": 0.0002233599370811135
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0004617810482159257,
+          "switching": 0.001019204850308597,
+          "leakage": 4.857310553774141e-09,
+          "total": 0.00148099078796804
+        }
+      },
+      "report_sha256": "ff7c9674e6c4e1a541471d99a9597ab85663381b93fe2e7a9a2281b692d30282",
+      "log_sha256": "843a1603a66e4904b5fd620889d3539f9495d1edc58555e94cde562b75332a11"
+    },
+    "rom-bank-13": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001259194104932249,
+          "switching": 6.388192105077906e-06,
+          "leakage": 2.53158771723605e-10,
+          "total": 0.0001323078467976302
+        },
+        "Combinational": {
+          "internal": 0.0002438439551042393,
+          "switching": 0.000992677523754537,
+          "leakage": 4.904344930167781e-09,
+          "total": 0.001236526411958039
+        },
+        "Clock": {
+          "internal": 9.234723984263837e-05,
+          "switching": 0.0001095993429771625,
+          "leakage": 6.190915141646158e-11,
+          "total": 0.0002019466483034194
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0004621105617843568,
+          "switching": 0.00110866513568908,
+          "leakage": 5.219411125523266e-09,
+          "total": 0.001570780877955258
+        }
+      },
+      "report_sha256": "dcf759419c72a0061fd8a33e340aea508dda5cf8a9d8afe8c9e926184fd5280b",
+      "log_sha256": "1c958ab08622b66ef218d2423780da0e62a0ca736917b39e4326b0b2c79ca1cf"
+    },
+    "rom-bank-14": {
+      "power": {
+        "Sequential": {
+          "internal": 0.000125903359730728,
+          "switching": 8.475560207443777e-06,
+          "leakage": 2.53158771723605e-10,
+          "total": 0.0001343791664112359
+        },
+        "Combinational": {
+          "internal": 0.0002280095213791355,
+          "switching": 0.001006121980026364,
+          "leakage": 4.878001114150265e-09,
+          "total": 0.001234136405400932
+        },
+        "Clock": {
+          "internal": 9.996251901611686e-05,
+          "switching": 0.0001120664383051917,
+          "leakage": 7.286237585502064e-11,
+          "total": 0.0002120290300808847
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0004538752255029976,
+          "switching": 0.001126663759350777,
+          "leakage": 5.204020769866702e-09,
+          "total": 0.001580544165335596
+        }
+      },
+      "report_sha256": "216a460eeb04eff7c26535c2f339cde8bb01fdb325db84c67b2db35ae2e015e9",
+      "log_sha256": "372401a575f4fc6e6eaff054f46b974977752e1c532a9976caa103a061dc8600"
+    },
+    "rom-bank-15": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001259609271073714,
+          "switching": 7.948405254865065e-06,
+          "leakage": 2.53158771723605e-10,
+          "total": 0.0001339095761068165
+        },
+        "Combinational": {
+          "internal": 0.0002145698090316728,
+          "switching": 0.0008703008061274886,
+          "leakage": 4.53746507034225e-09,
+          "total": 0.001084875199012458
+        },
+        "Clock": {
+          "internal": 0.0001002377102850005,
+          "switching": 0.0001023992008413188,
+          "leakage": 7.389654860245898e-11,
+          "total": 0.0002026369766099378
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0004407682863529772,
+          "switching": 0.0009806484449654818,
+          "leakage": 4.864518565739218e-09,
+          "total": 0.001421421649865806
+        }
+      },
+      "report_sha256": "2dbb70773caa99fa650c7662a214622383c2b295c02fa1a5d02b6f6f990c3315",
+      "log_sha256": "06b37f5ebb1010e511a1dd85dad1a53d53bd61b86967cc14416daab43a887011"
+    },
+    "rom-bank-16": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001259468117495999,
+          "switching": 7.42539396014763e-06,
+          "leakage": 2.53158771723605e-10,
+          "total": 0.0001333724503638223
+        },
+        "Combinational": {
+          "internal": 0.0002302320935996249,
+          "switching": 0.0009327730513177812,
+          "leakage": 4.778371476277243e-09,
+          "total": 0.001163009903393686
+        },
+        "Clock": {
+          "internal": 0.0001511085138190538,
+          "switching": 0.0001100398003472947,
+          "leakage": 9.70725930193872e-11,
+          "total": 0.0002611484087537974
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.000507287448272109,
+          "switching": 0.00105023814830929,
+          "leakage": 5.128601099357866e-09,
+          "total": 0.00155753071885556
+        }
+      },
+      "report_sha256": "64483b2b376f6f59a8d0a4417d2a3589a30c17b1ce5c8280cfeb483fe82c5e32",
+      "log_sha256": "b67e31fee48c2bc1b2eab2ee6b2a38cca76bab52ddbc3ae941e8f9c0541e4c7e"
+    },
+    "rom-bank-17": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001343345938948914,
+          "switching": 7.989089681359474e-06,
+          "leakage": 2.700360490770493e-10,
+          "total": 0.0001423239591531456
+        },
+        "Combinational": {
+          "internal": 0.0002283514768350869,
+          "switching": 0.0009639427880756557,
+          "leakage": 4.806129716428131e-09,
+          "total": 0.001192299067042768
+        },
+        "Clock": {
+          "internal": 0.000120247044833377,
+          "switching": 0.0001163406486739404,
+          "leakage": 8.042701921118223e-11,
+          "total": 0.0002365877735428512
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0004829330428037792,
+          "switching": 0.001088273245841265,
+          "leakage": 5.156591154076295e-09,
+          "total": 0.001571211381815374
+        }
+      },
+      "report_sha256": "b3264193b42b1316ce21ba7e8d3b5844759d4b0b8109e1c2b4314073a8c0dc1e",
+      "log_sha256": "8f40b58d271929d5b491cb7b064ee2339f24c6b81a87996cfeaf3f6826b5a3fa"
+    },
+    "rom-bank-18": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001175905417767353,
+          "switching": 7.018283668003278e-06,
+          "leakage": 2.362814943701608e-10,
+          "total": 0.0001246090541826561
+        },
+        "Combinational": {
+          "internal": 0.0002487299789208919,
+          "switching": 0.001025721896439791,
+          "leakage": 4.986170587528704e-09,
+          "total": 0.001274456852115691
+        },
+        "Clock": {
+          "internal": 5.495033474289812e-05,
+          "switching": 8.210667147068307e-05,
+          "leakage": 3.696929914975833e-11,
+          "total": 0.0001370570535073057
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0004212709900457412,
+          "switching": 0.001114847254939377,
+          "leakage": 5.259420010617077e-09,
+          "total": 0.00153612345457077
+        }
+      },
+      "report_sha256": "bcc3099dabd0aa9f46419411fca2521a59a50ff7cac00238ed3797c33c5e72f6",
+      "log_sha256": "7fbff6d60cd40f79f77d08f23b76f106200ad8855dad1beca4e1e090a0c28b90"
+    },
+    "rom-bank-19": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001176021251012571,
+          "switching": 8.433434231847059e-06,
+          "leakage": 2.362814943701608e-10,
+          "total": 0.0001260357967112213
+        },
+        "Combinational": {
+          "internal": 0.000247780088102445,
+          "switching": 0.001067940145730972,
+          "leakage": 5.178084627743829e-09,
+          "total": 0.001315725385211408
+        },
+        "Clock": {
+          "internal": 8.095295925159007e-05,
+          "switching": 8.867776341503486e-05,
+          "leakage": 5.110289968968118e-11,
+          "total": 0.0001696307735983282
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0004463351506274194,
+          "switching": 0.001165051711723208,
+          "leakage": 5.46546763402489e-09,
+          "total": 0.001611392362974584
+        }
+      },
+      "report_sha256": "3e092ea4fa9443b86240c50f087c2997451e654c09407b8487282ff4afd79687",
+      "log_sha256": "6f27933af07ed883a0b069d88506d5851e01e0c2cc2e211a9f25f89feb9bbedd"
+    },
+    "rom-bank-20": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001344675984000787,
+          "switching": 2.453557499393355e-06,
+          "leakage": 2.700360490770493e-10,
+          "total": 0.0001369214296573773
+        },
+        "Combinational": {
+          "internal": 8.016694482648745e-05,
+          "switching": 0.0002357148332521319,
+          "leakage": 1.656983661391109e-09,
+          "total": 0.0003158834297209978
+        },
+        "Clock": {
+          "internal": 0.0001182641062769108,
+          "switching": 6.045637928764336e-05,
+          "leakage": 8.042701921118223e-11,
+          "total": 0.0001787205692380667
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0003328985185362399,
+          "switching": 0.0002986247709486634,
+          "leakage": 2.007442212459409e-09,
+          "total": 0.0006315252976492047
+        }
+      },
+      "report_sha256": "23969f9e620408318b5fbacf603ae3704be0a140355f5b58d484677b36491e7e",
+      "log_sha256": "1f91bde8cb3419c025744b1a4c26c5c933fe5cde00bf3b012cb7cf4306102098"
+    },
+    "rom-bank-21": {
+      "power": {
+        "Sequential": {
+          "internal": 0.000130205080495216,
+          "switching": 3.298105411886354e-06,
+          "leakage": 2.615974104003271e-10,
+          "total": 0.000133503446704708
+        },
+        "Combinational": {
+          "internal": 0.0001129239317378961,
+          "switching": 0.0003900715964846313,
+          "leakage": 2.483600658464979e-09,
+          "total": 0.0005029980093240738
+        },
+        "Clock": {
+          "internal": 0.0001065977558027953,
+          "switching": 8.164855535142124e-05,
+          "leakage": 7.614212732542924e-11,
+          "total": 0.0001882463839137927
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0003497267607599497,
+          "switching": 0.0004750181687995791,
+          "leakage": 2.821338274117124e-09,
+          "total": 0.0008247477235272527
+        }
+      },
+      "report_sha256": "5b02b704b51ea037ff1a8d79133d0ee8f6d832d61c0586963be6be021d01d31c",
+      "log_sha256": "93846ac657e415566b3e53fc15b354cac1213688b837f80378349ddf6481df4a"
+    },
+    "rom-bank-22": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001261037250515074,
+          "switching": 2.928818730651983e-06,
+          "leakage": 2.53158771723605e-10,
+          "total": 0.0001290327927563339
+        },
+        "Combinational": {
+          "internal": 5.10978206875734e-05,
+          "switching": 0.0001248441112693399,
+          "leakage": 1.080650680052031e-09,
+          "total": 0.0001759430160745978
+        },
+        "Clock": {
+          "internal": 9.855935059022158e-05,
+          "switching": 6.051544187357649e-05,
+          "leakage": 7.286237585502064e-11,
+          "total": 0.0001590748579474166
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0002757609181571752,
+          "switching": 0.0001882883661892265,
+          "leakage": 1.406670668835375e-09,
+          "total": 0.0004640506813302636
+        }
+      },
+      "report_sha256": "c4756a26517b3c63e07e9dd4e85fe75ce2ae10d26171136d4d83a5c0f8b0afd8",
+      "log_sha256": "c3b345d32e2b7e050bf17e1ba054099cb53be2c8b6cf26b057018872e70fca97"
+    },
+    "rom-bank-23": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001343701005680487,
+          "switching": 4.109531346330186e-06,
+          "leakage": 2.700360490770493e-10,
+          "total": 0.0001384799106745049
+        },
+        "Combinational": {
+          "internal": 9.768242307472974e-05,
+          "switching": 0.0003043965552933514,
+          "leakage": 2.038243573920795e-09,
+          "total": 0.0004020810010842979
+        },
+        "Clock": {
+          "internal": 0.0001317116839345545,
+          "switching": 7.298832497326657e-05,
+          "leakage": 9.012889740089847e-11,
+          "total": 0.00020470010349527
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0003637641493696719,
+          "switching": 0.0003814943775068969,
+          "leakage": 2.398405474224319e-09,
+          "total": 0.0007452609133906662
+        }
+      },
+      "report_sha256": "1e465a83674141f364e03b63074813214a98d18015fc1e3be26254eaaaa065be",
+      "log_sha256": "06a32f28ecd18a3b092b51c8e55b7934b5e38d9c9d33a61be84698d6360f2abc"
+    },
+    "rom-bank-24": {
+      "power": {
+        "Sequential": {
+          "internal": 0.0001344044285360724,
+          "switching": 2.831332267305697e-06,
+          "leakage": 2.700360490770493e-10,
+          "total": 0.0001372360420646146
+        },
+        "Combinational": {
+          "internal": 6.839678826509044e-05,
+          "switching": 0.0001787000801414251,
+          "leakage": 1.379488079322755e-09,
+          "total": 0.0002470982435625046
+        },
+        "Clock": {
+          "internal": 0.000118639029096812,
+          "switching": 7.22515324014239e-05,
+          "leakage": 8.042701921118223e-11,
+          "total": 0.0001908906560856849
+        },
+        "Macro": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Pad": {
+          "internal": 0.0,
+          "switching": 0.0,
+          "leakage": 0.0,
+          "total": 0.0
+        },
+        "Total": {
+          "internal": 0.0003214403404854238,
+          "switching": 0.0002537829277571291,
+          "leakage": 1.729949961060129e-09,
+          "total": 0.0005752249853685498
+        }
+      },
+      "report_sha256": "9ca3a07cb3a34f390cbd1137252b638468a121f837928cf34363fed9a7e18d4b",
+      "log_sha256": "a10385379e3cbd424b10c6650b098c78ce504effc2516a6e2e413c506bb2aea3"
+    }
+  },
+  "checked_at": "2026-12-07T07:11:04.688585+00:00",
+  "unchanged_rom_banks": 24,
+  "baseline_total_mw": 223.1325118918903,
+  "candidate_total_mw": 223.44830137444663,
+  "power_change": 0.0014152553560162762,
+  "inputs": {
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/selected-p3eco-r5.json": "b7ed8e02e61cee9786cf001622c659f2553fc72c5f32956c6b681f941f7f1e8e",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/completion.json": "08a34e035b7d2d07c1003938ca2e2748808bd8b8dbceee9e9c16980cd3652ae2",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/completion.json": "5aec7b1b6bc0cb1ea2627161d337a9ceba72e96588c12d8d0e8fd24ce903358e",
+    "/home/soclab/tools/openroad-90e29809/bin/sta": "c3ae690a80820c99a1b7f41694eaf33e853d76d86c1f2693511a11c427a89740",
+    "/mnt/f/Deepseek/work/environment/measure-p3-cpu-vectorless-power.py": "c2848856e9c4fa11fdd0aab0ca6be6ae89a020720527333b34867a2104c026a9",
+    "/home/soclab/vendor-archives/physical/orfs/OpenROAD-flow-scripts-aabf2a397059704f68ddafe7e2c8bd1a0e7c65f5/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9",
+    "/home/soclab/course/src/build/openram/recovered-baseline-r3/vortex_sp_32x1024_w4/vortex_sp_32x1024_w4_TT_1p8V_25C.lib": "05a9685f05b441f680ad062074d647241ca649a3c608e8951e9408a04e53519c",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_00_typ.lib": "2f7995d960c71f21600376908ac923d549ab19014dc4cfa9926ec28656184e56",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_01_typ.lib": "1808bdb6289a5502e94edd8e2f824606d01dc54a5dafa6abc9336bf7b1113c86",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_02_typ.lib": "f35f9dc8ae33f041d38cd8df1adf5874b7588dd33b1e8ba40412f3bd240599de",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_03_typ.lib": "d49b7754473dfdb9cbf29d0d3cc6adf88cd1d299db2795f3aaebf12acd2fb3b6",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_04_typ.lib": "49ced0ababe64592091ddbdfc4d81272d70f83bc95133839c82a02260f6344e1",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_05_typ.lib": "dfe44326d6288db5d755bc84aba2aed744370d60ceeab082dcb9f26a1504ddfc",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_06_typ.lib": "5ea60f8b33e5cbe6069d08db22fac959560f3ef8035f1882f0972be191fd1804",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_07_typ.lib": "150e2cd75839391ae2b35ca53f767ed95848f087f53f0e14e1b826a1063f2c82",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_08_typ.lib": "96d055ab81c15620c5e3349c9402423415ed35f4e04f70ec3049cafa80a8a8a3",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_09_typ.lib": "a7f77fedc8ecec308abc3d8c07272484fa0d50662e414674fd78dc9a6611feff",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_10_typ.lib": "3834c6a51f6bcd60488c7dc9dfa01a6aa7099690b5b2e42c64085d6b0c7da4ab",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_11_typ.lib": "3db382ab731b73bbda8f7ad206aca84361a40822eb25c4d38324048352f46c66",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_12_typ.lib": "96b76bb2b054d2788a418a79f1d84010235e5a18481925ac23ba587f694dc67c",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_13_typ.lib": "605e387f6475dbecb4526bbdf7629ed554a7c5df4d465e9f3133d5fce03e7a40",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_14_typ.lib": "eed88527b5eea30322042d34d70cfd46652875c40ac669a0714fe35e3050f498",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_15_typ.lib": "346051fbd274a88d8b60a337149d2c3ebc48fda9f039f4d445e28fc75e26ada6",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_16_typ.lib": "5462177e462087bb825a98f51990f4938fd0a71a45d54a19f0bc2d750b3e02ac",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_17_typ.lib": "ef515bd3315ea1cdfb1ef0937c60c0c7d5b5a64023aac2f2fb7adc5b4db5a325",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_18_typ.lib": "aa8d99ed6c7bf9e241ded09f24c07d95fc99a01e79cf49060324538ed3744ebf",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_19_typ.lib": "f214e6c57d68cd121726bab36cdcbc05c7f953917620d918ed6db776401b3e5b",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_20_typ.lib": "1b32482cf000a00a5ae29ac62e00ec60e5e63441c24d50dcd60a92f121a65177",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_21_typ.lib": "336729f1a07bd17ce19d91d70493531269fe6e5c2f52fa2e6c5408d957f12f33",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_22_typ.lib": "0ec1801a02176a9d13927b5dc6a09c7817b849f24be9d09b0f91ea058aa91bd8",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_23_typ.lib": "594c8c2f25dcb5f084e9215fe7fe2a70180763101148e029e3105a6145e8f503",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/student_mini_cpu_rom_bank_24_typ.lib": "a944f7715b4c3d0b6ac1a1d3f38ab05ebfb9f5bb99e2a475065afacf950740ee",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/6_final.v": "61fae7826ea8a187a77044acdb06fa795c14851279d8ad6025fdc05ecaeeb32a",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/6_final.sdc": "27c0ce337f21a5c6fa8ff1f2cb803fb8c3a810fbeb55cadd757d4e1425addd6f",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-teacher-reference-r1/6_final.spef": "c3041d08237fe8d999bbb5c8c17598916f4ea3f475430d1fafbbb97dee42ba78",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_00_typ.lib": "2f7995d960c71f21600376908ac923d549ab19014dc4cfa9926ec28656184e56",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_01_typ.lib": "1808bdb6289a5502e94edd8e2f824606d01dc54a5dafa6abc9336bf7b1113c86",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_02_typ.lib": "f35f9dc8ae33f041d38cd8df1adf5874b7588dd33b1e8ba40412f3bd240599de",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_03_typ.lib": "d49b7754473dfdb9cbf29d0d3cc6adf88cd1d299db2795f3aaebf12acd2fb3b6",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_04_typ.lib": "49ced0ababe64592091ddbdfc4d81272d70f83bc95133839c82a02260f6344e1",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_05_typ.lib": "dfe44326d6288db5d755bc84aba2aed744370d60ceeab082dcb9f26a1504ddfc",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_06_typ.lib": "5ea60f8b33e5cbe6069d08db22fac959560f3ef8035f1882f0972be191fd1804",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_07_typ.lib": "150e2cd75839391ae2b35ca53f767ed95848f087f53f0e14e1b826a1063f2c82",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_08_typ.lib": "96d055ab81c15620c5e3349c9402423415ed35f4e04f70ec3049cafa80a8a8a3",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_09_typ.lib": "a7f77fedc8ecec308abc3d8c07272484fa0d50662e414674fd78dc9a6611feff",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_10_typ.lib": "3834c6a51f6bcd60488c7dc9dfa01a6aa7099690b5b2e42c64085d6b0c7da4ab",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/candidate-rom11.lib": "b4fd8238aad75daad4a81989f79e3cb514f8998bfed96af599e3a3eabd5f09a4",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_12_typ.lib": "96b76bb2b054d2788a418a79f1d84010235e5a18481925ac23ba587f694dc67c",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_13_typ.lib": "605e387f6475dbecb4526bbdf7629ed554a7c5df4d465e9f3133d5fce03e7a40",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_14_typ.lib": "eed88527b5eea30322042d34d70cfd46652875c40ac669a0714fe35e3050f498",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_15_typ.lib": "346051fbd274a88d8b60a337149d2c3ebc48fda9f039f4d445e28fc75e26ada6",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_16_typ.lib": "5462177e462087bb825a98f51990f4938fd0a71a45d54a19f0bc2d750b3e02ac",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_17_typ.lib": "ef515bd3315ea1cdfb1ef0937c60c0c7d5b5a64023aac2f2fb7adc5b4db5a325",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_18_typ.lib": "aa8d99ed6c7bf9e241ded09f24c07d95fc99a01e79cf49060324538ed3744ebf",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_19_typ.lib": "f214e6c57d68cd121726bab36cdcbc05c7f953917620d918ed6db776401b3e5b",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_20_typ.lib": "1b32482cf000a00a5ae29ac62e00ec60e5e63441c24d50dcd60a92f121a65177",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_21_typ.lib": "336729f1a07bd17ce19d91d70493531269fe6e5c2f52fa2e6c5408d957f12f33",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_22_typ.lib": "0ec1801a02176a9d13927b5dc6a09c7817b849f24be9d09b0f91ea058aa91bd8",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_23_typ.lib": "594c8c2f25dcb5f084e9215fe7fe2a70180763101148e029e3105a6145e8f503",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/student_mini_cpu_rom_bank_24_typ.lib": "a944f7715b4c3d0b6ac1a1d3f38ab05ebfb9f5bb99e2a475065afacf950740ee",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/6_final.v": "61fae7826ea8a187a77044acdb06fa795c14851279d8ad6025fdc05ecaeeb32a",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/6_final.sdc": "27c0ce337f21a5c6fa8ff1f2cb803fb8c3a810fbeb55cadd757d4e1425addd6f",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/6_final.spef": "c3041d08237fe8d999bbb5c8c17598916f4ea3f475430d1fafbbb97dee42ba78",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-00/6_final.v.gz": "f9e51d742a0b19144ea72df769f10213c1b3579a5ff7f9557f3b4c52040d6e82",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-00/6_final.sdc": "2e0ee4ce5d1b7835b6ac0e399ce830fd2ff2a016aa61053cd8571a2417b121b4",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-00/6_final.spef.gz": "db735e368bfbef687156a92a9760254b94cdbcf41afbcb9a735b879e805e7bc7",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-01/6_final.v.gz": "a802a71bfdf06de46c3f154d21cf20848086cc07b8332f2f2dff804d9faeed03",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-01/6_final.sdc": "47ac3dfece633ee93c5918d8efae6250bb3ac117a78a5c60576de31dd7780987",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-01/6_final.spef.gz": "50a28f2c2ce3946ca961367ad88a38ebf95aa382f1bcb8cc29b93ed178e065ff",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-02/6_final.v.gz": "35f9e3d0d056512e5c534e71c864514bb646318b9a0b4009e12fcfd5a3944b9a",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-02/6_final.sdc": "45cef8d44098ceb857c66e0014e638ad7bf7a39fb258669b327dd4ee2b60953b",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-02/6_final.spef.gz": "207353d18ec46ae2caadb044210ddd639293e4ec606b00043afe2efee886ca4f",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-03/6_final.v.gz": "773b92eabd20b49c43e1fda0c03a2ebf4e4e2e02e9a9d790c0b4e4b7132f1ba5",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-03/6_final.sdc": "639ae651c7aa8c1408f1ef523674fe7c6550ad53d5f6110094550ef2be99e5ed",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-03/6_final.spef.gz": "aabf78f4284f1dcdc41602c23b508f5c358b77a7cd047254c73095170ea9479d",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-04/6_final.v.gz": "d0678bd6104de578b000623b835180ffe03e13940da3f5799e4e1927feb6bf81",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-04/6_final.sdc": "2406ad9e94997c6184f9717b2dcf2ea69a578a624c0a0e457a3b317463896572",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-04/6_final.spef.gz": "cee76993019caf1d8ac417144cd470517eabd8dab2c63fd4f77e91bfe8ec929a",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-05/6_final.v.gz": "8f9788f0124100c2d538aeb16aa077d7ab2f0179cb9c3af2aa8ac5941c98e67d",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-05/6_final.sdc": "61d80178acc5e62d96859a555b7f0e9aaa1781155702c0af9e054c591410080f",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-05/6_final.spef.gz": "ac78c1c0f67c958fc888da0ebcc53452373a07e8204b45dd1b933faa7992cdaf",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-06/6_final.v.gz": "f35b6a2e230c9651080d51bb78fb02ecceb270e3c2da584328a78accd57be21b",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-06/6_final.sdc": "e5fa3d04012652afc0ace0c942686b99969d4f1298777ef1d6f94c9a76ba2c35",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-06/6_final.spef.gz": "93bcde94326f8bfde3281dd046f155f708ed0d223815b35aba72840b4652d7ec",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-07/6_final.v.gz": "906fd14d0eee5ce8d9463b27ec95c9c079e6abe6ee33b84a1d069dc90f69f59c",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-07/6_final.sdc": "91cf41cee5baf78361e262a099a30ccad4ce12baba8488dfe3ed40260ca8523a",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-07/6_final.spef.gz": "2334a877a7838bb26bcb3cb48655d4394253749aff4b6f8f405eb9d5a2d4d708",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-08/6_final.v.gz": "e01c4b4b4729360f10d4d5044597882c015e443ab53f7e04e88d164bcc7f80cf",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-08/6_final.sdc": "8f06602677d77a199abb7e3f092ab561aaff4b7c1914846b7f06469b283129a0",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-08/6_final.spef.gz": "57046530176c755ea1423ecf6240cc56b324d7a5f91b46387baeb7eb53036eeb",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-09/6_final.v.gz": "de439ca450157c3121f2dda300756526fb2f54d540ce0f810d690b9d8d17cb49",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-09/6_final.sdc": "1fb10023bc21516c77af8dd85fdb6860ef890a38770747673719f0c30f60b0cb",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-09/6_final.spef.gz": "06f9492848f67582cfc9f1666e70de62a3b48b54654492ab2c5a89448aebbcd2",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-10/6_final.v.gz": "f4feae628e7fcf43c97261f985ba0c88f8c78fed11c9a7557618061386eec3a3",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-10/6_final.sdc": "880fa1594263d5198f50a703afc4af556b69f817fd4f214c1621756c2c28e7c6",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-10/6_final.spef.gz": "3b95f1de75985669d72d6caf61070ad7ca705ef662c5eb83596ebb4a2a38f02d",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-11/6_final.v.gz": "7393dac1ae6ec6a412061ac8ac58873eca7ecb428d6f489ea511de49e7e1f304",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-11/6_final.sdc": "f74eb23a063a1a104be0500207db06eaa5a73209633ea11dc450476fc0544872",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-11/6_final.spef.gz": "8e6b38572052b423f958f56911c8a420010d851306b841e5e39cf7c5805bf1b3",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/candidate.v": "78bf5239bc428436fc4c183ddc14a62f77a10383ce3fabe5c671aa4a1246d472",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/candidate.spef": "aae94581661d18e7ca01b43c240a2f2013fbb5a28d008324ef6249d03973c3f6",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-12/6_final.v.gz": "03b01162711ab9936605423bb52e9993059aeff64bbfc9c2b374822064572ab3",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-12/6_final.sdc": "44f0063bc9ad89da7cf46173f105d84339df741628be5b04b85c745e2d7118ca",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-12/6_final.spef.gz": "090ca7709af6a22d85b1374bef2facc7cbe6b5ecb9eac8c265abb7d0f018bac4",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-13/6_final.v.gz": "8ff3f16638a7f6007e76fcb3b993170ca4dee0fdba253aa1e0bb867d174211b9",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-13/6_final.sdc": "da4f652dc86af64b30cea9d617a3acf22ca6f04a62817a741e8a60c0856c5738",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-13/6_final.spef.gz": "d5864b5133ef8ac700f6e5806ef575dd648991218fda9e36635f5ec7dc2a2ad3",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-14/6_final.v.gz": "d44846d697fa422a40bf61d2f50b69595a96d069d36574bf76b1f59b9c9f42fb",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-14/6_final.sdc": "b657d92902f0730e9d5c6a0e65b173ec88faf56a99474c89ee2f21527af6bea3",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-14/6_final.spef.gz": "271ecbcfda59b5b8e9b78432702d6f5a07adb784e07a5330950bc3c23db7b1d6",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-15/6_final.v.gz": "3df87ae9b4e8b717cbe10896508d9a4532f0a6c4bf34363b509673891ff7da22",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-15/6_final.sdc": "22f8892b8f58e0baad17b5f9321035fd3593ccd425cbcee3dcb0c38791c4714e",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-15/6_final.spef.gz": "9b1d8120a6845c3f1a6a4cedda6447154348e8c3a494db20f593e489deefc5ce",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-16/6_final.v.gz": "d6cab824c70a9b1351f09c85b6f21a3f3b31afa8a73ff555149d5d303a1e4191",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-16/6_final.sdc": "99b0c212455f6be1241e2165a84cb2c71cec3d4b5176295124479086ef8341dc",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-16/6_final.spef.gz": "cfe3f915352c0fbf2ce2427e8de277703bae60ef883e93debdb90d93d247bb2b",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-17/6_final.v.gz": "8e8ebd589e607faae27614bdb44c5b0378d6de296b57210d7758497273e2c966",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-17/6_final.sdc": "fa04c7274b509801dc02cda1a56f3e1398e24de6175f93f78783153f56825b50",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-17/6_final.spef.gz": "7421068f56fde492eeb38391e0399b34317b7d6aeabb069f7bf0a3d27aa3c2d9",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-18/6_final.v.gz": "cad47d7c2ba79470200e8e51246132635adae4b4bd22a6c6dea0f1abbfa8c7ed",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-18/6_final.sdc": "8fdb3dda2c5542bace5fb1552de630c600903d5ade779de679627a9102774436",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-18/6_final.spef.gz": "0f41b503af3823fad806e0ab2aa572e3ee11c48fcb84f5eb767b6ab03114c013",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-19/6_final.v.gz": "7a2a61da6140ec40152ec2a6da53688a1b85105c5267316d00f93c0b8f355bbd",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-19/6_final.sdc": "44cc98500c8607a0fd03bab193532b6a5fa6528686a4695318a00b9c04be5870",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-19/6_final.spef.gz": "04fb6deed17e64bdf7782880b8a9c03e8571a947629c045c166941298581d207",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-20/6_final.v.gz": "53396d613876bdda28a898198cd9582793e5ce0875b2d3131dc54e51710b01f0",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-20/6_final.sdc": "296a73724a090303962fafda1741b02cd5b9ebd2256531ca3800e58b4ccad0d2",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-20/6_final.spef.gz": "28910aa7770c6a2b606b700c9c92db3a9df9568d1d920e059fafbafdd2a143ad",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-21/6_final.v.gz": "c88df192ec0c20cadbe38da1fc1989a47c03505b91e66c0337a44b66d139c7c7",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-21/6_final.sdc": "a1d2e101ff4bd7d552cc575154fccb3f169f95b4717ec60838be09a8c10142e1",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-21/6_final.spef.gz": "2490ece5aa40a20504a375bbb6d7368bb510e5c6c65ccdd64efbfd785778457b",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-22/6_final.v.gz": "642e42642b0f3ea70e718a03717c4663f167e1196ba6bb64bb16f20fad51c4ac",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-22/6_final.sdc": "19dcce4f95ca06acb25ee7a9b72f9d4e09a428bd8a350887b55ed9d299e20339",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-22/6_final.spef.gz": "2cf0c1822b01b4a62eac83c5dfddfc18b1385094e423274bc38463a2af045ed7",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-23/6_final.v.gz": "7a73c07cf698569b2970a81aaa0ce7d3aea3e28089927aea696669f2837ba8b4",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-23/6_final.sdc": "276e08dcc85c01bb50c5aebdee0ec66d76f4657fdd69237d844e04368b4511f0",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-23/6_final.spef.gz": "2a44c029c91cfc82f64f401291c3b4cc5c8f4ffb3a249a15b1171def39365dc5",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-24/6_final.v.gz": "ebf4264e2879c807712b221e910997837c2c6bc61e49c166d10adbe6c7208a21",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-24/6_final.sdc": "be1b9ef7ab20da73f8fd7c717ab40caee8b7d5ff0afd4dc96f0bddc78d173b6a",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-24/6_final.spef.gz": "21ebf6f8c8210a2f75279ad22835c132cfc8612d7e6cb87dabe3357340dc5b48"
+  }
+}

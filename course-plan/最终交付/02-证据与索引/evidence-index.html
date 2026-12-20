@@ -1,0 +1,399 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><title>证据索引 · 证据包</title><style>
+body{font:14px/1.6 -apple-system,"Segoe UI",Roboto,"Noto Sans CJK SC",sans-serif;margin:32px auto;max-width:1080px;color:#1c2330}
+h1{font-size:22px;margin:0 0 4px} h2{font-size:17px;margin:26px 0 8px;border-bottom:1px solid #e3e7ee;padding-bottom:4px}
+.sub{color:#5d6b82;font-size:12.5px;margin-bottom:18px}
+table{border-collapse:collapse;width:100%;margin:8px 0 18px;font-size:12.5px}
+th,td{border-bottom:1px solid #e8ecf3;padding:5px 8px;text-align:left;vertical-align:top}
+th{background:#f6f8fb;font-weight:600}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+code{font-family:ui-monospace,Consolas,monospace;font-size:11.5px;background:#f4f6fa;padding:1px 4px;border-radius:3px}
+.kpi{display:flex;gap:14px;margin:14px 0 22px;flex-wrap:wrap}
+.kpi div{border:1px solid #e3e7ee;border-radius:8px;padding:10px 14px;min-width:130px}
+.kpi b{display:block;font-size:18px}
+.note{background:#f7f9fc;border-left:3px solid #6f8fd6;padding:9px 12px;font-size:12.5px;color:#3d4a5f}
+</style></head><body>
+<h1>证据索引（run/signoff + run/physical-signoff）</h1>
+<div class="sub">生成于 2026-12-20 07:06 · 共 25 个包 / 309 个文件 / 218.9 MB · 每行含 size 与 sha256，可用 <code>run/py/build_evidence_index.py</code> 重算</div>
+<div class="kpi"><div><b>(root)</b>1 文件 · 11 KB</div><div><b>block-saif-20261213</b>14 文件 · 7.3 MB</div><div><b>cpu-netlist-1000-20261220</b>45 文件 · 2.6 MB</div><div><b>external-route-b-ref</b>9 文件 · 168.1 MB</div><div><b>gate-replay-20261213</b>9 文件 · 364 KB</div><div><b>gates-20261212</b>11 文件 · 35 KB</div><div><b>gates-20261213</b>28 文件 · 2.9 MB</div><div><b>gates-20261213b</b>8 文件 · 31 KB</div><div><b>gds-20261217</b>21 文件 · 86 KB</div><div><b>gpu-fullchip-sta-20261216</b>13 文件 · 704 KB</div><div><b>gpu-gate-opt-20261218</b>8 文件 · 551 KB</div><div><b>gpu-netlist-20261220</b>14 文件 · 25.2 MB</div><div><b>gpu-opt-20261214</b>23 文件 · 929 KB</div><div><b>gpu-rtl-20261213</b>16 文件 · 728 KB</div><div><b>logs</b>2 文件 · 3.6 MB</div><div><b>nano-20261213</b>4 文件 · 17 KB</div><div><b>nanogpu-20261214</b>33 文件 · 205 KB</div><div><b>physical-signoff/cpu</b>2 文件 · 30 KB</div><div><b>physical-signoff/gpu</b>2 文件 · 33 KB</div><div><b>physical-signoff/top</b>3 文件 · 23 KB</div><div><b>pkg</b>6 文件 · 75 KB</div><div><b>report-gaps-20261213</b>6 文件 · 42 KB</div><div><b>signoff-close-20261217</b>12 文件 · 925 KB</div><div><b>soc-trace-20261213</b>13 文件 · 4.4 MB</div><div><b>toolchain-route-b-20261213</b>6 文件 · 2 KB</div></div>
+<div class="note">包级 sha256 是对该包内每行 <code>path ⇥ size ⇥ sha256</code> 依序拼接后取哈希，因此任何文件被改动或替换都会使整包指纹变化；单文件哈希见下表与同目录 CSV。</div>
+<h2>(root) <span class="sub" style="font-weight:400">— 1 文件 / 10,690 B / 包指纹 <code>15cbff9b0e4b1479…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>ladder-20261214.json</code></td><td class="n">10,690</td><td><code>65e17988994db4f8e7c3ff0a…</code></td></tr>
+</table>
+<h2>block-saif-20261213 <span class="sub" style="font-weight:400">— 14 文件 / 7,321,831 B / 包指纹 <code>2e471ada5e5cc72f…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>EXTERNAL.sha256.txt</code></td><td class="n">419</td><td><code>0ef29a06a49476f59d65da40…</code></td></tr>
+<tr><td><code>README.md</code></td><td class="n">2,537</td><td><code>56876679a1eed30b507c1701…</code></td></tr>
+<tr><td><code>SHA256SUMS.txt</code></td><td class="n">1,014</td><td><code>54bd50f7d43831be908161d1…</code></td></tr>
+<tr><td><code>activity-annotation-saif.rpt</code></td><td class="n">54</td><td><code>821baeb58630459443ed2a80…</code></td></tr>
+<tr><td><code>block-window.saif</code></td><td class="n">7,013,292</td><td><code>e0beb55303bcad04107869fa…</code></td></tr>
+<tr><td><code>gatesim-compile.json</code></td><td class="n">1,871</td><td><code>6f48439ee788fcb508891142…</code></td></tr>
+<tr><td><code>gatesim.json</code></td><td class="n">542</td><td><code>3499953cac0f46fe50b4f546…</code></td></tr>
+<tr><td><code>openroad-saif.log</code></td><td class="n">137,210</td><td><code>cc50cf346f3da8a761ae1923…</code></td></tr>
+<tr><td><code>openroad-vectorless.log</code></td><td class="n">137,148</td><td><code>b0fed4538bed02c677219f1b…</code></td></tr>
+<tr><td><code>port-trace.txt</code></td><td class="n">24,070</td><td><code>4dd255491b80d57adc053ec3…</code></td></tr>
+<tr><td><code>power-saif.json</code></td><td class="n">1,034</td><td><code>a6e7ef89dc14e1ce2e1f7b46…</code></td></tr>
+<tr><td><code>power-saif.rpt</code></td><td class="n">754</td><td><code>e442429a883330c675288ef8…</code></td></tr>
+<tr><td><code>power-vectorless.json</code></td><td class="n">1,132</td><td><code>08e1b339a562b570c02ce970…</code></td></tr>
+<tr><td><code>power-vectorless.rpt</code></td><td class="n">754</td><td><code>e0d1ed91686f397155f706bc…</code></td></tr>
+</table>
+<h2>cpu-netlist-1000-20261220 <span class="sub" style="font-weight:400">— 45 文件 / 2,582,984 B / 包指纹 <code>60a64f6db663e1ba…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>README.md</code></td><td class="n">1,977</td><td><code>4c6f37df4ed47bf57ebe0eb0…</code></td></tr>
+<tr><td><code>SHA256SUMS</code></td><td class="n">4,687</td><td><code>e0ff9abef3abed0628649b41…</code></td></tr>
+<tr><td><code>banks/bank_00.done.json</code></td><td class="n">160</td><td><code>f1c9101a5d2316189a69327d…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_00_6_report.json</code></td><td class="n">3,714</td><td><code>fe4397a47a440c4f26e1e49f…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_01_6_report.json</code></td><td class="n">3,712</td><td><code>606f0cd021517daf8ea971ae…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_02_6_report.json</code></td><td class="n">3,715</td><td><code>1a6b98a59bbef7c805b5350c…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_03_6_report.json</code></td><td class="n">3,711</td><td><code>dfaffff24c7bbdeed97931b9…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_04_6_report.json</code></td><td class="n">3,713</td><td><code>f630e6bb7dd4d9a882242b1e…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_05_6_report.json</code></td><td class="n">3,712</td><td><code>3dc58e96d37ad256d143fa60…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_06_6_report.json</code></td><td class="n">3,714</td><td><code>83a8b38c47254e4b96405276…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_07_6_report.json</code></td><td class="n">3,714</td><td><code>57f1fd6f9b8022d4092dc590…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_08_6_report.json</code></td><td class="n">3,707</td><td><code>f12376ec625d899fec05fb60…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_09_6_report.json</code></td><td class="n">3,713</td><td><code>b2910fc489ab292da42f2e6c…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_10_6_report.json</code></td><td class="n">3,710</td><td><code>c6eba09e2be0af246066b9e7…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_11_6_report.json</code></td><td class="n">3,713</td><td><code>685c8dd0151f68576bfef713…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_12_6_report.json</code></td><td class="n">3,583</td><td><code>a2f4d74b2321d74058da946d…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_13_6_report.json</code></td><td class="n">3,713</td><td><code>1ba0a107500a2e3a9e6afdef…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_14_6_report.json</code></td><td class="n">3,710</td><td><code>8333ce107bf24f63bed37e76…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_15_6_report.json</code></td><td class="n">3,716</td><td><code>fdfef4638e24b5bcc129aedd…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_16_6_report.json</code></td><td class="n">3,711</td><td><code>cf5bfcdc7a5294e5d57261ae…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_17_6_report.json</code></td><td class="n">3,711</td><td><code>36355a7e382cbd0f9af0a549…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_18_6_report.json</code></td><td class="n">3,584</td><td><code>84ee45da389b4fe938c5e579…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_19_6_report.json</code></td><td class="n">3,715</td><td><code>570ceebbdedede4490e4c84e…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_20_6_report.json</code></td><td class="n">3,586</td><td><code>72cd80c1c473bae2bdf62cab…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_21_6_report.json</code></td><td class="n">3,706</td><td><code>cd98d87ca20c302950957d7e…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_22_6_report.json</code></td><td class="n">3,711</td><td><code>40070d92f4a21fa817ab07b3…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_23_6_report.json</code></td><td class="n">3,580</td><td><code>5b0fb6ffaf4bc665c4412919…</code></td></tr>
+<tr><td><code>banks/student_mini_cpu_rom_bank_24_6_report.json</code></td><td class="n">3,583</td><td><code>dba7785ac53ab60fc7bef952…</code></td></tr>
+<tr><td><code>cpu_netlist_post.json</code></td><td class="n">1,003,976</td><td><code>abd24dd1c2945b5a4a9b9743…</code></td></tr>
+<tr><td><code>cpu_netlist_pre.json</code></td><td class="n">1,004,111</td><td><code>30341b7e6c76ad59c0bae184…</code></td></tr>
+<tr><td><code>cpu_optbanks_signoff.json</code></td><td class="n">13,259</td><td><code>71ebf5f885657eca8caaf507…</code></td></tr>
+<tr><td><code>logs/cpu_netlist_post.err</code></td><td class="n">320</td><td><code>ae59806344d9760a7ebbf7cf…</code></td></tr>
+<tr><td><code>logs/cpu_netlist_post.log</code></td><td class="n">209,639</td><td><code>73d3f158979943700ce47435…</code></td></tr>
+<tr><td><code>logs/cpu_netlist_pre.log</code></td><td class="n">225,917</td><td><code>02430363329d65d16be797d0…</code></td></tr>
+<tr><td><code>scripts/bank_flows.py</code></td><td class="n">2,941</td><td><code>4b3bc3c04739ca5389599f02…</code></td></tr>
+<tr><td><code>scripts/bank_signoff_json.py</code></td><td class="n">4,570</td><td><code>8d6155001b2e5f31a1eb1635…</code></td></tr>
+<tr><td><code>scripts/cpu_netlist_records.py</code></td><td class="n">2,972</td><td><code>d3a2d9e29f092987164d81b9…</code></td></tr>
+<tr><td><code>scripts/cpu_netsim_build.sh</code></td><td class="n">884</td><td><code>ed840dd8504205271ce9be75…</code></td></tr>
+<tr><td><code>scripts/cpu_netsim_run.sh</code></td><td class="n">177</td><td><code>70d9755e3c47e6c960632c17…</code></td></tr>
+<tr><td><code>scripts/cpu_optnet_build.sh</code></td><td class="n">879</td><td><code>cf987257b7e831ce2281b077…</code></td></tr>
+<tr><td colspan="3">… 其余 5 个文件见 CSV</td></tr>
+</table>
+<h2>external-route-b-ref <span class="sub" style="font-weight:400">— 9 文件 / 168,080,919 B / 包指纹 <code>9e8ddb60332a3a68…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>README.md</code></td><td class="n">909</td><td><code>dcf34ad51fb7c8e91fe9b08c…</code></td></tr>
+<tr><td><code>cpu_final.sdc</code></td><td class="n">39,690</td><td><code>27c0ce337f21a5c6fa8ff1f2…</code></td></tr>
+<tr><td><code>cpu_final.spef</code></td><td class="n">140,286,034</td><td><code>c3041d08237fe8d999bbb5c8…</code></td></tr>
+<tr><td><code>cpu_final.v</code></td><td class="n">10,063,305</td><td><code>61fae7826ea8a187a77044ac…</code></td></tr>
+<tr><td><code>cpu_sta.tcl</code></td><td class="n">2,756</td><td><code>bf6ca01e4b99e091118322e5…</code></td></tr>
+<tr><td><code>gpu_final.sdc</code></td><td class="n">236,077</td><td><code>786307b748e83ada7928d8bf…</code></td></tr>
+<tr><td><code>gpu_final.spef</code></td><td class="n">15,328,833</td><td><code>937d0d74eb8ec1d5de582cf0…</code></td></tr>
+<tr><td><code>gpu_final.v</code></td><td class="n">2,122,489</td><td><code>1986b073afda29bed1003432…</code></td></tr>
+<tr><td><code>gpu_sta.tcl</code></td><td class="n">826</td><td><code>1b1c9e02a2726db3b024efb8…</code></td></tr>
+</table>
+<h2>gate-replay-20261213 <span class="sub" style="font-weight:400">— 9 文件 / 364,047 B / 包指纹 <code>26fac1fc027a680e…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>batch.log</code></td><td class="n">15,972</td><td><code>7edea5481073043cbc1b58b8…</code></td></tr>
+<tr><td><code>gate-batch-cur.json</code></td><td class="n">37,423</td><td><code>8ab217efbf36079e6edda40f…</code></td></tr>
+<tr><td><code>gatesim-c000.json</code></td><td class="n">548</td><td><code>0ec6930dcdc04fe6a377aadb…</code></td></tr>
+<tr><td><code>gatesim-c325.json</code></td><td class="n">548</td><td><code>08d691cf645f1b877ef50923…</code></td></tr>
+<tr><td><code>p3_gate_batch.sh</code></td><td class="n">1,815</td><td><code>1407ba4167abab7a3e2f112b…</code></td></tr>
+<tr><td><code>patch_gatesim_dump.py</code></td><td class="n">1,300</td><td><code>d631d41951fa06b7c6a46d48…</code></td></tr>
+<tr><td><code>trace-c000.txt</code></td><td class="n">100,507</td><td><code>bcf89045c19d31b63e96a27e…</code></td></tr>
+<tr><td><code>trace-c325.txt</code></td><td class="n">200,006</td><td><code>bc29228b0bd7e63d9800235b…</code></td></tr>
+<tr><td><code>vcd_to_trace.py</code></td><td class="n">5,928</td><td><code>66ba6dc9b72f0952f096c7ac…</code></td></tr>
+</table>
+<h2>gates-20261212 <span class="sub" style="font-weight:400">— 11 文件 / 35,443 B / 包指纹 <code>c31e2de33fe161e7…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>5_2_route_more_drc.rpt</code></td><td class="n">0</td><td><code>e3b0c44298fc1c149afbf4c8…</code></td></tr>
+<tr><td><code>6_finish_key_lines.txt</code></td><td class="n">494</td><td><code>e4722f89e56aa547ddbbb06a…</code></td></tr>
+<tr><td><code>g11_pdn.log</code></td><td class="n">567</td><td><code>758a8fb90c5cc52058a8144c…</code></td></tr>
+<tr><td><code>g8_sta.log</code></td><td class="n">99</td><td><code>d2d69d41f0017ef24999cb5c…</code></td></tr>
+<tr><td><code>gate_key_lines.txt</code></td><td class="n">858</td><td><code>9e81a6b33f8abd8d233aee64…</code></td></tr>
+<tr><td><code>gds_stats.txt</code></td><td class="n">279</td><td><code>7619fe80c20245ad1dcd9685…</code></td></tr>
+<tr><td><code>n9_antenna.log</code></td><td class="n">20,876</td><td><code>b2318802ed5a962dd24d79af…</code></td></tr>
+<tr><td><code>n9b_antenna.log</code></td><td class="n">11,047</td><td><code>3d74267509f36bdaf7c8eb89…</code></td></tr>
+<tr><td><code>platform-1000-actcache.json</code></td><td class="n">345</td><td><code>fd6c98395e2de11125bb6eab…</code></td></tr>
+<tr><td><code>platform-1000-pow2.json</code></td><td class="n">350</td><td><code>662a9e84275b5ca9e93b263f…</code></td></tr>
+<tr><td><code>structural_lvs.json</code></td><td class="n">528</td><td><code>ec66f2e50eb1d491bd5f26d4…</code></td></tr>
+</table>
+<h2>gates-20261213 <span class="sub" style="font-weight:400">— 28 文件 / 2,901,136 B / 包指纹 <code>32d93f314cdfbd8a…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>README.md</code></td><td class="n">1,101</td><td><code>cffa07ee40b8c450efc37b00…</code></td></tr>
+<tr><td><code>antbest_odb.txt</code></td><td class="n">79</td><td><code>2e8f3d6acf48a33d20a97814…</code></td></tr>
+<tr><td><code>antloop.log</code></td><td class="n">40,701</td><td><code>b755525ab1d50aa6a9f144aa…</code></td></tr>
+<tr><td><code>cpu1000/README.md</code></td><td class="n">779</td><td><code>8624d3e01d564532575fb227…</code></td></tr>
+<tr><td><code>cpu1000/build_soc_cpu1000.py</code></td><td class="n">1,995</td><td><code>63739e0a2e560589711b5047…</code></td></tr>
+<tr><td><code>cpu1000/cpu1000_arm.py</code></td><td class="n">2,137</td><td><code>532e49b29db2a47b7ea68cdb…</code></td></tr>
+<tr><td><code>cpu1000/cpu1000_cmp.py</code></td><td class="n">2,889</td><td><code>0d86e3d1f1376d429338a1e6…</code></td></tr>
+<tr><td><code>cpu1000/cpu1000_final.json</code></td><td class="n">1,619</td><td><code>675bc544fe31974d46a1683e…</code></td></tr>
+<tr><td><code>cpu1000/cpu1000_final.py</code></td><td class="n">3,167</td><td><code>b2b3b7c373afba15a69fcb84…</code></td></tr>
+<tr><td><code>cpu1000/cpu1000_score.py</code></td><td class="n">3,730</td><td><code>0fd91faa5378399da504d7d1…</code></td></tr>
+<tr><td><code>cpu1000/cpuonly-o2.log</code></td><td class="n">211,163</td><td><code>5225c1f4602122abcba61453…</code></td></tr>
+<tr><td><code>cpu1000/cpuonly-o2b.log</code></td><td class="n">210,697</td><td><code>0c78b762c7ee56dfcec827ee…</code></td></tr>
+<tr><td><code>cpu1000/cpuonly-os.log</code></td><td class="n">211,134</td><td><code>3350474ed8e39282c07f8029…</code></td></tr>
+<tr><td><code>cpu1000/cpuonly_o2_build.log</code></td><td class="n">62,363</td><td><code>41e5658f23f203a01ce75e49…</code></td></tr>
+<tr><td><code>cpu1000/cpuonly_o2b_build.log</code></td><td class="n">62,365</td><td><code>ea91879ebf7252c828ecc92c…</code></td></tr>
+<tr><td><code>cpu1000/cpuonly_os_build.log</code></td><td class="n">62,363</td><td><code>0bd70c5c1c67e037c2202363…</code></td></tr>
+<tr><td><code>cpu1000/l7b3_cpu1000.sh</code></td><td class="n">3,316</td><td><code>967ea08faff6479caa8ad001…</code></td></tr>
+<tr><td><code>cpu1000/l7c_o2b.sh</code></td><td class="n">2,259</td><td><code>9b55868394dbce0c4d3a73a4…</code></td></tr>
+<tr><td><code>g14_sweep.log</code></td><td class="n">3,618</td><td><code>afad65746c4a342475935431…</code></td></tr>
+<tr><td><code>g3_equiv.log</code></td><td class="n">1,981,046</td><td><code>2a64ebaf45814f1111e9d4aa…</code></td></tr>
+<tr><td><code>n9_antenna.log</code></td><td class="n">20,876</td><td><code>b2318802ed5a962dd24d79af…</code></td></tr>
+<tr><td><code>nano-o2b/README.md</code></td><td class="n">794</td><td><code>dbf882c3bb69aa4023be10c7…</code></td></tr>
+<tr><td><code>nano-o2b/nano12_arm.py</code></td><td class="n">3,846</td><td><code>d9b5b199bb12ecf5c0584567…</code></td></tr>
+<tr><td><code>nano-o2b/nano12_arm_o2b.out</code></td><td class="n">691</td><td><code>ba17c484f4d2db21a5943826…</code></td></tr>
+<tr><td><code>nano-o2b/nano_o2b_cmp.py</code></td><td class="n">1,179</td><td><code>00c280e94c0e37b096258d99…</code></td></tr>
+<tr><td><code>nano-o2b/probe_meson.py</code></td><td class="n">615</td><td><code>966dc63f2a4d0b0d18390bc2…</code></td></tr>
+<tr><td><code>nano-o2b/wp5-cpu-nano12-o2b.json</code></td><td class="n">3,795</td><td><code>bcd72dcb3e5a8658be383b65…</code></td></tr>
+<tr><td><code>vcd_activity.txt</code></td><td class="n">819</td><td><code>0184b75315ddcafdd7f5da9a…</code></td></tr>
+</table>
+<h2>gates-20261213b <span class="sub" style="font-weight:400">— 8 文件 / 31,012 B / 包指纹 <code>0d377f33fd09e65a…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>README.md</code></td><td class="n">883</td><td><code>95c8ff414c3ab0f1c6467572…</code></td></tr>
+<tr><td><code>artifacts.txt</code></td><td class="n">413</td><td><code>48fd111abcaac4088efc9177…</code></td></tr>
+<tr><td><code>drc_zero_evidence.txt</code></td><td class="n">168</td><td><code>d935a8fab3d9eb954cf39a3e…</code></td></tr>
+<tr><td><code>gds_via_count.txt</code></td><td class="n">8</td><td><code>28c90d5caa9c47a5b4324f01…</code></td></tr>
+<tr><td><code>m3_downstream.log</code></td><td class="n">7,382</td><td><code>14a3e913cf1a197debdfa82a…</code></td></tr>
+<tr><td><code>m4_cdl_gds.log</code></td><td class="n">2,459</td><td><code>12b0ce7afb1224f04e607871…</code></td></tr>
+<tr><td><code>n7b_resume2.log</code></td><td class="n">19,571</td><td><code>25007a895772f586f3d24c1f…</code></td></tr>
+<tr><td><code>qor_6_finish.txt</code></td><td class="n">128</td><td><code>29d397b60050896d19abe808…</code></td></tr>
+</table>
+<h2>gds-20261217 <span class="sub" style="font-weight:400">— 21 文件 / 86,380 B / 包指纹 <code>227b13ded69fecf4…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>README.md</code></td><td class="n">1,086</td><td><code>1f384814a1c526427a784222…</code></td></tr>
+<tr><td><code>SHA256SUMS.txt</code></td><td class="n">1,616</td><td><code>75fbac3a26e12de481f4c257…</code></td></tr>
+<tr><td><code>collect_gds_evidence.sh</code></td><td class="n">5,183</td><td><code>445df1f8c7eda872bd8f175c…</code></td></tr>
+<tr><td><code>cpu_def2stream.log</code></td><td class="n">2,389</td><td><code>1fdf7f550d5901e7099268ee…</code></td></tr>
+<tr><td><code>cpu_drc.log</code></td><td class="n">975</td><td><code>6390555771268c4312d8c23a…</code></td></tr>
+<tr><td><code>gds_cpu_build.sh</code></td><td class="n">1,964</td><td><code>2f1dae7836aa44c654b6a591…</code></td></tr>
+<tr><td><code>gds_cpu_drc.sh</code></td><td class="n">447</td><td><code>43ab16a62aadc192ab1b3234…</code></td></tr>
+<tr><td><code>gds_gpu_build.sh</code></td><td class="n">1,873</td><td><code>641c10a9ad84cb124eafbfa3…</code></td></tr>
+<tr><td><code>gds_gpu_drc.sh</code></td><td class="n">486</td><td><code>c62734d66609b3d54a33d0ef…</code></td></tr>
+<tr><td><code>gds_lvs.json</code></td><td class="n">3,707</td><td><code>f66531ea7eb347d1f4582466…</code></td></tr>
+<tr><td><code>gpu_cdl.log</code></td><td class="n">2,343</td><td><code>8c6eacf60976e8c52fe54ab4…</code></td></tr>
+<tr><td><code>gpu_cdl.sh</code></td><td class="n">1,077</td><td><code>88fa1c4b32894fa6acc28ef7…</code></td></tr>
+<tr><td><code>gpu_cdl2.log</code></td><td class="n">2,194</td><td><code>03bc91965cc6d82d2120a205…</code></td></tr>
+<tr><td><code>gpu_cdl2.sh</code></td><td class="n">1,382</td><td><code>60c2bb61622875e9bb4d8b91…</code></td></tr>
+<tr><td><code>gpu_def2stream.log</code></td><td class="n">496</td><td><code>ab4c3cf66bc9098372886950…</code></td></tr>
+<tr><td><code>gpu_drc.log</code></td><td class="n">1,133</td><td><code>703251d4c3d720ec2d46a164…</code></td></tr>
+<tr><td><code>gpu_drc.lyrdb</code></td><td class="n">22,357</td><td><code>61e26169c1bb929c83cf6c02…</code></td></tr>
+<tr><td><code>gpu_lvs.log</code></td><td class="n">32,989</td><td><code>b625afa97bb37a3c9022b0f0…</code></td></tr>
+<tr><td><code>gpu_lvs.sh</code></td><td class="n">576</td><td><code>7fed60fa277f7050a6e955a6…</code></td></tr>
+<tr><td><code>probe_gds_counts.sh</code></td><td class="n">817</td><td><code>7a5208ead516e6d30e374354…</code></td></tr>
+<tr><td><code>probe_gpu_cdl4.sh</code></td><td class="n">1,290</td><td><code>5be69afb9a2c41da052f8524…</code></td></tr>
+</table>
+<h2>gpu-fullchip-sta-20261216 <span class="sub" style="font-weight:400">— 13 文件 / 703,719 B / 包指纹 <code>77f3f69e553dea37…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>GPU整芯片STA复核.md</code></td><td class="n">4,250</td><td><code>ed29d8e247af665c5895ce48…</code></td></tr>
+<tr><td><code>README.md</code></td><td class="n">1,453</td><td><code>29662a1728bcd322fd64b9cd…</code></td></tr>
+<tr><td><code>SHA256SUMS.txt</code></td><td class="n">1,039</td><td><code>9b0f6eb79d9d769472147ea8…</code></td></tr>
+<tr><td><code>gen_sram_stub_lib.py</code></td><td class="n">3,269</td><td><code>c5ce3a83ccffdae4fd612dd8…</code></td></tr>
+<tr><td><code>gpu_fullchip_evidence.py</code></td><td class="n">15,978</td><td><code>c14c54756a91264ec9b058c3…</code></td></tr>
+<tr><td><code>gpu_fullchip_repro.json</code></td><td class="n">808</td><td><code>52b5d10ba3d15b13acc20f40…</code></td></tr>
+<tr><td><code>gpu_fullchip_run2.sh</code></td><td class="n">262</td><td><code>c486732a257a891cb15e3990…</code></td></tr>
+<tr><td><code>gpu_fullchip_sta.json</code></td><td class="n">11,587</td><td><code>2a6a8ec475605efcb62e4f36…</code></td></tr>
+<tr><td><code>our_fullchip_repro.rpt</code></td><td class="n">115,117</td><td><code>cc272036a787d3cf872be156…</code></td></tr>
+<tr><td><code>our_measures.txt</code></td><td class="n">230</td><td><code>c05fd47d11b301425884228d…</code></td></tr>
+<tr><td><code>shipped_fullchip.rpt</code></td><td class="n">547,945</td><td><code>8bca0ceca28933968b11389e…</code></td></tr>
+<tr><td><code>shipped_measures.txt</code></td><td class="n">165</td><td><code>993422bb930eb4c33503f5aa…</code></td></tr>
+<tr><td><code>sta_fullchip.tcl</code></td><td class="n">1,616</td><td><code>2936dc0252b8251e18f72369…</code></td></tr>
+</table>
+<h2>gpu-gate-opt-20261218 <span class="sub" style="font-weight:400">— 8 文件 / 551,471 B / 包指纹 <code>e87f6e8cbb4ef34f…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>README.md</code></td><td class="n">1,034</td><td><code>67094e0755bc623bf80886a3…</code></td></tr>
+<tr><td><code>SHA256SUMS</code></td><td class="n">584</td><td><code>d891ab54ebef7abaad3da44e…</code></td></tr>
+<tr><td><code>collect_gate_gpu.sh</code></td><td class="n">193</td><td><code>fb49c8f376c605410954406c…</code></td></tr>
+<tr><td><code>d2_gpu_gate.json</code></td><td class="n">1,999</td><td><code>f72c176554b22cbd3fc75c5c…</code></td></tr>
+<tr><td><code>d2_gpu_gate.py</code></td><td class="n">4,622</td><td><code>8f84a146e55a27a29ea9aac0…</code></td></tr>
+<tr><td><code>gate-gpu-opt-results.json</code></td><td class="n">473,404</td><td><code>7c0642b45930666fcb6c7cf3…</code></td></tr>
+<tr><td><code>gpu_gate_1000.log</code></td><td class="n">61,568</td><td><code>fe774b0fe00b663315772c73…</code></td></tr>
+<tr><td><code>gpu_gate_run.py</code></td><td class="n">8,067</td><td><code>cec8692e5a9a554513316832…</code></td></tr>
+</table>
+<h2>gpu-netlist-20261220 <span class="sub" style="font-weight:400">— 14 文件 / 25,216,396 B / 包指纹 <code>74ee3dbae612eafd…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>README.md</code></td><td class="n">1,297</td><td><code>12f6c92d4ef771b93e46a865…</code></td></tr>
+<tr><td><code>SHA256SUMS</code></td><td class="n">1,205</td><td><code>5fbcb96ad2199ee9795d92a1…</code></td></tr>
+<tr><td><code>gate-gpu-base-results.json</code></td><td class="n">473,408</td><td><code>8a14e7e1f387786edff3addb…</code></td></tr>
+<tr><td><code>gate-gpu-opt-results.json</code></td><td class="n">473,404</td><td><code>7c0642b45930666fcb6c7cf3…</code></td></tr>
+<tr><td><code>gpu_gate_base_1000.log</code></td><td class="n">61,283</td><td><code>a7311e54be8092698004fa56…</code></td></tr>
+<tr><td><code>gpu_netlist_post.json</code></td><td class="n">12,093,134</td><td><code>1b77bf754deab4b9af527677…</code></td></tr>
+<tr><td><code>gpu_netlist_pre.json</code></td><td class="n">12,093,349</td><td><code>eae2a90093ae9ad84f885d5d…</code></td></tr>
+<tr><td><code>scripts/collect_gate_gpu.sh</code></td><td class="n">193</td><td><code>fb49c8f376c605410954406c…</code></td></tr>
+<tr><td><code>scripts/gpu_base_launch.sh</code></td><td class="n">178</td><td><code>bab5c43dfbac296f40296b8a…</code></td></tr>
+<tr><td><code>scripts/gpu_base_launch2.sh</code></td><td class="n">180</td><td><code>8df3545145852531eb1dc877…</code></td></tr>
+<tr><td><code>scripts/gpu_base_launch3.sh</code></td><td class="n">219</td><td><code>8da54f638d745d39d20814af…</code></td></tr>
+<tr><td><code>scripts/gpu_gate_records.py</code></td><td class="n">2,401</td><td><code>4d184211ecd0b95548c17716…</code></td></tr>
+<tr><td><code>scripts/gpu_gate_run.py</code></td><td class="n">8,067</td><td><code>cec8692e5a9a554513316832…</code></td></tr>
+<tr><td><code>scripts/gpu_gate_run_base.py</code></td><td class="n">8,078</td><td><code>67a9287439a16c768c00ef03…</code></td></tr>
+</table>
+<h2>gpu-opt-20261214 <span class="sub" style="font-weight:400">— 23 文件 / 928,578 B / 包指纹 <code>1d1ae8d7a989941a…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>README.md</code></td><td class="n">1,038</td><td><code>e3544a8041a7b75c0252a725…</code></td></tr>
+<tr><td><code>SHA256SUMS.txt</code></td><td class="n">1,871</td><td><code>80bbcee717493fed5cd1af4c…</code></td></tr>
+<tr><td><code>build.json</code></td><td class="n">164,066</td><td><code>f2dbef3eca28d0599b2fb4fc…</code></td></tr>
+<tr><td><code>gpu_opt_build.log</code></td><td class="n">341</td><td><code>549cd18f8ee1a7585f66a02f…</code></td></tr>
+<tr><td><code>gpu_opt_build.out</code></td><td class="n">341</td><td><code>549cd18f8ee1a7585f66a02f…</code></td></tr>
+<tr><td><code>gpu_opt_build.sh</code></td><td class="n">512</td><td><code>4b900e83312403f764ddd66c…</code></td></tr>
+<tr><td><code>gpu_opt_compare.json</code></td><td class="n">238,294</td><td><code>737f7a13bb918deefa38eb05…</code></td></tr>
+<tr><td><code>gpu_opt_compare.py</code></td><td class="n">4,019</td><td><code>50dd7a37cb260ab65353c538…</code></td></tr>
+<tr><td><code>gpu_opt_relocate.sh</code></td><td class="n">880</td><td><code>e7fbe97d29cc203a458773d1…</code></td></tr>
+<tr><td><code>gpu_opt_run_full.log</code></td><td class="n">829</td><td><code>f3bfefdfd926970f94bfeae1…</code></td></tr>
+<tr><td><code>gpu_opt_run_full.sh</code></td><td class="n">976</td><td><code>c74552c69519d266eca100aa…</code></td></tr>
+<tr><td><code>gpu_opt_shard0.log</code></td><td class="n">57,649</td><td><code>7144f139bd03827baa611453…</code></td></tr>
+<tr><td><code>gpu_opt_shard1.log</code></td><td class="n">57,628</td><td><code>ca04204782979aae0eebb8e1…</code></td></tr>
+<tr><td><code>gpu_opt_shard2.log</code></td><td class="n">57,655</td><td><code>1bc739176dbc25951698d944…</code></td></tr>
+<tr><td><code>gpu_opt_shard3.log</code></td><td class="n">57,666</td><td><code>e30453d0bf1d09e6d036106d…</code></td></tr>
+<tr><td><code>gpu_opt_shard4.log</code></td><td class="n">57,646</td><td><code>fca656c55eb15134d16e786d…</code></td></tr>
+<tr><td><code>gpu_opt_shard5.log</code></td><td class="n">57,673</td><td><code>e10efe0b8c4b47706b522bdd…</code></td></tr>
+<tr><td><code>gpu_opt_shard6.log</code></td><td class="n">57,638</td><td><code>578f964d35963fea81b9aea8…</code></td></tr>
+<tr><td><code>gpu_opt_shard7.log</code></td><td class="n">57,660</td><td><code>2f135b7e1c813f922748a80a…</code></td></tr>
+<tr><td><code>kernel-shas.txt</code></td><td class="n">464</td><td><code>3ba80731130fea2a4222111c…</code></td></tr>
+<tr><td><code>make_gpu_kernel_opt_v2.py</code></td><td class="n">10,368</td><td><code>52f6adbcce718647f736abe0…</code></td></tr>
+<tr><td><code>student_mini_opt.cu</code></td><td class="n">21,682</td><td><code>15e47c976e4e1855da1abc80…</code></td></tr>
+<tr><td><code>student_mini_opt_installed.cu</code></td><td class="n">21,682</td><td><code>15e47c976e4e1855da1abc80…</code></td></tr>
+</table>
+<h2>gpu-rtl-20261213 <span class="sub" style="font-weight:400">— 16 文件 / 727,655 B / 包指纹 <code>5551e05207fa74e7…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>GPU平台RTL复跑.md</code></td><td class="n">7,035</td><td><code>6b7a96992d1c559a058aa007…</code></td></tr>
+<tr><td><code>README.md</code></td><td class="n">3,295</td><td><code>38d269b993c4946c7bb1c515…</code></td></tr>
+<tr><td><code>SHA256SUMS.txt</code></td><td class="n">1,324</td><td><code>06e96b4b68b0ff6b6f74eafd…</code></td></tr>
+<tr><td><code>gpu-build.json</code></td><td class="n">164,432</td><td><code>14bf44aa354b1bfbec5e0404…</code></td></tr>
+<tr><td><code>gpu-results-r2.json</code></td><td class="n">419,817</td><td><code>8c4870b97495b2b7d3dbf644…</code></td></tr>
+<tr><td><code>gpu_assemble_r2.py</code></td><td class="n">2,512</td><td><code>9abe36b70f3666eb18a222bf…</code></td></tr>
+<tr><td><code>gpu_build_rebuild.sh</code></td><td class="n">756</td><td><code>ae2b3081797c7e0b2146c4f3…</code></td></tr>
+<tr><td><code>gpu_run_full.sh</code></td><td class="n">949</td><td><code>ad4afcb28b24d1b3b913b2ca…</code></td></tr>
+<tr><td><code>logs/apt_yamlcpp2.log</code></td><td class="n">935</td><td><code>72770cbd8414626eff0c5374…</code></td></tr>
+<tr><td><code>logs/gpu_build_rebuild.log</code></td><td class="n">4,780</td><td><code>4b714ef7d8358c284366cb4a…</code></td></tr>
+<tr><td><code>logs/gpu_run_full.log</code></td><td class="n">718</td><td><code>5793dc302a4848b62facba1c…</code></td></tr>
+<tr><td><code>logs/gpu_run_shard0.log</code></td><td class="n">57,604</td><td><code>efb011972993697d59c9e2a1…</code></td></tr>
+<tr><td><code>logs/gpu_run_shard7.log</code></td><td class="n">57,615</td><td><code>b31374401605f197c61ee687…</code></td></tr>
+<tr><td><code>logs/ramdeps.log</code></td><td class="n">1,196</td><td><code>03481a148c765cff50998242…</code></td></tr>
+<tr><td><code>logs/vortex_ramulator.log</code></td><td class="n">1,649</td><td><code>3d13b09cf16176780e570393…</code></td></tr>
+<tr><td><code>run-command.sh.txt</code></td><td class="n">3,038</td><td><code>a2bae4e183fb52bd20d9e258…</code></td></tr>
+</table>
+<h2>logs <span class="sub" style="font-weight:400">— 2 文件 / 3,571,544 B / 包指纹 <code>c314e217cde8e06e…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>cpu_sta.log</code></td><td class="n">3,547,679</td><td><code>8c76ea4f78fa5a4490c15a53…</code></td></tr>
+<tr><td><code>gpu_sta.log</code></td><td class="n">23,865</td><td><code>8631cd2b15cd5be8e2d6061b…</code></td></tr>
+</table>
+<h2>nano-20261213 <span class="sub" style="font-weight:400">— 4 文件 / 16,677 B / 包指纹 <code>fefe9320ce63f3f4…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>README.md</code></td><td class="n">490</td><td><code>4ae50ee72b9becba7cc72406…</code></td></tr>
+<tr><td><code>nano12.json</code></td><td class="n">12,961</td><td><code>020e46c53ce728e8948c4a83…</code></td></tr>
+<tr><td><code>nano12.out</code></td><td class="n">1,620</td><td><code>1b24032961dd47437f0c2023…</code></td></tr>
+<tr><td><code>nano12_resume.out</code></td><td class="n">1,606</td><td><code>052b539bc9a473f8a356615b…</code></td></tr>
+</table>
+<h2>nanogpu-20261214 <span class="sub" style="font-weight:400">— 33 文件 / 205,016 B / 包指纹 <code>280b904eb943c43d…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>README.md</code></td><td class="n">1,028</td><td><code>d4131196d7a9c96adc88ed58…</code></td></tr>
+<tr><td><code>SHA256SUMS.txt</code></td><td class="n">2,861</td><td><code>e7ea283d70562ca16a1b948b…</code></td></tr>
+<tr><td><code>logs/nanogpu12_o2b.out</code></td><td class="n">1,148</td><td><code>64864545bafd0d1f4f453b98…</code></td></tr>
+<tr><td><code>logs/nanogpu12_os.out</code></td><td class="n">0</td><td><code>e3b0c44298fc1c149afbf4c8…</code></td></tr>
+<tr><td><code>logs/ngp_flag_o2lto_build.log</code></td><td class="n">10,703</td><td><code>e8e6503a8eaf216199d8fe94…</code></td></tr>
+<tr><td><code>logs/ngp_flag_o2lto_run.log</code></td><td class="n">9,359</td><td><code>6680395c36b9bcf0074a8278…</code></td></tr>
+<tr><td><code>logs/ngp_flag_o3u_build.log</code></td><td class="n">10,703</td><td><code>e8e6503a8eaf216199d8fe94…</code></td></tr>
+<tr><td><code>logs/ngp_flag_o3u_run.log</code></td><td class="n">119,702</td><td><code>5b696c0295ba562af4f044fb…</code></td></tr>
+<tr><td><code>nanogpu12_o2b.json</code></td><td class="n">6,842</td><td><code>6926a717d5bf6a923689f330…</code></td></tr>
+<tr><td><code>nanogpu12_os.json</code></td><td class="n">6,045</td><td><code>a561af8221453a25a4321314…</code></td></tr>
+<tr><td><code>nanogpu_cmp_os_o2b.json</code></td><td class="n">2,062</td><td><code>5d7b1046566d96c3491c1a86…</code></td></tr>
+<tr><td><code>py/doc_nano_gpu.py</code></td><td class="n">5,594</td><td><code>622ff9b2c20a2e914d2a22c2…</code></td></tr>
+<tr><td><code>py/doc_nano_gpu_docs.py</code></td><td class="n">8,074</td><td><code>8413e9a5d962b2f8d5e02f5f…</code></td></tr>
+<tr><td><code>py/nanogpu12_arm.py</code></td><td class="n">5,123</td><td><code>463a97bcba96d15ceaf512ca…</code></td></tr>
+<tr><td><code>py/nanogpu_arm_cmp.py</code></td><td class="n">1,893</td><td><code>ea52906e54c674133bbc2f06…</code></td></tr>
+<tr><td><code>py/nanogpu_patch_kernel.py</code></td><td class="n">4,409</td><td><code>c58e05a1950673ca6097cde0…</code></td></tr>
+<tr><td><code>sh/ngp_arm_redo01.sh</code></td><td class="n">495</td><td><code>9c387e0a3b27637ecec4cc9f…</code></td></tr>
+<tr><td><code>sh/ngp_check_arm.sh</code></td><td class="n">367</td><td><code>a30569d4fd1be33bc988de7d…</code></td></tr>
+<tr><td><code>sh/ngp_docformats.sh</code></td><td class="n">500</td><td><code>8098fa1a580da7f20b26c585…</code></td></tr>
+<tr><td><code>sh/ngp_flag_try2.sh</code></td><td class="n">1,308</td><td><code>7740ad52d15b03d40703d212…</code></td></tr>
+<tr><td><code>sh/ngp_grep2.sh</code></td><td class="n">487</td><td><code>95876b44fbc5269701ba26f0…</code></td></tr>
+<tr><td><code>sh/ngp_grep3.sh</code></td><td class="n">355</td><td><code>4bebbbf22c8b346d8aea3c9d…</code></td></tr>
+<tr><td><code>sh/ngp_grep_report.sh</code></td><td class="n">238</td><td><code>ed4230bb7239144c13803b65…</code></td></tr>
+<tr><td><code>sh/ngp_peek_patch.sh</code></td><td class="n">432</td><td><code>7e80cf00876bb4cf8570266f…</code></td></tr>
+<tr><td><code>sh/ngp_peek_patches.sh</code></td><td class="n">297</td><td><code>1d1b98fe0c915060dcf595b5…</code></td></tr>
+<tr><td><code>sh/ngp_peek_rebuild.sh</code></td><td class="n">156</td><td><code>9c42165e41041c8abb7d2edc…</code></td></tr>
+<tr><td><code>sh/ngp_rubric.sh</code></td><td class="n">247</td><td><code>5bc9154eea5c95b8c265749a…</code></td></tr>
+<tr><td><code>sh/ngp_score_rows.sh</code></td><td class="n">271</td><td><code>f1a7179cae71b0ee3172b75e…</code></td></tr>
+<tr><td><code>sh/ngp_w0_mk.sh</code></td><td class="n">309</td><td><code>a9ee5d726a6e5606fb45d748…</code></td></tr>
+<tr><td><code>sh/ngp_w0_o2b_ab.sh</code></td><td class="n">1,060</td><td><code>f09e8f8f53baa01a234d748f…</code></td></tr>
+<tr><td><code>sh/ngp_w0_patch_ab.sh</code></td><td class="n">1,022</td><td><code>5d4ef321d4dfc0bfc80cd1df…</code></td></tr>
+<tr><td><code>sh/ngp_w0_patch_ab2.sh</code></td><td class="n">992</td><td><code>5c4d2bbe61a89e544327fa34…</code></td></tr>
+<tr><td><code>sh/ngp_w0_patch_o2b.sh</code></td><td class="n">934</td><td><code>1fdd87a14feaeb14f0740c82…</code></td></tr>
+</table>
+<h2>physical-signoff/cpu <span class="sub" style="font-weight:400">— 2 文件 / 29,544 B / 包指纹 <code>c2706c5e7d57a7b0…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>SIGNOFF.md</code></td><td class="n">13,475</td><td><code>f188369cfefe8b7e4b3f8e26…</code></td></tr>
+<tr><td><code>signoff.json</code></td><td class="n">16,069</td><td><code>67463f5cc96bfdc30ea96ff2…</code></td></tr>
+</table>
+<h2>physical-signoff/gpu <span class="sub" style="font-weight:400">— 2 文件 / 32,935 B / 包指纹 <code>bf4dabe34372daaf…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>SIGNOFF.md</code></td><td class="n">15,431</td><td><code>dc6c4909d18bace70b98aa8a…</code></td></tr>
+<tr><td><code>signoff.json</code></td><td class="n">17,504</td><td><code>3da8ce193cefa9e5eeec6851…</code></td></tr>
+</table>
+<h2>physical-signoff/top <span class="sub" style="font-weight:400">— 3 文件 / 22,987 B / 包指纹 <code>28e671cb5e3bb94d…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>README.md</code></td><td class="n">2,397</td><td><code>c1f3e03aebf435e551798567…</code></td></tr>
+<tr><td><code>SHA256SUMS</code></td><td class="n">480</td><td><code>bc868f7d9d3344bdbea63ee4…</code></td></tr>
+<tr><td><code>gates.csv</code></td><td class="n">20,110</td><td><code>e823369874aba241138569fb…</code></td></tr>
+</table>
+<h2>pkg <span class="sub" style="font-weight:400">— 6 文件 / 75,048 B / 包指纹 <code>3602c05ec408b70a…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>cpu-top-completion.json</code></td><td class="n">17,156</td><td><code>f7d3e3f1d0c18ba3e0d0c8e8…</code></td></tr>
+<tr><td><code>gpu-fullchip-completion.json</code></td><td class="n">5,672</td><td><code>2b52e31f9f1302f3023a38f6…</code></td></tr>
+<tr><td><code>gpu-fullchip-rpt-head.txt</code></td><td class="n">9,981</td><td><code>2b8fa2a9cef95a7bb64e6fa1…</code></td></tr>
+<tr><td><code>gpu-fullchip.rpt.gz</code></td><td class="n">27,461</td><td><code>39167ca0042b862861fc16f9…</code></td></tr>
+<tr><td><code>gpu-partition-summary.json</code></td><td class="n">2,092</td><td><code>763dbd3a5cc8d3369a5be42b…</code></td></tr>
+<tr><td><code>gpu-top-completion.json</code></td><td class="n">12,686</td><td><code>7dc054692555a0fcdd652d8a…</code></td></tr>
+</table>
+<h2>report-gaps-20261213 <span class="sub" style="font-weight:400">— 6 文件 / 41,847 B / 包指纹 <code>7f1e8e08bb551e47…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>README.md</code></td><td class="n">641</td><td><code>deb44ad5415471510b538d51…</code></td></tr>
+<tr><td><code>WP4-ITL-序列.md</code></td><td class="n">2,615</td><td><code>f812f12dfa4509272fc65541…</code></td></tr>
+<tr><td><code>nano-cpu-sqrt5-console.log</code></td><td class="n">17,371</td><td><code>6e2b12eec2c654ca0691eac6…</code></td></tr>
+<tr><td><code>nano-tokens.txt</code></td><td class="n">15,796</td><td><code>23f5527000959d7291685493…</code></td></tr>
+<tr><td><code>wp4-nano-itl.json</code></td><td class="n">1,463</td><td><code>8c7996e58f5a16ddcf6fe170…</code></td></tr>
+<tr><td><code>报告缺口关闭矩阵.md</code></td><td class="n">3,961</td><td><code>6c735d375f732babf5cc9baa…</code></td></tr>
+</table>
+<h2>signoff-close-20261217 <span class="sub" style="font-weight:400">— 12 文件 / 924,782 B / 包指纹 <code>0f265103c042ca60…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>README.md</code></td><td class="n">961</td><td><code>ac58737ca69611125c3cf972…</code></td></tr>
+<tr><td><code>SHA256SUMS</code></td><td class="n">964</td><td><code>3993551eb879670310fe7442…</code></td></tr>
+<tr><td><code>build_power_recheck.py</code></td><td class="n">4,687</td><td><code>779c379efff2c647e60e802d…</code></td></tr>
+<tr><td><code>make_clean_power_lib.py</code></td><td class="n">1,514</td><td><code>f7b788e8f107870b3d3bf9f4…</code></td></tr>
+<tr><td><code>pin_compat_full.json</code></td><td class="n">3,070</td><td><code>62c09a3b67b197c8c462992b…</code></td></tr>
+<tr><td><code>power_vectorless_recheck.json</code></td><td class="n">2,616</td><td><code>cce19029593958224d8dee69…</code></td></tr>
+<tr><td><code>signoff_close.json</code></td><td class="n">824,135</td><td><code>d7df3bbd88e5eae94944de6d…</code></td></tr>
+<tr><td><code>signoff_power_check.json</code></td><td class="n">58,409</td><td><code>9aae795f1ca260f95a5786f0…</code></td></tr>
+<tr><td><code>signoff_struct.json</code></td><td class="n">25,465</td><td><code>6ec51bf66c46d5e6457dc167…</code></td></tr>
+<tr><td><code>sta_cpu_top_power.tcl</code></td><td class="n">1,123</td><td><code>089026a0581bd6748e5c5fd9…</code></td></tr>
+<tr><td><code>sta_fullchip_power.tcl</code></td><td class="n">1,219</td><td><code>4063ed7f517f8ab01b6c0a7d…</code></td></tr>
+<tr><td><code>sta_power_recheck.sh</code></td><td class="n">619</td><td><code>bbde84c3785bd9858aea60b5…</code></td></tr>
+</table>
+<h2>soc-trace-20261213 <span class="sub" style="font-weight:400">— 13 文件 / 4,435,486 B / 包指纹 <code>a8eff752b3109a57…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>README.txt</code></td><td class="n">526</td><td><code>423e53f1a3bfd15f09c0b7eb…</code></td></tr>
+<tr><td><code>SHA256SUMS.txt</code></td><td class="n">1,010</td><td><code>3c2d3a66b706a24d85f7554f…</code></td></tr>
+<tr><td><code>gatesim-200k.json</code></td><td class="n">584</td><td><code>c9a189eb3eb79d4a73b0aa11…</code></td></tr>
+<tr><td><code>mismatch-200k.log</code></td><td class="n">2,290</td><td><code>dfa82aa04fa2ab123e9c44c0…</code></td></tr>
+<tr><td><code>patch_sim_porttrace.py</code></td><td class="n">3,390</td><td><code>e2491f5df5ec9f518f2980d6…</code></td></tr>
+<tr><td><code>port-trace-first200k.txt</code></td><td class="n">4,417,473</td><td><code>b7c99be683f285be93c986f2…</code></td></tr>
+<tr><td><code>replay-200k.log</code></td><td class="n">954</td><td><code>48a9080ed7a3ef651f1b8b1d…</code></td></tr>
+<tr><td><code>soc_phase_probe.sh</code></td><td class="n">514</td><td><code>b0bf39cef3b5c6ceb72bcafa…</code></td></tr>
+<tr><td><code>soc_porttrace_run.sh</code></td><td class="n">1,008</td><td><code>14a80a89cee5182898fd182f…</code></td></tr>
+<tr><td><code>soc_replay.sh</code></td><td class="n">529</td><td><code>0b88ae37780014e7d1eb2c95…</code></td></tr>
+<tr><td><code>soc_saif_power.tcl</code></td><td class="n">782</td><td><code>bba6bef17a262963d75ddb81…</code></td></tr>
+<tr><td><code>soc_trace_to_stim.py</code></td><td class="n">2,448</td><td><code>c953673cb33ae1cfd5dd63b3…</code></td></tr>
+<tr><td><code>stim-20k.txt</code></td><td class="n">3,978</td><td><code>06a823a6596b07cff5c8e938…</code></td></tr>
+</table>
+<h2>toolchain-route-b-20261213 <span class="sub" style="font-weight:400">— 6 文件 / 2,332 B / 包指纹 <code>328655d0ff33fb68…</code></span></h2>
+<table><tr><th>文件</th><th class="n">大小 (B)</th><th>sha256</th></tr>
+<tr><td><code>README.md</code></td><td class="n">500</td><td><code>37b3426f24defe2c57a8786d…</code></td></tr>
+<tr><td><code>annot.rpt</code></td><td class="n">54</td><td><code>59e60161abbfe3768dce99ce…</code></td></tr>
+<tr><td><code>p.tcl</code></td><td class="n">496</td><td><code>45a6a80c4c73ebf37e15af75…</code></td></tr>
+<tr><td><code>power.json</code></td><td class="n">818</td><td><code>84efbeb791c33eb782fd0535…</code></td></tr>
+<tr><td><code>t.saif</code></td><td class="n">364</td><td><code>66e4f55f61df05fb3a0529a6…</code></td></tr>
+<tr><td><code>t.v</code></td><td class="n">100</td><td><code>506dd3b616a381a09a26aa38…</code></td></tr>
+</table>
+</body></html>

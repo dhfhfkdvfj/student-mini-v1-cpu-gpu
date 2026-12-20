@@ -1,0 +1,47 @@
+{
+  "question": "根号5=？",
+  "image_identity": "22d75cbfe70c0611fc73d43e06464313b399bdbe7151647d45863c3a8331ec4e",
+  "prompt_tokens": [1, 2, 5, 5, 5, 5, 111, 3],
+  "generated_tokens": [67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4],
+  "text": "我无法获知实时天气。",
+  "with_accelerator": {
+    "work": "build/student-mini/native-cpu/de6a96581b8915df4d416bc7e1e02ce921e15019318de5cc9a6cdd7744ce05ba",
+    "status": 0,
+    "count": 11,
+    "cycles": 10587470,
+    "instructions": 6810188,
+    "ibus_bytes": 1766016,
+    "dbus_bytes": 1783788,
+    "dma_bytes": 0,
+    "operator_cycles": [241145, 814533, 1878638]
+  },
+  "no_accelerator": {
+    "work": "build/student-mini/native-cpu/02202674c8756de3a173a30c36e7644df6cf9a7fcf9c9e811a0e4ab7573d6a52",
+    "status": 0,
+    "count": 11,
+    "cycles": 10547530,
+    "instructions": 6810188,
+    "ibus_bytes": 1670848,
+    "dbus_bytes": 1783852,
+    "dma_bytes": 0,
+    "operator_cycles": [236969, 805981, 1797019]
+  },
+  "delta": {
+    "cycles": -39940,
+    "cycles_percent": -0.3772,
+    "instructions": 0,
+    "ibus_bytes": -95168,
+    "dbus_bytes": 64
+  },
+  "tokens_equal": true,
+  "hidden_and_logits_bit_identical": true,
+  "comparison_method": "STUDENT_NATIVE_TOKEN lines with elapsed_cycles field stripped, then diff",
+  "soc_without_accelerator": {
+    "sim_v_instance_counts": {
+      "accelerator_shell": 0,
+      "litex_descriptor_engine": 0,
+      "litex_wishbone_csr_bridge": 0
+    }
+  },
+  "model_path": "software-only mini_native_scalar_attention / mini_native_scalar_expert"
+}

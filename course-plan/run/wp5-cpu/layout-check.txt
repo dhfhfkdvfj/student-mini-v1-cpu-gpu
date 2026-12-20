@@ -1,0 +1,16 @@
+== host layout check: real C helper vs RTL fill() convention (memfd double-mapped at MAIN_RAM/UNCACHED)
+record 660: rows=1 helper='helper status=0 count=16' diff_bytes=0 zones=[]
+record 661: rows=1 helper='helper status=0 count=16' diff_bytes=0 zones=[]
+record 662: rows=1 helper='helper status=0 count=16' diff_bytes=0 zones=[]
+record 663: rows=1 helper='helper status=0 count=16' diff_bytes=0 zones=[]
+record 664: rows=1 helper='helper status=0 count=16' diff_bytes=0 zones=[]
+record 665: rows=1 helper='helper status=0 count=16' diff_bytes=0 zones=[]
+record 666: rows=1 helper='helper status=0 count=16' diff_bytes=0 zones=[]
+record 667: rows=1 helper='helper status=0 count=16' diff_bytes=0 zones=[]
+record 668: rows=1 helper='helper status=0 count=16' diff_bytes=0 zones=[]
+record 669: rows=1 helper='helper status=0 count=16' diff_bytes=0 zones=[]
+record 670: rows=2 helper='helper status=0 count=32' diff_bytes=0 zones=[]
+record 680: rows=2 helper='helper status=0 count=32' diff_bytes=0 zones=[]
+record 700: rows=2 helper='helper status=0 count=32' diff_bytes=0 zones=[]
+record 989: rows=2 helper='helper status=0 count=32' diff_bytes=0 zones=[]
+LAYOUT_CHECK: PASS

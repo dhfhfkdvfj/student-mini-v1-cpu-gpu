@@ -1,0 +1,32 @@
+=== M4 start 13:32:19 ===
+=== BEGIN force-cdl 13:32:19 ===
+/usr/bin/python3 /home/h18/orfs/flow/scripts/run_command.py --log /home/h18/orfs/flow/logs/sky130hd/sim/base/6_cdl.log --tee -- /opt/ord/bin/openroad -exit -no_init -threads 2  /home/h18/orfs/flow/scripts/cdl.tcl
+OpenROAD bazel-nostamp 
+Features included (+) or not (-): -GPU -GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1796646947-af22f544.blib
+read_db ./results/sky130hd/sim/base/6_final.odb
+Took 29 seconds: read_db ./results/sky130hd/sim/base/6_final.odb
+read_sdc ./results/sky130hd/sim/base/6_final.sdc
+source /home/h18/orfs/flow/platforms/sky130hd/setRC.tcl
+Elapsed time: 0:33.70[h:]min:sec. CPU time: user 25.36 sys 8.27 (99%). Peak memory: 4632220KB.
+=== END force-cdl rc=0 13:32:54 ===
+=== BEGIN force-concat 13:32:54 ===
+cat ./results/sky130hd/sim/base/6_final.cdl /home/h18/orfs/flow/platforms/sky130hd/cdl/sky130hd.cdl > ./objects/sky130hd/sim/base/6_final_concat.cdl
+=== END force-concat rc=0 13:32:54 ===
+=== BEGIN force-gds 13:32:54 ===
+/usr/bin/python3 /home/h18/orfs/flow/scripts/run_command.py --log /home/h18/orfs/flow/logs/sky130hd/sim/base/6_gds.log --tee -- /usr/bin/python3 /home/h18/orfs/flow/util/def2stream.py --design-name=sim --in-def=./results/sky130hd/sim/base/6_final.def --in-files="/home/h18/orfs/flow/platforms/sky130hd/gds/sky130_fd_sc_hd.gds " --out-file=/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.gds --tech-file=/home/h18/orfs/flow/objects/sky130hd/sim/base/klayout.lyt --layer-map=
+[INFO] Reporting cells prior to loading DEF ...
+	/home/h18/orfs/flow/platforms/sky130hd/gds/sky130_fd_sc_hd.gds
+[INFO] All LEF cells have matching GDS/OAS cells
+[INFO] No orphan cells in the final layout
+Elapsed time: 1:00.31[h:]min:sec. CPU time: user 45.42 sys 14.74 (99%). Peak memory: 5522508KB.
+=== END force-gds rc=0 13:33:55 ===
+-rw-r--r-- 1 h18 h18  339680518 Dec 13 13:32 /home/h18/orfs/flow/objects/sky130hd/sim/base/6_final_concat.cdl
+-rw-r--r-- 1 h18 h18  338643506 Dec 13 13:32 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.cdl
+-rw-r--r-- 1 h18 h18 1040261456 Dec 13 13:33 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.gds
+-- via count in gds --
+1699527
+=== M4 DONE 13:33:56 ===

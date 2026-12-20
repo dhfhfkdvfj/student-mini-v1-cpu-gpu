@@ -1,0 +1,33 @@
+start 15:18:55 netlist=/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.v
+{"top": "sim", "nets": 812460, "elements": 678568, "flops": 133879, "macros": 0, "macro_instances": [], "instances_simulated": 502037, "physical_only_cells": {}, "max_level": 182, "undriven_nets": 0, "undriven_examples": []}
+	Command being timed: "python3 /home/h18/course/student-mini-v1-cpu-gpu/sources/scripts/student_mini_gatesim.py compile --liberty /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib --netlist /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.v --top sim --out /tmp/gs_soc"
+	User time (seconds): 63.66
+	System time (seconds): 13.43
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:17.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1436588
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 412462
+	Voluntary context switches: 5
+	Involuntary context switches: 331
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+rc=0 15:20:13
+total 56964
+-rw-r--r-- 1 h18 h18 26129623 Dec 13 15:20 program.txt
+-rw-r--r-- 1 h18 h18 32193654 Dec 13 15:20 saifmap.txt
+-rw-r--r-- 1 h18 h18      888 Dec 13 15:20 summary.json
+               total        used        free      shared  buff/cache   available
+Mem:           12971        4649        1442          75        7167        8322
+Swap:          24576         112       24463

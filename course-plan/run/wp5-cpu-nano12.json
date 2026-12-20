@@ -1,0 +1,685 @@
+{
+ "sessions": [
+  {
+   "index": 0,
+   "question": "你好呀",
+   "domain": "greeting",
+   "expected_tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "expected_text": "你好！",
+   "image": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image/81b4a7f051514673dabbee75770005718e66805c1db3a035bccf99b26e321079",
+   "prompt_tokens": [
+    1,
+    2,
+    23,
+    52,
+    37,
+    3
+   ],
+   "host_tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "host_text": "你好！",
+   "image_sha256": "8f27d85e2e1c9abd62415c42e7e65bdac3d34589de6c91a33a3e7240dd8606c0",
+   "run_rc": 0,
+   "console_log": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/28f228ccdb3439e8cd7875a47f13295d86919f1394aba3f60a5b8d91fab10652/console.log",
+   "console_mtime": 1797151414.9944398,
+   "tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "elapsed_cycles": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "status": 0,
+   "count": 4,
+   "match_expected": true,
+   "match_host": true,
+   "seconds": 30.7
+  },
+  {
+   "index": 1,
+   "question": "早上好",
+   "domain": "greeting",
+   "expected_tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "expected_text": "你好！",
+   "image": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image/89b41b94d246c50083d79609187826f86271d784f0fcf5867862d7d72594133a",
+   "image_sha256": "7a231e329ed220b90d6ad8640d825e1a98e7c43de970d160a3ff266eb8861157",
+   "host_tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "host_text": "你好！",
+   "run_rc": 0,
+   "console_log": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/da9004ceed18140f542dfcdac4c266a159b2ff5b47bbc524edcaa71b7001dc75/console.log",
+   "tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "elapsed_cycles": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "status": 0,
+   "count": 4,
+   "match_expected": true,
+   "match_host": true,
+   "seconds": 19.3
+  },
+  {
+   "index": 2,
+   "question": "嗨",
+   "domain": "greeting",
+   "expected_tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "expected_text": "你好！",
+   "image": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image/07078e009d39c65a90ff18a17f2b181dd8b6f1845de03bbd3f8ea8bab874767b",
+   "prompt_tokens": [
+    1,
+    2,
+    46,
+    3
+   ],
+   "host_tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "host_text": "你好！",
+   "image_sha256": "916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda",
+   "run_rc": 0,
+   "console_log": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/aa47b679cb4250cc9d863b3468f02012378c1e5ee8fe95fd7e402253fcea12be/console.log",
+   "console_mtime": 1797151462.8144343,
+   "tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "elapsed_cycles": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "status": 0,
+   "count": 4,
+   "match_expected": true,
+   "match_host": true,
+   "seconds": 47.5
+  },
+  {
+   "index": 3,
+   "question": "你叫什么",
+   "domain": "identity",
+   "expected_tokens": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+   ],
+   "expected_text": "我是小助手。",
+   "image": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image/52b97ec9fe1e6df2b1c2cd4ddcbc37adbfdfca894964fb8c072240904034f29a",
+   "image_sha256": "4db433925cc2ba45974dbe54b5332d55754b96b2740051b0e9b642685c72dd78",
+   "host_tokens": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+   ],
+   "host_text": "我是小助手。",
+   "run_rc": 0,
+   "console_log": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/554e49b515be45ac7396fb206e573e050c20a36137be7cebf1d3577df921b37f/console.log",
+   "tokens": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+   ],
+   "elapsed_cycles": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "status": 0,
+   "count": 7,
+   "match_expected": true,
+   "match_host": true,
+   "seconds": 18.4
+  },
+  {
+   "index": 4,
+   "question": "你是谁呀",
+   "domain": "identity",
+   "expected_tokens": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+   ],
+   "expected_text": "我是小助手。",
+   "image": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image/b0bab077a72fc61dafdd9f4d42532676cecf8fa128819ad8068378475c93eb95",
+   "prompt_tokens": [
+    1,
+    2,
+    23,
+    73,
+    103,
+    37,
+    3
+   ],
+   "host_tokens": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+   ],
+   "host_text": "我是小助手。",
+   "image_sha256": "018d6b5a10b135e4237572979d05b74b1e48f5d0da72d6d65de00580571f133f",
+   "run_rc": 0,
+   "console_log": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/54a74e87223f20ff8e335f8e5de2ca93eefee8cab9e2c4a76698ec53b2e1b276/console.log",
+   "console_mtime": 1797151515.69043,
+   "tokens": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+   ],
+   "elapsed_cycles": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "status": 0,
+   "count": 7,
+   "match_expected": true,
+   "match_host": true,
+   "seconds": 52.7
+  },
+  {
+   "index": 5,
+   "question": "介绍自己",
+   "domain": "identity",
+   "expected_tokens": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+   ],
+   "expected_text": "我是小助手。",
+   "image": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image/6ca4eb03e5f2e79743458a5a5488e85ca40cd146c5fde432171168a5c3b00211",
+   "image_sha256": "949f39d138c41884a55b20aa5aec12eb214d29940ea3bfb3bb59f4439e24a47c",
+   "host_tokens": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+   ],
+   "host_text": "我是小助手。",
+   "run_rc": 0,
+   "console_log": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/a614b4db3d7baaeb481b9ff9f364f2efdf773712448ab9cdaffc4806a7d74129/console.log",
+   "tokens": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+   ],
+   "elapsed_cycles": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "status": 0,
+   "count": 7,
+   "match_expected": true,
+   "match_host": true,
+   "seconds": 19.2
+  },
+  {
+   "index": 6,
+   "question": "今天天气怎么样？",
+   "domain": "weather",
+   "expected_tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "expected_text": "我无法获知实时天气。",
+   "image": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image/74561380d5a5baf28a6196ed62b2dc4c45c36b010fe5346ee969a47db634321e",
+   "prompt_tokens": [
+    1,
+    2,
+    18,
+    51,
+    51,
+    82,
+    63,
+    14,
+    80,
+    111,
+    3
+   ],
+   "host_tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "host_text": "我无法获知实时天气。",
+   "image_sha256": "94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96",
+   "run_rc": 0,
+   "console_log": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/c60c9f447c39da172e4a995df9ab0e3e49d115e39716920de778518e1039f724/console.log",
+   "console_mtime": 1797151579.5184207,
+   "tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "elapsed_cycles": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "status": 0,
+   "count": 11,
+   "match_expected": true,
+   "match_host": true,
+   "seconds": 63.4
+  },
+  {
+   "index": 7,
+   "question": "今天会下雨吗？",
+   "domain": "weather",
+   "expected_tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "expected_text": "我无法获知实时天气。",
+   "image": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image/2514c3d6e8a9c8f0e2650d5ac73829345fd29d21ca5553865bd6f307852812f9",
+   "image_sha256": "2b9df4e33f76f4b72ebf4898ed5fab4bb4f126daa804f4c3ef1a18218100cae4",
+   "host_tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "host_text": "我无法获知实时天气。",
+   "run_rc": 0,
+   "console_log": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/72f21b32f88755e59bcac2f36123cf8c1d75e466aec147eea8083913268021ac/console.log",
+   "tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "elapsed_cycles": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "status": 0,
+   "count": 11,
+   "match_expected": true,
+   "match_host": true,
+   "seconds": 23.5
+  },
+  {
+   "index": 8,
+   "question": "现在冷不冷？",
+   "domain": "weather",
+   "expected_tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "expected_text": "我无法获知实时天气。",
+   "image": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image/3f27b073c660d0b31f32bda3658dd186d593b2aa8c431e8ac4013a65b8f90238",
+   "prompt_tokens": [
+    1,
+    2,
+    87,
+    47,
+    26,
+    12,
+    26,
+    111,
+    3
+   ],
+   "host_tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "host_text": "我无法获知实时天气。",
+   "image_sha256": "69ec337087c32a541cb484ea5469529803adc0754d7403774da493d72767aba2",
+   "run_rc": 0,
+   "console_log": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/88bac90fc876080f1ce78e3b9f235dde0bebea66a40969d80c9edc8998c6c254/console.log",
+   "console_mtime": 1797151640.8104086,
+   "tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "elapsed_cycles": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "status": 0,
+   "count": 11,
+   "match_expected": true,
+   "match_host": true,
+   "seconds": 60.8
+  },
+  {
+   "index": 9,
+   "question": "一加一等于几？",
+   "domain": "arithmetic",
+   "expected_tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "expected_text": "等于二。",
+   "image": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image/5f644083e892127a59c1b68ef99c791b6c696aa30d43d77d620fc9c5e7fc20a0",
+   "image_sha256": "6c51d6680ed34474bfe9a2267ecddeca2c492724faa857044ab1ee9d6067f5f5",
+   "host_tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "host_text": "等于二。",
+   "run_rc": 0,
+   "console_log": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/d86872cd6c79e98bea3234d7b84f0154cb556cbd26426cf61839d8dab94b804a/console.log",
+   "tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "elapsed_cycles": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "status": 0,
+   "count": 5,
+   "match_expected": true,
+   "match_host": true,
+   "seconds": 19.1
+  },
+  {
+   "index": 10,
+   "question": "1+1是多少？",
+   "domain": "arithmetic",
+   "expected_tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "expected_text": "等于二。",
+   "image": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image/149ab3f3fc893d8e61a6d9c8c5ec40f0b0ca9bda999c9a8e5eec65c66748cb1e",
+   "prompt_tokens": [
+    1,
+    2,
+    7,
+    6,
+    7,
+    73,
+    49,
+    59,
+    111,
+    3
+   ],
+   "host_tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "host_text": "等于二。",
+   "image_sha256": "273538f160b6289b351f70f649d647df4e67690bb5fca590b4476cb5a385657f",
+   "run_rc": 0,
+   "console_log": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/a89352d031fe7311f264ea90d3240aff9d1479de4e74d2ed24748bf19184ee90/console.log",
+   "console_mtime": 1797151695.5343995,
+   "tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "elapsed_cycles": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "status": 0,
+   "count": 5,
+   "match_expected": true,
+   "match_host": true,
+   "seconds": 54.6
+  },
+  {
+   "index": 11,
+   "question": "一加一？",
+   "domain": "arithmetic",
+   "expected_tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "expected_text": "等于二。",
+   "image": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image/f044a5b2209ee964841fdb9e7e7b8b801b4dddca9f36ea955223b65ec5ed9d0d",
+   "image_sha256": "666c39a97a385eb9e9bb7777eb4a33e5e79bdbf703fe7a1ae84c2447f6170c04",
+   "host_tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "host_text": "等于二。",
+   "run_rc": 0,
+   "console_log": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/ba8dec20b8bd58d8f8a9fdb81be8be2ec53cc26f9cc09a7f8b132f825b41a8f8/console.log",
+   "tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "elapsed_cycles": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "status": 0,
+   "count": 5,
+   "match_expected": true,
+   "match_host": true,
+   "seconds": 16.2
+  }
+ ],
+ "total": 12,
+ "match_expected": 12,
+ "match_host": 12,
+ "seconds": 311.5
+}

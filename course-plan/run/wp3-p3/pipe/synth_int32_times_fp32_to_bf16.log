@@ -1,0 +1,1706 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Running command `read_verilog -sv /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv; synth -top int32_times_fp32_to_bf16 -flatten; dfflibmap -liberty /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib; abc -liberty /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib -fast; stat; write_verilog -noattr net_int32_times_fp32_to_bf16.v' --
+
+1. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv
+Parsing SystemVerilog input from `/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv' to AST representation.
+Generating RTLIL representation for module `\int32_times_fp32_to_bf16'.
+Successfully finished Verilog frontend.
+
+2. Executing SYNTH pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \int32_times_fp32_to_bf16
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \int32_times_fp32_to_bf16
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 116 switch rules as full_case in process $proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:0$3 in module int32_times_fp32_to_bf16.
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 12 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~116 debug messages>
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\int32_times_fp32_to_bf16.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:0$3'.
+     1/127: $2\bf16_o[15:0]
+     2/127: $2\invalid_scale_o[0:0]
+     3/127: $2\exponent[31:0]
+     4/127: $3\retained[8:0]
+     5/127: $57\sticky[0:0]
+     6/127: $56\sticky[0:0]
+     7/127: $55\sticky[0:0]
+     8/127: $54\sticky[0:0]
+     9/127: $53\sticky[0:0]
+    10/127: $52\sticky[0:0]
+    11/127: $51\sticky[0:0]
+    12/127: $50\sticky[0:0]
+    13/127: $49\sticky[0:0]
+    14/127: $48\sticky[0:0]
+    15/127: $47\sticky[0:0]
+    16/127: $46\sticky[0:0]
+    17/127: $45\sticky[0:0]
+    18/127: $44\sticky[0:0]
+    19/127: $43\sticky[0:0]
+    20/127: $42\sticky[0:0]
+    21/127: $41\sticky[0:0]
+    22/127: $40\sticky[0:0]
+    23/127: $39\sticky[0:0]
+    24/127: $38\sticky[0:0]
+    25/127: $37\sticky[0:0]
+    26/127: $36\sticky[0:0]
+    27/127: $35\sticky[0:0]
+    28/127: $34\sticky[0:0]
+    29/127: $33\sticky[0:0]
+    30/127: $32\sticky[0:0]
+    31/127: $31\sticky[0:0]
+    32/127: $30\sticky[0:0]
+    33/127: $29\sticky[0:0]
+    34/127: $28\sticky[0:0]
+    35/127: $27\sticky[0:0]
+    36/127: $26\sticky[0:0]
+    37/127: $25\sticky[0:0]
+    38/127: $24\sticky[0:0]
+    39/127: $23\sticky[0:0]
+    40/127: $22\sticky[0:0]
+    41/127: $21\sticky[0:0]
+    42/127: $20\sticky[0:0]
+    43/127: $19\sticky[0:0]
+    44/127: $18\sticky[0:0]
+    45/127: $17\sticky[0:0]
+    46/127: $16\sticky[0:0]
+    47/127: $15\sticky[0:0]
+    48/127: $14\sticky[0:0]
+    49/127: $13\sticky[0:0]
+    50/127: $12\sticky[0:0]
+    51/127: $11\sticky[0:0]
+    52/127: $10\sticky[0:0]
+    53/127: $9\sticky[0:0]
+    54/127: $8\sticky[0:0]
+    55/127: $7\sticky[0:0]
+    56/127: $6\sticky[0:0]
+    57/127: $5\sticky[0:0]
+    58/127: $4\sticky[0:0]
+    59/127: $3\sticky[0:0]
+    60/127: $2\index[31:0]
+    61/127: $2\sticky[0:0]
+    62/127: $2\guard[0:0]
+    63/127: $2\retained[8:0]
+    64/127: $1\invalid_scale_o[0:0]
+    65/127: $1\bf16_o[15:0]
+    66/127: $1\exponent[31:0]
+    67/127: $1\retained[8:0]
+    68/127: $1\index[31:0]
+    69/127: $1\sticky[0:0]
+    70/127: $1\guard[0:0]
+    71/127: $1\shift[31:0]
+    72/127: $56\msb[31:0]
+    73/127: $55\msb[31:0]
+    74/127: $54\msb[31:0]
+    75/127: $53\msb[31:0]
+    76/127: $52\msb[31:0]
+    77/127: $51\msb[31:0]
+    78/127: $50\msb[31:0]
+    79/127: $49\msb[31:0]
+    80/127: $48\msb[31:0]
+    81/127: $47\msb[31:0]
+    82/127: $46\msb[31:0]
+    83/127: $45\msb[31:0]
+    84/127: $44\msb[31:0]
+    85/127: $43\msb[31:0]
+    86/127: $42\msb[31:0]
+    87/127: $41\msb[31:0]
+    88/127: $40\msb[31:0]
+    89/127: $39\msb[31:0]
+    90/127: $38\msb[31:0]
+    91/127: $37\msb[31:0]
+    92/127: $36\msb[31:0]
+    93/127: $35\msb[31:0]
+    94/127: $34\msb[31:0]
+    95/127: $33\msb[31:0]
+    96/127: $32\msb[31:0]
+    97/127: $31\msb[31:0]
+    98/127: $30\msb[31:0]
+    99/127: $29\msb[31:0]
+   100/127: $28\msb[31:0]
+   101/127: $27\msb[31:0]
+   102/127: $26\msb[31:0]
+   103/127: $25\msb[31:0]
+   104/127: $24\msb[31:0]
+   105/127: $23\msb[31:0]
+   106/127: $22\msb[31:0]
+   107/127: $21\msb[31:0]
+   108/127: $20\msb[31:0]
+   109/127: $19\msb[31:0]
+   110/127: $18\msb[31:0]
+   111/127: $17\msb[31:0]
+   112/127: $16\msb[31:0]
+   113/127: $15\msb[31:0]
+   114/127: $14\msb[31:0]
+   115/127: $13\msb[31:0]
+   116/127: $12\msb[31:0]
+   117/127: $11\msb[31:0]
+   118/127: $10\msb[31:0]
+   119/127: $9\msb[31:0]
+   120/127: $8\msb[31:0]
+   121/127: $7\msb[31:0]
+   122/127: $6\msb[31:0]
+   123/127: $5\msb[31:0]
+   124/127: $4\msb[31:0]
+   125/127: $3\msb[31:0]
+   126/127: $2\msb[31:0]
+   127/127: $1\msb[31:0]
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\int32_times_fp32_to_bf16.\bf16_o' from process `\int32_times_fp32_to_bf16.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:0$3'.
+No latch inferred for signal `\int32_times_fp32_to_bf16.\invalid_scale_o' from process `\int32_times_fp32_to_bf16.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:0$3'.
+No latch inferred for signal `\int32_times_fp32_to_bf16.\magnitude' from process `\int32_times_fp32_to_bf16.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:0$3'.
+No latch inferred for signal `\int32_times_fp32_to_bf16.\significand' from process `\int32_times_fp32_to_bf16.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:0$3'.
+No latch inferred for signal `\int32_times_fp32_to_bf16.\product' from process `\int32_times_fp32_to_bf16.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:0$3'.
+No latch inferred for signal `\int32_times_fp32_to_bf16.\retained' from process `\int32_times_fp32_to_bf16.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:0$3'.
+No latch inferred for signal `\int32_times_fp32_to_bf16.\guard' from process `\int32_times_fp32_to_bf16.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:0$3'.
+No latch inferred for signal `\int32_times_fp32_to_bf16.\sticky' from process `\int32_times_fp32_to_bf16.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:0$3'.
+No latch inferred for signal `\int32_times_fp32_to_bf16.\msb' from process `\int32_times_fp32_to_bf16.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:0$3'.
+No latch inferred for signal `\int32_times_fp32_to_bf16.\index' from process `\int32_times_fp32_to_bf16.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:0$3'.
+No latch inferred for signal `\int32_times_fp32_to_bf16.\shift' from process `\int32_times_fp32_to_bf16.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:0$3'.
+No latch inferred for signal `\int32_times_fp32_to_bf16.\exponent' from process `\int32_times_fp32_to_bf16.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:0$3'.
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 116 empty switches in `\int32_times_fp32_to_bf16.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:0$3'.
+Removing empty process `int32_times_fp32_to_bf16.$proc$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:0$3'.
+Cleaned up 116 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_times_fp32_to_bf16.
+<suppressed ~6 debug messages>
+
+2.3. Executing FLATTEN pass (flatten design).
+
+2.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_times_fp32_to_bf16.
+
+2.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_times_fp32_to_bf16..
+Removed 8 unused cells and 407 unused wires.
+<suppressed ~15 debug messages>
+
+2.6. Executing CHECK pass (checking for obvious problems).
+Checking module int32_times_fp32_to_bf16...
+Found and reported 0 problems.
+
+2.7. Executing OPT pass (performing simple optimizations).
+
+2.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_times_fp32_to_bf16.
+
+2.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_times_fp32_to_bf16'.
+<suppressed ~165 debug messages>
+Removed a total of 55 cells.
+
+2.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int32_times_fp32_to_bf16..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port A of cell $procmux$330: $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:37$302_Y -> { 1'0 $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:37$302_Y [7:0] }
+      Replacing known input bits on port B of cell $procmux$330: { 1'0 $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:37$302_Y [8:1] } -> { 2'01 $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:37$302_Y [7:1] }
+      Replacing known input bits on port A of cell $ternary$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:19$10: \value_i -> { 1'0 \value_i [30:0] }
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$314.
+    dead port 2/2 on $mux $procmux$320.
+    dead port 2/2 on $mux $procmux$332.
+    dead port 2/2 on $mux $procmux$339.
+    dead port 2/2 on $mux $procmux$341.
+Removed 5 multiplexer ports.
+<suppressed ~117 debug messages>
+
+2.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+Performed a total of 0 changes.
+
+2.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_times_fp32_to_bf16'.
+Removed a total of 0 cells.
+
+2.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_times_fp32_to_bf16..
+Removed 0 unused cells and 60 unused wires.
+<suppressed ~1 debug messages>
+
+2.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_times_fp32_to_bf16.
+
+2.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int32_times_fp32_to_bf16..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~117 debug messages>
+
+2.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+Performed a total of 0 changes.
+
+2.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_times_fp32_to_bf16'.
+Removed a total of 0 cells.
+
+2.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_times_fp32_to_bf16..
+
+2.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_times_fp32_to_bf16.
+
+2.7.16. Finished OPT passes. (There is nothing left to do.)
+
+2.8. Executing FSM pass (extract and optimize FSM).
+
+2.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+2.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+2.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_times_fp32_to_bf16..
+
+2.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+2.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+2.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+2.9. Executing OPT pass (performing simple optimizations).
+
+2.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_times_fp32_to_bf16.
+
+2.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_times_fp32_to_bf16'.
+Removed a total of 0 cells.
+
+2.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int32_times_fp32_to_bf16..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~117 debug messages>
+
+2.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+Performed a total of 0 changes.
+
+2.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_times_fp32_to_bf16'.
+Removed a total of 0 cells.
+
+2.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_times_fp32_to_bf16..
+
+2.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_times_fp32_to_bf16.
+
+2.9.9. Finished OPT passes. (There is nothing left to do.)
+
+2.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$14 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$16 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$18 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$20 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$22 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$24 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$26 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$28 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$30 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$32 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$34 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$36 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$38 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$40 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$42 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$44 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$46 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$48 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$50 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$52 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$54 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$56 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$58 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$60 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$62 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$64 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$66 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$68 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$70 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$72 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$74 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$76 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$78 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$80 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$82 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$84 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$86 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$88 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$90 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$92 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$94 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$96 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$98 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$100 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$102 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$104 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$106 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$108 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$110 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$112 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$114 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$116 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$118 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$120 ($lt).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$122 ($lt).
+Removed top 28 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:27$127 ($sub).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$ge$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:28$128 ($ge).
+Removed top 48 bits (of 56) from port Y of cell int32_times_fp32_to_bf16.$shr$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:28$129 ($shr).
+Removed top 48 bits (of 56) from port Y of cell int32_times_fp32_to_bf16.$shl$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:29$131 ($shl).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$gt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:30$132 ($gt).
+Removed top 30 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:31$133 ($sub).
+Removed top 31 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$136 ($lt).
+Removed top 30 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$139 ($lt).
+Removed top 29 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$142 ($lt).
+Removed top 29 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$145 ($lt).
+Removed top 28 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$148 ($lt).
+Removed top 28 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$151 ($lt).
+Removed top 28 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$154 ($lt).
+Removed top 28 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$157 ($lt).
+Removed top 27 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$160 ($lt).
+Removed top 27 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$163 ($lt).
+Removed top 27 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$166 ($lt).
+Removed top 27 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$169 ($lt).
+Removed top 27 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$172 ($lt).
+Removed top 27 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$175 ($lt).
+Removed top 27 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$178 ($lt).
+Removed top 27 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$181 ($lt).
+Removed top 26 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$184 ($lt).
+Removed top 26 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$187 ($lt).
+Removed top 26 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$190 ($lt).
+Removed top 26 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$193 ($lt).
+Removed top 26 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$196 ($lt).
+Removed top 26 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$199 ($lt).
+Removed top 26 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$202 ($lt).
+Removed top 26 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$205 ($lt).
+Removed top 26 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$208 ($lt).
+Removed top 26 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$211 ($lt).
+Removed top 26 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$214 ($lt).
+Removed top 26 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$217 ($lt).
+Removed top 26 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$220 ($lt).
+Removed top 26 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$223 ($lt).
+Removed top 26 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$226 ($lt).
+Removed top 26 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$229 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$232 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$235 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$238 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$241 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$244 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$247 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$250 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$253 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$256 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$259 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$262 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$265 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$268 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$271 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$274 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$277 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$280 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$283 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$286 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$289 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$292 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$295 ($lt).
+Removed top 25 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$298 ($lt).
+Removed top 8 bits (of 9) from port B of cell int32_times_fp32_to_bf16.$add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:37$302 ($add).
+Removed top 24 bits (of 32) from port A of cell int32_times_fp32_to_bf16.$sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:38$303 ($sub).
+Removed top 27 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:38$303 ($sub).
+Removed top 23 bits (of 32) from port Y of cell int32_times_fp32_to_bf16.$sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:38$303 ($sub).
+Removed top 30 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:41$306 ($add).
+Removed top 31 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$le$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:43$307 ($le).
+Removed top 23 bits (of 32) from port B of cell int32_times_fp32_to_bf16.$ge$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:43$308 ($ge).
+Removed top 1 bits (of 16) from mux cell int32_times_fp32_to_bf16.$procmux$312 ($mux).
+Removed top 2 bits (of 9) from mux cell int32_times_fp32_to_bf16.$procmux$330 ($mux).
+Removed top 1 bits (of 9) from mux cell int32_times_fp32_to_bf16.$procmux$849 ($mux).
+Removed top 2 bits (of 9) from wire int32_times_fp32_to_bf16.$3\retained[8:0].
+Removed top 8 bits (of 9) from wire int32_times_fp32_to_bf16.$logic_and$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:37$301_Y.
+Removed top 1 bits (of 9) from wire int32_times_fp32_to_bf16.$procmux$849_Y.
+Removed top 48 bits (of 56) from wire int32_times_fp32_to_bf16.$shl$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:29$131_Y.
+Removed top 48 bits (of 56) from wire int32_times_fp32_to_bf16.$shr$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:28$129_Y.
+Removed top 1 bits (of 24) from wire int32_times_fp32_to_bf16.significand.
+
+2.11. Executing PEEPOPT pass (run peephole optimizers).
+
+2.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_times_fp32_to_bf16..
+Removed 0 unused cells and 6 unused wires.
+<suppressed ~1 debug messages>
+
+2.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module int32_times_fp32_to_bf16:
+  creating $macc model for $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:19$9 ($add).
+  creating $macc model for $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:37$302 ($add).
+  creating $macc model for $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:38$304 ($add).
+  creating $macc model for $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:41$306 ($add).
+  creating $macc model for $mul$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:21$11 ($mul).
+  creating $macc model for $neg$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:29$130 ($neg).
+  creating $macc model for $sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:27$127 ($sub).
+  creating $macc model for $sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:31$133 ($sub).
+  creating $macc model for $sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:38$303 ($sub).
+  creating $alu model for $macc $sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:38$303.
+  creating $alu model for $macc $sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:31$133.
+  creating $alu model for $macc $sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:27$127.
+  creating $alu model for $macc $neg$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:29$130.
+  creating $alu model for $macc $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:41$306.
+  creating $alu model for $macc $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:38$304.
+  creating $alu model for $macc $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:37$302.
+  creating $alu model for $macc $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:19$9.
+  creating $macc cell for $mul$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:21$11: $auto$alumacc.cc:365:replace_macc$1051
+  creating $alu model for $ge$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:28$128 ($ge): new $alu
+  creating $alu model for $ge$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:43$308 ($ge): new $alu
+  creating $alu model for $gt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:30$132 ($gt): merged with $ge$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:28$128.
+  creating $alu model for $le$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:43$307 ($le): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$100 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$102 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$104 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$106 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$108 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$110 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$112 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$114 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$116 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$118 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$120 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$122 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$14 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$16 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$18 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$20 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$22 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$24 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$26 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$28 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$30 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$32 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$34 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$36 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$38 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$40 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$42 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$44 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$46 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$48 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$50 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$52 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$54 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$56 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$58 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$60 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$62 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$64 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$66 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$68 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$70 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$72 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$74 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$76 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$78 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$80 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$82 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$84 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$86 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$88 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$90 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$92 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$94 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$96 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$98 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$136 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$139 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$142 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$145 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$148 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$151 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$154 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$157 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$160 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$163 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$166 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$169 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$172 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$175 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$178 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$181 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$184 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$187 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$190 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$193 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$196 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$199 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$202 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$205 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$208 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$211 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$214 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$217 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$220 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$223 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$226 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$229 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$232 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$235 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$238 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$241 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$244 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$247 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$250 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$253 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$256 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$259 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$262 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$265 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$268 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$271 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$274 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$277 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$280 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$283 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$286 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$289 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$292 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$295 ($lt): new $alu
+  creating $alu model for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$298 ($lt): new $alu
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$298: $auto$alumacc.cc:495:replace_alu$1165
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$295: $auto$alumacc.cc:495:replace_alu$1172
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$292: $auto$alumacc.cc:495:replace_alu$1179
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$289: $auto$alumacc.cc:495:replace_alu$1186
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$286: $auto$alumacc.cc:495:replace_alu$1193
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$283: $auto$alumacc.cc:495:replace_alu$1200
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$280: $auto$alumacc.cc:495:replace_alu$1207
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$277: $auto$alumacc.cc:495:replace_alu$1214
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$274: $auto$alumacc.cc:495:replace_alu$1221
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$271: $auto$alumacc.cc:495:replace_alu$1228
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$268: $auto$alumacc.cc:495:replace_alu$1235
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$265: $auto$alumacc.cc:495:replace_alu$1242
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$262: $auto$alumacc.cc:495:replace_alu$1249
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$259: $auto$alumacc.cc:495:replace_alu$1256
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$256: $auto$alumacc.cc:495:replace_alu$1263
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$253: $auto$alumacc.cc:495:replace_alu$1270
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$250: $auto$alumacc.cc:495:replace_alu$1277
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$247: $auto$alumacc.cc:495:replace_alu$1284
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$244: $auto$alumacc.cc:495:replace_alu$1291
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$241: $auto$alumacc.cc:495:replace_alu$1298
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$238: $auto$alumacc.cc:495:replace_alu$1305
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$235: $auto$alumacc.cc:495:replace_alu$1312
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$232: $auto$alumacc.cc:495:replace_alu$1319
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$229: $auto$alumacc.cc:495:replace_alu$1326
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$226: $auto$alumacc.cc:495:replace_alu$1333
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$223: $auto$alumacc.cc:495:replace_alu$1340
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$220: $auto$alumacc.cc:495:replace_alu$1347
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$217: $auto$alumacc.cc:495:replace_alu$1354
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$214: $auto$alumacc.cc:495:replace_alu$1361
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$211: $auto$alumacc.cc:495:replace_alu$1368
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$208: $auto$alumacc.cc:495:replace_alu$1375
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$205: $auto$alumacc.cc:495:replace_alu$1382
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$202: $auto$alumacc.cc:495:replace_alu$1389
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$199: $auto$alumacc.cc:495:replace_alu$1396
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$196: $auto$alumacc.cc:495:replace_alu$1403
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$193: $auto$alumacc.cc:495:replace_alu$1410
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$190: $auto$alumacc.cc:495:replace_alu$1417
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$187: $auto$alumacc.cc:495:replace_alu$1424
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$184: $auto$alumacc.cc:495:replace_alu$1431
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$181: $auto$alumacc.cc:495:replace_alu$1438
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$178: $auto$alumacc.cc:495:replace_alu$1445
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$175: $auto$alumacc.cc:495:replace_alu$1452
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$172: $auto$alumacc.cc:495:replace_alu$1459
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$169: $auto$alumacc.cc:495:replace_alu$1466
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$166: $auto$alumacc.cc:495:replace_alu$1473
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$163: $auto$alumacc.cc:495:replace_alu$1480
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$160: $auto$alumacc.cc:495:replace_alu$1487
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$157: $auto$alumacc.cc:495:replace_alu$1494
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$154: $auto$alumacc.cc:495:replace_alu$1501
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$151: $auto$alumacc.cc:495:replace_alu$1508
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$148: $auto$alumacc.cc:495:replace_alu$1515
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$145: $auto$alumacc.cc:495:replace_alu$1522
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$142: $auto$alumacc.cc:495:replace_alu$1529
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$139: $auto$alumacc.cc:495:replace_alu$1536
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:35$136: $auto$alumacc.cc:495:replace_alu$1543
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$98: $auto$alumacc.cc:495:replace_alu$1550
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$96: $auto$alumacc.cc:495:replace_alu$1557
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$94: $auto$alumacc.cc:495:replace_alu$1564
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$92: $auto$alumacc.cc:495:replace_alu$1571
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$90: $auto$alumacc.cc:495:replace_alu$1578
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$88: $auto$alumacc.cc:495:replace_alu$1585
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$86: $auto$alumacc.cc:495:replace_alu$1592
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$84: $auto$alumacc.cc:495:replace_alu$1599
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$82: $auto$alumacc.cc:495:replace_alu$1606
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$80: $auto$alumacc.cc:495:replace_alu$1613
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$78: $auto$alumacc.cc:495:replace_alu$1620
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$76: $auto$alumacc.cc:495:replace_alu$1627
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$74: $auto$alumacc.cc:495:replace_alu$1634
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$72: $auto$alumacc.cc:495:replace_alu$1641
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$70: $auto$alumacc.cc:495:replace_alu$1648
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$68: $auto$alumacc.cc:495:replace_alu$1655
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$66: $auto$alumacc.cc:495:replace_alu$1662
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$64: $auto$alumacc.cc:495:replace_alu$1669
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$62: $auto$alumacc.cc:495:replace_alu$1676
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$60: $auto$alumacc.cc:495:replace_alu$1683
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$58: $auto$alumacc.cc:495:replace_alu$1690
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$56: $auto$alumacc.cc:495:replace_alu$1697
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$54: $auto$alumacc.cc:495:replace_alu$1704
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$52: $auto$alumacc.cc:495:replace_alu$1711
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$50: $auto$alumacc.cc:495:replace_alu$1718
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$48: $auto$alumacc.cc:495:replace_alu$1725
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$46: $auto$alumacc.cc:495:replace_alu$1732
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$44: $auto$alumacc.cc:495:replace_alu$1739
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$42: $auto$alumacc.cc:495:replace_alu$1746
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$40: $auto$alumacc.cc:495:replace_alu$1753
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$38: $auto$alumacc.cc:495:replace_alu$1760
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$36: $auto$alumacc.cc:495:replace_alu$1767
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$34: $auto$alumacc.cc:495:replace_alu$1774
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$32: $auto$alumacc.cc:495:replace_alu$1781
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$30: $auto$alumacc.cc:495:replace_alu$1788
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$28: $auto$alumacc.cc:495:replace_alu$1795
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$26: $auto$alumacc.cc:495:replace_alu$1802
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$24: $auto$alumacc.cc:495:replace_alu$1809
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$22: $auto$alumacc.cc:495:replace_alu$1816
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$20: $auto$alumacc.cc:495:replace_alu$1823
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$18: $auto$alumacc.cc:495:replace_alu$1830
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$16: $auto$alumacc.cc:495:replace_alu$1837
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$14: $auto$alumacc.cc:495:replace_alu$1844
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$122: $auto$alumacc.cc:495:replace_alu$1851
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$120: $auto$alumacc.cc:495:replace_alu$1858
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$118: $auto$alumacc.cc:495:replace_alu$1865
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$116: $auto$alumacc.cc:495:replace_alu$1872
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$114: $auto$alumacc.cc:495:replace_alu$1879
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$112: $auto$alumacc.cc:495:replace_alu$1886
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$110: $auto$alumacc.cc:495:replace_alu$1893
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$108: $auto$alumacc.cc:495:replace_alu$1900
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$106: $auto$alumacc.cc:495:replace_alu$1907
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$104: $auto$alumacc.cc:495:replace_alu$1914
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$102: $auto$alumacc.cc:495:replace_alu$1921
+  creating $alu cell for $lt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:25$100: $auto$alumacc.cc:495:replace_alu$1928
+  creating $alu cell for $le$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:43$307: $auto$alumacc.cc:495:replace_alu$1935
+  creating $alu cell for $ge$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:43$308: $auto$alumacc.cc:495:replace_alu$1946
+  creating $alu cell for $ge$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:28$128, $gt$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:30$132: $auto$alumacc.cc:495:replace_alu$1961
+  creating $alu cell for $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:19$9: $auto$alumacc.cc:495:replace_alu$1976
+  creating $alu cell for $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:37$302: $auto$alumacc.cc:495:replace_alu$1979
+  creating $alu cell for $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:38$304: $auto$alumacc.cc:495:replace_alu$1982
+  creating $alu cell for $add$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:41$306: $auto$alumacc.cc:495:replace_alu$1985
+  creating $alu cell for $neg$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:29$130: $auto$alumacc.cc:495:replace_alu$1988
+  creating $alu cell for $sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:27$127: $auto$alumacc.cc:495:replace_alu$1991
+  creating $alu cell for $sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:31$133: $auto$alumacc.cc:495:replace_alu$1994
+  creating $alu cell for $sub$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:38$303: $auto$alumacc.cc:495:replace_alu$1997
+  created 121 $alu and 1 $macc cells.
+
+2.14. Executing SHARE pass (SAT-based resource sharing).
+Found 2 cells in module int32_times_fp32_to_bf16 that may be considered for resource sharing.
+  Analyzing resource sharing options for $shr$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:28$129 ($shr):
+    Found 2 activation_patterns using ctrl signal { $auto$rtlil.cc:2783:ReduceOr$1975 $logic_or$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:43$309_Y $logic_and$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:26$126_Y }.
+    No candidates found.
+  Analyzing resource sharing options for $shl$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:29$131 ($shl):
+    Found 2 activation_patterns using ctrl signal { $auto$rtlil.cc:2783:ReduceOr$1975 $logic_or$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:43$309_Y $logic_and$/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_times_fp32_to_bf16.sv:26$126_Y }.
+    No candidates found.
+
+2.15. Executing OPT pass (performing simple optimizations).
+
+2.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_times_fp32_to_bf16.
+<suppressed ~227 debug messages>
+
+2.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_times_fp32_to_bf16'.
+Removed a total of 0 cells.
+
+2.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int32_times_fp32_to_bf16..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~117 debug messages>
+
+2.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+Performed a total of 0 changes.
+
+2.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_times_fp32_to_bf16'.
+Removed a total of 0 cells.
+
+2.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_times_fp32_to_bf16..
+Removed 55 unused cells and 454 unused wires.
+<suppressed ~113 debug messages>
+
+2.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_times_fp32_to_bf16.
+
+2.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int32_times_fp32_to_bf16..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~117 debug messages>
+
+2.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+Performed a total of 0 changes.
+
+2.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_times_fp32_to_bf16'.
+Removed a total of 0 cells.
+
+2.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_times_fp32_to_bf16..
+
+2.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_times_fp32_to_bf16.
+
+2.15.16. Finished OPT passes. (There is nothing left to do.)
+
+2.16. Executing MEMORY pass.
+
+2.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+2.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+2.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+2.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+2.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+2.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_times_fp32_to_bf16..
+
+2.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+2.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+2.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_times_fp32_to_bf16..
+
+2.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_times_fp32_to_bf16..
+
+2.18. Executing OPT pass (performing simple optimizations).
+
+2.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_times_fp32_to_bf16.
+<suppressed ~141 debug messages>
+
+2.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_times_fp32_to_bf16'.
+<suppressed ~135 debug messages>
+Removed a total of 45 cells.
+
+2.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_times_fp32_to_bf16..
+Removed 5 unused cells and 162 unused wires.
+<suppressed ~6 debug messages>
+
+2.18.5. Finished fast OPT passes.
+
+2.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+2.20. Executing OPT pass (performing simple optimizations).
+
+2.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_times_fp32_to_bf16.
+
+2.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_times_fp32_to_bf16'.
+Removed a total of 0 cells.
+
+2.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int32_times_fp32_to_bf16..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~116 debug messages>
+
+2.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$1043:
+      Old ports: A=32'11111111111111111111111111111111, B=55, Y=$1\msb[31:0]
+      New ports: A=1'1, B=1'0, Y=$1\msb[31:0] [3]
+      New connections: { $1\msb[31:0] [31:4] $1\msb[31:0] [2:0] } = { $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] $1\msb[31:0] [3] 5'11111 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$1040:
+      Old ports: A=$1\msb[31:0], B=54, Y=$2\msb[31:0]
+      New ports: A={ $1\msb[31:0] [3] 1'1 }, B=2'00, Y={ $2\msb[31:0] [3] $2\msb[31:0] [0] }
+      New connections: { $2\msb[31:0] [31:4] $2\msb[31:0] [2:1] } = { $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] $2\msb[31:0] [3] 4'1111 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$1037:
+      Old ports: A=$2\msb[31:0], B=53, Y=$3\msb[31:0]
+      New ports: A={ $2\msb[31:0] [3] 1'1 $2\msb[31:0] [0] }, B=3'001, Y={ $3\msb[31:0] [3] $3\msb[31:0] [1:0] }
+      New connections: { $3\msb[31:0] [31:4] $3\msb[31:0] [2] } = { $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] $3\msb[31:0] [3] 3'111 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$1034:
+      Old ports: A=$3\msb[31:0], B=52, Y=$4\msb[31:0]
+      New ports: A={ $3\msb[31:0] [3] $3\msb[31:0] [1:0] }, B=3'000, Y={ $4\msb[31:0] [3] $4\msb[31:0] [1:0] }
+      New connections: { $4\msb[31:0] [31:4] $4\msb[31:0] [2] } = { $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] $4\msb[31:0] [3] 3'111 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$1031:
+      Old ports: A=$4\msb[31:0], B=51, Y=$5\msb[31:0]
+      New ports: A={ $4\msb[31:0] [3] 1'1 $4\msb[31:0] [1:0] }, B=4'0011, Y=$5\msb[31:0] [3:0]
+      New connections: $5\msb[31:0] [31:4] = { $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] $5\msb[31:0] [3] 2'11 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$1028:
+      Old ports: A=$5\msb[31:0], B=50, Y=$6\msb[31:0]
+      New ports: A=$5\msb[31:0] [3:0], B=4'0010, Y=$6\msb[31:0] [3:0]
+      New connections: $6\msb[31:0] [31:4] = { $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] $6\msb[31:0] [3] 2'11 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$1025:
+      Old ports: A=$6\msb[31:0], B=49, Y=$7\msb[31:0]
+      New ports: A=$6\msb[31:0] [3:0], B=4'0001, Y=$7\msb[31:0] [3:0]
+      New connections: $7\msb[31:0] [31:4] = { $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] $7\msb[31:0] [3] 2'11 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$1022:
+      Old ports: A=$7\msb[31:0], B=48, Y=$8\msb[31:0]
+      New ports: A=$7\msb[31:0] [3:0], B=4'0000, Y=$8\msb[31:0] [3:0]
+      New connections: $8\msb[31:0] [31:4] = { $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] $8\msb[31:0] [3] 2'11 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$1019:
+      Old ports: A=$8\msb[31:0], B=47, Y=$9\msb[31:0]
+      New ports: A={ $8\msb[31:0] [3] 1'1 $8\msb[31:0] [3:0] }, B=6'001111, Y={ $9\msb[31:0] [6] $9\msb[31:0] [4:0] }
+      New connections: { $9\msb[31:0] [31:7] $9\msb[31:0] [5] } = { $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] $9\msb[31:0] [6] 1'1 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$1016:
+      Old ports: A=$9\msb[31:0], B=46, Y=$10\msb[31:0]
+      New ports: A={ $9\msb[31:0] [6] $9\msb[31:0] [4:0] }, B=6'001110, Y={ $10\msb[31:0] [6] $10\msb[31:0] [4:0] }
+      New connections: { $10\msb[31:0] [31:7] $10\msb[31:0] [5] } = { $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] $10\msb[31:0] [6] 1'1 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$1013:
+      Old ports: A=$10\msb[31:0], B=45, Y=$11\msb[31:0]
+      New ports: A={ $10\msb[31:0] [6] $10\msb[31:0] [4:0] }, B=6'001101, Y={ $11\msb[31:0] [6] $11\msb[31:0] [4:0] }
+      New connections: { $11\msb[31:0] [31:7] $11\msb[31:0] [5] } = { $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] $11\msb[31:0] [6] 1'1 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$1010:
+      Old ports: A=$11\msb[31:0], B=44, Y=$12\msb[31:0]
+      New ports: A={ $11\msb[31:0] [6] $11\msb[31:0] [4:0] }, B=6'001100, Y={ $12\msb[31:0] [6] $12\msb[31:0] [4:0] }
+      New connections: { $12\msb[31:0] [31:7] $12\msb[31:0] [5] } = { $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] $12\msb[31:0] [6] 1'1 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$1007:
+      Old ports: A=$12\msb[31:0], B=43, Y=$13\msb[31:0]
+      New ports: A={ $12\msb[31:0] [6] $12\msb[31:0] [4:0] }, B=6'001011, Y={ $13\msb[31:0] [6] $13\msb[31:0] [4:0] }
+      New connections: { $13\msb[31:0] [31:7] $13\msb[31:0] [5] } = { $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] $13\msb[31:0] [6] 1'1 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$1004:
+      Old ports: A=$13\msb[31:0], B=42, Y=$14\msb[31:0]
+      New ports: A={ $13\msb[31:0] [6] $13\msb[31:0] [4:0] }, B=6'001010, Y={ $14\msb[31:0] [6] $14\msb[31:0] [4:0] }
+      New connections: { $14\msb[31:0] [31:7] $14\msb[31:0] [5] } = { $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] $14\msb[31:0] [6] 1'1 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$1001:
+      Old ports: A=$14\msb[31:0], B=41, Y=$15\msb[31:0]
+      New ports: A={ $14\msb[31:0] [6] $14\msb[31:0] [4:0] }, B=6'001001, Y={ $15\msb[31:0] [6] $15\msb[31:0] [4:0] }
+      New connections: { $15\msb[31:0] [31:7] $15\msb[31:0] [5] } = { $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] $15\msb[31:0] [6] 1'1 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$998:
+      Old ports: A=$15\msb[31:0], B=40, Y=$16\msb[31:0]
+      New ports: A={ $15\msb[31:0] [6] $15\msb[31:0] [4:0] }, B=6'001000, Y={ $16\msb[31:0] [6] $16\msb[31:0] [4:0] }
+      New connections: { $16\msb[31:0] [31:7] $16\msb[31:0] [5] } = { $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] $16\msb[31:0] [6] 1'1 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$995:
+      Old ports: A=$16\msb[31:0], B=39, Y=$17\msb[31:0]
+      New ports: A={ $16\msb[31:0] [6] $16\msb[31:0] [4:0] }, B=6'000111, Y={ $17\msb[31:0] [6] $17\msb[31:0] [4:0] }
+      New connections: { $17\msb[31:0] [31:7] $17\msb[31:0] [5] } = { $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] $17\msb[31:0] [6] 1'1 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$992:
+      Old ports: A=$17\msb[31:0], B=38, Y=$18\msb[31:0]
+      New ports: A={ $17\msb[31:0] [6] $17\msb[31:0] [4:0] }, B=6'000110, Y={ $18\msb[31:0] [6] $18\msb[31:0] [4:0] }
+      New connections: { $18\msb[31:0] [31:7] $18\msb[31:0] [5] } = { $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] $18\msb[31:0] [6] 1'1 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$989:
+      Old ports: A=$18\msb[31:0], B=37, Y=$19\msb[31:0]
+      New ports: A={ $18\msb[31:0] [6] $18\msb[31:0] [4:0] }, B=6'000101, Y={ $19\msb[31:0] [6] $19\msb[31:0] [4:0] }
+      New connections: { $19\msb[31:0] [31:7] $19\msb[31:0] [5] } = { $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] $19\msb[31:0] [6] 1'1 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$986:
+      Old ports: A=$19\msb[31:0], B=36, Y=$20\msb[31:0]
+      New ports: A={ $19\msb[31:0] [6] $19\msb[31:0] [4:0] }, B=6'000100, Y={ $20\msb[31:0] [6] $20\msb[31:0] [4:0] }
+      New connections: { $20\msb[31:0] [31:7] $20\msb[31:0] [5] } = { $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] $20\msb[31:0] [6] 1'1 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$983:
+      Old ports: A=$20\msb[31:0], B=35, Y=$21\msb[31:0]
+      New ports: A={ $20\msb[31:0] [6] $20\msb[31:0] [4:0] }, B=6'000011, Y={ $21\msb[31:0] [6] $21\msb[31:0] [4:0] }
+      New connections: { $21\msb[31:0] [31:7] $21\msb[31:0] [5] } = { $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] $21\msb[31:0] [6] 1'1 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$980:
+      Old ports: A=$21\msb[31:0], B=34, Y=$22\msb[31:0]
+      New ports: A={ $21\msb[31:0] [6] $21\msb[31:0] [4:0] }, B=6'000010, Y={ $22\msb[31:0] [6] $22\msb[31:0] [4:0] }
+      New connections: { $22\msb[31:0] [31:7] $22\msb[31:0] [5] } = { $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] $22\msb[31:0] [6] 1'1 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$977:
+      Old ports: A=$22\msb[31:0], B=33, Y=$23\msb[31:0]
+      New ports: A={ $22\msb[31:0] [6] $22\msb[31:0] [4:0] }, B=6'000001, Y={ $23\msb[31:0] [6] $23\msb[31:0] [4:0] }
+      New connections: { $23\msb[31:0] [31:7] $23\msb[31:0] [5] } = { $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] $23\msb[31:0] [6] 1'1 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$974:
+      Old ports: A=$23\msb[31:0], B=32, Y=$24\msb[31:0]
+      New ports: A={ $23\msb[31:0] [6] $23\msb[31:0] [4:0] }, B=6'000000, Y={ $24\msb[31:0] [6] $24\msb[31:0] [4:0] }
+      New connections: { $24\msb[31:0] [31:7] $24\msb[31:0] [5] } = { $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] $24\msb[31:0] [6] 1'1 }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$971:
+      Old ports: A=$24\msb[31:0], B=31, Y=$25\msb[31:0]
+      New ports: A={ $24\msb[31:0] [6] 1'1 $24\msb[31:0] [4:0] }, B=7'0011111, Y=$25\msb[31:0] [6:0]
+      New connections: $25\msb[31:0] [31:7] = { $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] $25\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$968:
+      Old ports: A=$25\msb[31:0], B=30, Y=$26\msb[31:0]
+      New ports: A=$25\msb[31:0] [6:0], B=7'0011110, Y=$26\msb[31:0] [6:0]
+      New connections: $26\msb[31:0] [31:7] = { $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] $26\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$965:
+      Old ports: A=$26\msb[31:0], B=29, Y=$27\msb[31:0]
+      New ports: A=$26\msb[31:0] [6:0], B=7'0011101, Y=$27\msb[31:0] [6:0]
+      New connections: $27\msb[31:0] [31:7] = { $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] $27\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$962:
+      Old ports: A=$27\msb[31:0], B=28, Y=$28\msb[31:0]
+      New ports: A=$27\msb[31:0] [6:0], B=7'0011100, Y=$28\msb[31:0] [6:0]
+      New connections: $28\msb[31:0] [31:7] = { $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] $28\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$959:
+      Old ports: A=$28\msb[31:0], B=27, Y=$29\msb[31:0]
+      New ports: A=$28\msb[31:0] [6:0], B=7'0011011, Y=$29\msb[31:0] [6:0]
+      New connections: $29\msb[31:0] [31:7] = { $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] $29\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$956:
+      Old ports: A=$29\msb[31:0], B=26, Y=$30\msb[31:0]
+      New ports: A=$29\msb[31:0] [6:0], B=7'0011010, Y=$30\msb[31:0] [6:0]
+      New connections: $30\msb[31:0] [31:7] = { $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] $30\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$953:
+      Old ports: A=$30\msb[31:0], B=25, Y=$31\msb[31:0]
+      New ports: A=$30\msb[31:0] [6:0], B=7'0011001, Y=$31\msb[31:0] [6:0]
+      New connections: $31\msb[31:0] [31:7] = { $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] $31\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$950:
+      Old ports: A=$31\msb[31:0], B=24, Y=$32\msb[31:0]
+      New ports: A=$31\msb[31:0] [6:0], B=7'0011000, Y=$32\msb[31:0] [6:0]
+      New connections: $32\msb[31:0] [31:7] = { $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] $32\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$947:
+      Old ports: A=$32\msb[31:0], B=23, Y=$33\msb[31:0]
+      New ports: A=$32\msb[31:0] [6:0], B=7'0010111, Y=$33\msb[31:0] [6:0]
+      New connections: $33\msb[31:0] [31:7] = { $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] $33\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$944:
+      Old ports: A=$33\msb[31:0], B=22, Y=$34\msb[31:0]
+      New ports: A=$33\msb[31:0] [6:0], B=7'0010110, Y=$34\msb[31:0] [6:0]
+      New connections: $34\msb[31:0] [31:7] = { $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] $34\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$941:
+      Old ports: A=$34\msb[31:0], B=21, Y=$35\msb[31:0]
+      New ports: A=$34\msb[31:0] [6:0], B=7'0010101, Y=$35\msb[31:0] [6:0]
+      New connections: $35\msb[31:0] [31:7] = { $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] $35\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$938:
+      Old ports: A=$35\msb[31:0], B=20, Y=$36\msb[31:0]
+      New ports: A=$35\msb[31:0] [6:0], B=7'0010100, Y=$36\msb[31:0] [6:0]
+      New connections: $36\msb[31:0] [31:7] = { $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] $36\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$935:
+      Old ports: A=$36\msb[31:0], B=19, Y=$37\msb[31:0]
+      New ports: A=$36\msb[31:0] [6:0], B=7'0010011, Y=$37\msb[31:0] [6:0]
+      New connections: $37\msb[31:0] [31:7] = { $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] $37\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$932:
+      Old ports: A=$37\msb[31:0], B=18, Y=$38\msb[31:0]
+      New ports: A=$37\msb[31:0] [6:0], B=7'0010010, Y=$38\msb[31:0] [6:0]
+      New connections: $38\msb[31:0] [31:7] = { $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] $38\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$929:
+      Old ports: A=$38\msb[31:0], B=17, Y=$39\msb[31:0]
+      New ports: A=$38\msb[31:0] [6:0], B=7'0010001, Y=$39\msb[31:0] [6:0]
+      New connections: $39\msb[31:0] [31:7] = { $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] $39\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$926:
+      Old ports: A=$39\msb[31:0], B=16, Y=$40\msb[31:0]
+      New ports: A=$39\msb[31:0] [6:0], B=7'0010000, Y=$40\msb[31:0] [6:0]
+      New connections: $40\msb[31:0] [31:7] = { $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] $40\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$923:
+      Old ports: A=$40\msb[31:0], B=15, Y=$41\msb[31:0]
+      New ports: A=$40\msb[31:0] [6:0], B=7'0001111, Y=$41\msb[31:0] [6:0]
+      New connections: $41\msb[31:0] [31:7] = { $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] $41\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$920:
+      Old ports: A=$41\msb[31:0], B=14, Y=$42\msb[31:0]
+      New ports: A=$41\msb[31:0] [6:0], B=7'0001110, Y=$42\msb[31:0] [6:0]
+      New connections: $42\msb[31:0] [31:7] = { $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] $42\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$917:
+      Old ports: A=$42\msb[31:0], B=13, Y=$43\msb[31:0]
+      New ports: A=$42\msb[31:0] [6:0], B=7'0001101, Y=$43\msb[31:0] [6:0]
+      New connections: $43\msb[31:0] [31:7] = { $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] $43\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$914:
+      Old ports: A=$43\msb[31:0], B=12, Y=$44\msb[31:0]
+      New ports: A=$43\msb[31:0] [6:0], B=7'0001100, Y=$44\msb[31:0] [6:0]
+      New connections: $44\msb[31:0] [31:7] = { $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] $44\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$911:
+      Old ports: A=$44\msb[31:0], B=11, Y=$45\msb[31:0]
+      New ports: A=$44\msb[31:0] [6:0], B=7'0001011, Y=$45\msb[31:0] [6:0]
+      New connections: $45\msb[31:0] [31:7] = { $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] $45\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$908:
+      Old ports: A=$45\msb[31:0], B=10, Y=$46\msb[31:0]
+      New ports: A=$45\msb[31:0] [6:0], B=7'0001010, Y=$46\msb[31:0] [6:0]
+      New connections: $46\msb[31:0] [31:7] = { $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] $46\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$905:
+      Old ports: A=$46\msb[31:0], B=9, Y=$47\msb[31:0]
+      New ports: A=$46\msb[31:0] [6:0], B=7'0001001, Y=$47\msb[31:0] [6:0]
+      New connections: $47\msb[31:0] [31:7] = { $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] $47\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$902:
+      Old ports: A=$47\msb[31:0], B=8, Y=$48\msb[31:0]
+      New ports: A=$47\msb[31:0] [6:0], B=7'0001000, Y=$48\msb[31:0] [6:0]
+      New connections: $48\msb[31:0] [31:7] = { $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] $48\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$899:
+      Old ports: A=$48\msb[31:0], B=7, Y=$49\msb[31:0]
+      New ports: A=$48\msb[31:0] [6:0], B=7'0000111, Y=$49\msb[31:0] [6:0]
+      New connections: $49\msb[31:0] [31:7] = { $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] $49\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$896:
+      Old ports: A=$49\msb[31:0], B=6, Y=$50\msb[31:0]
+      New ports: A=$49\msb[31:0] [6:0], B=7'0000110, Y=$50\msb[31:0] [6:0]
+      New connections: $50\msb[31:0] [31:7] = { $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] $50\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$893:
+      Old ports: A=$50\msb[31:0], B=5, Y=$51\msb[31:0]
+      New ports: A=$50\msb[31:0] [6:0], B=7'0000101, Y=$51\msb[31:0] [6:0]
+      New connections: $51\msb[31:0] [31:7] = { $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] $51\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$890:
+      Old ports: A=$51\msb[31:0], B=4, Y=$52\msb[31:0]
+      New ports: A=$51\msb[31:0] [6:0], B=7'0000100, Y=$52\msb[31:0] [6:0]
+      New connections: $52\msb[31:0] [31:7] = { $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] $52\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$887:
+      Old ports: A=$52\msb[31:0], B=3, Y=$53\msb[31:0]
+      New ports: A=$52\msb[31:0] [6:0], B=7'0000011, Y=$53\msb[31:0] [6:0]
+      New connections: $53\msb[31:0] [31:7] = { $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] $53\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$884:
+      Old ports: A=$53\msb[31:0], B=2, Y=$54\msb[31:0]
+      New ports: A=$53\msb[31:0] [6:0], B=7'0000010, Y=$54\msb[31:0] [6:0]
+      New connections: $54\msb[31:0] [31:7] = { $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] $54\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$881:
+      Old ports: A=$54\msb[31:0], B=1, Y=$55\msb[31:0]
+      New ports: A=$54\msb[31:0] [6:0], B=7'0000001, Y=$55\msb[31:0] [6:0]
+      New connections: $55\msb[31:0] [31:7] = { $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] $55\msb[31:0] [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+    Consolidated identical input bits for $mux cell $procmux$878:
+      Old ports: A=$55\msb[31:0], B=0, Y=\msb
+      New ports: A=$55\msb[31:0] [6:0], B=7'0000000, Y=\msb [6:0]
+      New connections: \msb [31:7] = { \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] \msb [6] }
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+Performed a total of 56 changes.
+
+2.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_times_fp32_to_bf16'.
+Removed a total of 0 cells.
+
+2.20.6. Executing OPT_SHARE pass.
+
+2.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_times_fp32_to_bf16..
+
+2.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_times_fp32_to_bf16.
+<suppressed ~1 debug messages>
+
+2.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int32_times_fp32_to_bf16..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~115 debug messages>
+
+2.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int32_times_fp32_to_bf16.
+Performed a total of 0 changes.
+
+2.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_times_fp32_to_bf16'.
+Removed a total of 0 cells.
+
+2.20.14. Executing OPT_SHARE pass.
+
+2.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_times_fp32_to_bf16..
+
+2.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_times_fp32_to_bf16.
+
+2.20.18. Finished OPT passes. (There is nothing left to do.)
+
+2.21. Executing TECHMAP pass (map to technology primitives).
+
+2.21.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+2.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod$53700bbee849b2010ad0b60a61ccd204a10e24ca\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using template $paramod$ce8b85216d50143a9829d5f1451c5186f340c36e\_90_alu for cells of type $alu.
+Using template $paramod$050f15daba5036a0512adf25d3c6631f629623f7\_90_alu for cells of type $alu.
+Using template $paramod$constmap:88ec76f6e40d2bfd7c2509f691270f203d45878f$paramod$7287a91c8c5592289a2dbad854fa383f3862ae02\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using template $paramod$c6baa65225090ac0a120feab1b920965244aa496\_90_alu for cells of type $alu.
+Using template $paramod$constmap:88ec76f6e40d2bfd7c2509f691270f203d45878f$paramod$ba3a39443c4cfa61284e2f613913b3bb5533ec4b\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$6a42b6fefed750f8a1c58eab59479d960557103c\_90_alu for cells of type $alu.
+Using template $paramod$ee96caa5ff6c189e32bbc182641c7922643956ce\_90_alu for cells of type $alu.
+Using template $paramod$constmap:33897d9fa6703b6a426eb9a2743b6f92eefdc46d$paramod$03092eccfdc31aa1a5c1115e94f569cfd7eb542f\_90_shift_shiftx for cells of type $shiftx.
+Using extmapper maccmap for cells of type $macc_v2.
+  add \magnitude * { 1'1 \scale_i [22:0] } (32x24 bits, unsigned)
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod$7b00947614a4c48e09c066dca449366ddfa907a5\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod$06a9a25e193457b564e50ab7b7ad40e176246e9c\_90_alu for cells of type $alu.
+Using template $paramod$19e2580c9084a01134cf124dfa77fb4500b707f9\_90_alu for cells of type $alu.
+Using template $paramod$ea1a2c42d25695392cd8ecab35daf131163c81ce\_90_alu for cells of type $alu.
+Using template $paramod$75524899e703057cb201098abf923efd7541afd1\_90_alu for cells of type $alu.
+Using template $paramod$f8a6207879d6cc99fe31d4cabe6b950913004dbf\_90_alu for cells of type $alu.
+Using template $paramod$a6d3536e638f739207e3b49a2e88fb3fe44416ec\_90_alu for cells of type $alu.
+Using template $paramod$33f00cc5b4b973d21261e3b4c4c09490b8e44e83\_90_alu for cells of type $alu.
+Using template $paramod$8da92c8bd2ee0fd8438498259b09c89daae7cb8e\_90_alu for cells of type $alu.
+Using template $paramod$e6b33ad84d25657dd97a9c8f376939b25ffa5ad6\_90_alu for cells of type $alu.
+Using template $paramod$4d0065d62a166420cd26744260d55a65ff3a018c\_90_alu for cells of type $alu.
+Using template $paramod$4b90f93594824f59ef46de7ab5e778aef88f8284\_90_alu for cells of type $alu.
+Using template $paramod$19cce28cad134d9b090c6debf037b7ee27541681\_90_alu for cells of type $alu.
+Using template $paramod$e8cae06653808f2fb81fe201b2c07bef9e0e35a8\_90_alu for cells of type $alu.
+Using template $paramod$0ebf8065def73f4183621752d3a6968c1a3d97c9\_90_alu for cells of type $alu.
+Using template $paramod$5474bd574a700b26d156c1fc76595d93a584197d\_90_alu for cells of type $alu.
+Using template $paramod$42716ac05bbdeebe0400af26a1bdce4a3275bbe4\_90_alu for cells of type $alu.
+Using template $paramod$f31a715d704928d6af256d8596b7375ceddadca4\_90_alu for cells of type $alu.
+Using template $paramod$0c872b53ed278d74975fcc4f71bd04c9c1cc1170\_90_alu for cells of type $alu.
+Using template $paramod$9a3ab3acd0927b9e0397ebd220cd09bac3150ede\_90_alu for cells of type $alu.
+Using template $paramod$4e6d613a68a30932cb576d3564195446c247b78b\_90_alu for cells of type $alu.
+Using template $paramod$fbc7873bff55778c0b3173955b7e4bce1d9d6834\_90_alu for cells of type $alu.
+Using template $paramod$6412f7f13655de512a17af2c71a87b50b4a57324\_90_alu for cells of type $alu.
+Using template $paramod$251dce7c157e9048c4b59aa3ffe9da5b787c11e7\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000111000 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000110111 for cells of type $fa.
+Using template $paramod$7bd4281b5f3a80256512f7bfc730d1882f38423f\_90_alu for cells of type $alu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011111 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011110 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011101 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011100 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011011 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000111000 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~13084 debug messages>
+
+2.22. Executing OPT pass (performing simple optimizations).
+
+2.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_times_fp32_to_bf16.
+<suppressed ~14459 debug messages>
+
+2.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_times_fp32_to_bf16'.
+<suppressed ~10977 debug messages>
+Removed a total of 3659 cells.
+
+2.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_times_fp32_to_bf16..
+Removed 3862 unused cells and 8275 unused wires.
+<suppressed ~3863 debug messages>
+
+2.22.5. Finished fast OPT passes.
+
+2.23. Executing ABC pass (technology mapping using ABC).
+
+2.23.1. Extracting gate netlist of module `\int32_times_fp32_to_bf16' to `<abc-temp-dir>/input.blif'..
+Replacing 58 occurrences of constant undef bits with constant zero bits
+Extracted 7464 gates and 7531 wires to a netlist network with 64 inputs and 17 outputs.
+
+2.23.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+2.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:      144
+ABC RESULTS:            ANDNOT cells:     2464
+ABC RESULTS:               MUX cells:      412
+ABC RESULTS:              NAND cells:      104
+ABC RESULTS:               NOR cells:      478
+ABC RESULTS:               NOT cells:      201
+ABC RESULTS:                OR cells:     1091
+ABC RESULTS:             ORNOT cells:      410
+ABC RESULTS:              XNOR cells:      618
+ABC RESULTS:               XOR cells:     1169
+ABC RESULTS:        internal signals:     7450
+ABC RESULTS:           input signals:       64
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+2.24. Executing OPT pass (performing simple optimizations).
+
+2.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_times_fp32_to_bf16.
+<suppressed ~30 debug messages>
+
+2.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_times_fp32_to_bf16'.
+<suppressed ~393 debug messages>
+Removed a total of 131 cells.
+
+2.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_times_fp32_to_bf16..
+Removed 0 unused cells and 1478 unused wires.
+<suppressed ~2 debug messages>
+
+2.24.5. Finished fast OPT passes.
+
+2.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `int32_times_fp32_to_bf16'. Setting top module to int32_times_fp32_to_bf16.
+
+2.25.1. Analyzing design hierarchy..
+Top module:  \int32_times_fp32_to_bf16
+
+2.25.2. Analyzing design hierarchy..
+Top module:  \int32_times_fp32_to_bf16
+Removed 0 unused modules.
+
+2.26. Printing statistics.
+
+=== int32_times_fp32_to_bf16 ===
+
+   Number of wires:               6950
+   Number of wire bits:           7111
+   Number of public wires:           7
+   Number of public wire bits:     168
+   Number of ports:                  4
+   Number of port bits:             81
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               6960
+     $_ANDNOT_                    2399
+     $_AND_                        141
+     $_MUX_                        412
+     $_NAND_                       104
+     $_NOR_                        477
+     $_NOT_                        194
+     $_ORNOT_                      406
+     $_OR_                        1066
+     $_XNOR_                       615
+     $_XOR_                       1146
+
+2.27. Executing CHECK pass (checking for obvious problems).
+Checking module int32_times_fp32_to_bf16...
+Found and reported 0 problems.
+
+3. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_1 (noninv, pins=3, area=20.02) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtn_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_NN0_.
+  cell sky130_fd_sc_hd__dfrtp_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__edfxtp_1 (noninv, pins=4, area=30.03) is a direct match for cell type $_DFFE_PP_.
+  cell sky130_fd_sc_hd__dfbbn_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_NNN_.
+  cell sky130_fd_sc_hd__dfbbp_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_1 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    \sky130_fd_sc_hd__dfrtn_1 _DFF_NN0_ (.CLK_N( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    \sky130_fd_sc_hd__edfxtp_1 _DFFE_PP_ (.CLK( C), .D( D), .DE( E), .Q( Q));
+    \sky130_fd_sc_hd__dfbbn_1 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \sky130_fd_sc_hd__dfbbp_1 _DFFSR_PNN_ (.CLK( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+3.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~24 debug messages>
+Mapping DFF cells in module `\int32_times_fp32_to_bf16':
+
+4. Executing ABC pass (technology mapping using ABC).
+
+4.1. Extracting gate netlist of module `\int32_times_fp32_to_bf16' to `<abc-temp-dir>/input.blif'..
+Extracted 6960 gates and 7024 wires to a netlist network with 64 inputs and 17 outputs.
+
+4.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__diode_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_0".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_8".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_bleeder_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__lpflow_inputisolatch_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "/home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use).  Time =     0.06 sec
+ABC: Memory =   19.81 MB. Time =     0.06 sec
+ABC: Warning: Detected 9 multi-output gates (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a2111oi_0 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a211o_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_1 cells:       25
+ABC RESULTS:   sky130_fd_sc_hd__a21bo_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a21boi_0 cells:      129
+ABC RESULTS:   sky130_fd_sc_hd__a21o_2 cells:       83
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_1 cells:      915
+ABC RESULTS:   sky130_fd_sc_hd__a221oi_1 cells:       16
+ABC RESULTS:   sky130_fd_sc_hd__a22o_2 cells:       24
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_1 cells:       28
+ABC RESULTS:   sky130_fd_sc_hd__a311oi_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__a31o_2 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_1 cells:       72
+ABC RESULTS:   sky130_fd_sc_hd__a32oi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a41oi_1 cells:       21
+ABC RESULTS:   sky130_fd_sc_hd__and2_2 cells:       27
+ABC RESULTS:   sky130_fd_sc_hd__and3_2 cells:      141
+ABC RESULTS:   sky130_fd_sc_hd__and3b_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__clkinv_1 cells:      686
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_inputiso0p_1 cells:       11
+ABC RESULTS:   sky130_fd_sc_hd__maj3_1 cells:       23
+ABC RESULTS:   sky130_fd_sc_hd__mux2i_1 cells:       26
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:     1797
+ABC RESULTS:   sky130_fd_sc_hd__nand3_1 cells:     1064
+ABC RESULTS:   sky130_fd_sc_hd__nand3b_1 cells:       91
+ABC RESULTS:   sky130_fd_sc_hd__nand4_1 cells:      506
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:      742
+ABC RESULTS:   sky130_fd_sc_hd__nor3_1 cells:      209
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_1 cells:       19
+ABC RESULTS:   sky130_fd_sc_hd__nor4_1 cells:       58
+ABC RESULTS:   sky130_fd_sc_hd__o2111a_1 cells:       15
+ABC RESULTS:   sky130_fd_sc_hd__o2111ai_1 cells:       11
+ABC RESULTS:   sky130_fd_sc_hd__o211a_1 cells:       58
+ABC RESULTS:   sky130_fd_sc_hd__o211ai_1 cells:       32
+ABC RESULTS:   sky130_fd_sc_hd__o21a_1 cells:       35
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_0 cells:      681
+ABC RESULTS:   sky130_fd_sc_hd__o21ba_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_1 cells:      107
+ABC RESULTS:   sky130_fd_sc_hd__o221a_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o221ai_1 cells:       14
+ABC RESULTS:   sky130_fd_sc_hd__o22ai_1 cells:      205
+ABC RESULTS:   sky130_fd_sc_hd__o2bb2ai_1 cells:      116
+ABC RESULTS:   sky130_fd_sc_hd__o311ai_0 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o31ai_1 cells:       24
+ABC RESULTS:   sky130_fd_sc_hd__o32ai_1 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__o41ai_1 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__or2_2 cells:       43
+ABC RESULTS:   sky130_fd_sc_hd__or2b_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__or3_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__or3b_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_1 cells:       44
+ABC RESULTS:   sky130_fd_sc_hd__xnor3_4 cells:       92
+ABC RESULTS:   sky130_fd_sc_hd__xor2_1 cells:       99
+ABC RESULTS:   sky130_fd_sc_hd__xor3_4 cells:       13
+ABC RESULTS:        internal signals:     6943
+ABC RESULTS:           input signals:       64
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+5. Printing statistics.
+
+=== int32_times_fp32_to_bf16 ===
+
+   Number of wires:              15357
+   Number of wire bits:          15518
+   Number of public wires:           7
+   Number of public wire bits:     168
+   Number of ports:                  4
+   Number of port bits:             81
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               8343
+     sky130_fd_sc_hd__a2111oi_0      1
+     sky130_fd_sc_hd__a211o_2        1
+     sky130_fd_sc_hd__a211oi_1      25
+     sky130_fd_sc_hd__a21bo_2        1
+     sky130_fd_sc_hd__a21boi_0     129
+     sky130_fd_sc_hd__a21o_2        83
+     sky130_fd_sc_hd__a21oi_1      915
+     sky130_fd_sc_hd__a221oi_1      16
+     sky130_fd_sc_hd__a22o_2        24
+     sky130_fd_sc_hd__a22oi_1       28
+     sky130_fd_sc_hd__a311oi_1       5
+     sky130_fd_sc_hd__a31o_2         5
+     sky130_fd_sc_hd__a31oi_1       72
+     sky130_fd_sc_hd__a32oi_1        1
+     sky130_fd_sc_hd__a41oi_1       21
+     sky130_fd_sc_hd__and2_2        27
+     sky130_fd_sc_hd__and3_2       141
+     sky130_fd_sc_hd__and3b_2        1
+     sky130_fd_sc_hd__clkinv_1     686
+     sky130_fd_sc_hd__lpflow_inputiso0p_1     11
+     sky130_fd_sc_hd__maj3_1        23
+     sky130_fd_sc_hd__mux2i_1       26
+     sky130_fd_sc_hd__nand2_1     1797
+     sky130_fd_sc_hd__nand3_1     1064
+     sky130_fd_sc_hd__nand3b_1      91
+     sky130_fd_sc_hd__nand4_1      506
+     sky130_fd_sc_hd__nor2_1       742
+     sky130_fd_sc_hd__nor3_1       209
+     sky130_fd_sc_hd__nor3b_1       19
+     sky130_fd_sc_hd__nor4_1        58
+     sky130_fd_sc_hd__o2111a_1      15
+     sky130_fd_sc_hd__o2111ai_1     11
+     sky130_fd_sc_hd__o211a_1       58
+     sky130_fd_sc_hd__o211ai_1      32
+     sky130_fd_sc_hd__o21a_1        35
+     sky130_fd_sc_hd__o21ai_0      681
+     sky130_fd_sc_hd__o21ba_2        1
+     sky130_fd_sc_hd__o21bai_1     107
+     sky130_fd_sc_hd__o221a_2        2
+     sky130_fd_sc_hd__o221ai_1      14
+     sky130_fd_sc_hd__o22ai_1      205
+     sky130_fd_sc_hd__o2bb2ai_1    116
+     sky130_fd_sc_hd__o311ai_0       2
+     sky130_fd_sc_hd__o31ai_1       24
+     sky130_fd_sc_hd__o32ai_1        8
+     sky130_fd_sc_hd__o41ai_1        8
+     sky130_fd_sc_hd__or2_2         43
+     sky130_fd_sc_hd__or2b_2         3
+     sky130_fd_sc_hd__or3_2          1
+     sky130_fd_sc_hd__or3b_2         1
+     sky130_fd_sc_hd__xnor2_1       44
+     sky130_fd_sc_hd__xnor3_4       92
+     sky130_fd_sc_hd__xor2_1        99
+     sky130_fd_sc_hd__xor3_4        13
+
+6. Executing Verilog backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Dumping module `\int32_times_fp32_to_bf16'.
+
+End of script. Logfile hash: 73505e88da, CPU: user 1.53s system 0.13s, MEM: 101.37 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 53% 2x abc (1 sec), 12% 38x opt_expr (0 sec), ...

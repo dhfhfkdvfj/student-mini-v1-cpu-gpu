@@ -1,0 +1,3 @@
+platforms/sky130hd/lib/sky130_dummy_io.lib
+platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+STA_RUN_END

@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -e
+cd /mnt/c/1/course-plan/run
+python3 py/update_self_v6.py
+python3 py/doc_gate_gpu.py
+python3 py/patch_report_v6.py
+python3 py/patch_final_v7.py
+python3 py/doc_gate_v7.py
+bash sh/finalize_v6.sh
+echo ALL_DONE_V7

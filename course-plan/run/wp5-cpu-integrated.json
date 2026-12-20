@@ -1,0 +1,85 @@
+{
+  "kind": "wp5-cpu-p3-accelerator-integration",
+  "generated_at": "2026-12-09T19:45:00+08:00",
+  "status": "PARTIAL: RTL acceptance passed (330/330 bit-exact); SoC-level run still needs the BIOS accelerator session",
+  "rtl_acceptance": {
+    "cases": 330,
+    "matched": 330,
+    "bit_exact": true,
+    "cycles_sum": 1603100,
+    "cycles_mean_per_case": 4857.9,
+    "status_map": {
+      "OK": 0,
+      "BAD_DESCRIPTOR": 1,
+      "BAD_ARGUMENT": 2,
+      "BAD_SHAPE": 3,
+      "NUMERIC_ERROR": 4,
+      "BUS_ERROR": 5
+    },
+    "evidence": "wp3-p3/accel-p3-batch.json",
+    "testbench": "wp3-p3/tb_p3_cache.cpp -> wp3-p3/obj_cache/tb_cache (Verilator RTL)"
+  },
+  "platform_cycles": {
+    "measurement_boundary": "P3 accelerator cycles measured on RTL (p3_dma_operator_actcache); CPU-side descriptor setup / CSR polling is modelled per case because the BIOS accelerator session is not wired yet",
+    "baseline_cycles": {
+      "p1": 6652053,
+      "p2": 11282879,
+      "p3": 24719515,
+      "total": 42654447
+    },
+    "p3_scalar_cycles": 24719515,
+    "p3_accelerator_cycles": 1603100,
+    "p3_operator_speedup": 15.42,
+    "projected_platform": {
+      "0": {
+        "cycles": 19538032,
+        "speedup_vs_native_baseline": 2.1831,
+        "meets_1_14": true,
+        "meets_1_22": true
+      },
+      "200": {
+        "cycles": 19604032,
+        "speedup_vs_native_baseline": 2.1758,
+        "meets_1_14": true,
+        "meets_1_22": true
+      },
+      "500": {
+        "cycles": 19703032,
+        "speedup_vs_native_baseline": 2.1649,
+        "meets_1_14": true,
+        "meets_1_22": true
+      },
+      "1000": {
+        "cycles": 19868032,
+        "speedup_vs_native_baseline": 2.1469,
+        "meets_1_14": true,
+        "meets_1_22": true
+      },
+      "2000": {
+        "cycles": 20198032,
+        "speedup_vs_native_baseline": 2.1118,
+        "meets_1_14": true,
+        "meets_1_22": true
+      }
+    }
+  },
+  "soc_integration": {
+    "operator": "sources/shared/rtl/p3_dma_operator_actcache.sv",
+    "wrapper": "sources/shared/rtl/litex_p123_actcache_top.sv",
+    "soc_candidate": "integration/litex/soc.py candidate 'p3-actcache' -> dispatcher_top litex_p123_actcache_top",
+    "elaboration": "yosys hierarchy -check -top litex_p123_actcache_top: PASS",
+    "remaining": [
+      "BIOS session branch that builds the P3 descriptor, runs the accelerator, reads back BF16 output",
+      "SoC build with numeric_accelerators=True and a 1000-case platform run (the package lacks integration/litex/toolchain.lock.json, so the build must go through build_soc() directly)"
+    ]
+  },
+  "area": {
+    "accelerator_10ns_um2": 247554,
+    "cpu_top_instance_um2": 8915120,
+    "delta_pct_of_instance_area": 2.78,
+    "cpu_die_um2": 23920000,
+    "delta_pct_of_die": 1.03,
+    "plan_budget_pct": 0.59,
+    "verdict": "OVER the 0.59% plan budget with the full pipelined operator; an area-reduced variant or a re-baselined budget is required"
+  }
+}

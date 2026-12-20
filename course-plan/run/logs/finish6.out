@@ -1,0 +1,8 @@
+[16:39:06] BEGIN cdl :: make force-cdl
+[16:39:30] END cdl rc=0 missing=0
+[16:39:30] BEGIN concat :: make force-concat
+[16:39:31] END concat rc=0 missing=0
+[16:39:31] BEGIN gds :: make force-gds
+[16:39:32] MISSING /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.gds
+[16:39:32] END gds rc=2 missing=1
+[16:39:32] finish6: GDS FAILED

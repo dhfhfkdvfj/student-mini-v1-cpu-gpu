@@ -1,0 +1,21 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Running command `read_verilog -sv /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv; synth -top int32_scale_to_q5_11 -flatten; dfflibmap -liberty /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib; abc -liberty /home/h18/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib -fast; stat; write_verilog -noattr net_int32_scale_to_q5_11.v' --
+
+1. Executing Verilog-2005 frontend: /home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv
+Parsing SystemVerilog input from `/home/h18/course/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv' to AST representation.
+Generating RTLIL representation for module `\int32_scale_to_q5_11'.
+Successfully finished Verilog frontend.
+
+2. Executing SYNTH pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+ERROR: Module `\fp32_scale_check' referenced in module `\int32_scale_to_q5_11' in cell `\u_scale_check' is not part of the design.

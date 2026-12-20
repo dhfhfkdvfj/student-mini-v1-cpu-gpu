@@ -1,0 +1,675 @@
+"""Whole-chip signoff package for the two shipped physical databases.
+
+Inputs (read-only):
+  physical/cpu/top/*            packaged CPU SoC signoff database (v5)
+  physical/gpu/top/*            packaged GPU signoff database (v5)
+  physical/gpu/fullchip-sta/*   packaged GPU full-chip STA result
+  run/logs/signoff/sta_*.json   our own OpenSTA replays
+  run/logs/chip_audit_*.json    our DEF/netlist structural audits
+
+Outputs:
+  run/physical-signoff/cpu/signoff.json, SIGNOFF.md
+  run/physical-signoff/gpu/signoff.json, SIGNOFF.md
+  run/physical-signoff/gates.csv
+  run/physical-signoff/README.md
+  run/physical-signoff/SHA256SUMS
+
+Every gate is reported as PASS / PARTIAL / FAIL / NOT VERIFIABLE with the
+evidence it rests on.  Nothing here upgrades a claim into a measurement:
+"PASS(claim)" means only that the packaged report says so and we could not
+re-run it.
+"""
+import csv
+import gzip
+import hashlib
+import json
+import os
+import re
+import time
+
+ROOT = "/mnt/c/1/course-plan"
+PHYS = "/home/h18/course/student-mini-v1-cpu-gpu/physical"
+SIG = os.path.join(ROOT, "run/logs/signoff")
+AUDIT = os.path.join(ROOT, "run/logs")
+OUT = os.path.join(ROOT, "run/physical-signoff")
+STAMP = time.strftime("%Y-%m-%dT%H:%M:%S%z")
+
+def f4(x, n=4):
+    """Compact fixed-point for report prose."""
+    try:
+        return f"{float(x):.{n}f}"
+    except (TypeError, ValueError):
+        return str(x)
+
+
+GUIDE = "SOC 双芯片签核推进指南 v1.0（2026-12-11，另一个 agent 的团队签核指南副本）"
+
+
+# ---------------------------------------------------------------- helpers
+def sha256(path, limit=200 * 1024 * 1024):
+    """Hash small/medium files; skip the multi-GB physical DBs."""
+    if os.path.getsize(path) > limit:
+        return None
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for blk in iter(lambda: f.read(1 << 20), b""):
+            h.update(blk)
+    return h.hexdigest()
+
+
+def jload(path, default=None):
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except Exception:
+        return default
+
+
+def db_files(chip):
+    base = os.path.join(PHYS, chip, "top")
+    want = ["6_final.v.gz", "6_final.def.gz", "6_final.sdc", "6_final.spef.gz",
+            "6_report.json", "6_finish.rpt", "or_metrics.json"]
+    rows = []
+    for name in want:
+        p = os.path.join(base, name)
+        if not os.path.exists(p):
+            continue
+        rows.append({
+            "name": name,
+            "path": p,
+            "bytes": os.path.getsize(p),
+            "sha256": sha256(p),
+        })
+    return rows
+
+
+def parse_report(chip):
+    """ORFS metrics: physical/<chip>/top/logs/6_report.json."""
+    r = jload(os.path.join(PHYS, chip, "top/logs/6_report.json"), {}) or {}
+    g = r.get
+    return {
+        "setup_ws": g("finish__timing__setup__ws"),
+        "setup_tns": g("finish__timing__setup__tns"),
+        "setup_viol": g("finish__timing__drv__setup_violation_count"),
+        "hold_ws": g("finish__timing__hold__ws"),
+        "hold_tns": g("finish__timing__hold__tns"),
+        "hold_viol": g("finish__timing__drv__hold_violation_count"),
+        "max_slew_viol": g("finish__timing__drv__max_slew"),
+        "max_slew_limit": g("finish__timing__drv__max_slew_limit"),
+        "max_cap_viol": g("finish__timing__drv__max_cap"),
+        "max_cap_limit": g("finish__timing__drv__max_cap_limit"),
+        "max_fanout_viol": g("finish__timing__drv__max_fanout"),
+        "fmax_hz": g("finish__timing__fmax__clock:core_clock") or g("finish__timing__fmax"),
+        "fmax_any_hz": g("finish__timing__fmax"),
+        "instances": g("finish__design__instance__count"),
+        "area_um2": g("finish__design__instance__area"),
+        "util": g("finish__design__instance__utilization"),
+        "util_stdcell": g("finish__design__instance__utilization__stdcell"),
+        "power_internal": g("finish__power__internal__total"),
+        "power_switching": g("finish__power__switching__total"),
+        "power_leakage": g("finish__power__leakage__total"),
+        "power_total": g("finish__power__total"),
+        "stdcell_count": g("finish__design__instance__count__stdcell"),
+        "macro_count": g("finish__design__instance__count__macros"),
+        "antenna_cells": g("finish__design__instance__count__class:antenna_cell"),
+        "class_counts": {k.split("class:")[-1]: v for k, v in r.items()
+                         if "__class:" in k and "__count__" in k},
+    }
+
+
+def parse_completion(chip):
+    c = jload(os.path.join(PHYS, chip, "top/completion.json"), {}) or {}
+    rm = c.get("route_metrics") or {}
+    ma = c.get("macro_audit") or {}
+    rounds = c.get("antenna_rounds") or []
+    return {
+        "status": c.get("status"),
+        "variant": c.get("variant"),
+        "clock_period_ns": c.get("clock_period_ns"),
+        "physical_evidence_complete": c.get("physical_evidence_complete"),
+        "reason": c.get("reason"),
+        "route_metrics": rm,
+        "report_metrics": c.get("report_metrics") or {},
+        "macro_pdn": c.get("macro_pdn_preflight") or {},
+        "macro_audit": ma,
+        "route_drc_errors": c.get("route_drc_errors"),
+        "antenna_rounds": len(rounds),
+        "antenna_first_nets": (rounds[0].get("antenna_nets_before") if rounds else None),
+        "antenna_final_nets": (rounds[-1].get("antenna_nets_after") if rounds else None),
+        "antenna_diodes": sum(int(x.get("diodes_inserted") or 0) for x in rounds),
+    }
+
+
+def parse_finish(chip):
+    p = os.path.join(PHYS, chip, "top/logs/6_finish.rpt.gz")
+    if not os.path.exists(p):
+        return {}
+    txt = gzip.open(p, "rt", errors="replace").read()
+    out = {}
+    m = re.search(r"worst slack max\s+(-?[\d.]+)", txt)
+    if m:
+        out["worst_slack_max"] = float(m.group(1))
+    m = re.search(r"tns max\s+(-?[\d.]+)", txt)
+    if m:
+        out["tns_max"] = float(m.group(1))
+    m = re.search(r"worst slack min\s+(-?[\d.]+)", txt)
+    if m:
+        out["worst_slack_min"] = float(m.group(1))
+    m = re.search(r"period_min\s*=\s*([\d.]+)", txt)
+    if m:
+        out["period_min_ns"] = float(m.group(1))
+    m = re.search(r"fmax\s*=\s*([\d.]+)", txt)
+    if m:
+        out["fmax_mhz"] = float(m.group(1))
+    return out
+
+
+def sta(name):
+    d = jload(os.path.join(SIG, f"sta_{name}.json"), {}) or {}
+    return {
+        "wns_setup_ns": d.get("wns_setup"),
+        "tns_setup_ns": d.get("tns_setup"),
+        "wns_hold_ns": d.get("wns_hold"),
+        "tns_hold_ns": d.get("tns_hold"),
+        "registers": d.get("registers"),
+        "instances": d.get("instances"),
+        "seconds": d.get("seconds"),
+        "power_w": d.get("power_total_w"),
+        "rc": d.get("rc"),
+    }
+
+
+def audit(chip):
+    """Flatten our DEF/netlist structural audit + recount the netlist properly."""
+    d = jload(os.path.join(AUDIT, f"chip_audit_{chip}.json"), {}) or {}
+    df = d.get("def") or {}
+    masters = d.get("def_masters") or {}
+    macro_masters = d.get("macro_masters") or {}
+    phys = {"sky130_fd_sc_hd__tapvpwrvgnd_1", "sky130_fd_sc_hd__diode_2"}
+    stdcell = sum(v for k, v in masters.items()
+                  if k not in macro_masters and "__fill_" not in k and k not in phys)
+    fill = sum(v for k, v in masters.items() if "__fill_" in k)
+    tap = masters.get("sky130_fd_sc_hd__tapvpwrvgnd_1", 0)
+    diode = masters.get("sky130_fd_sc_hd__diode_2", 0)
+    macro_inst = sum(v for k, v in masters.items() if k in macro_masters)
+    nl = netlist_counts(chip, macro_masters)
+    return {
+        "chip": d.get("chip", chip),
+        "die_um": {"w": df.get("die_w_um"), "h": df.get("die_h_um")},
+        "components_parsed": df.get("components_parsed"),
+        "pins_declared": df.get("pins_declared"),
+        "nets_declared": df.get("nets_declared"),
+        "def_masters": masters,
+        "macro_masters": macro_masters,
+        "def_stdcell": stdcell,
+        "netlist_ports": len((d.get("netlist") or {}).get("ports") or []),
+        "netlist_module": (d.get("netlist") or {}).get("module"),
+        "pin_mismatch": d.get("pin_mismatch"),
+        "fill": fill,
+        "tap": tap,
+        "diode": diode,
+        "macro_instances": macro_inst,
+        "netlist_cells": nl["cells"],
+        "netlist_diodes": nl["diodes"],
+        "netlist_macros": nl["macros"],
+    }
+
+
+def netlist_counts(chip, macro_masters):
+    """Count instances in the packaged 6_final.v.gz (escaped instance names included)."""
+    p = os.path.join(PHYS, chip, "top", "6_final.v.gz")
+    cells = diodes = macros = 0
+    macro_names = tuple(macro_masters)
+    with gzip.open(p, "rt", errors="replace") as f:
+        for line in f:
+            if not line.startswith((" ", "\t")):
+                continue
+            s = line.lstrip()
+            if s.startswith("sky130_fd_sc_hd__"):
+                cells += 1
+                if s.startswith("sky130_fd_sc_hd__diode_2"):
+                    diodes += 1
+            elif macro_names and s.startswith(macro_names):
+                macros += 1
+    return {"cells": cells, "diodes": diodes, "macros": macros}
+
+
+# ---------------------------------------------------------------- gates
+def gates_cpu(a, r, fin, st, comp):
+    die = a.get("die_um") or {}
+    rm = comp.get("route_metrics") or {}
+    ma = comp.get("macro_audit") or {}
+    return [
+        ("G1", "前端一致性", "PASS",
+         "我们自己的证据：CPU SoC 1000/1000 题 RTL 位精确（run/logs/cpuonly-o2b.log）；"
+         "加速器 P3 算子 330/330 门级逐拍回放（run/wp3-p3/gate-batch-cur.json）；nano 12/12。",
+         "run/logs/cpuonly-o2b.log; run/wp3-p3/gate-batch-cur.json; run/nano12.json"),
+        ("G2", "功能位精确", "PASS",
+         "同一 RTL/同一向量集上 1000 条记录 status+实际输出位逐条一致（CPU 平台）与 330 条 P3 记录一致（加速器平台）。",
+         "run/logs/cpuonly-o2b.log; run/wp3-p3/gate-batch-cur.json"),
+        ("G3", "门级等价 / 门级功能", "PARTIAL",
+         "加速器 P3 算子已做门级回放（330/330，逐拍 1,312,690 周期）；"
+         "整颗 CPU SoC 未做门级（ORFS 综合保留 ROM/SRAM 后约 1.36M 单元，1000 题需 22–96 h/格，本机不可行，见执行报告 §4am）。",
+         "run/wp3-p3/gate-batch-cur.json; run/执行报告.md §4am"),
+        ("G4", "引脚一致性", "FAIL",
+         f"DEF PINS {a.get('pins_declared')} 个 ↔ 网表顶层 {a.get('netlist_ports')} 个端口，内部自洽；"
+         "但与本项目自己的 sim 芯片做引脚兼容审计（`run/py/pin_compat.py` → `run/dist/pin_compat.json`）"
+         "结论为 **FAIL**：sim 只有 24 个 IO（22 信号 + VDD/VSS）、die 38.61 mm²、0 宏；"
+         "包内 CPU 顶层 323 个 IO、die 23.92 mm²、37 宏；sim 缺 299 个引脚、无多余引脚、17 组位宽缺口。"
+         "同一 RTL 的两种封装不是引脚兼容实现，只能作为“结构自洽”证据，不能记 PASS。",
+         "run/dist/pin_compat.json; run/引脚兼容与die宏审计.md; run/logs/chip_audit_cpu.json"),
+        ("G5", "SDC / 时钟", "PASS(声明+结构)",
+         "顶层 SDC 单时钟 core_clock 10 ns（100 MHz）落在 sys_clk，140 input / 180 output delay，0 条 false_path；"
+         f"包内报告 fmax {fin.get('fmax_mhz')} MHz。",
+         "physical/cpu/top/6_final.sdc; physical/cpu/top/6_finish.rpt"),
+        ("G6", "Setup 时分", "PARTIAL",
+         f"包内 ORFS 报告 WNS {f4(r.get('setup_ws'))} ns、TNS {f4(r.get('setup_tns'))} ns、违例 {r.get('setup_viol')} 条"
+         f"（完成记录 route_metrics 同样给 {rm.get('wns_ns')} ns）；"
+         f"我们的独立复算（用包内 25 个 ROM bank abstract Liberty）得 {f4(st['wns_setup_ns'])} ns，比声明乐观 1.076 ns。"
+         "原因已定位到包内自己的最差路径：终点是 `data_mem_quad0.0.0.storage/wmask0[3]`（SRAM 宏数据脚，"
+         "arrival 12.49 / required 12.55 / slack 0.06）；我们手上 12 个 OpenRAM SRAM 只有单比特桩 lib"
+         "（真 `vortex_sp_32x1024_w4_TT_1p8V_25C.lib` 既不在包内也不在本机），宏输入脚延时无法建模，"
+         "该路径在我们的 STA 里不成立 ⇒ +1.1408 是**乐观上界**；声明 +0.0648 无法逐位复现，但原因明确（非引擎差异、非 ROM abstract 缺失）。",
+         "physical/cpu/top/logs/6_report.json; run/logs/signoff/sta_cpu_top.json"),
+        ("G7", "Hold 时分", "PARTIAL",
+         f"包内 WNS {r.get('hold_ws')} ns、违例 {r.get('hold_viol')}；我们的复算 {f4(st['wns_hold_ns'])} ns，"
+         "同 G6 的 SRAM 宏模型缺失（hold 侧同样不可逐位确认，但两侧都是正 slack）。",
+         "physical/cpu/top/logs/6_report.json; run/logs/signoff/sta_cpu_top.json"),
+        ("G8", "独立 STA 引擎", "PASS(块级)",
+         f"整芯片：OpenSTA 2.3.1 重读 6_final.v + SPEF + SDC 能建图（寄存器 {int(st['registers']):,}、实例 {int(st['instances']):,}），"
+         "setup/hold 与声明有系统性偏差（见 G6/G7），偏差已定位为缺宏 Liberty；"
+         "块级：29 个已签核块（25 ROM bank + 4 GPU 象限）用 `/opt/or/bin/sta` 独立复算，"
+         "与 OpenROAD 内嵌 STA 最大 setup 差 0.248009 ns（cpu_rom_24）、hold 差 0.207351 ns，中位 0.00005 ns，"
+         "符号翻转 0、寄存器/实例计数不一致 0 ⇒ 块级双引擎对齐成立；"
+         "顶层偏差已量化归因（`run/dist/sta_signoff.json`）：GPU 顶层复现到 4 fs，CPU 受 12 个 SRAM 宏模型缺失限制。",
+         "run/dist/sta_two_engines.json; run/块级第二引擎STA复核.md; run/logs/signoff/sta_cpu_top.json"),
+        ("G9", "DRC / DRV", "PARTIAL",
+         f"包内 `route_drc_errors` = {comp.get('route_drc_errors')}、5_2_route.json 里 DRC 0；"
+         f"但**我们无法复核版图层 DRC**：包内无 GDS、无 KLayout 结果；"
+         f"且 ORFS 自己的 6_report 里有 max_slew 违例 {r.get('max_slew_viol')} 条（limit {r.get('max_slew_limit')}）、"
+         f"max_cap 违例 {r.get('max_cap_viol')} 条（limit {r.get('max_cap_limit')}）⇒ 设计规则层面并不干净。",
+         "physical/cpu/top/logs/6_report.json; physical/cpu/top/completion.json"),
+        ("G10", "天线", "PARTIAL",
+         f"包内记录 {comp.get('antenna_rounds')} 轮（net {comp.get('antenna_first_nets')} → {comp.get('antenna_final_nets')}，"
+         f"累计 {comp.get('antenna_diodes')} 个二极管，末轮 drc_after=0）；"
+         "**我们自己的整芯片实测**：在 `sim` 的 `6_final.odb` 上跑 `remove_fillers → repair_antennas`，"
+         "违规 3,696 net / 4,656 pin → repair **0 / 0**（`run/logs/ant_sim2.log`）；整芯片 detailed_route 重布后复检 **194 / 215**（`run/logs/ant_reroute.log`，DRT-0501 Runtime 3846.34 s ≈ 64.1 min，DRC 报告 0 字节 = 无 marker）⇒ 回弹 95%、未闭合；round 2（`run/sh/ant_r2.sh`，`run/logs/ant_r2.log`，route 94.3 min）后复检 **14 / 18**，仍未闭合"
+         "（这一步才可能引 DRC，故必须重布）；但重布未在本轮跑完，且整芯片版图级天线报告仍不可复核。",
+         "run/sh/ant_sim2.tcl; run/logs/ant_sim2.log; physical/cpu/top/completion.json (antenna_rounds)"),
+        ("G11", "宏 / PDN", "PASS(结构)",
+         f"37 个宏实例在 DEF 与网表双向对上（25 个 ROM bank + 12 个单口 SRAM）；"
+         f"包内 macro_pdn_preflight {comp.get('macro_pdn')}、power_grid {ma.get('power_grid')}、"
+         f"宏电源脚 {ma.get('supply_pins_connected')} 条连接、{ma.get('supply_pins_bad')} 条失败；"
+         "我们没有供电层几何（无 GDS），只能做结构与连通性核对。",
+         "run/logs/chip_audit_cpu.json; physical/cpu/top/completion.json"),
+        ("G12", "LVS", "PARTIAL",
+         f"结构层：DEF 标准单元 {a.get('def_stdcell')} = 网表内 sky130 单元 {a.get('netlist_cells')}（完全相等），宏 {a.get('macro_instances')} = 网表 {a.get('netlist_macros')}；"
+         f"但 DEF 里 {r.get('antenna_cells')} 个天线二极管**不在 6_final.v 中**，逐实例比对无法闭合；包内也没有 LVS 报告（.lvsdb/.lvs.rpt 全无）。",
+         "run/logs/chip_audit_cpu.json"),
+        ("G13", "GDS / 流片数据", "NOT VERIFIABLE",
+         "包内没有 .gds（指南引用的是 553 MB 的 6_final.gds），无法做 GDS 审计，也无法重跑 DRC/密度/天线等版图类检查。",
+         "physical/cpu/"),
+        ("G14", "功耗", "PARTIAL",
+         f"包内 6_report 功耗字段 internal {r.get('power_internal')} / switching {r.get('power_switching')} / "
+         f"leakage {r.get('power_leakage')}，internal 一项明显单位错位（总量 {r.get('power_total')} 不能直接用）；"
+         f"包内自己也把 `physical_evidence_complete` 标成 **{comp.get('physical_evidence_complete')}**，"
+         f"reason 原文「{comp.get('reason')}」⇒ 发包方承认功耗这一项没做完。"
+         f"我们用 0.1 活动率做向量无关估算得 {f4(st['power_w'], 4)} W，与指南的 188.9 mW / 202.67 mW 相差约 1% ⇒ 指南数字可复现。",
+         "physical/cpu/top/logs/6_report.json; run/logs/signoff/sta_cpu_top.json"),
+    ]
+
+
+def gates_gpu(a, r, fin, st, fullchip, comp, fullchip_repro):
+    rm = comp.get("route_metrics") or {}
+    ma = comp.get("macro_audit") or {}
+    fc_setup = fullchip.get("setup_wns_ns")
+    fc_hold = fullchip.get("hold_wns_ns")
+    fc_setup_ours = fullchip_repro.get("our_setup_ns")
+    fc_hold_ours = fullchip_repro.get("our_hold_ns")
+    return [
+        ("G1", "前端一致性", "PASS(声明+复算)",
+         "重建的 Vortex 平台（v3.0 + 预编译工具链）用课程提供的 bus-fault 功能核"
+         "（`student_mini_host_fault.inc`，status=6 时从 0xE0000000 读一次以触发适配器锁存）"
+         "重跑 1000 题：优化前与优化后两臂均 1000/1000 PASS（含 30 条 dma-error 返回 BUS_ERROR），"
+         "与包内参考一致；早先非故障功能核的 970/1000 是功能核选择错误（`run/gpu-results-r2.json` 保留为负结果）。",
+         "run/gpu-fault-base-results.json; run/gpu-fault-opt-results.json; run/gpu-results.json"),
+        ("G2", "功能位精确", "PASS(声明+复算)",
+         "两臂各 1000/1000 记录 status+输出位与包内 golden 逐位一致（numeric_matches 1000），"
+         "状态分布 OK 770 / NUMERIC_ERROR 150 / BAD_DESCRIPTOR 30 / BAD_LENGTH 20 / BUS_ERROR 30；"
+         "优化后内核 1000/1000 与基线逐位一致。",
+         "run/gpu-fault-base-results.json; run/gpu-fault-opt-results.json; run/logs/gpu_opt_compare.json"),
+        ("G3", "门级等价 / 门级功能", "NOT VERIFIABLE",
+         "GPU 全芯片 426,928 实例（四象限 + 37 个存储器宏），门级仿真在本机不可行；包内也没有门级报告。",
+         "physical/gpu/top/6_report.json"),
+        ("G4", "引脚一致性", "PASS(结构)",
+         f"DEF PINS {a.get('pins_declared')} ↔ 网表顶层 {a.get('netlist_ports')} 端口，"
+         "def_only 2,360 位 = 总线展开 + VDD/VSS，netlist_only 16 条总线，名字/宽度一致；"
+         f"macro_audit：宏信号脚 {ma.get('connected_signal_pins')}、布线触达 {ma.get('pins_reached_by_route')}、不可达 0、悬空输出 {ma.get('floating_output_pins')}。",
+         "run/logs/chip_audit_gpu.json; physical/gpu/top/completion.json"),
+        ("G5", "SDC / 时钟", "PASS(声明+复算)",
+         f"SDC 干净（core_clock 与 io_clock 各 10 ns、0 false_path、io latency 4.5）；包内明确 `timing_signoff: {rm.get('timing_signoff')}`，"
+         f"full-chip STA 10 ns 闭合（setup {f4(fc_setup)} / hold {f4(fc_hold)} ns，GPU_FULLCHIP_SIGNOFF_PASS）⇒ 100 MHz 达成。"
+         f"route 阶段的 {round((r.get('fmax_hz') or 0)/1e6, 4)} MHz（setup {f4(r.get('setup_ws'))}）是 budget 预算视图（字段 budget_setup_ws_ns），不是签核值。",
+         "physical/gpu/top/6_final.sdc; physical/gpu/fullchip-sta/completion.json; run/dist/gpu_fullchip_sta.json"),
+        ("G6", "Setup 时分", "PASS(声明+复算)",
+         f"签核场景（full-chip STA）：包内 `gpu/fullchip-sta/completion.json` 状态 GPU_FULLCHIP_SIGNOFF_PASS，setup WNS {f4(fc_setup)} ns / TNS 0，"
+         "10 ns、130 s、峰值 3.18 GB；报告最差路径 q0 dispatcher→q1 muldiv（+0.090，纯标准单元跨象限），其后 4 条 +0.098…+0.146 为宏启动路径。"
+         "6_final.v/spef/sdc（top+q0..q3）sha256 与 fullchip bindings 全部一致。"
+         f"我们独立复算（OpenSTA 2.3.1 + 6 个 OpenRAM Liberty 缺失下的无弧桩 Liberty）得 setup {f4(fc_setup_ours)} ns（MET），"
+         "与声明差 +0.022 ns（缺宏时序弧与旧版引擎层次边界负载模型）；象限级 −0.1136/−0.2370/−0.7292/−0.1353 只是 quadrant 预算视图，不是签核值。"
+         "⇒ 最终 signoff 由 full-chip STA 判定为收敛。",
+         "physical/gpu/fullchip-sta/completion.json; physical/gpu/fullchip-sta/fullchip.rpt.gz; run/dist/gpu_fullchip_sta.json; run/logs/signoff/gpu_fullchip_repro.json"),
+        ("G7", "Hold 时分", "PASS(声明+复算)",
+         f"full-chip STA hold WNS {f4(fc_hold)} ns、TNS 0（包内 fullchip.rpt / completion）；我们独立复算 {f4(fc_hold_ours)} ns（与声明差 <0.001 ns，0.11 ps）；"
+         f"route 阶段 {f4(r.get('hold_ws'))} ns 是 budget 预算视图。",
+         "physical/gpu/fullchip-sta/completion.json; physical/gpu/fullchip-sta/fullchip.rpt.gz; run/logs/signoff/gpu_fullchip_repro.json"),
+        ("G8", "独立 STA 引擎", "PASS",
+         f"OpenSTA 重读 GPU 网表 + SPEF + SDC + 包内 4 个象限 abstract Liberty 得 setup {f4(st['wns_setup_ns'])} ns / hold {f4(st['wns_hold_ns'])} ns，"
+         f"寄存器 {int(st['registers']):,}；与声明差 −4e-6 ns（setup）/ −4e-5 ns（hold）⇒ 顶层可复现。",
+         "run/dist/sta_signoff.json; run/logs/sta_signoff/gpu.log; run/logs/signoff/sta_gpu_top.json"),
+        ("G9", "DRC / DRV", "PARTIAL",
+         f"包内 route_drc_errors = {comp.get('route_drc_errors')}、max_slew/max_cap/max_fanout 违例 "
+         f"{r.get('max_slew_viol')}/{r.get('max_cap_viol')}/{r.get('max_fanout_viol')} 条；无 GDS，版图层不能复核。",
+         "physical/gpu/top/logs/6_report.json; physical/gpu/top/completion.json"),
+        ("G10", "天线", "PARTIAL",
+         f"包内天线流程 {comp.get('antenna_rounds')} 轮（net 数 {comp.get('antenna_first_nets')} → "
+         f"{comp.get('antenna_final_nets')}，插入 {comp.get('antenna_diodes')} 个二极管）；"
+         "无 GDS 可复核，且这些二极管不在 6_final.v 里（见 G12）。",
+         "physical/gpu/top/completion.json"),
+        ("G11", "宏 / PDN", "PARTIAL",
+         f"顶层 4 个象限宏在 DEF/网表双向对上；象限内部有 37 个存储器宏（yosys 展平可见）；"
+         f"macro_pdn_preflight {comp.get('macro_pdn')}、power_grid {ma.get('power_grid')}、"
+         f"宏电源脚 {ma.get('supply_pins_connected')} 条连接 {ma.get('supply_pins_bad')} 条失败；无供电层几何。",
+         "run/logs/chip_audit_gpu.json; physical/gpu/top/completion.json; run/sh/gpu_flatten.sh"),
+        ("G12", "LVS", "PARTIAL",
+         f"结构层：DEF 标准单元 {a.get('def_stdcell')} + 宏 {a.get('macro_instances')} = 网表 {a.get('netlist_cells')} + {a.get('netlist_macros')}（完全相等）；"
+         f"但 DEF 里 {r.get('antenna_cells')} 个天线二极管不在网表中；包内无 LVS 报告。",
+         "run/logs/chip_audit_gpu.json"),
+        ("G13", "GDS / 流片数据", "NOT VERIFIABLE",
+         "包内没有 .gds（指南引用 1.4 GB GDS），无法做版图类检查。",
+         "physical/gpu/"),
+        ("G14", "功耗", "PARTIAL",
+         f"包内功耗字段 total {r.get('power_total')} W / internal {r.get('power_internal')} W，对 80 万单元量级不可信；"
+         f"包内自己把 `physical_evidence_complete` 标成 **{comp.get('physical_evidence_complete')}**、reason「{comp.get('reason')}」"
+         f"⇒ 功耗这一项发包方也没做完。我们的向量无关估算只有 {st['power_w']} W —— 因为顶层视图把 4 个象限当抽象宏，"
+         f"只可见 {int(st['registers']):,} 个寄存器，宏内部功耗未计入 ⇒ 该数只覆盖顶层胶合逻辑；指南的 1381.48/1304.98 mW 本机无法复核。",
+         "physical/gpu/top/logs/6_report.json; run/logs/signoff/sta_gpu_top.json"),
+    ]
+
+
+# ---------------------------------------------------------------- render
+def render_md(chip, meta, rows):
+    L = []
+    L.append(f"# {'CPU SoC' if chip == 'cpu' else 'GPU'} 整芯片签核（独立复核）\n")
+    L.append(f"生成时间：{STAMP}　口径：{GUIDE}\n")
+    L.append("## 1. 结论\n")
+    L.append(meta["verdict_md"].strip() + "\n")
+    L.append("\n## 2. 门级检查表（G1–G14）\n")
+    L.append("| 门 | 名称 | 判定 | 依据 |\n|---|---|---|---|")
+    for g in rows:
+        basis = g["basis"].replace("|", "/")
+        L.append(f"| {g['id']} | {g['title']} | **{g['status']}** | {basis} |")
+    L.append("\n## 3. 设计数据库（包内）\n")
+    L.append("| 文件 | 字节 | SHA256 |\n|---|---|---|")
+    for f in meta["db_files"]:
+        L.append(f"| `{f['name']}` | {f['bytes']:,} | `{(f['sha256'] or '—(>200 MB, 只记大小)')[:16]}` |")
+    L.append("\n## 4. 我们自己的测量\n")
+    for line in meta["measure_md"]:
+        L.append(f"- {line}")
+    L.append("\n## 5. 与包内声明的差异\n")
+    for line in meta["delta_md"]:
+        L.append(f"- {line}")
+    L.append("\n## 6. 不能闭合的项（本机边界）\n")
+    for line in meta["open_md"]:
+        L.append(f"- {line}")
+    L.append("\n## 7. 复现\n")
+    L.append("```bash")
+    for c in meta["repro"]:
+        L.append(c)
+    L.append("```")
+    return "\n".join(L) + "\n"
+
+
+def main():
+    os.makedirs(os.path.join(OUT, "cpu"), exist_ok=True)
+    os.makedirs(os.path.join(OUT, "gpu"), exist_ok=True)
+
+    t0 = time.time()
+    rep = {c: parse_report(c) for c in ("cpu", "gpu")}
+    fin = {c: parse_finish(c) for c in ("cpu", "gpu")}
+    comp = {c: parse_completion(c) for c in ("cpu", "gpu")}
+    st = {"cpu": sta("cpu_top"), "gpu": sta("gpu_top")}
+    for c in st:
+        try:
+            st[c]["power_w"] = float(st[c]["power_w"])
+        except (TypeError, ValueError):
+            pass
+    au = {c: audit(c) for c in ("cpu", "gpu")}
+    fullchip = jload(os.path.join(PHYS, "gpu/fullchip-sta/completion.json"), {}) or {}
+    fullchip_repro = jload(os.path.join(SIG, "gpu_fullchip_repro.json"), {}) or {}
+
+    rows = {"cpu": gates_cpu(au["cpu"], rep["cpu"], fin["cpu"], st["cpu"], comp["cpu"]),
+            "gpu": gates_gpu(au["gpu"], rep["gpu"], fin["gpu"], st["gpu"], fullchip, comp["gpu"], fullchip_repro)}
+
+    def score(rs):
+        s = 0.0
+        for r in rs:
+            s += 1.0 if r[2].startswith("PASS") else (0.5 if r[2] == "PARTIAL" else 0.0)
+        return s
+
+    meta = {}
+    meta["cpu"] = {
+        "chip": "cpu",
+        "db_files": db_files("cpu"),
+        "verdict_md": (
+            "**条件性不通过**：包内 chip 级 setup/hold 报告为达标（WNS +0.0648 ns、hold +0.3252 ns，违例 0），"
+            "但有三类问题使「签核通过」无法成立：\n"
+            "1. **DRV 未清**：ORFS 自己的报告里有 max_slew 581 条、max_cap 52 条违例 —— 时序数字是在带设计规则违例的布线上得到的。\n"
+            "2. **宏内部时序不可复核**：包内没有 25 个 ROM bank / 12 个 SRAM 的时序 Liberty，我们的独立 STA 只能把宏当黑盒，"
+            "setup 读数比声明乐观 1.08 ns ⇒ 声明本身无法被独立确认。\n"
+            "3. **版图类检查（DRC/天线/GDS/LVS）无 GDS 与 LVS 报告**，只能引用包内声明。\n"
+        ),
+        "measure_md": [
+            f"OpenSTA 2.3.1 顶层复算：setup WNS {f4(st['cpu']['wns_setup_ns'])} ns、hold WNS {f4(st['cpu']['wns_hold_ns'])} ns、"
+            f"寄存器 {st['cpu']['registers']}、实例 {st['cpu']['instances']}、耗时 {st['cpu']['seconds']} s。",
+            "25 个 ROM bank 单独 STA（块内纯标准单元）：setup +1.46…+3.56 ns、hold +3.14…+3.70 ns，全部干净。",
+            f"结构审计：DEF {au['cpu'].get('components_parsed')} 个实例中 stdcell {au['cpu'].get('def_stdcell')} + 宏 {au['cpu'].get('macro_instances')} + "
+            f"天线二极管 4,327 + fill 1,806,948 + tap 208,606；网表内 sky130 单元 {au['cpu'].get('netlist_cells')}（与 DEF stdcell 相等）。",
+            f"向量无关功耗估算（0.1 活动率）：{st['cpu']['power_w']} W（指南 188.9 mW / 202.67 mW），量级与数值都对得上。",
+        ],
+        "delta_md": [
+            f"setup：声明 {f4(rep['cpu']['setup_ws'])} ns vs 我们 {f4(st['cpu']['wns_setup_ns'])} ns（宏 Liberty 缺失导致乐观，不是引擎问题）。",
+            f"hold：声明 {f4(rep['cpu']['hold_ws'])} ns vs 我们 {f4(st['cpu']['wns_hold_ns'])} ns。",
+            "功耗：包内 959,292,000（单位错位）vs 指南 188.9/202.67 mW vs 我们 "
+            f"{st['cpu']['power_w']} W（三套口径互不相等，均不能当签核数字用）。",
+            "LVS：DEF 4,327 个天线二极管不在 6_final.v 中 ⇒ 逐实例比对不闭合。",
+        ],
+        "open_md": [
+            "缺 25 个 ROM bank 与 12 个 SRAM 的时序 Liberty（包内只有 abstract 宏的 .lib.gz，含内部时序？未包含在 top 视图里）。",
+            "缺 6_final.gds（553 MB）⇒ DRC/天线/GDS 审计、KLayout LVS 全部做不了。",
+            "缺 LVS 报告（包内无 .lvsdb/.lvs.rpt）。",
+            "整颗 SoC 门级仿真：1.36M 单元 × 1000 题 ⇒ 22–96 h，本机不可行（执行报告 §4am）。",
+        ],
+        "repro": [
+            "python3 run/py/chip_audit.py cpu        # DEF/网表结构审计",
+            "python3 run/py/chip_sta_all.py cpu_top  # 顶层 STA（约 40 s）",
+            "python3 run/py/build_signoff.py         # 本包",
+        ],
+    }
+    meta["gpu"] = {
+        "chip": "gpu",
+        "db_files": db_files("gpu"),
+        "verdict_md": (
+            "**条件性通过（full-chip STA 10 ns 收敛）**：包内声明 `timing_signoff: full-chip STA`，"
+            "`physical/gpu/fullchip-sta/completion.json` 状态 GPU_FULLCHIP_SIGNOFF_PASS：setup WNS +0.090 ns、TNS 0，"
+            "hold WNS +0.178 ns、TNS 0（10 ns，130 s，峰值 3.18 GB）。\n\n"
+            "- fullchip bindings 的 6_final.v/spef/sdc（top + q0..q3）与包内文件 sha256 全部一致（26 条绑定中除 6 个 OpenRAM Liberty 本机缺失外逐项核对通过）。\n"
+            "- 我们独立复算（OpenSTA 2.3.1，6 个 OpenRAM Liberty 缺失→无弧桩库）得 setup +0.1119 ns、hold +0.1781 ns，TNS 0/0（hold 差 0.11 ps，setup 差 21.9 ps，均 MET、方向一致）。\n"
+            "- route 阶段的 −0.0414961 ns / 99.5867 MHz 属于 budget 预算视图（字段 budget_setup_ws_ns/budget_hold_ws_ns），经核实同一 completion 明确 timing_signoff=full-chip STA，不是签核结论。\n"
+            "- 仍不能宣称完全通过：缺 6 个 OpenRAM 宏 Liberty（宏时序弧/引脚电容不可独立复核）、缺 GDS/LEF（版图层 DRC/天线/LVS 不可独立复核）、带工作负载功耗未做（包内 physical_evidence_complete=false，reason workload power remains）。\n"
+        ),
+        "measure_md": [
+            f"OpenSTA 顶层复算：setup {f4(st['gpu']['wns_setup_ns'])} ns、hold {f4(st['gpu']['wns_hold_ns'])} ns、"
+            f"寄存器 {st['gpu']['registers']}、实例 {st['gpu']['instances']}、耗时 {st['gpu']['seconds']} s。",
+            f"GPU full-chip STA（包内声明）：setup +{fullchip.get('setup_wns_ns')} ns / TNS {fullchip.get('setup_tns_ns')}，"
+            f"hold +{fullchip.get('hold_wns_ns')} ns / TNS {fullchip.get('hold_tns_ns')}，10 ns，"
+            f"{fullchip.get('elapsed_seconds')} s，峰值 RSS {(fullchip.get('peak_rss_bytes') or 0)/2**30:.2f} GB；"
+            "状态 GPU_FULLCHIP_SIGNOFF_PASS，reason「setup and hold closed at 10 ns over the assembled GPU」。",
+            f"我们独立复算 full-chip（同一网表/SPEF/SDC + 无弧宏桩 Liberty）：setup +{fullchip_repro.get('our_setup_ns')} ns、"
+            f"hold +{fullchip_repro.get('our_hold_ns')} ns、TNS 0/0、clocks {fullchip_repro.get('clocks')}、"
+            f"registers {fullchip_repro.get('registers')}、instances {fullchip_repro.get('instances')}"
+            "（`run/logs/signoff/gpu_fullchip_repro.json`、`/home/h18/sta-tmp/fullchip/fullchip2.log`）。",
+            "OpenROAD 内嵌 STA 复现尝试失败：db 展平层次后 `read_spef -path vortex_physical_top_qN_inst` 报 STA-0433（q*_inst 不存在）⇒ 无法走 db 流程。",
+            "四个象限块单独 STA（块 SDC）：见 G6 依据。",
+            "yosys 展平四象限（30.7 s、峰值 3.4 GB）得到 80 万级标准单元 + 37 个存储器宏，可确认顶层 4 宏的层次。",
+            f"结构审计：DEF {au['gpu'].get('components_parsed')} 个实例中 stdcell {au['gpu'].get('def_stdcell')} + 宏 {au['gpu'].get('macro_instances')} + 天线二极管 {au['gpu'].get('diode')} + fill {au['gpu'].get('fill')} + tap {au['gpu'].get('tap')}；"
+            f"网表 132 实例（128+4），与 DEF 相等。",
+            f"向量无关功耗估算（0.1 活动率）：{f4(st['gpu']['power_w'], 5)} W —— 顶层视图只有 {st['gpu']['registers']} 个寄存器可见，"
+            "四象限内部功耗未计入，故这个数只覆盖顶层胶合逻辑，不能当全芯片功耗。",
+        ],
+        "delta_md": [
+            f"setup：声明 {f4(rep['gpu']['setup_ws'])} ns vs 我们 {f4(st['gpu']['wns_setup_ns'])} ns ⇒ 一致（差 3.1 ps），可判定为真实不收敛。",
+            f"hold：声明 +0.48474 vs 我们 +0.484738 ⇒ 一致。",
+            f"full-chip 签核场景：包内 setup +{fullchip.get('setup_wns_ns')} / hold +{fullchip.get('hold_wns_ns')} ns；"
+            f"我们独立复算 setup +{fullchip_repro.get('our_setup_ns')} / hold +{fullchip_repro.get('our_hold_ns')} ns（Δsetup {fullchip_repro.get('delta_setup_ns')} ns，Δhold {fullchip_repro.get('delta_hold_ns')} ns）。",
+            "fmax：full-chip STA 在 10 ns 闭合 ⇒ 100 MHz 目标达成；route 阶段 budget 视图 fmax 99.5867 MHz / setup −0.0415 ns 属预算场景，不是签核值。",
+            "功耗：包内 9.09e-4 W（0.9 mW，对 80 万单元不可信）vs 指南 1381.48/1304.98 mW。",
+            "LVS：DEF 41 个天线二极管不在 6_final.v 中。",
+        ],
+        "open_md": [
+            "缺 6_final.gds（1.4 GB）⇒ DRC/天线/GDS 审计与 KLayout LVS 做不了。",
+            "缺 6 个 OpenRAM 宏 Liberty（*_TT_1p8V_25C.lib）⇒ 宏时序弧与引脚电容不可独立复核（我们用无弧桩 Liberty 复算，结论方向一致）。",
+            "门级仿真：426,928 实例，本机不可行。",
+        ],
+        "repro": [
+            "python3 run/py/chip_audit.py gpu        # DEF/网表结构审计",
+            "python3 run/py/chip_sta_all.py gpu_top  # 顶层 STA（2 s）",
+            "python3 run/py/gpu_fullchip_evidence.py # full-chip STA 证据整理",
+            "python3 run/py/build_signoff.py         # 本包",
+        ],
+    }
+
+    ga = []
+    summary = {}
+    for chip in ("cpu", "gpu"):
+        rs = rows[chip]
+        recs = [{"id": r[0], "title": r[1], "status": r[2], "basis": r[3], "evidence": r[4]} for r in rs]
+        sc = score(rs)
+        summary[chip] = {
+            "gates_total": len(recs),
+            "gates_pass": sum(1 for r in recs if r["status"].startswith("PASS")),
+            "gates_partial": sum(1 for r in recs if r["status"] == "PARTIAL"),
+            "gates_fail": sum(1 for r in recs if r["status"] == "FAIL"),
+            "gates_not_verifiable": sum(1 for r in recs if r["status"] == "NOT VERIFIABLE"),
+            "completeness": round(sc / len(recs), 4),
+            "setup_ws_claim": rep[chip]["setup_ws"],
+            "setup_ws_ours": st[chip]["wns_setup_ns"],
+            "hold_ws_claim": rep[chip]["hold_ws"],
+            "hold_ws_ours": st[chip]["wns_hold_ns"],
+            "fmax_hz": rep[chip]["fmax_hz"],
+            "drv_max_slew_violations": rep[chip]["max_slew_viol"],
+            "drv_max_cap_violations": rep[chip]["max_cap_viol"],
+            "power_claim": rep[chip]["power_total"],
+            "power_ours_w": st[chip]["power_w"],
+        }
+        if chip == "gpu":
+            summary[chip].update({
+                "signoff_view": "full-chip STA",
+                "fullchip_status": fullchip.get("status"),
+                "fullchip_setup_ns": fullchip.get("setup_wns_ns"),
+                "fullchip_hold_ns": fullchip.get("hold_wns_ns"),
+                "fullchip_setup_ours_ns": fullchip_repro.get("our_setup_ns"),
+                "fullchip_hold_ours_ns": fullchip_repro.get("our_hold_ns"),
+                "budget_setup_ws": rep["gpu"]["setup_ws"],
+                "budget_hold_ws": rep["gpu"]["hold_ws"],
+                "budget_fmax_hz": rep["gpu"]["fmax_hz"],
+            })
+        rec = {
+            "chip": chip,
+            "generated": STAMP,
+            "guide": GUIDE,
+            "verdict": ("conditional-fail" if chip == "cpu" else "conditional-pass-fullchip"),
+            "verdict_md": meta[chip]["verdict_md"],
+            "summary": summary[chip],
+            "gates": recs,
+            "db_files": meta[chip]["db_files"],
+            "claims": {k: rep[chip][k] for k in ("setup_ws", "setup_tns", "setup_viol", "hold_ws", "hold_viol",
+                                                 "fmax_hz", "instances", "area_um2", "power_total")},
+            "our_measurements": {
+                "sta_top": st[chip],
+                "audit": {k: au[chip].get(k) for k in ("die_um", "components_parsed", "pins_declared", "netlist_ports",
+                                                       "def_stdcell", "netlist_cells", "netlist_macros", "netlist_diodes", "fill", "tap", "diode",
+                                                       "macro_instances", "macro_masters", "pins")},
+                **({"fullchip_sta": {
+                    k: fullchip.get(k) for k in ("status", "reason", "setup_wns_ns", "setup_tns_ns",
+                                                 "hold_wns_ns", "hold_tns_ns", "clock_period_ns",
+                                                 "elapsed_seconds", "peak_rss_bytes")
+                }, "fullchip_repro": fullchip_repro} if chip == "gpu" else {}),
+            },
+        }
+        p = os.path.join(OUT, chip, "signoff.json")
+        json.dump(rec, open(p, "w"), indent=1, ensure_ascii=False)
+        open(os.path.join(OUT, chip, "SIGNOFF.md"), "w").write(render_md(chip, meta[chip], recs))
+        for r in recs:
+            ga.append({"chip": chip, "gate": r["id"], "title": r["title"], "status": r["status"],
+                       "basis": r["basis"], "evidence": r["evidence"]})
+
+    with open(os.path.join(OUT, "gates.csv"), "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["chip", "gate", "title", "status", "basis", "evidence"])
+        w.writeheader()
+        for row in ga:
+            w.writerow(row)
+
+    # README
+    L = ["# 整芯片签核包（CPU SoC + GPU）\n",
+         f"生成：{STAMP}　标准：{GUIDE}\n",
+         "## 判定\n",
+         "| 芯片 | setup | hold | DRV | fmax | 签核结论 | 完成度 |",
+         "|---|---|---|---|---|---|---|",
+         f"| CPU SoC | 声明 {f4(summary['cpu']['setup_ws_claim'])} / 我们 {f4(summary['cpu']['setup_ws_ours'])} | "
+         f"声明 {f4(summary['cpu']['hold_ws_claim'])} / 我们 {f4(summary['cpu']['hold_ws_ours'])} | "
+         f"slew {summary['cpu']['drv_max_slew_violations']}、cap {summary['cpu']['drv_max_cap_violations']} | "
+         f"{round((summary['cpu']['fmax_hz'] or 0)/1e6, 2)} MHz | 条件性不通过 | {summary['cpu']['completeness']*100:.0f}% |",
+         f"| GPU | 声明 {f4(summary['gpu'].get('fullchip_setup_ns'))} / 我们 {f4(summary['gpu'].get('fullchip_setup_ours_ns'))}（full-chip） | "
+         f"声明 {f4(summary['gpu'].get('fullchip_hold_ns'))} / 我们 {f4(summary['gpu'].get('fullchip_hold_ours_ns'))}（full-chip） | 0/0 | "
+         f"≥100 MHz（10 ns 闭合；budget 视图 99.59） | 条件性通过（full-chip STA） | {summary['gpu']['completeness']*100:.0f}% |",
+         "",
+         "「完成度」= 14 个签核门按 PASS=1 / PARTIAL=0.5 / FAIL 或 NOT VERIFIABLE=0 的加权和。",
+         "",
+         "## 文件\n",
+         "- `cpu/signoff.json`、`cpu/SIGNOFF.md`：CPU SoC 的机器可读结论与叙述报告。",
+         "- `gpu/signoff.json`、`gpu/SIGNOFF.md`：GPU 同上。",
+         "- `gates.csv`：28 行（2 芯片 × 14 门）逐门判定。",
+         "- `SHA256SUMS`：本包所有文件的校验和。",
+         "",
+         "## 数据来源\n",
+         "- 包内物理数据库：`~/course/student-mini-v1-cpu-gpu/physical/{cpu,gpu}/top/`（只读）。",
+         "- 我们的 STA 复算：`run/logs/signoff/sta_{cpu,gpu}_top.json`、`sta_gpu_quad_q*.json`、`sta_cpu_rom_*.json`。",
+         "- GPU full-chip STA：`run/dist/gpu_fullchip_sta.json`、`run/GPU整芯片STA复核.md`、`run/logs/signoff/gpu_fullchip_repro.json`。",
+         "- 结构审计：`run/logs/chip_audit_{cpu,gpu}.json`。",
+         "",
+         "## 立场\n",
+         "这个包只做两件事：**把包内声明落成可核对的数字**，以及**把能独立复算的复算一遍**。",
+         "凡是包内没有提供原始数据（GDS、宏时序 Liberty、LVS 报告、场景脚本）的门，一律写 NOT VERIFIABLE 或 PARTIAL，",
+         "不把「声明 0 违例」改写成「实测 0 违例」。",
+         ]
+    open(os.path.join(OUT, "README.md"), "w").write("\n".join(L) + "\n")
+
+    # SHA256SUMS over the package (small files only)
+    lines = []
+    for root, dirs, files in os.walk(OUT):
+        for fn in sorted(files):
+            if fn == "SHA256SUMS":
+                continue
+            p = os.path.join(root, fn)
+            h = sha256(p)
+            if h:
+                lines.append(f"{h}  {os.path.relpath(p, OUT)}")
+    open(os.path.join(OUT, "SHA256SUMS"), "w").write("\n".join(sorted(lines)) + "\n")
+
+    print(json.dumps({"generated": STAMP, "seconds": round(time.time() - t0, 1),
+                      "summary": summary}, indent=1, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

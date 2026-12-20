@@ -1,0 +1,50 @@
+{
+ "baseline": "results.json (vexriscv-rtl, no accel)",
+ "variants": [
+  {
+   "tag": "B",
+   "name": "accel+BIOS -Os",
+   "n": 1000,
+   "p1_speedup": 0.8257,
+   "p1_cyc_ratio": 1.2111,
+   "p1_inst_ratio": 1.2854,
+   "p2_speedup": 0.6688,
+   "p2_cyc_ratio": 1.4951,
+   "p2_inst_ratio": 1.5257,
+   "p3_speedup": 3.2325,
+   "p3_cyc_ratio": 0.3094,
+   "p3_inst_ratio": 0.316,
+   "all_speedup": 1.2059
+  },
+  {
+   "tag": "C",
+   "name": "accel+BIOS -O2",
+   "n": 1000,
+   "p1_speedup": 0.987,
+   "p1_cyc_ratio": 1.0131,
+   "p1_inst_ratio": 0.9034,
+   "p2_speedup": 1.0053,
+   "p2_cyc_ratio": 0.9947,
+   "p2_inst_ratio": 0.8883,
+   "p3_speedup": 4.393,
+   "p3_cyc_ratio": 0.2276,
+   "p3_inst_ratio": 0.1894,
+   "all_speedup": 1.6256
+  },
+  {
+   "tag": "D",
+   "name": "accel+BIOS -O3",
+   "n": 1000,
+   "p1_speedup": 1.0225,
+   "p1_cyc_ratio": 0.978,
+   "p1_inst_ratio": 0.9053,
+   "p2_speedup": 1.0592,
+   "p2_cyc_ratio": 0.9441,
+   "p2_inst_ratio": 0.8912,
+   "p3_speedup": 4.6294,
+   "p3_cyc_ratio": 0.216,
+   "p3_inst_ratio": 0.1855,
+   "all_speedup": 1.7033
+  }
+ ]
+}

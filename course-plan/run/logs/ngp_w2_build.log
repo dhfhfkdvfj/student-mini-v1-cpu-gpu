@@ -1,0 +1,8 @@
+make: Entering directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f'
+Makefile:21: warning: overriding recipe for target '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f/kernel_compat/libvortex2.a'
+/mnt/d/open-soc-ai-labs-vortex/tests/hip/common.mk:130: warning: ignoring old recipe for target '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f/kernel_compat/libvortex2.a'
+CONFIGS="-DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=2 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_FPU_TYPE=STD"   make -C /home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f/vortex-build/sw/runtime/stub DESTDIR=/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f/vortex-build/sw/runtime
+make[1]: Entering directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a82a2cc09d211ea84a6265eea6dde3776fbc5ab378efb03d8133196762f4025d/vortex-build/sw/runtime/stub'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a82a2cc09d211ea84a6265eea6dde3776fbc5ab378efb03d8133196762f4025d/vortex-build/sw/runtime/stub'
+make: Leaving directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f'

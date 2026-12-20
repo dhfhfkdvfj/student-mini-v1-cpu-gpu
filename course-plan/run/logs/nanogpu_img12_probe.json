@@ -1,0 +1,30 @@
+{
+ "tag": "probe",
+ "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a82a2cc09d211ea84a6265eea6dde3776fbc5ab378efb03d8133196762f4025d",
+ "rows": [
+  {
+   "index": 0,
+   "question": "你好呀",
+   "expected": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "match_expected": true,
+   "instrs": 739002,
+   "cycles": 7607336,
+   "jit_seconds": 1.95531,
+   "rc": 0,
+   "complete": true,
+   "seconds": 146.9
+  }
+ ],
+ "total_cycles": 7607336
+}

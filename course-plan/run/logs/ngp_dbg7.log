@@ -1,0 +1,114 @@
+make: Entering directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f'
+Makefile:21: warning: overriding recipe for target '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f/kernel_compat/libvortex2.a'
+/mnt/d/open-soc-ai-labs-vortex/tests/hip/common.mk:130: warning: ignoring old recipe for target '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f/kernel_compat/libvortex2.a'
+CONFIGS="-DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=2 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_FPU_TYPE=STD"   make -C /home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f/vortex-build/sw/runtime/stub DESTDIR=/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f/vortex-build/sw/runtime
+make[1]: Entering directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a82a2cc09d211ea84a6265eea6dde3776fbc5ab378efb03d8133196762f4025d/vortex-build/sw/runtime/stub'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a82a2cc09d211ea84a6265eea6dde3776fbc5ab378efb03d8133196762f4025d/vortex-build/sw/runtime/stub'
+CONFIGS="-DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=2 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_FPU_TYPE=STD"   make -C /home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f/vortex-build/sw/runtime/simx DESTDIR=/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f/vortex-build/sw/runtime
+make[1]: Entering directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a82a2cc09d211ea84a6265eea6dde3776fbc5ab378efb03d8133196762f4025d/vortex-build/sw/runtime/simx'
+DESTDIR=/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f/vortex-build/sw/runtime make -C /home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a82a2cc09d211ea84a6265eea6dde3776fbc5ab378efb03d8133196762f4025d/vortex-build/sim/simx /home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f/vortex-build/sw/runtime/libsimx.so
+make[2]: Entering directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a82a2cc09d211ea84a6265eea6dde3776fbc5ab378efb03d8133196762f4025d/vortex-build/sim/simx'
+make[2]: Leaving directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a82a2cc09d211ea84a6265eea6dde3776fbc5ab378efb03d8133196762f4025d/vortex-build/sim/simx'
+make[1]: Leaving directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a82a2cc09d211ea84a6265eea6dde3776fbc5ab378efb03d8133196762f4025d/vortex-build/sw/runtime/simx'
+OCL_ICD_VENDORS=/mnt/d/open-soc-ai-labs-vortex-tools/pocl/etc/OpenCL/vendors LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu:/mnt/d/open-soc-ai-labs-vortex-tools/chipstar/lib:/mnt/d/open-soc-ai-labs-vortex-tools/pocl/lib:/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f/vortex-build/sw/runtime:/mnt/d/open-soc-ai-labs-vortex-tools/llvm-vortex/lib: POCL_IGNORE_CL_STD=1 POCL_VORTEX_XLEN=32 LLVM_PREFIX=/mnt/d/open-soc-ai-labs-vortex-tools/llvm-vortex POCL_PATH_LLVM_SPIRV=/mnt/d/open-soc-ai-labs-vortex-tools/llvm-vortex/bin/llvm-spirv POCL_VORTEX_BINTOOL="OBJCOPY=/mnt/d/open-soc-ai-labs-vortex-tools/llvm-vortex/bin/llvm-objcopy /mnt/d/open-soc-ai-labs-vortex/sw/kernel/scripts/vxbin.py" POCL_VORTEX_CFLAGS="-O2 -ffp-contract=off -I/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f/vortex-build/sw --target=riscv32-unknown-elf -O2 -finline-functions -funroll-loops -fpeel-loops -mcmodel=medany --sysroot=/mnt/d/open-soc-ai-labs-vortex-tools/riscv32-gnu-toolchain/riscv32-unknown-elf --gcc-toolchain=/mnt/d/open-soc-ai-labs-vortex-tools/riscv32-gnu-toolchain -fno-rtti -fno-exceptions -nostartfiles -nostdlib -fdata-sections -ffunction-sections -I/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f/vortex-build/sw -I/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f/vortex-build/hw -I/mnt/d/open-soc-ai-labs-vortex/sw/kernel/include -DVX_CFG_XLEN=32 -DVX_CFG_XLEN_32 -DNDEBUG -D__VORTEX__ -Xclang -target-feature -Xclang +xvortex -Xclang -target-feature -Xclang +zicond -mllvm -disable-loop-idiom-all -march=rv32imaf -mabi=ilp32f" POCL_VORTEX_LDFLAGS="/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f/device_compat.o -fuse-ld=lld -Wl,-z,norelro -Wl,-Bstatic,--gc-sections,-T/mnt/d/open-soc-ai-labs-vortex/sw/kernel/scripts/link32.ld,--defsym=STARTUP_ADDR=0x80000000 /home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f/kernel_compat/libvortex2.a -L/mnt/d/open-soc-ai-labs-vortex-tools/libc32/lib -lm -lc /mnt/d/open-soc-ai-labs-vortex-tools/libcrt32/lib/baremetal/libclang_rt.builtins-riscv32.a" VORTEX_DRIVER=simx ./native_nano /home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-image/7e7b8b80/image.bin
+CHIP info [TID 1295] [1797220161.350664868] : CHIP_PLATFORM=0
+CHIP info [TID 1295] [1797220161.351307225] : CHIP_DEVICE_TYPE=gpu
+CHIP info [TID 1295] [1797220161.351954294] : CHIP_DEVICE=0
+CHIP info [TID 1295] [1797220161.352317027] : CHIP_BE=default
+CHIP info [TID 1295] [1797220161.352673995] : CHIP_DUMP_SPIRV=off
+CHIP info [TID 1295] [1797220161.353039488] : CHIP_RTC_SAVE_TEMPS=off
+CHIP info [TID 1295] [1797220161.353478151] : CHIP_JIT_FLAGS_OVERRIDE=
+CHIP info [TID 1295] [1797220161.353842041] : CHIP_L0_COLLECT_EVENTS_TIMEOUT=0
+CHIP info [TID 1295] [1797220161.354201293] : CHIP_L0_EVENT_TIMEOUT=0
+CHIP info [TID 1295] [1797220161.354561396] : CHIP_SKIP_UNINIT=off
+CHIP info [TID 1295] [1797220161.355069205] : CHIP_LAZY_JIT=on
+CHIP info [TID 1295] [1797220161.355660341] : CHIP_OCL_DISABLE_QUEUE_PROFILING=off
+CHIP info [TID 1295] [1797220161.356049710] : CHIP_OCL_USE_ALLOC_STRATEGY=off
+CHIP info [TID 1295] [1797220161.356369237] : CHIP_MODULE_CACHE_DIR=/home/h18/.cache/chipStar
+CHIP info [TID 1295] [1797220161.356821364] : CHIP_DUMP_PROCESSED_SPIRV=off
+CHIP debug [TID 1295] [1797220161.357569874] : CHIPDriver Initialize
+CHIP debug [TID 1295] [1797220161.358112299] : CHIPBE=default... trying OpenCL Backend
+[2026-12-14 03:49:21.560435132] PoCL: in fn vortex_check_build_flags at line 540:  *** WARNING ***  |   WARNING |  Vortex: -march requests 'a' which the device lacks; kernels using it will fail to build.
+[2026-12-14 03:49:21.561999109] PoCL: in fn vortex_log_isa at line 465:  *** INFO ***  |   GENERAL |  Vortex device ISA: RV32 I M F LMEM (flags 0x3340901120)
+[2026-12-14 03:49:21.563516328] PoCL: in fn pocl_vortex_init at line 719:  *** WARNING ***  |   WARNING |  Vortex: device has no 'A' extension; OpenCL atomics are unavailable (rebuild the device with -DVX_CFG_EXT_A_ENABLE).
+[2026-12-14 03:49:21.565202323] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 102b for Vortex
+[2026-12-14 03:49:21.566702429] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 102b for Vortex
+[2026-12-14 03:49:21.568258955] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 105b for Vortex
+[2026-12-14 03:49:21.569411935] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 105b for Vortex
+[2026-12-14 03:49:21.570611796] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-14 03:49:21.571860631] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-14 03:49:21.573340123] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1053 for Vortex
+CHIP info [TID 1295] [1797220161.574547810] : OpenCL Devices of type gpu with SPIR-V_1 support across all platforms:
+Platform 0: Vortex OpenGPU  is supported.
+
+[2026-12-14 03:49:21.574995514] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-14 03:49:21.576227672] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-14 03:49:21.578300185] PoCL: in fn POclCreateCommandQueue at line 113:  *** INFO ***  |   GENERAL |  Created Command Queue 3 (0x64bf17cf3910) on device 0
+[2026-12-14 03:49:21.579742472] PoCL: in fn pocl_llvm_create_context at line 625:  *** INFO ***  |      LLVM |  Created context 2 (0x64bf17cab970)
+[2026-12-14 03:49:21.581034368] PoCL: in fn POclCreateContext at line 246:  *** INFO ***  |   GENERAL |  Created Context 2 (0x64bf17cab970)
+[2026-12-14 03:49:21.582552273] PoCL: in fn POclRetainContext at line 32:  *** INFO ***  | REFCOUNTS |  Retain Context 2 (0x64bf17cab970), Refcount: 2
+[2026-12-14 03:49:21.583877573] PoCL: in fn POclRetainContext at line 32:  *** INFO ***  | REFCOUNTS |  Retain Context 2 (0x64bf17cab970), Refcount: 3
+[2026-12-14 03:49:21.585629447] PoCL: in fn POclReleaseContext at line 56:  *** INFO ***  | REFCOUNTS |  Release Context 2 (0x64bf17cab970), Refcount: 2
+[2026-12-14 03:49:21.586779795] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-14 03:49:21.587979911] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-14 03:49:21.589414293] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-14 03:49:21.590872089] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-14 03:49:21.592301993] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-14 03:49:21.593585884] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-14 03:49:21.594794768] PoCL: in fn POclRetainContext at line 32:  *** INFO ***  | REFCOUNTS |  Retain Context 2 (0x64bf17cab970), Refcount: 3
+[2026-12-14 03:49:21.596054873] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-14 03:49:21.597320595] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-14 03:49:21.598601871] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1053 for Vortex
+[2026-12-14 03:49:21.599926865] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 100d for Vortex
+[2026-12-14 03:49:21.600998233] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1010 for Vortex
+[2026-12-14 03:49:21.602289348] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 102b for Vortex
+[2026-12-14 03:49:21.603543006] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 102b for Vortex
+[2026-12-14 03:49:21.605014634] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 101f for Vortex
+[2026-12-14 03:49:21.606310869] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1023 for Vortex
+[2026-12-14 03:49:21.607615539] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1004 for Vortex
+[2026-12-14 03:49:21.609103267] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1005 for Vortex
+[2026-12-14 03:49:21.610198495] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1005 for Vortex
+[2026-12-14 03:49:21.611360109] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 100c for Vortex
+[2026-12-14 03:49:21.612764895] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1002 for Vortex
+[2026-12-14 03:49:21.613840606] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 101e for Vortex
+[2026-12-14 03:49:21.615019522] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1020 for Vortex
+[2026-12-14 03:49:21.616718812] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 4108 for Vortex
+CHIP warning [TID 1295] [1797220161.617938917] : The device might not support subgroup size 32, warp-size sensitive kernels might not work correctly.
+[2026-12-14 03:49:21.618320365] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-14 03:49:21.619690976] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1030 for Vortex
+[2026-12-14 03:49:21.621000956] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1053 for Vortex
+[2026-12-14 03:49:21.622210937] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1011 for Vortex
+[2026-12-14 03:49:21.623292369] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1012 for Vortex
+[2026-12-14 03:49:21.624554224] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1013 for Vortex
+[2026-12-14 03:49:21.625710257] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1014 for Vortex
+[2026-12-14 03:49:21.626958110] PoCL: in fn POclGetDeviceInfo at line 67:  *** INFO ***  |   GENERAL |  clGetDeviceInfo query of param 1015 for Vortex
+[2026-12-14 03:49:21.628145388] PoCL: in fn POclRetainContext at line 32:  *** INFO ***  | REFCOUNTS |  Retain Context 2 (0x64bf17cab970), Refcount: 4
+[2026-12-14 03:49:21.629726042] PoCL: in fn POclCreateCommandQueue at line 113:  *** INFO ***  |   GENERAL |  Created Command Queue 4 (0x64bf17cf5ee0) on device 0
+[2026-12-14 03:49:21.630803296] PoCL: in fn POclRetainContext at line 32:  *** INFO ***  | REFCOUNTS |  Retain Context 2 (0x64bf17cab970), Refcount: 5
+[2026-12-14 03:49:21.632226276] PoCL: in fn POclCreateCommandQueue at line 113:  *** INFO ***  |   GENERAL |  Created Command Queue 5 (0x64bf17cf5fe0) on device 0
+[2026-12-14 03:49:21.633661634] PoCL: in fn POclReleaseContext at line 56:  *** INFO ***  | REFCOUNTS |  Release Context 2 (0x64bf17cab970), Refcount: 4
+CHIP debug [TID 1295] [1797220161.635123416] : Uninitializing CHIP...
+[2026-12-14 03:49:21.635702181] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 4 (0x64bf17cf5ee0), Refcount: 1
+[2026-12-14 03:49:21.637020047] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 5 (0x64bf17cf5fe0), Refcount: 1
+[2026-12-14 03:49:21.688659383] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 4 (0x64bf17cf5ee0), Refcount: 1
+[2026-12-14 03:49:21.690450968] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 5 (0x64bf17cf5fe0), Refcount: 1
+[2026-12-14 03:49:21.691769488] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 4 (0x64bf17cf5ee0), Refcount: 1
+[2026-12-14 03:49:21.693631303] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 5 (0x64bf17cf5fe0), Refcount: 1
+[2026-12-14 03:49:21.695095972] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 4 (0x64bf17cf5ee0), Refcount: 1
+[2026-12-14 03:49:21.696310542] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 5 (0x64bf17cf5fe0), Refcount: 1
+[2026-12-14 03:49:21.697702878] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 5 (0x64bf17cf5fe0), Refcount: 0
+[2026-12-14 03:49:21.699006953] PoCL: in fn POclReleaseContext at line 56:  *** INFO ***  | REFCOUNTS |  Release Context 2 (0x64bf17cab970), Refcount: 3
+[2026-12-14 03:49:21.700081201] PoCL: in fn POclReleaseCommandQueue at line 66:  *** INFO ***  | REFCOUNTS |  Free Command Queue 5 (0x64bf17cf5fe0)
+[2026-12-14 03:49:21.701331363] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 4 (0x64bf17cf5ee0), Refcount: 0
+[2026-12-14 03:49:21.702402375] PoCL: in fn POclReleaseContext at line 56:  *** INFO ***  | REFCOUNTS |  Release Context 2 (0x64bf17cab970), Refcount: 2
+[2026-12-14 03:49:21.703855242] PoCL: in fn POclReleaseCommandQueue at line 66:  *** INFO ***  | REFCOUNTS |  Free Command Queue 4 (0x64bf17cf5ee0)
+[2026-12-14 03:49:21.705382730] PoCL: in fn POclReleaseContext at line 56:  *** INFO ***  | REFCOUNTS |  Release Context 2 (0x64bf17cab970), Refcount: 1
+[2026-12-14 03:49:21.706637396] PoCL: in fn POclReleaseContext at line 56:  *** INFO ***  | REFCOUNTS |  Release Context 2 (0x64bf17cab970), Refcount: 0
+[2026-12-14 03:49:21.707739532] PoCL: in fn POclReleaseContext at line 73:  *** INFO ***  | REFCOUNTS |  Free Context 2 (0x64bf17cab970)
+[2026-12-14 03:49:21.709280461] PoCL: in fn POclReleaseCommandQueue at line 39:  *** INFO ***  | REFCOUNTS |  Release Command Queue 3 (0x64bf17cf3910), Refcount: 0
+[2026-12-14 03:49:21.710416907] PoCL: in fn POclReleaseCommandQueue at line 66:  *** INFO ***  | REFCOUNTS |  Free Command Queue 3 (0x64bf17cf3910)
+PERF: instrs=0, cycles=0, IPC=0.000
+[2026-12-14 03:49:21.714237521] PoCL: in fn pocl_llvm_release_context at line 630:  *** INFO ***  |      LLVM |  releasing LLVM context
+make: *** [/mnt/d/open-soc-ai-labs-vortex/tests/hip/common.mk:152: run-simx] Error 2
+make: Leaving directory '/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/e2037f614406825e6428e688598bf7b0508014302af6cbfda0cbb7135c4efc6f'

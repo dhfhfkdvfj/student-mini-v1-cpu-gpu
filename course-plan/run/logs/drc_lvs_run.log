@@ -1,0 +1,11 @@
+[17:48:37] GDS done; vias=1736159
+[17:48:37] BEGIN force-drc
+/usr/bin/python3 /home/h18/orfs/flow/scripts/run_command.py --log /home/h18/orfs/flow/logs/sky130hd/sim/base/6_drc.log --tee -- /usr/bin/python3 /home/h18/orfs/flow/util/klayout_drc.py --deck=/home/h18/orfs/flow/platforms/sky130hd/drc/sky130hd_drc.py --in-gds=/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.gds --report-file=/home/h18/orfs/flow/reports/sky130hd/sim/base/6_drc.lyrdb
+make: *** [Makefile:947: force-drc] Killed
+[17:48:58] END force-drc rc=0
+[17:48:58] BEGIN force-lvs
+/usr/bin/python3 /home/h18/orfs/flow/scripts/run_command.py --log /home/h18/orfs/flow/logs/sky130hd/sim/base/6_lvs.log --tee -- /usr/bin/python3 /home/h18/orfs/flow/util/klayout_lvs.py --deck=/home/h18/orfs/flow/platforms/sky130hd/lvs/sky130hd_lvs.py --in-gds=/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.gds --cdl-file=/home/h18/orfs/flow/objects/sky130hd/sim/base/6_final_concat.cdl --top-cell=sim --report-file=/home/h18/orfs/flow/results/sky130hd/sim/base/6_lvs.lvsdb
+Reading /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.gds ..
+   10.0s Reading netlist: /home/h18/orfs/flow/objects/sky130hd/sim/base/6_final_concat.cdl ..
+make: *** [Makefile:951: force-lvs] Killed
+[18:28:07] END force-lvs rc=0

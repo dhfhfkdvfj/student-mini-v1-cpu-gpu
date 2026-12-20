@@ -1,0 +1,2 @@
+Vp3_dma_operator_actcache_pow2.o: Vp3_dma_operator_actcache_pow2.cpp \
+ Vp3_dma_operator_actcache_pow2__pch.h

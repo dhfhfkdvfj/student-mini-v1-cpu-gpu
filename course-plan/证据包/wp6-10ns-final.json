@@ -1,0 +1,165 @@
+{
+  "kind": "wp6-p3-10ns-signoff-routed",
+  "generated": "2026-12-09T18:20:00+08:00",
+  "design": "p3_dma_operator_actcache_pow2",
+  "tool": {
+    "orfs": "5d5989f6",
+    "openroad": "master 93e80ffb (bazel build, 'bazel-nostamp'), /opt/ord/bin/openroad",
+    "klayout": "0.30.14 (python module, DRC/GDS)",
+    "klayout_lvs": "0.28.17 + CPython 3.11.9 (/home/h18/py311)",
+    "pdk": "sky130hd tt 025C 1.8V",
+    "clock_ns": 10.0
+  },
+  "orfs_config": {
+    "die_um": [
+      1000,
+      1000
+    ],
+    "core_um": [
+      980,
+      980
+    ],
+    "place_density": 0.3
+  },
+  "result": {
+    "wns_ns": 0.0,
+    "tns_ns": 0.0,
+    "worst_slack_ns": 0.49,
+    "worst_path": "closure: no failing endpoint; worst report_checks path has +0.49 ns slack",
+    "hold_worst_slack_ns": 0.35,
+    "clock_period_achieved_ns": 9.51,
+    "fmax_mhz": 105.18,
+    "area_um2": 247554,
+    "util_pct": 27,
+    "power_mw": {
+      "total": 35.1,
+      "internal": 23.6,
+      "switching": 11.5,
+      "leakage": 1.14e-07
+    },
+    "timing_check_types": {
+      "max_fanout_violations": 0,
+      "max_capacitance_violations": 0,
+      "max_slew_violations": 0,
+      "setup_violations": 0,
+      "hold_violations": 0,
+      "note": "12 max_slew pins (6 on net _100da378bb700000_p_Net at 0.99, 6 at 0.800 float boundary) were cleared by repair_design at the global-route ECO stage; antenna diodes inserted by GRT were the cause."
+    }
+  },
+  "physical": {
+    "detailed_route": "pass (TritonRoute, 0 DRC violations)",
+    "grt_wirelength_um": 1413175,
+    "klayout_drc": "0 violations (6_drc.lyrdb: Total violations: 0)",
+    "antenna": "0 net / 0 pin violations (grt_antennas.log and drt_antennas.log are empty)",
+    "lvs": "PASS: 'Netlists match', 149/149 circuit pairs (KLayout 0.28.17 + py3.11, patched deck; CDL regenerated from 6_final.odb)",
+    "gds_um": "6_final.gds 33323560 B",
+    "spef": "6_final.spef 26196913 B (OpenRCX, coupled RC)"
+  },
+  "flow_status": {
+    "synth": "pass",
+    "floorplan": "pass",
+    "place": "pass",
+    "cts": "pass",
+    "grt": "pass",
+    "detailed_route": "pass",
+    "finish": "pass",
+    "gds_merge": "pass",
+    "drc": "pass",
+    "lvs": "pass"
+  },
+  "artifacts": {
+    "6_final.def": {
+      "size": 33412673,
+      "sha256": "10f416cc81c9f435394bd48d7f78f8429b9183296a02ab2652034b241eb32df0"
+    },
+    "6_final.spef": {
+      "size": 26196913,
+      "sha256": "e72c38cf8583ad1a42fcb5a963580f53e967a3e3631d29f3f0e16e2b4274eed3"
+    },
+    "6_final.gds": {
+      "size": 33323560,
+      "sha256": "56d08ae8f944e40a620bcecd74f3ec156438a146a4eba07f36206b25ca26dd9b"
+    },
+    "6_final.v": {
+      "size": 2800007,
+      "sha256": "ff358c0c397c18896e4abc1f57ff5acd9cc40a03f9941350db3785e726b206b6"
+    },
+    "6_final.sdc": {
+      "size": 99462,
+      "sha256": "5f4412ab9d60d428186a1b7f388a898f7adc9a0e1e4cb787deaebebacfa12675"
+    },
+    "6_final.cdl": {
+      "size": 8327820,
+      "sha256": "a85cd361a60820794927b8362508fb35278d245a84b85fa85844e0f43cd15c58"
+    },
+    "6_lvs.lvsdb": {
+      "size": 108079624,
+      "sha256": "1a73fba139263e2af17fcf97b529aef8aed49d42646e509fb7f6d6420afa85bc"
+    },
+    "6_lvs.log": {
+      "size": 22731,
+      "sha256": "994505e42862f3046e649b9eb400841fba464154fd0bf66db9265f679c9c12e2"
+    },
+    "6_finish.rpt": {
+      "size": 54321,
+      "sha256": "049ae1362b15067c811da0d7a48e427f700554ba183950048a0558c26c9d213e"
+    },
+    "6_drc_count.rpt": {
+      "size": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "grt_antennas.log": {
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "drt_antennas.log": {
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "regression": {
+    "cases": 330,
+    "status_match": 330,
+    "numeric_cases": 250,
+    "bits_match": 250,
+    "bus_cases": 10,
+    "bus_clean": 10,
+    "bad_desc_ok": 20,
+    "numeric_err_ok": 50,
+    "cycles_numeric": 2620020,
+    "baseline_cycles_numeric": 2259060,
+    "delta_pct": 16.0
+  },
+  "previous_estimate_signoff": {
+    "wns_ns": 0.31,
+    "area_um2": 269052,
+    "power_mw": 55.2,
+    "note": "estimate_parasitics -placement stage, before OpenROAD upgrade"
+  },
+  "caveats": [
+    "Signed at a 10 ns clock; achieved fmax 105.18 MHz (period_min 9.51 ns), slack +0.49 ns.",
+    "setup/hold/max_slew/max_cap/max_fanout violations are all 0; antenna 0; KLayout DRC 0; LVS Netlists match (149/149).",
+    "Pipeline changes cost +16.0% cycles vs the b0 baseline.",
+    "LVS requires the CDL targets to be rebuilt after any ECO/rerun: a stale 6_final_concat.cdl yields a top-level-only mismatch.",
+    "Power is from real SPEF with default toggle rates, not measured silicon."
+  ],
+  "rtl": [
+    "p3_dma_operator_actcache_pow2.sv",
+    "p3_expert_row_b0_pow2.sv",
+    "int32_scale_to_q5_11_pow2_pipe.sv",
+    "q22_requantize_int8_pow2_pipe.sv",
+    "int32_times_fp32_to_bf16_pow2_pipe.sv",
+    "int32_times_fp32_to_bf16_pow2.sv",
+    "fp32_pow2_mul.sv",
+    "fp32_pow2_times_fp32.sv"
+  ],
+  "revision": "slew/antenna clean re-signoff (all check types 0, LVS match)",
+  "previous_routed_signoff": {
+    "note": "13:20 signoff before slew ECO (13 max_slew violations, LVS pass)",
+    "worst_slack_ns": 0.46,
+    "clock_period_achieved_ns": 9.54,
+    "fmax_mhz": 104.8,
+    "area_um2": 247550,
+    "max_slew_violations": 13
+  }
+}

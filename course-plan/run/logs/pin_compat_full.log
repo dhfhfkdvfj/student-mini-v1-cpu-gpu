@@ -1,0 +1,133 @@
+{
+ "cpu": {
+  "def_pins": 323,
+  "def_signal_pins": 321,
+  "def_vdd_vss": 2,
+  "netlist_ports_declared": 25,
+  "netlist_signal_bits_expanded": 321,
+  "netlist_ports": [
+   "asic_reset_i",
+   "build_soc_coursesimsoc_dfi_p0_act_n",
+   "build_soc_coursesimsoc_dfi_p0_address",
+   "build_soc_coursesimsoc_dfi_p0_bank",
+   "build_soc_coursesimsoc_dfi_p0_cas_n",
+   "build_soc_coursesimsoc_dfi_p0_cke",
+   "build_soc_coursesimsoc_dfi_p0_cs_n",
+   "build_soc_coursesimsoc_dfi_p0_odt",
+   "build_soc_coursesimsoc_dfi_p0_ras_n",
+   "build_soc_coursesimsoc_dfi_p0_rddata",
+   "build_soc_coursesimsoc_dfi_p0_rddata_en",
+   "build_soc_coursesimsoc_dfi_p0_rddata_valid",
+   "build_soc_coursesimsoc_dfi_p0_reset_n",
+   "build_soc_coursesimsoc_dfi_p0_we_n",
+   "build_soc_coursesimsoc_dfi_p0_wrdata",
+   "build_soc_coursesimsoc_dfi_p0_wrdata_en",
+   "build_soc_coursesimsoc_dfi_p0_wrdata_mask",
+   "serial_sink_data",
+   "serial_sink_ready",
+   "serial_sink_valid",
+   "serial_source_data",
+   "serial_source_ready",
+   "serial_source_valid",
+   "sim_trace",
+   "sys_clk"
+  ],
+  "pin_set_equal": true,
+  "n_missing_in_netlist": 0,
+  "n_missing_in_def": 0,
+  "missing_sample": [],
+  "extra_sample": [],
+  "die_um": [
+   5200.0,
+   4600.0
+  ],
+  "units": 1000,
+  "baseline_pin_file_in_package": null,
+  "guide_baseline": "321 signal + VDD/VSS = 323（指南 line 48/424）",
+  "note": "包内 CPU top 未发布 baseline pin 坐标文件（全盘搜索无 pin_locations.json/verify_pin_compat.py），坐标偏差 0 µm 无法独立复测；函数按 DEF PINS 计数与网表端口展开一致性复核。"
+ },
+ "verdict": {
+  "gpu": "PASS",
+  "cpu": "STRUCTURAL_PASS_NO_BASELINE_FILE"
+ }
+}
+{
+ "def_pins": 2368,
+ "def_signal_pins": 2366,
+ "def_vdd_vss": 2,
+ "netlist_signal_bits_expanded": 2366,
+ "pin_set_equal": true,
+ "n_missing_in_netlist": 0,
+ "n_missing_in_def": 0,
+ "baseline_file": "physical/gpu/partition/q0_LL/chip_pins.json",
+ "baseline_entries": 2363,
+ "matched_signal_pins": 2363,
+ "n_unmatched": 3,
+ "unmatched_sample": [
+  [
+   "mem_rsp_tag_i[17]",
+   "not-in-baseline"
+  ],
+  [
+   "mem_rsp_tag_i[18]",
+   "not-in-baseline"
+  ],
+  [
+   "rst_ni",
+   "not-in-baseline"
+  ]
+ ],
+ "max_abs_delta_um": 0.0,
+ "over_0p5_count": 0,
+ "over_1p0_count": 0,
+ "n_extra_def_signal_pins": 3,
+ "extra_def_signal_pins": [
+  {
+   "pin": "mem_rsp_tag_i[17]",
+   "x": 0.0,
+   "y": 2307.92,
+   "layer": "met3"
+  },
+  {
+   "pin": "mem_rsp_tag_i[18]",
+   "x": 0.0,
+   "y": 2309.28,
+   "layer": "met3"
+  },
+  {
+   "pin": "rst_ni",
+   "x": 0.0,
+   "y": 2306.56,
+   "layer": "met3"
+  }
+ ],
+ "def_signal_x_values": [
+  0.0
+ ],
+ "def_signal_y_pitches_um": [
+  0.68,
+  1.36,
+  2.04,
+  2.72,
+  3.4,
+  4.08,
+  4.76,
+  6.8,
+  7.48,
+  8.16
+ ],
+ "io_tcl_per_block": {
+  "q0_LL": 6669,
+  "q1_LR": 3201,
+  "q2_UL": 3600,
+  "q3_UR": 2390
+ },
+ "die_um": [
+  7400.0,
+  7400.0
+ ],
+ "guide_baseline": "2366 signal + VDD/VSS = 2368，最大偏差 ≤0.5 µm（指南 line 48/424）",
+ "baseline_missing": 0,
+ "verdict": "PASS"
+}
+-> /mnt/c/1/course-plan/run/dist/pin_compat_full.json

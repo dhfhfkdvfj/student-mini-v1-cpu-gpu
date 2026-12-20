@@ -1,0 +1,8 @@
+baseline lines parsed 1000 sum baseline cycles 42654447
+STUDENT_NATIVE_CPU status=0 count=11 cycles=0:11471347 instructions=0:7479908 ibus_bytes=0:1717696 dbus_bytes=0:1893098 dma_bytes=0:0
+native cycles 11471347 total 54125794
+binding hits:
+  /mnt/c/Users/admin/Downloads/open-soc-ai-labs/build/student-mini/cpu-activity-replay-launch/f8430c36f59a0e97380c2f61745343e02586f73c83e98bdc3acadc81c1a0fc9f/completion.json db8b6c14e15f317f
+  /mnt/c/Users/admin/Downloads/open-soc-ai-labs/build/student-mini/cpu-activity-replay/7fe6df8fea7e17e5aa1f2ee2ff671812653635c84dff38f1577af107123f0757/completion.json c07c7b9c68d54bf7
+nano 0 你好呀 [23, 52, 109, 4] vexriscv-rtl
+nano 7 今天会下雨吗？ [67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4] vexriscv-rtl

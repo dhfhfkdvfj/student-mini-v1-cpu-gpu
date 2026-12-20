@@ -1,0 +1,17 @@
+(SAIFILE
+(SAIFVERSION "2.0")
+(DIRECTION "backward")
+(PROGRAM_NAME "saif-demo")
+(DIVIDER / )
+(TIMESCALE 1ps)
+(DURATION 1000000)
+ (INSTANCE TOP
+  (INSTANCE t
+   (NET
+    (a (T0 500000) (T1 500000) (TZ 0) (TX 0) (TB 0) (TC 200))
+    (b (T0 750000) (T1 250000) (TZ 0) (TX 0) (TB 0) (TC 100))
+    (y (T0 500000) (T1 500000) (TZ 0) (TX 0) (TB 0) (TC 200))
+   )
+  )
+ )
+)

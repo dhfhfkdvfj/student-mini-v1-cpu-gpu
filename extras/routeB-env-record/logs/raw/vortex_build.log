@@ -1,0 +1,76 @@
+== cocogfx pin ==
+COCO=b1befdb36df8af7ac9e2c96acaf81957aab5d107
+--- https://gh-proxy.com/https://github.com/gtcasl/cocogfx/archive/b1befdb36df8af7ac9e2c96acaf81957aab5d107.tar.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:07              0  0      0   0      0   0      0      0      0           00:08              0  0      0   0      0   0      0      0      0           00:09              0  0      0   0      0   0      0      0      0           00:10              0  0      0   0      0   0      0      0      0           00:11              0100  36096   0  36096   0      0   3010      0           00:11           6169100  36096   0  36096   0      0   3001      0           00:12           6169100  36096   0  36096   0      0   2993      0           00:12           6169
+COCO_OK
+/root/course/vortex-src/third_party/cocogfx/Makefile
+COCOGFX_OK
+== patch ramulator cmake flag ==
+9:	cd ramulator && mkdir -p build && cd build && cmake -DCMAKE_POLICY_VERSION_MINIMUM=3.5 .. && make -j4
+== make third_party ==
+TP_STATUS=2
+[ 94%] Building CXX object src/dram/CMakeFiles/ramulator-dram.dir/impl/LPDDR5.cpp.o
+[ 95%] Building CXX object src/dram/CMakeFiles/ramulator-dram.dir/impl/HBM.cpp.o
+[ 96%] Building CXX object src/dram/CMakeFiles/ramulator-dram.dir/impl/HBM2.cpp.o
+[ 97%] Building CXX object src/dram/CMakeFiles/ramulator-dram.dir/impl/HBM3.cpp.o
+[ 97%] Built target ramulator-dram
+[ 98%] Linking CXX shared library /root/course/vortex-src/third_party/ramulator/libramulator.so
+[ 98%] Built target ramulator
+[ 99%] Building CXX object CMakeFiles/ramulator-exe.dir/src/main.cpp.o
+[100%] Linking CXX executable ramulator2
+[100%] Built target ramulator-exe
+make[1]: Leaving directory '/root/course/vortex-src/third_party/ramulator/build'
+make: Leaving directory '/root/course/vortex-src/third_party'
+== configure+make ==
+MAKE_STATUS=2
+g++ -std=c++11 -fPIC -Wall -Wextra -Wfatal-errors -Iinclude -O2 -DNDEBUG   -c -o src/png.o src/png.cpp
+g++ -std=c++11 -fPIC -Wall -Wextra -Wfatal-errors -Iinclude -O2 -DNDEBUG   -c -o src/tga.o src/tga.cpp
+src/png.cpp:2:10: fatal error: png.h: No such file or directory
+    2 | #include "png.h"
+      |          ^~~~~~~
+compilation terminated.
+make[2]: *** [<builtin>: src/png.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[2]: Leaving directory '/root/course/vortex-src/third_party/cocogfx'
+make[1]: *** [Makefile:13: cocogfx/libcocogfx.a] Error 2
+make[1]: Leaving directory '/root/course/vortex-src/third_party'
+make: *** [Makefile:8: third_party] Error 2
+== demo vecadd simx ==
+DEMO_STATUS=2
+In file included from /root/course/vortex-src/third_party/ramulator/ext/spdlog/include/spdlog/fmt/fmt.h:27,
+                 from /root/course/vortex-src/third_party/ramulator/ext/spdlog/include/spdlog/common.h:45,
+                 from /root/course/vortex-src/third_party/ramulator/ext/spdlog/include/spdlog/spdlog.h:12,
+                 from /root/course/vortex-src/third_party/ramulator/src/base/base.h:11,
+                 from /root/course/vortex-src/sim/common/dram_sim.cpp:21:
+/root/course/vortex-src/third_party/ramulator/ext/spdlog/include/spdlog/fmt/bundled/core.h: In instantiation of ‘constexpr fmt::v9::detail::value<Context> fmt::v9::detail::make_value(T&&) [with Context = fmt::v9::basic_format_context<fmt::v9::appender, char>; T = fmt::v9::basic_string_view<char>&]’:
+/root/course/vortex-src/third_party/ramulator/ext/spdlog/include/spdlog/fmt/bundled/core.h:1777:29:   required from ‘constexpr fmt::v9::detail::value<Context> fmt::v9::detail::make_arg(T&&) [with bool IS_PACKED = true; Context = fmt::v9::basic_format_context<fmt::v9::appender, char>; type <anonymous> = fmt::v9::detail::type::string_type; T = fmt::v9::basic_string_view<char>&; typename std::enable_if<IS_PACKED, int>::type <anonymous> = 0]’
+ 1777 |   return make_value<Context>(val);
+      |          ~~~~~~~~~~~~~~~~~~~^~~~~
+/root/course/vortex-src/third_party/ramulator/ext/spdlog/include/spdlog/fmt/bundled/core.h:1901:77:   required from ‘constexpr fmt::v9::format_arg_store<Context, Args>::format_arg_store(T&& ...) [with T = {fmt::v9::basic_string_view<char>&, const char (&)[3]}; Context = fmt::v9::basic_format_context<fmt::v9::appender, char>; Args = {fmt::v9::basic_string_view<char>, char [3]}]’
+ 1899 |         data_{detail::make_arg<
+      |               ~~~~~~~~~~~~~~~~~                                              
+ 1900 |             is_packed, Context,
+      |             ~~~~~~~~~~~~~~~~~~~                                              
+ 1901 |             detail::mapped_type_constant<remove_cvref_t<T>, Context>::value>(
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+ 1902 |             FMT_FORWARD(args))...} {
+      |             ~~~~~~~~~~~~~~~~~~                                               
+/root/course/vortex-src/third_party/ramulator/ext/spdlog/include/spdlog/fmt/bundled/core.h:1918:31:   required from ‘constexpr fmt::v9::format_arg_store<Context, typename std::remove_cv<typename std::remove_reference<Args>::type>::type ...> fmt::v9::make_format_args(Args&& ...) [with Context = basic_format_context<appender, char>; Args = {basic_string_view<char>&, const char (&)[3]}]’
+ 1918 |   return {FMT_FORWARD(args)...};
+      |                               ^
+/root/course/vortex-src/third_party/ramulator/ext/spdlog/include/spdlog/fmt/bundled/core.h:3235:52:   required from ‘OutputIt fmt::v9::format_to(OutputIt, format_string<T ...>, T&& ...) [with OutputIt = appender; T = {basic_string_view<char>&, const char (&)[3]}; typename std::enable_if<detail::is_output_iterator<OutputIt, char>::value, int>::type <anonymous> = 0; format_string<T ...> = basic_format_string<char, basic_string_view<char>&, const char (&)[3]>]’
+ 3235 |   return vformat_to(out, fmt, fmt::make_format_args(args...));
+      |                               ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+/root/course/vortex-src/third_party/ramulator/ext/spdlog/include/spdlog/fmt/bundled/format-inl.h:65:14:   required from here
+   65 |     format_to(it, FMT_STRING("{}{}"), message, SEP);
+      |     ~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/course/vortex-src/third_party/ramulator/ext/spdlog/include/spdlog/fmt/bundled/core.h:1735:15: error: possibly dangling reference to a temporary [-Werror=dangling-reference]
+ 1735 |   const auto& arg = arg_mapper<Context>().map(FMT_FORWARD(val));
+      |               ^~~
+compilation terminated due to -Wfatal-errors.
+cc1plus: all warnings being treated as errors
+make[1]: *** [Makefile:189: /root/course/vortex-src/build/sw/runtime/simx/../obj/sim_common/dram_sim.o] Error 1
+make: *** [Makefile:38: /root/course/vortex-src/build/sw/runtime/simx/../libsimx.so] Error 2
+Error building driver: ./ci/../sw/runtime/simx

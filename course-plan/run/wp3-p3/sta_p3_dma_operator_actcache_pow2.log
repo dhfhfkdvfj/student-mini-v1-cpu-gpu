@@ -1,0 +1,17 @@
+OpenSTA 2.3.1 4f13a213e1 Copyright (c) 2021, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+worst slack -3.75
+worst slack 0.34
+Startpoint                           Endpoint                                Slack
+---------------------------------------------------------------------------------
+_48879_/Q (sky130_fd_sc_hd__edfxtp_1) _49642_/DE (sky130_fd_sc_hd__edfxtp_1)   -3.748
+
+Startpoint                           Endpoint                                Slack
+---------------------------------------------------------------------------------
+_51477_/Q (sky130_fd_sc_hd__dfrtp_1) _51466_/D (sky130_fd_sc_hd__dfrtp_1)    0.338
+
+invalid command name "report_design_area"

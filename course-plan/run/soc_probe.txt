@@ -1,0 +1,121 @@
+=== v2 script refs ===
+4:integration/litex/combined_mini_bios_v2 (prompt length read at run time).
+44:        if name == 'bios':
+45:            return original(self, name, str(ROOT/'integration/litex/combined_mini_bios_v2'))
+85:        ROOT/'integration/litex/soc.py', ROOT/'integration/litex/bios/Makefile',
+88:    paths += list((ROOT/'integration/litex/native_nano_bios').glob('*'))
+89:    paths += list((ROOT/'integration/litex/combined_mini_bios').glob('*'))
+90:    paths += list((ROOT/'integration/litex/combined_mini_bios_v2').glob('*'))
+92:        ROOT/'integration/litex/bios/student_mini_session.c', ROOT/'software/student_mini_scalar.c']
+99:    paths += [p for p in (upstream/'bios').rglob('*') if p.is_file() and '__pycache__' not in p.parts]
+100:    paths += [Path('/home/soclab/tools/verilator-5.040/bin')/name for name in ('verilator','verilator_bin')]
+122:        COURSE_VERILATOR_BIN='/home/soclab/tools/verilator-5.040/bin/verilator',
+200:        files += [work/'soc/software/bios/bios.bin', work/'soc/gateware/obj_dir/Vsim',
+
+=== session ===
+// SPDX-License-Identifier: Apache-2.0
+#include <stdint.h>
+#include <stdio.h>
+#include <generated/csr.h>
+#include <generated/soc.h>
+#include <generated/mem.h>
+#include "init.h"
+#include "../../../software/include/student_mini_scalar.h"
+
+static uint64_t counter(unsigned instructions) {
+    uint32_t hi,lo,again;
+    do {
+        if(instructions){
+            __asm__ volatile("csrr %0, minstreth":"=r"(hi));
+            __asm__ volatile("csrr %0, minstret":"=r"(lo));
+            __asm__ volatile("csrr %0, minstreth":"=r"(again));
+        } else {
+            __asm__ volatile("csrr %0, mcycleh":"=r"(hi));
+            __asm__ volatile("csrr %0, mcycle":"=r"(lo));
+            __asm__ volatile("csrr %0, mcycleh":"=r"(again));
+        }
+    } while(hi!=again);
+    return ((uint64_t)hi<<32)|lo;
+}
+static void print64(uint64_t n) {
+    printf("%lu:%lu",(unsigned long)(n>>32),(unsigned long)n);
+}
+static unsigned dma_command(unsigned opcode,unsigned inject_fault) {
+    volatile uint32_t *d=(volatile uint32_t *)(COURSE_UNCACHED_DRAM_BASE+0x200000u);
+    for(unsigned i=0;i<16;++i)d[i]=0;
+    d[0]=1u|(opcode<<8);d[1]=1;d[2]=1;d[3]=1;
+    volatile uint32_t *csr=(volatile uint32_t *)ACCELERATOR_BASE;
+    csr[1]=opcode;
+    csr[2]=inject_fault?0x30000000u:MAIN_RAM_BASE+0x200000u;
+    csr[0]=1;
+    for(unsigned wait=0;wait<1000000;++wait)if(csr[0]&2u) {
+        unsigned status=csr[4];csr[3]=1;return status;
+    }
+    return 255;
+}
+static void student_mini_session(void) {
+#ifdef COURSE_STUDENT_MINI_COUNT
+    cpu_traffic_reset_write(1);cpu_traffic_reset_write(0);
+    unsigned probe_status=dma_command(1,0);
+    cpu_traffic_capture_write(1);cpu_traffic_capture_write(0);
+    printf("STUDENT_CPU_DMA_PROBE status=%u bytes=",probe_status);print64(cpu_traffic_dma_bytes_read());printf("\n");
+    printf("STUDENT_CPU_BEGIN count=%u record_bytes=%u\n",COURSE_STUDENT_MINI_COUNT,STUDENT_MINI_RECORD_BYTES);
+    for(unsigned i=0;i<COURSE_STUDENT_MINI_COUNT;++i) {
+        const uint8_t *p=(const uint8_t *)(MAIN_RAM_BASE+i*STUDENT_MINI_RECORD_BYTES);
+        student_mini_result result;
+        cpu_traffic_reset_write(1);cpu_traffic_reset_write(0);
+        uint64_t start=counter(0),inst=counter(1);
+        student_mini_execute(p,&result);
+        if(result.status==6)result.status=dma_command(((const uint32_t *)p)[1],1);
+        uint64_t elapsed=counter(0)-start,instructions=counter(1)-inst;
+        cpu_traffic_capture_write(1);cpu_traffic_capture_write(0);
+        uint64_t ibus=cpu_traffic_ibus_bytes_read(),dbus=cpu_traffic_dbus_bytes_read(),dma=cpu_traffic_dma_bytes_read();
+        printf("STUDENT_CPU ordinal=%u status=%lu cycles=",i,(unsigned long)result.status);print64(elapsed);
+        printf(" instructions=");print64(instructions);
+        printf(" ibus_bytes=");print64(ibus);printf(" dbus_bytes=");print64(dbus);
+        printf(" dma_bytes=");print64(dma);
+        printf(" primitive=%ld bits=",(long)result.primitive);
+        for(unsigned j=0;j<result.count;++j)printf("%s%04x",j?",":"",result.output[j]);
+        printf(" selected=");
+        for(unsigned j=0;j<result.selected_count;++j)printf("%s%u",j?",":"",result.selected[j]);
+        printf("\n");
+    }
+    printf("STUDENT_CPU_COMPLETE count=%u\n",COURSE_STUDENT_MINI_COUNT);
+#endif
+}
+define_init_func(student_mini_session);
+
+=== accelerator.h ===
+// SPDX-License-Identifier: Apache-2.0
+#ifndef OPEN_SOC_AI_ACCELERATOR_H_
+#define OPEN_SOC_AI_ACCELERATOR_H_
+
+#include <stdint.h>
+
+#define ACCEL_BASE 0x40000000u
+#define ACCEL_CONTROL (*(volatile uint32_t *)(ACCEL_BASE + 0x00u))
+#define ACCEL_OPCODE (*(volatile uint32_t *)(ACCEL_BASE + 0x04u))
+#define ACCEL_DESCRIPTOR (*(volatile uint32_t *)(ACCEL_BASE + 0x08u))
+#define ACCEL_IRQ_CLEAR (*(volatile uint32_t *)(ACCEL_BASE + 0x0cu))
+#define ACCEL_RESULT_STATUS (*(volatile uint32_t *)(ACCEL_BASE + 0x10u))
+#define ACCEL_CYCLES_LO (*(volatile uint32_t *)(ACCEL_BASE + 0x14u))
+#define ACCEL_CYCLES_HI (*(volatile uint32_t *)(ACCEL_BASE + 0x18u))
+
+enum accelerator_opcode { ACCEL_PREFILL=1, ACCEL_DECODE=2, ACCEL_MOE=3, ACCEL_BLOCK=4 };
+
+struct __attribute__((packed, aligned(16))) accelerator_descriptor {
+  uint32_t header, batch, q_tokens, kv_tokens;
+  uint32_t q_addr, kv_addr, page_addr, length_addr;
+  uint32_t aux0_addr, aux1_addr, weight_addr, scale_addr;
+  uint32_t output_addr, scratch_addr, config, reserved;
+};
+
+static inline void accelerator_start(enum accelerator_opcode opcode, const struct accelerator_descriptor *desc) {
+  ACCEL_OPCODE=(uint32_t)opcode; ACCEL_DESCRIPTOR=(uint32_t)(uintptr_t)desc; ACCEL_CONTROL=1u;
+}
+static inline int accelerator_busy(void){return (ACCEL_CONTROL&1u)!=0u;}
+static inline int accelerator_done(void){return (ACCEL_CONTROL&2u)!=0u;}
+static inline uint64_t accelerator_cycles(void){uint32_t lo=ACCEL_CYCLES_LO,hi=ACCEL_CYCLES_HI;return ((uint64_t)hi<<32)|lo;}
+static inline void accelerator_clear_irq(void){ACCEL_IRQ_CLEAR=1u;}
+
+#endif

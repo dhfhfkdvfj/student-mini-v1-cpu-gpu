@@ -1,0 +1,9 @@
+POW2_CLOCKS: _0036fb4c07710000_p_Clock
+=== WORST_SLACK ===
+[ERROR STA-2141] No liberty libraries found.
+STA-2141
+    while executing
+"worst_slack_cmd $min_max"
+    invoked from within
+"report_worst_slack -max"
+    (file "/tmp/pow2_sta2.tcl" line 11)

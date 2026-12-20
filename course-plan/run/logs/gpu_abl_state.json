@@ -1,0 +1,42 @@
+{
+  "g1": {
+    "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/c81c7f3f6d053fbadd578d9f78f6b81630af263f100be168ea87127ffa63ce04",
+    "status": "GPU_PLATFORM_RTL_BUILD_STAGE_PASS",
+    "reason": "Mapped core + bus-fault adapters built; run shards next",
+    "rc": 0,
+    "seconds": 128.33671153900013,
+    "log": "/mnt/c/1/course-plan/run/logs/gpu_abl_build_g1.log"
+  },
+  "g2": {
+    "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/3ec9c10d8c032ef7a5e236cefcea008de64dda8f1c30364279aa5528a2863c5f",
+    "status": "GPU_PLATFORM_RTL_BUILD_STAGE_PASS",
+    "reason": "Mapped core + bus-fault adapters built; run shards next",
+    "rc": 0,
+    "seconds": 126.7768025989999,
+    "log": "/mnt/c/1/course-plan/run/logs/gpu_abl_build_g2.log"
+  },
+  "g3": {
+    "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/fc46039300959ee19c60e5a5b15e47ad5872662862e5388b89e3fc5173a1cb7e",
+    "status": "GPU_PLATFORM_RTL_BUILD_STAGE_PASS",
+    "reason": "Mapped core + bus-fault adapters built; run shards next",
+    "rc": 0,
+    "seconds": 122.41794035199996,
+    "log": "/mnt/c/1/course-plan/run/logs/gpu_abl_build_g3.log"
+  },
+  "g4": {
+    "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/28179c6011141775c13a4893a965f4de47a0c526a25cd3662865b296994d68bb",
+    "status": "GPU_PLATFORM_RTL_BUILD_STAGE_PASS",
+    "reason": "Mapped core + bus-fault adapters built; run shards next",
+    "rc": 0,
+    "seconds": 118.49375887199994,
+    "log": "/mnt/c/1/course-plan/run/logs/gpu_abl_build_g4.log"
+  },
+  "g5": {
+    "work": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/3102c1808b40948741c7cd608e108c3be1024d22f82c28d3ca66cb2604a79911",
+    "status": "GPU_PLATFORM_RTL_BUILD_STAGE_PASS",
+    "reason": "Mapped core + bus-fault adapters built; run shards next",
+    "rc": 0,
+    "seconds": 119.45120968800029,
+    "log": "/mnt/c/1/course-plan/run/logs/gpu_abl_build_g5.log"
+  }
+}

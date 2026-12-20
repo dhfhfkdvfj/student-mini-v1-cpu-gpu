@@ -1,0 +1,41 @@
+{
+  "status": "CPU_COMPACT_AREA_PASS",
+  "checked_at": "2026-12-07T07:18:05.658706+00:00",
+  "top": {
+    "before_um2": 8915120.0,
+    "after_um2": 8915120.0,
+    "verified_component_count": 2077278,
+    "macro_count": 37.0,
+    "die_area_um2": 23920000.0
+  },
+  "rom11": {
+    "before": {
+      "area_um2": 15710.0672,
+      "count": 2378,
+      "physical_only_count": 9981
+    },
+    "after": {
+      "area_um2": 17785.808,
+      "count": 2587,
+      "physical_only_count": 9854
+    },
+    "delta_um2": 2075.7408000000014,
+    "footprint_um": [
+      300.0,
+      300.0
+    ]
+  },
+  "inputs": {
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/completion.json": "5aec7b1b6bc0cb1ea2627161d337a9ceba72e96588c12d8d0e8fd24ce903358e",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/completion.json": "08a34e035b7d2d07c1003938ca2e2748808bd8b8dbceee9e9c16980cd3652ae2",
+    "/mnt/f/Deepseek/work/environment/measure-p3-cpu-compact-area.py": "43794844f2494b298b3d00e376b4f0ce2ef437acf69867c1b75ea28aa32ed3f4",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/top/6_final.def.gz": "d3463a619c44a81bb178d544574956dfa5a091d3cdbce03497520c7780883cf1",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/6_final.def": "255dfb686ab3dac88cacb2effdb99915008aeab1fb7210d06ac1240ea372fd42",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/teacher-exact-rom11.lef": "7fedf37325c34b68405a4c7dc74ea3a1e0770130cdda77e05a2bc6d34b7a1bfe",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/top-verified-cpu-rom11-eco-c1-directtapeco-p3ecor5/candidate-exact-rom11.lef": "97a798c7ffed5152c2c20738f6a71bd61788ac1eb20dfee6d84a2730c5dc0064",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/top/completion.json": "f7d3e3f1d0c18ba3e0d0c8e8ff916559d2c25707c93cc218e750ffd276d64d71",
+    "/mnt/f/Deepseek/student-mini-v1-cpu-gpu/student-mini-v1-cpu-gpu/physical/cpu/rom-bank-11/6_final.def.gz": "1c38efd4412f56c32d0ad54900b766c975a9762d6f9bc79228d4987e8e93dad3",
+    "/mnt/f/Deepseek/work/cpu-gpu/results/p3-rq8-teacher-bank11-eco/verified-cpu-rom11-eco-c1-directtapeco/candidate.def": "68c186bd1203bc92d14d2aa7d6d0f1455e6f555071c96bdc6c43b7e06e4dbec0",
+    "/home/soclab/vendor-archives/physical/orfs/OpenROAD-flow-scripts-aabf2a397059704f68ddafe7e2c8bd1a0e7c65f5/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9"
+  }
+}

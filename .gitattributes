@@ -4,3 +4,6 @@
 *.pdf binary
 *.docx binary
 *.csv -text
+course-plan/** -text
+course-package/** -text
+extras/** -text

@@ -1,0 +1,24 @@
+[
+ {
+  "name": "gpu_flat",
+  "rc": 0,
+  "seconds": 25.8,
+  "top": "vortex_physical_top",
+  "netlist": "/home/h18/course/student-mini-v1-cpu-gpu/physical/gpu/top/6_final.v.gz",
+  "sdc": "/home/h18/course/student-mini-v1-cpu-gpu/physical/gpu/top/6_final.sdc",
+  "spef": "/home/h18/course/student-mini-v1-cpu-gpu/physical/gpu/top/6_final.spef.gz",
+  "n_libs": 1,
+  "log": "/mnt/c/1/course-plan/run/logs/signoff/sta_gpu_flat.log",
+  "tcl": "/mnt/c/1/course-plan/run/logs/signoff/sta_gpu_flat.tcl",
+  "wns_setup": 1.7090525034475201,
+  "tns_setup": 0.0,
+  "wns_hold": -0.5687712684043064,
+  "tns_hold": -449.60456896755585,
+  "clocks": 2.0,
+  "registers": 242213.0,
+  "instances": 132.0,
+  "power_total_w": "2.56e-06",
+  "errors": [],
+  "warnings_n": 159
+ }
+]

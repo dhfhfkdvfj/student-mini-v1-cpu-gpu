@@ -1,0 +1,200 @@
+======== console stats
+lines 2102 STUDENT_CPU 1000 NATIVE_TOKEN 11
+sum baseline cycles 0
+tokens [(0, 67), (1, 69), (2, 84), (3, 97), (4, 90), (5, 56), (6, 71), (7, 51), (8, 82), (9, 8), (10, 4)]
+STUDENT_CPU_COMPLETE count=1000
+STUDENT_NATIVE_OPERATOR op=1 cycles=0:307038
+STUDENT_NATIVE_OPERATOR op=2 cycles=0:896678
+STUDENT_NATIVE_OPERATOR op=3 cycles=0:1899213
+STUDENT_NATIVE_CPU_COMPLETE count=11 p1=1 p2=10 p3=40
+TAIL: STUDENT_CPU ordinal=998 status=0 cycles=0:116937 instructions=0:69359 ibus_bytes=0:19264 dbus_bytes=0:32812 dma_bytes=0:0 primitive=0 bits=bd16,bd61,3c77,3c32,3cd1,bc69,bbd6,381b,bcde,bd52,bcfb,bc7a,3
+TAIL: STUDENT_CPU ordinal=999 status=0 cycles=0:113984 instructions=0:66534 ibus_bytes=0:18816 dbus_bytes=0:32524 dma_bytes=0:0 primitive=0 bits=3d37,3aa6,3d05,bd9d,3a00,bce9,3cb1,3c26,3d59,3d50,3d20,bc9b,b
+TAIL: STUDENT_CPU_COMPLETE count=1000
+TAIL: STUDENT_NATIVE_CPU_BEGIN prompt_tokens=10 max_tokens=12
+TAIL: STUDENT_NATIVE_CPU status=0 count=11 cycles=0:11471347 instructions=0:7479908 ibus_bytes=0:1717696 dbus_bytes=0:1893098 dma_bytes=0:0
+TAIL: STUDENT_NATIVE_TOKEN step=0 token=67 elapsed_cycles=0:3691214 hidden=3ef0,3eda,c040,c02d,be99,3cd0,3f38,4008,3e60,bf56,c010,bf9c,4004,bf94,bff7,bf48 logits=bf9d,bf36,bf92,bfb6,c04a,bfd3,bfdc,bfaa,4094
+TAIL: STUDENT_NATIVE_TOKEN step=1 token=69 elapsed_cycles=0:4384694 hidden=3df9,c011,3edb,bfd9,401b,c007,4010,3f9d,3fd3,bf61,3f0c,c012,3f6b,bb8e,3fc3,3fdc logits=bf94,bfb7,bfbb,bf84,c0b3,bfee,bf74,c007,4052
+TAIL: STUDENT_NATIVE_TOKEN step=2 token=84 elapsed_cycles=0:5097484 hidden=c015,bf55,bf4b,3fb8,4011,3ff3,3fe8,bff0,3f77,bf2b,be94,c002,3f2b,be45,3fb9,c031 logits=bfd5,bff8,c02a,bfbf,3f8a,c02a,c008,bffe,bea4
+TAIL: STUDENT_NATIVE_TOKEN step=3 token=97 elapsed_cycles=0:5828633 hidden=bf0c,bcbc,3fd4,c017,bfb3,3f9e,bfe2,bffe,c020,3fc9,bfdc,3e5e,3ff3,bb6e,bf84,400c logits=c001,bf8c,bfae,bf8c,3fee,bfb5,bfe1,bff7,3e20
+TAIL: STUDENT_NATIVE_TOKEN step=4 token=90 elapsed_cycles=0:6575222 hidden=bfc6,c007,3f37,3f4f,3f0f,c00c,c01e,3f95,3d64,bf0f,bfb1,c009,3fdb,3ff7,bfe9,3fa1 logits=3d98,bed1,bec5,bd9d,c0cf,3dd4,3f33,bf52,3f26
+TAIL: STUDENT_NATIVE_TOKEN step=5 token=56 elapsed_cycles=0:7344044 hidden=3f9f,bf96,bfc8,c006,3f7f,bfe1,bfb8,c008,3ffd,3fce,bf4a,be2b,bfe4,bf99,bf81,402a logits=bf5e,bdff,3d44,be9d,c092,3f29,3f00,beb0,3fdc
+TAIL: STUDENT_NATIVE_TOKEN step=6 token=71 elapsed_cycles=0:8129987 hidden=bfbd,3f96,bfbd,bf81,bf84,bea8,bfcf,3fb0,c032,3e10,3f97,4015,bf68,c025,3f8f,4005 logits=bebb,bff0,be90,bec0,3d99,bf3b,bfad,bebf,c018
+TAIL: STUDENT_NATIVE_TOKEN step=7 token=51 elapsed_cycles=0:8938627 hidden=3d59,c012,bef4,3ff9,402b,bf77,3f08,bf9f,c041,3ff3,be1c,3f85,4013,3ed7,3f3b,3f5f logits=c01f,c045,c054,c009,3fca,c05d,c047,c024,3f9e
+TAIL: STUDENT_NATIVE_TOKEN step=8 token=82 elapsed_cycles=0:9762876 hidden=bf4d,c013,c02f,bfda,3fcf,be08,4007,3fe3,bf06,3e54,3fe7,3fc3,3f97,3f92,bfe0,3f5a logits=c026,c010,c018,bfc1,c0c9,c061,c023,c004,3f79
+TAIL: STUDENT_NATIVE_TOKEN step=9 token=8 elapsed_cycles=0:10606885 hidden=3fc7,c03a,bd87,bf37,bf04,c022,3fd1,bfc9,3f21,bf93,bedc,3f86,3fc8,c028,bef4,bfd3 logits=c070,c062,c071,c086,407f,c090,c085,c074,4131
+TAIL: STUDENT_NATIVE_TOKEN step=10 token=4 elapsed_cycles=0:11471084 hidden=3f32,3e09,3fc1,401d,bfe7,3eea,3fe4,bff4,c026,3f82,bf9d,3fab,3f21,bfd9,3fbb,c013 logits=bfbe,bfe0,bfea,bfff,414b,bff1,c008,bfd6,402
+TAIL: STUDENT_NATIVE_OPERATOR op=1 cycles=0:307038
+TAIL: STUDENT_NATIVE_OPERATOR op=2 cycles=0:896678
+TAIL: STUDENT_NATIVE_OPERATOR op=3 cycles=0:1899213
+TAIL: STUDENT_NATIVE_CPU_COMPLETE count=11 p1=1 p2=10 p3=40
+======== power/cpu top files
+total 668
+drwxrwxrwx 33 h18 h18   4096 Dec  8 18:08 .
+drwxrwxrwx  4 h18 h18   4096 Dec  8 18:08 ..
+-rwxrwxrwx  1 h18 h18    342 Oct 14 22:23 compile.log.gz
+-rwxrwxrwx  1 h18 h18 393184 Oct 14 22:23 completion.json
+-rwxrwxrwx  1 h18 h18  40318 Oct 14 22:23 inputs.json
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank00.log.gz
+-rwxrwxrwx  1 h18 h18    487 Oct 14 22:23 openroad-bank00.tcl
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank01.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank02.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank03.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank04.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank05.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank06.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank07.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank08.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank09.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank10.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank11.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank12.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank13.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank14.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank15.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank16.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank17.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank18.log.gz
+-rwxrwxrwx  1 h18 h18     61 Oct 14 22:23 openroad-bank19.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank20.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank21.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank22.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank23.log.gz
+-rwxrwxrwx  1 h18 h18     60 Oct 14 22:23 openroad-bank24.log.gz
+-rwxrwxrwx  1 h18 h18     63 Oct 14 22:23 openroad-top.log.gz
+drwxrwxrwx 27 h18 h18   4096 Dec  8 18:08 p1-seed01
+drwxrwxrwx 27 h18 h18   4096 Dec  8 18:08 p1-seed02
+drwxrwxrwx 27 h18 h18   4096 Dec  8 18:08 p1-seed03
+drwxrwxrwx 27 h18 h18   4096 Dec  8 18:08 p1-seed04
+drwxrwxrwx 27 h18 h18   4096 Dec  8 18:08 p1-seed05
+drwxrwxrwx 27 h18 h18   4096 Dec  8 18:08 p1-seed06
+drwxrwxrwx 27 h18 h18   4096 Dec  8 18:08 p1-seed07
+======== power/cpu inputs.json
+['status', 'platform', 'bindings', 'corner', 'frequency_hz', 'records', 'window', 'boundary', 'workloads']
+status HOLD
+platform cpu
+bindings 168
+corner {'process': 'sky130hd tt', 'voltage_v': 1.8, 'temperature_c': 25, 'liberty': 'sky130_fd_sc_hd__tt_025C_1v80.lib'}
+frequency_hz 100000000
+records 0
+window the record's traffic-counter window (counter release to capture) inside the complete replay
+boundary CPU die: mapped VexRiscv SoC top (std cells + 12 OpenRAM macros) + 25 ROM-bank hard blocks; external SDRAM, host and board power excluded
+workloads [{'operator': 'p1', 'case_id': 'P1-MINI-01', 'seed': 1, 'ordinal': 0}, {'operator': 'p1', 'case_id': 'P1-MINI-01', 'seed': 2, 'ordinal': 1}, {'operator': 'p1', 'case_id': 'P1-MINI-01', 'seed': 3, 'ordinal': 2}, {'operator': 'p1', 'case_id': 'P1-MINI-01', 'seed': 4, 'ordinal': 3}, {'operator': 'p1', 'case_id': 'P1-MINI-01', 'seed': 5, 'ordinal': 4}, {'operator': 'p1', 'case_id': 'P1-MINI-01', 'seed': 6, 'ordinal': 5}, {'operator': 'p1', 'case_id': 'P1-MINI-01', 'seed': 7, 'ordinal': 6}, {'operato
+======== completion top-level
+status CPU_GATE_POWER_STAGE_PASS
+platform cpu
+bindings len 168
+corner {'process': 'sky130hd tt', 'voltage_v': 1.8, 'temperature_c': 25, 'liberty': 'sky130_fd_sc_hd__tt_025C_1v80.lib'}
+frequency_hz 100000000
+records len 30
+window the record's traffic-counter window (counter release to capture) inside the complete replay
+boundary CPU die: mapped VexRiscv SoC top (std cells + 12 OpenRAM macros) + 25 ROM-bank hard blocks; external SDRAM, host and board power excluded
+program {'top': 'cpu_student_mini_physical_top_asic', 'nets': 146943, 'elements': 128612, 'flops': 17804, 'macros': 12, 'instances_simulated': 108842, 'max_level': 26, 'undriven_nets': 0}
+replay {'cycles': 45460515, 'end_cycle': 45460515, 'stopped_after_last_window': True, 'checked_cycles': 45460514, 'mismatched_cycles': 0, 'first_mismatch_cycle': -1, 'first_mismatch_bits': '', 'races': 0, 'macro_read_write_conflicts': 7280676, 'nets': 146943, 'elements': 128612, 'flops': 17804, 'macros': 12, 'saif_instances': 108842, 'saif_pins': 410812, 'windows_seen': 671, 'exit_code': 0, 'seconds': 11897.134636647002}
+window_instrumentation_cycles 95
+window_counter_offset_cycles 95
+macro_power {'internal_power_groups_removed': {'vortex_sp_32x1024_w4_TT_1p8V_25C.lib': 4}, 'note': 'Copies of the OpenRAM macro libraries without internal_power groups.\n\n    The OpenRAM analytical power model wrote access energies of 3e10..2e11 per\n    edge (also in its own datasheets), i.e. no valid charact
+summary {}
+reason Per-record routed-netlist activity (top + ROM banks) with zero output mismatches; SPEF-based power
+elapsed_seconds 12613.068646825002
+artifacts len 2430
+======== physical cpu top config RE: boundary
+3:export VERILOG_FILES = /mnt/c/Users/admin/Downloads/open-soc-ai-labs/build/student-mini/cpu-rom-v2-boundary/e0d4eb6bb6f1305468af78c4ce7f6ca739515292732ffb878d6e952979268ad5/mapped.v /mnt/c/Users/admin/Downloads/open-soc-ai-labs/build/student-mini/cpu-top-physical-config/f6033baf7f88e18d4a056e05dcb1d45bcad229217832d46c5b8195404d8d48c7/macro-blackbox.v
+4:export VERILOG_FILES_BLACKBOX = /mnt/c/Users/admin/Downloads/open-soc-ai-labs/build/student-mini/cpu-top-physical-config/f6033baf7f88e18d4a056e05dcb1d45bcad229217832d46c5b8195404d8d48c7/macro-blackbox.v
+5:export SYNTH_BLACKBOXES = vortex_sp_32x1024_w4 student_mini_cpu_rom_bank_00 student_mini_cpu_rom_bank_01 student_mini_cpu_rom_bank_02 student_mini_cpu_rom_bank_03 student_mini_cpu_rom_bank_04 student_mini_cpu_rom_bank_05 student_mini_cpu_rom_bank_06 student_mini_cpu_rom_bank_07 student_mini_cpu_rom_bank_08 student_mini_cpu_rom_bank_09 student_mini_cpu_rom_bank_10 student_mini_cpu_rom_bank_11 student_mini_cpu_rom_bank_12 student_mini_cpu_rom_bank_13 student_mini_cpu_rom_bank_14 student_mini_cpu_rom_bank_15 student_mini_cpu_rom_bank_16 student_mini_cpu_rom_bank_17 student_mini_cpu_rom_bank_18 student_mini_cpu_rom_bank_19 student_mini_cpu_rom_bank_20 student_mini_cpu_rom_bank_21 student_mini_cpu_rom_bank_22 student_mini_cpu_rom_bank_23 student_mini_cpu_rom_bank_24
+6:export ADDITIONAL_LEFS = /mnt/c/Users/admin/Downloads/open-soc-ai-labs/build/student-mini/cpu-synthesis/957e229a73ffa590f8e335968b27acbe12b88f1ebab91c3b5922fe876c8a64f1/vortex_sp_32x1024_w4.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_00/student-mini-rom-bank-238981ea55d5cd48/student_mini_cpu_rom_bank_00.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_01/student-mini-rom-bank-8b8df73ff7084564/student_mini_cpu_rom_bank_01.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_02/student-mini-rom-bank-28f2089b44323c52/student_mini_cpu_rom_bank_02.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_03/student-mini-rom-bank-8e96806f3da4a487/student_mini_cpu_rom_bank_03.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_04/student-mini-rom-bank-6a1b5bc33f8f3f81/student_mini_cpu_rom_bank_04.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_05/student-mini-rom-bank-d19e1f409875b930/student_mini_cpu_rom_bank_05.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_06/student-mini-rom-bank-3db41984b9f3bbe4/student_mini_cpu_rom_bank_06.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_07/student-mini-rom-bank-93f09f2d5dc33dda/student_mini_cpu_rom_bank_07.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_08/student-mini-rom-bank-dff52af3b13f6db0/student_mini_cpu_rom_bank_08.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_09/student-mini-rom-bank-1eefb242bf5a08e0/student_mini_cpu_rom_bank_09.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_10/student-mini-rom-bank-306a42d535814383/student_mini_cpu_rom_bank_10.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_11/student-mini-rom-bank-cbaf37aa359c1575/student_mini_cpu_rom_bank_11.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_12/student-mini-rom-bank-a804d400ecf0becc/student_mini_cpu_rom_bank_12.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_13/student-mini-rom-bank-f2ea3708785d22c6/student_mini_cpu_rom_bank_13.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_14/student-mini-rom-bank-66a0405abb33cd3a/student_mini_cpu_rom_bank_14.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_15/student-mini-rom-bank-869c2cb0b617fc65/student_mini_cpu_rom_bank_15.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_16/student-mini-rom-bank-5c9cd1ffd59878e8/student_mini_cpu_rom_bank_16.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_17/student-mini-rom-bank-e0219a782bc2648d/student_mini_cpu_rom_bank_17.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_18/student-mini-rom-bank-0b6383b21a1e64f8/student_mini_cpu_rom_bank_18.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_19/student-mini-rom-bank-5afeb064fbe138b4/student_mini_cpu_rom_bank_19.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_20/student-mini-rom-bank-b5628e65f0e54337/student_mini_cpu_rom_bank_20.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_21/student-mini-rom-bank-5434aba49c80826f/student_mini_cpu_rom_bank_21.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_22/student-mini-rom-bank-b57d4acc07115477/student_mini_cpu_rom_bank_22.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_23/student-mini-rom-bank-dadccb5099bbcdda/student_mini_cpu_rom_bank_23.lef /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_24/student-mini-rom-bank-18e59761794f181f/student_mini_cpu_rom_bank_24.lef
+7:export ADDITIONAL_LIBS = /mnt/c/Users/admin/Downloads/open-soc-ai-labs/build/openram/vortex-banked/vortex_sp_32x1024_w4/vortex_sp_32x1024_w4_TT_1p8V_25C.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_00/student-mini-rom-bank-238981ea55d5cd48/student_mini_cpu_rom_bank_00_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_01/student-mini-rom-bank-8b8df73ff7084564/student_mini_cpu_rom_bank_01_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_02/student-mini-rom-bank-28f2089b44323c52/student_mini_cpu_rom_bank_02_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_03/student-mini-rom-bank-8e96806f3da4a487/student_mini_cpu_rom_bank_03_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_04/student-mini-rom-bank-6a1b5bc33f8f3f81/student_mini_cpu_rom_bank_04_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_05/student-mini-rom-bank-d19e1f409875b930/student_mini_cpu_rom_bank_05_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_06/student-mini-rom-bank-3db41984b9f3bbe4/student_mini_cpu_rom_bank_06_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_07/student-mini-rom-bank-93f09f2d5dc33dda/student_mini_cpu_rom_bank_07_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_08/student-mini-rom-bank-dff52af3b13f6db0/student_mini_cpu_rom_bank_08_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_09/student-mini-rom-bank-1eefb242bf5a08e0/student_mini_cpu_rom_bank_09_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_10/student-mini-rom-bank-306a42d535814383/student_mini_cpu_rom_bank_10_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_11/student-mini-rom-bank-cbaf37aa359c1575/student_mini_cpu_rom_bank_11_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_12/student-mini-rom-bank-a804d400ecf0becc/student_mini_cpu_rom_bank_12_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_13/student-mini-rom-bank-f2ea3708785d22c6/student_mini_cpu_rom_bank_13_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_14/student-mini-rom-bank-66a0405abb33cd3a/student_mini_cpu_rom_bank_14_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_15/student-mini-rom-bank-869c2cb0b617fc65/student_mini_cpu_rom_bank_15_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_16/student-mini-rom-bank-5c9cd1ffd59878e8/student_mini_cpu_rom_bank_16_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_17/student-mini-rom-bank-e0219a782bc2648d/student_mini_cpu_rom_bank_17_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_18/student-mini-rom-bank-0b6383b21a1e64f8/student_mini_cpu_rom_bank_18_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_19/student-mini-rom-bank-5afeb064fbe138b4/student_mini_cpu_rom_bank_19_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_20/student-mini-rom-bank-b5628e65f0e54337/student_mini_cpu_rom_bank_20_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_21/student-mini-rom-bank-5434aba49c80826f/student_mini_cpu_rom_bank_21_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_22/student-mini-rom-bank-b57d4acc07115477/student_mini_cpu_rom_bank_22_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_23/student-mini-rom-bank-dadccb5099bbcdda/student_mini_cpu_rom_bank_23_typ.lib /home/soclab/src/orfs-clean-aabf2a/flow/results/sky130hd/student_mini_cpu_rom_bank_24/student-mini-rom-bank-18e59761794f181f/student_mini_cpu_rom_bank_24_typ.lib
+16:export MACRO_PLACEMENT_TCL = /mnt/c/Users/admin/Downloads/open-soc-ai-labs/build/student-mini/cpu-top-physical-config/f6033baf7f88e18d4a056e05dcb1d45bcad229217832d46c5b8195404d8d48c7/macro-placement.tcl
+======== v2 CPU image dirs
+assemble-probe.log
+assemble-probe2.log
+assemble-v4b.log
+combined-cpu-v2
+console-probe.log
+console-probe2.log
+console-v4b.log
+cpu-accel-soc
+cpu1000-soc
+gate-rtl-diag
+gate-rtl-w1
+gate-rtl-w1nt
+gpu
+gpu-activity-rtl
+gpu-boundary
+gpu-functional
+gpu-macro-boundary
+gpu-opt
+gpu-platform-rtl
+gpu-timing-boundary
+hashes-probe.log
+hashes-probe2.log
+hashes-v4b.log
+input-images
+libshim
+native-cpu
+native-gpu
+native-gpu-first
+native-gpu-rtl
+native-image
+native-image-local
+native-nano
+selected-native-image
+shim32
+vectors
+wp5-assemble.log
+wp5-cand-console.log
+wp5-hashes.log
+======== native-image-local manifest tokens
+question 今天会下雨吗？ prompt_tokens [1, 2, 18, 51, 21, 11, 107, 36, 111, 3] image_sha256 2b9df4e33f76f4b72ebf4898ed5fab4bb4f126daa804f4c3ef1a18218100cae4
+======== v2 script baselines/nano build part
+                        continue
+                    if line is None:
+                        break
+                    log.write(line)
+                    if line == 'STUDENT_CPU_COMPLETE count=1000\n':
+                        baseline_complete = True
+                    if line.startswith('STUDENT_NATIVE_CPU_COMPLETE '):
+                        native_complete = True
+                    if baseline_complete and native_complete:
+                        complete = True
+                        break
+            if not complete:
+                raise RuntimeError('missing baseline or native CPU completion marker')
+            if any(sha(Path(p)) != digest for p, digest in bindings.items()):
+                raise ValueError('source changed during target execution')
+            result.update(target_run_complete=True, baseline_count=1000, same_rom_baseline_and_nano=True,
+                reason='Actual target transcript collected; independent token/state join, quality, physical and release gates remain separate')
+    except Exception as error:
+        result['reason'] = f'{type(error).__name__}: {error}'
+    finally:
+        if child and child.poll() is None:
+            try:
+                os.killpg(child.pid, signal.SIGTERM)
+            except ProcessLookupError:
+                pass
+            try:
+                child.wait(timeout=5)
+            except subprocess.TimeoutExpired:
+                pass
+            try:
+                os.killpg(child.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
+            child.wait(timeout=5)
+        fcntl.flock(lock, fcntl.LOCK_UN)
+        lock.close()
+        signal.signal(signal.SIGTERM, previous)
+        result['elapsed_seconds'] = time.monotonic()-started
+        heartbeat('TARGET_TRANSCRIPT_READY' if result['target_run_complete'] else 'HOLD')
+        files = [p for p in work.iterdir() if p.is_file()]
+        files += [work/'soc/software/bios/bios.bin', work/'soc/gateware/obj_dir/Vsim',
+                  work/'soc/gateware/sim.v', work/'soc/csr.csv']
+        files += list((work/'soc/gateware').glob('*.init'))
+        files += [work/'soc/gateware/build_sim.sh']
+        result['artifacts'] = {p.relative_to(work).as_posix(): sha(p) for p in files if p.is_file()}
+        (work/'completion.json').write_text(json.dumps(result, indent=2)+'\n')
+        print(json.dumps(dict(work=str(work), complete=result['target_run_complete'], reason=result['reason'])), flush=True)
+    return 0 if result['target_run_complete'] else 1
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

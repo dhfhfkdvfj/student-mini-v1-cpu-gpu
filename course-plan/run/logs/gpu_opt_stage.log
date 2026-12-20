@@ -1,0 +1,10 @@
+wrote /mnt/c/1/course-plan/run/wp5-gpu/student_mini_opt.cu 17235 -> 22312
+build ok (optimized kernel)
+ord=0 complete=0 PERF: instrs=0, cycles=0
+
+ord=300 complete=0 PERF: instrs=0, cycles=0
+
+ord=620 complete=0 PERF: instrs=0, cycles=0
+
+ord=900 complete=0 PERF: instrs=0, cycles=0
+

@@ -1,0 +1,33 @@
+{
+  "runs": 3000,
+  "ordinals": 1000,
+  "frozen_vectors": 1000,
+  "status_counts": {
+    "PASS": 1000,
+    "FAIL": 0
+  },
+  "failures": [],
+  "device_faults": 30,
+  "cycles_per_operator": {
+    "p1": 33261451,
+    "p2": 40562415,
+    "p3": 90312917
+  },
+  "frozen_cycles_per_operator": {
+    "p1": 36922392.0,
+    "p2": 43984627.0,
+    "p3": 98464821.0
+  },
+  "ratio_over_frozen": {
+    "p1": 0.900848,
+    "p2": 0.922195,
+    "p3": 0.91721
+  },
+  "geomean_over_frozen": 0.913372,
+  "total_cycles": 164136783,
+  "total_instructions": 15888451,
+  "assembled_counts": {
+    "PASS": 1000,
+    "FAIL": 0
+  }
+}
