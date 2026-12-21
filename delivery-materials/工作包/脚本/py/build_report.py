@@ -11,8 +11,8 @@ import re
 import sys
 from datetime import datetime, timezone
 
-ROOT = '/mnt/c/1/course-plan'
-RUN = os.path.join(ROOT, 'run')
+ROOT = os.environ.get('CP_ROOT', '/mnt/c/1/course-plan')
+RUN = os.environ.get('CP_RUN', os.path.join(ROOT, 'run'))
 D = json.load(open(os.path.join(RUN, 'report/data.json')))
 OUT = os.path.join(RUN, 'report/report.html')
 
@@ -80,6 +80,63 @@ def _score_v9_section():
     d2 = CM.get('D_2_cpu_netlist', {})
     a35 = CM.get('A3_5_cpu', {})
     a32 = CM.get('A3_2_openq', {})
+    d4c = CM.get('D_4_cpu', {})
+    g4c = d4c.get('geomean_speedup', {})
+    d4g = CM.get('D_4_gpu', {})
+    d5 = CM.get('D_5_detail', {})
+    d5c = d5.get('cpu', {})
+    d5r = d5.get('reasons', {})
+    sz = d5c.get('rtl_o2_vs_os', {})
+    so = d5c.get('rtl_opt_src_vs_os', {})
+    sn = d5c.get('netlist_post_vs_pre', {})
+    d4_html = (
+        '<h3 id="d4">D.4 小模型变快（NanoChat 首 token / 每 token / 整会话）与主指标</h3>\n'
+        '<p class="lead"><b>改动前选定的主指标 = P3（加速器算子三段路径）逐题几何加速比</b>；'
+        'P1/P2 只作为不回归约束与代价披露项，不充当主指标。D.4 的小模型指标按清单计 12 道 Nano 会话：'
+        '首 token、每 token、整会话三项几何加速比（-Os→-O2+展开/剥离），均要求 token 与期望一致。</p>\n'
+        + table(['平台', '首 token 几何', '每 token 几何', '整会话几何', '总周期（前→后）', 'token 一致'], [
+            ['CPU（12 题，CPU RTL/Nano + BIOS 编译档位）',
+             f"{g4c.get('first_token', 0):.4f}×", f"{g4c.get('per_token', 0):.4f}×",
+             f"{g4c.get('session', 0):.4f}×",
+             f"{d4c.get('os', {}).get('sess_sum', 0):,} → {d4c.get('o2b', {}).get('sess_sum', 0):,} 拍",
+             f"{d4c.get('tokens_match', 0)}/12"],
+            ['GPU（12 题，RTL rtlsim；SimX 只作边界）',
+             f"{d4g.get('first_token_geo', 0):.4f}×", f"{d4g.get('per_token_geo', 0):.4f}×",
+             f"{d4g.get('geo', 0):.4f}×",
+             f"{d4g.get('total_base', 0):,} → {d4g.get('total_arm', 0):,} 拍",
+             f"{d4g.get('bit_exact', 0)}/12"],
+        ]) +
+        f'\n<p class="lead">CPU 三项目标值：<b>首 token 1.3621×、每 token 1.3942×、整会话 1.3794×</b>'
+        f'（-Os 86,710,929 → -O2b 62,829,569 拍；12/12 token 与期望逐位一致）。'
+        f'证据：<code>run/dist/checklist_metrics.json</code> 的 <code>D_4_cpu</code>/<code>D_4_gpu</code>、'
+        f'<code>run/logs/cpuonly-os.log</code>、<code>run/logs/nano12_*.out</code>。</p>\n'
+        '<h3 id="d5">D.5 代价与变慢明细</h3>\n'
+        '<p class="lead">三项代价都逐题核过并写入；变慢题按“题数 / 最差幅度 / 平均指令与取指变化 / 原因”四要素披露，'
+        '不隐藏负结果。数字来自 <code>run/dist/slowdowns_detail.json</code> 与 '
+        '<code>run/dist/checklist_metrics.json</code> 的 <code>D_5_detail</code>。</p>\n'
+        + table(['臂', '变慢题数', '最差变慢', '平均指令变化', '平均取指字节变化', '按阶段几何', '原因（摘要）'], [
+            ['CPU RTL -O2 vs -Os', str(sz.get('slower_cases', 84)),
+             f"ord {sz.get('worst', {}).get('ordinal', 78)} +{sz.get('worst', {}).get('ratio', 1.1275) * 100 - 100:.2f}%",
+             f"{sz.get('avg_instr_delta', -1120.3):.1f}", f"+{sz.get('avg_ibus_delta', 4399.2):.1f}",
+             'p1 1.079 / p2 1.395 / p3 1.147×', d5r.get('rtl_o2_vs_os', '')],
+            ['CPU RTL opt-src vs -Os', str(so.get('slower_cases', 168)),
+             f"ord {so.get('worst', {}).get('ordinal', 958)} +{so.get('worst', {}).get('ratio', 1.11776) * 100 - 100:.2f}%",
+             f"{so.get('avg_instr_delta', -57.1):.1f}", f"+{so.get('avg_ibus_delta', 603.4):.1f}",
+             'p1 1.084 / p2 1.341 / p3 1.003×', d5r.get('rtl_opt_src_vs_os', '')],
+            ['CPU 布线后网表 post vs pre', str(sn.get('slower_cases', 354)),
+             f"ord 759 +{sn.get('worst', {}).get('ratio', 1.11565) * 100 - 100:.2f}%",
+             f"{sn.get('avg_instr_delta', -116.4):.1f}", f"+{sn.get('avg_ibus_delta', 3575.1):.1f}",
+             'p1 1.204 / p2 1.490 / p3 0.969×', d5r.get('netlist_post_vs_pre', '')],
+            ['GPU RTL fault 臂', '0', '—（最小加速 1.0220×）', '—', '—', 'p1 1.082 / p2 1.200 / p3 1.461×',
+             d5r.get('gpu', '')],
+            ['GPU 门级 base/opt', '0', '—', '—', '—', '1000/1000 无变慢',
+             'gate-rtl-w1nt 1000/1000；总周期 203,687,457 → 146,119,916 拍'],
+        ]) +
+        '\n<p class="lead"><b>面积 / 功耗 / 访存流量</b>：CPU 交付版面积 8.52 mm²、vectorless 功耗 1.30 W'
+        '（块级真实 SAIF 11.4 mW / 16.2 mW）、总线 0.53 B/拍；GPU 面积与功耗按 <code>§gpu</code>、<code>§power</code>、'
+        '<code>§traffic</code> 逐项列出。完整数值与逐题清单见 <code>D_5_detail</code> 与 '
+        '<code>run/dist/slowdowns_detail.json</code>。</p>\n'
+    )
     return ('<section id="score">\n<h2>评分自评（《清单-个人-设计与分析》v9，100 分制）</h2>\n'
             '<p class="lead">最终评分以 <code>run/清单个人-自评-v9.md</code> 与 <code>run/dist/checklist_metrics.json</code> 为准；'
             '下表为 v9 终评；route A 专用评分框架（<code>run/py/score_project.py</code>）只作为早期子集口径保留，不再作为交付结论。</p>\n'
@@ -97,6 +154,7 @@ def _score_v9_section():
             '\n<div class="note">本表所有数字可在 <code>run/py/checklist_metrics.py</code> + <code>run/py/checklist_metrics_v9.py</code> 复算；'
             '原始证据路径与 SHA-256 记录在 <code>run/dist/checklist_metrics.json</code>。route A 旧评分框架与四格读法差异作为历史记录保留在自评 v7–v8 文档中，已在 v9 用两平台实际测量消除。</div>\n'
             + '<div class="note"><b>D.5 代价与变慢明细</b>：' + str(CM.get('D_5', '')) + '</div>\n'
+            + d4_html +
             '</section>')
 
 # ---------------- 整芯片签核（CPU SoC + GPU，G1–G14） ----------------
@@ -243,7 +301,7 @@ import json as _json
 OUT_N = {}
 for _op in OPS:
     OUT_N[_op] = 0
-for _line in open('/mnt/c/1/course-plan/run/wp3-p3/vectors.jsonl', encoding='utf-8'):
+for _line in open(os.path.join(RUN, 'wp3-p3/vectors.jsonl'), encoding='utf-8'):
     _v = _json.loads(_line)
     if _v['golden'].get('output_bits'):
         OUT_N[_v['case']['operator']] += 1
@@ -566,7 +624,7 @@ def _b2_section():
 def _gnano_section():
     import json as _j
     from pathlib import Path as _P
-    L = _P('/mnt/c/1/course-plan/run/logs')
+    L = _P(RUN + '/logs')
 
     def load(pp):
         try:
@@ -667,7 +725,7 @@ def _gnano_section():
 def _gate_section():
     import json as _j, math as _m
     from pathlib import Path as _P
-    L = _P('/mnt/c/1/course-plan/run/logs')
+    L = _P(RUN + '/logs')
     def load(pp):
         try:
             return _j.loads(pp.read_text())
@@ -721,7 +779,7 @@ def _gate_section():
 def _c_section():
     import json as _json
     from pathlib import Path as _P
-    logs = _P('/mnt/c/1/course-plan/run/logs')
+    logs = _P(RUN + '/logs')
     pred = {
         'g1': ('+4% ~ +10%', '+6% ~ +15%', 'silu 每 j 一次 noinline optnone 调用；P1/P2 update/merge 每次 rne_shift 调 noinline 幅度函数'),
         'g2': ('+4% ~ +12%', '+2% ~ +8%', '去掉 per-call 浮点位校验 / 重复读取 / real()；fast 版仍有一次 64 位乘与除法'),

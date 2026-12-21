@@ -156,7 +156,7 @@ def main():
         add(STAGE, src, arc, plan, skipped)
     for name in ['checklist_ladder.json', 'checklist_a1_2.json', 'checklist_a2_rtl.json', 'checklist_a2_rtl_arms.json', 'checklist_metrics.json',
                  'pin_compat.json', 'pin_compat_full.json', 'sta_two_engines.json', 'gpu_fullchip_sta.json', 'gds_lvs.json',
-                 'openram_lib_repro.json', 'signoff_close.json', 'signoff_struct.json', 'signoff_power_check.json', 'power_vectorless_recheck.json', 'd2_gpu_gate.json', 'cpu_netlist_pre.json', 'cpu_netlist_post.json', 'gpu_netlist_pre.json', 'gpu_netlist_post.json', 'cpu_optbanks_signoff.json']:
+                 'openram_lib_repro.json', 'signoff_close.json', 'signoff_struct.json', 'signoff_power_check.json', 'power_vectorless_recheck.json', 'd2_gpu_gate.json', 'slowdowns_detail.json', 'cpu_netlist_pre.json', 'cpu_netlist_post.json', 'gpu_netlist_pre.json', 'gpu_netlist_post.json', 'cpu_optbanks_signoff.json']:
         add(STAGE, DIST / name, f'04-结果数据/清单与审计/{name}', plan, skipped)
     for name in ['nanogpu_rtl12_os.json', 'nanogpu_rtl12_o2b.json', 'nanogpu_first12_os.json', 'nanogpu_first12_o2b.json',
                  'nanogpu_rtltry.json', 'nanogpu_openq_simx.json', 'nanogpu_openq_gate.json',
@@ -189,7 +189,7 @@ def main():
     logs += ['chip_audit_cpu.json', 'chip_audit_gpu.json', 'chip_sta_summary.json', 'gpu_gate_1000.log',
              'quant_model.json', 'l6_coldstart.json', 'n7b_resume.log', 'klayout_gds.json', 'g8_sta.log',
              'nanogpu_openq_rtl.json', 'openq_cpu_console.json', 'ant_sim2.log',
-             'nanogpu_openq_gate.json', 'gds_stats.txt', 'structural_lvs.json']
+             'nanogpu_openq_gate.json', 'gds_stats.txt', 'structural_lvs.json', 'b1_elmore.json', 'b1_logic_effort.json']
     for name in logs:
         add(STAGE, RUN / 'logs' / name, f'05-日志/{name}', plan, skipped)
     for pat in ('nanogpu_rtl12_*.log', 'nanogpu_first12_*.log', 'gpu_abl_build_*.log', 'nano12*.out', 'nanogpu_first12_*.json'):

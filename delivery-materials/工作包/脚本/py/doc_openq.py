@@ -13,7 +13,7 @@ import os
 import re
 import shutil
 
-R = '/mnt/c/1/course-plan/run'
+R = os.environ.get('CP_RUN', '/mnt/c/1/course-plan/run')
 
 
 def sha(p):

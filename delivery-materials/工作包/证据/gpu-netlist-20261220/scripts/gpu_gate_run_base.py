@@ -19,7 +19,7 @@ from scripts.assemble_student_mini_gpu_counters import PERF
 W = SRC / 'build/student-mini/gate-rtl-w1nt'
 HOST = SRC / 'build/student-mini/gpu-platform-rtl/206dede404dc431be6fe7a78a57a25213f243a3ae5d9f2895229ffeecc670d2e/student_mini'
 INP = SRC / 'build/student-mini/input-images/6d29f203b897980ecf46f3c99525d3bb582298ca32fe597e0dd95bc24e5df94a/inputs.bin'
-RTL_JSON = Path('/mnt/c/1/course-plan/run/gpu-fault-base-results.json')
+RTL_JSON = Path(os.environ.get('CP_RUN', '/mnt/c/1/course-plan/run')) / 'gpu-fault-base-results.json'
 OUT = Path('/home/h18/sta-tmp/gate-gpu-base-1000')
 STATUS_LINE = re.compile(r'^STUDENT_GPU_DEVICE_STATUS fault=([01]) busy=([01])$')
 STATUS = {0:'OK',1:'BAD_DESCRIPTOR',2:'BAD_LENGTH',3:'BAD_PAGE',4:'NUMERIC_ERROR',5:'BUS_ERROR',6:'UNSUPPORTED_BUS_INJECTION'}

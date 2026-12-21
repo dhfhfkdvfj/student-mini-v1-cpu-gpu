@@ -27,11 +27,12 @@ import os
 import re
 import time
 
-ROOT = "/mnt/c/1/course-plan"
-PHYS = "/home/h18/course/student-mini-v1-cpu-gpu/physical"
-SIG = os.path.join(ROOT, "run/logs/signoff")
-AUDIT = os.path.join(ROOT, "run/logs")
-OUT = os.path.join(ROOT, "run/physical-signoff")
+ROOT = os.environ.get("CP_ROOT", "/mnt/c/1/course-plan")
+PHYS = os.environ.get("CP_PHYS", "/home/h18/course/student-mini-v1-cpu-gpu/physical")
+RUN = os.environ.get("CP_RUN", os.path.join(ROOT, "run"))
+SIG = os.path.join(RUN, "logs/signoff")
+AUDIT = os.path.join(RUN, "logs")
+OUT = os.path.join(RUN, "physical-signoff")
 STAMP = time.strftime("%Y-%m-%dT%H:%M:%S%z")
 
 def f4(x, n=4):
@@ -486,7 +487,7 @@ def main():
     fullchip_repro = dict(fullchip_stub)
     fullchip_repro.update(fullchip_real or {})
     cpu_top_real = jload(os.path.join(SIG, "sta_cpu_top_real.json"), {}) or {}
-    power_recheck = jload(os.path.join(ROOT, "run/dist/power_vectorless_recheck.json"), {}) or {}
+    power_recheck = jload(os.path.join(RUN, "dist/power_vectorless_recheck.json"), {}) or {}
     if power_recheck:
         for c in ("cpu", "gpu"):
             if (power_recheck.get(c) or {}).get("power_total_w"):

@@ -1,7 +1,7 @@
 set -e
 W=/home/h18/sta-tmp/cpu-netlist-opt
 S=/home/h18/course/student-mini-v1-cpu-gpu/sources
-V=/mnt/c/1/course-plan/run/wp5-cpu
+V="${CP_RUN:-/mnt/c/1/course-plan/run}/wp5-cpu"
 echo "=== starting verilator (opt netlist) ==="
 verilator --cc --exe --build --timing -j 4 -O2 \
   --top-module cpu_boundary_replay -Wno-fatal \

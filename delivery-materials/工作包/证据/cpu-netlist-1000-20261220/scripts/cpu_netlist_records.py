@@ -5,9 +5,10 @@ Inputs : STUDENT_CPU lines (Verilator netlist co-sim) + optional nano token line
 Golden : run/wp3-p3/vectors.jsonl (status + output_bits).
 Outputs: JSON with records (PASS/FAIL), counts, cycles, nano tokens.
 """
+import os
 import argparse, json, re, sys
 from pathlib import Path
-sys.path.insert(0, '/mnt/c/1/course-plan/run/py')
+sys.path.insert(0, os.environ.get('CP_RUN', '/mnt/c/1/course-plan/run') + '/py')
 import a2_rtl_arms as A
 
 ap = argparse.ArgumentParser()

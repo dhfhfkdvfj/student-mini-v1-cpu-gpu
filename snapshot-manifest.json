@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2026-12-20T20:27:46Z",
+  "snapshot_utc": "2026-12-21T04:06:56Z",
   "snapshot_local": "2026-12-21 Asia/Shanghai",
   "source": {
     "report_workspace": "C:\\1\\student-mini-v1-cpu-gpu",
@@ -10,14 +10,14 @@
     "report/student-mini-frontend-optimization-report-v1.1.pdf": "a8180d1404bafb8c71ce2f8083c02bc6107d07ee60a037e45a150c4522ebcda1",
     "report/report-v1.1.md": "41d8bf9dc22c09c9f9e8e1cd741b55a03509db7aea0ba623f8d0b1e988dc26b2",
     "report/group-post-text-v1.1.md": "2a73f7a8128b91f616a45295f97e7504d55cc8f85fa3c2aeb7b85acd1177f22a",
-    "final-delivery/03-最终提交包/submission-final.zip": "b5bf8bb823926f21f0b8defc86216a4ddf4f842ce3cf8d6591390839f718b494",
+    "final-delivery/03-最终提交包/submission-final.zip": "a506012efae1ac6e56dc4554b6eef734ce55382c5872737b25296388ebc73232",
     "final-delivery/01-报告与评分/清单个人-自评-v8.md": "4fa5994ae38b8c79cc204f00cf2f9231c898249f968ca84a80eae93ad36f52f7",
     "final-delivery/01-报告与评分/report.pdf": "7ad10dcc1c19d34189cb6143d3e3fbbd6edefc5b0f03655d04e0142c6bd20993",
     "final-delivery/04-核心数据/gate-gpu-opt-results.json": "7c0642b45930666fcb6c7cf3f3833f88947e76765ad02b5a880881d3627254ce",
     "final-delivery/04-核心数据/d2_gpu_gate.json": "f72c176554b22cbd3fc75c5c50ede17d24e9a089f76fb511a178afdddef0b61c",
     "final-delivery/04-核心数据/openram_lib_repro.json": "aa4077c7f16c6b292ae2297f56b8d0d9c37c0af5e78d45c62068b81f1a2a83f0",
     "final-delivery/04-核心数据/gds_lvs.json": "f66531ea7eb347d1f458246682d45c52ebb2dc943d084b328636a00e0b5fb552",
-    "final-delivery/01-报告与评分/清单个人-自评-v9.md": "1b21c1b357175ca2b761d765005975776ec463597e6fb54fe74e5bc5ed9e0ad4",
+    "final-delivery/01-报告与评分/清单个人-自评-v9.md": "3fa334d246a48a853b7d051661bfc058797785e00461efdd9e214b813c3a4123",
     "final-delivery/05-文档/CPU布线后网表1000题与A3.5-CPU复现.md": "f6ae762eaf8ad2afba5794d1fe3c4c9b77d2328739016b043e3f4104e04ab332",
     "final-delivery/04-核心数据/cpu_netlist_pre.json": "30341b7e6c76ad59c0bae184a401c8a1d66ed2bb48c8b9f0d4c7b84279919001",
     "final-delivery/04-核心数据/cpu_netlist_post.json": "abd24dd1c2945b5a4a9b974326168cb4a788ef1b203aa43cbd9db2316068bb54",
@@ -25,21 +25,22 @@
     "final-delivery/04-核心数据/gpu_netlist_post.json": "1b77bf754deab4b9af527677094fbe3b16ad915dd1bbf12e60eb90b7535b1457",
     "final-delivery/04-核心数据/cpu_optbanks_signoff.json": "71ebf5f885657eca8caaf50775a14e973a36f20d7cadc4b428251833f223dd72",
     "final-delivery/04-核心数据/gate-gpu-base-results.json": "8a14e7e1f387786edff3addb2bc9621d84e7495cb13dc5b47504c4ffe06a7f7a",
-    "final-delivery/01-报告与评分/checklist_metrics.json": "99e6cd495e62c8b9a1e9e8e3dd314a8f80cd8a8dca10f5d48fa919abefbfe7a1",
-    "final-delivery/01-报告与评分/report.html": "86a3ad74f6116e9bd716197114f02f78727b13cfebe4a0e0baab0aad00cb662a",
-    "final-delivery/01-报告与评分/release.json": "76c40751c6aac3521d833dbcf01fff5bb4a1321a0a3dc89d899c86b494c81e45",
-    "final-delivery/05-文档/复现说明-第三方.md": "bbf58bdf4d31ecfbad6444baab82355bb3becb072dbb417fbcae2321f0d9b969",
-    "final-delivery/05-文档/版本绑定表.md": "2067a8b91573ecf7258564d0e532f2d698d20048263160cd7c271f41e9bcdca1",
-    "final-delivery/00-一键复现/oneclick-repro.sh": "1fb66cc468f19aa06a507219a879e168fcc515e4fbc086e462ab9a1c3c810b91",
+    "final-delivery/01-报告与评分/checklist_metrics.json": "d15574bb3b98382c9cbe1978bff442316500dc6131bc58eb132fcb1427d01f5d",
+    "final-delivery/01-报告与评分/report.html": "42ddcdbf6a306b5e7e86873c0e6e49040cfa63297ca7bd9c486c07cb582ba14d",
+    "final-delivery/01-报告与评分/release.json": "cdbf572258bc765ddd1398131c2abb4e85462af4f1bd41198e8e77276e916341",
+    "final-delivery/05-文档/复现说明-第三方.md": "a2e502bfa32fcd774d48b992cb0c62034709f5eed3114dcf1f4e4087b0f20229",
+    "final-delivery/05-文档/版本绑定表.md": "d82c5001ff89ed9b9010a0feed578cf4d4b281529606741ff33e80fdd081201e",
+    "final-delivery/00-一键复现/oneclick-repro.sh": "484a1ad0b5a51c8e43ecb39c6ad71c838178961c7eee39c312f7df2d793bd3c0",
     "final-delivery/06-课程包依赖/SPEC.json": "d7b8ee7fb1d1f985ab144c9b0207a226d3e4d5b3cef52f9d7924707dfe579e20",
     "delivery-materials/报告.pdf": "7ad10dcc1c19d34189cb6143d3e3fbbd6edefc5b0f03655d04e0142c6bd20993",
-    "delivery-materials/工作包.zip": "166579704a88491f4b95ef4f0cf5c638182ca80d75ae8992f56a346250964867",
-    "delivery-materials/SHA256SUMS.txt": "61b820d27b8c8f1b79b8b097f2869abbdbc4ded68f04c9109c9e6931a29f39c0",
-    "delivery-materials/README.md": "a0b7b1fa5f364b95752c8e53386541a50738f38fc6fc1f59f6ae72810013324f"
+    "delivery-materials/工作包.zip": "9b61d9612e575cc2882e6c31e85ea98d95f05dc38302f950d85e617851289267",
+    "delivery-materials/SHA256SUMS.txt": "3f4d9458480012fc105605553099e3e2e499b1d87f87f6697745d4b36268b037",
+    "delivery-materials/README.md": "5a36b0ba99b4cd73746a0f8a267fdeaf25da7f2824de5b7a28009478241f09fe",
+    "final-delivery/02-证据与索引/evidence-index.html": "17d9c23786894701718e895c65d65b4e884911bdca7c0bc77f89f3c4fbc5a1fe"
   },
   "final_delivery": {
     "files": 163,
-    "bytes": 121715433
+    "bytes": 145151937
   },
   "self_score": 100.0,
   "self_score_note": "v9（2026-12-20）：A2 四格×两平台 1000/1000 系数 1.0、A3.5 CPU 网表 11 token=RTL、D.2 CPU 网表 1000/1000",
@@ -55,7 +56,8 @@
     "gitattributes_note": "course-plan/**、course-package/**、extras/** 设为 -text，逐字节保存（不归一化换行）"
   },
   "delivery_materials": {
-    "files": 3817,
-    "bytes": 199589273
-  }
+    "files": 3850,
+    "bytes": 256333710
+  },
+  "assessment": "100.0/100 (v9)"
 }

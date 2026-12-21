@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Convert GPU gate-level result rows into checklist-compatible 1000-case records."""
+import os
 import argparse, json, pathlib
 
 ap = argparse.ArgumentParser()

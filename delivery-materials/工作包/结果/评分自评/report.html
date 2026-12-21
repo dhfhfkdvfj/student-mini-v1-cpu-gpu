@@ -41,7 +41,7 @@ code { background:#f1f5f9; padding:1px 5px; border-radius:4px; font-size:12.5px;
 footer { color:var(--muted); font-size:12px; text-align:center; padding:20px; }
 </style></head><body>
 <header><div class="t">student-mini 交付报告 · route A（CPU + 专用加速器）+ route B（VexRiscv CPU + Vortex GPU 小模型）</div>
-<div class="s">生成 2026-12-20 20:09 UTC · 单文件 · 所有数字可回溯到 工作包/ 下证据</div></header>
+<div class="s">生成 2026-12-21 03:46 UTC · 单文件 · 所有数字可回溯到 工作包/ 下证据</div></header>
 <nav>
 <a href="#overview">概览</a><a href="#route">赛道</a><a href="#timeline">时间线</a><a href="#matrix">1000 题矩阵</a>
 <a href="#kpi">KPI</a><a href="#quant">量化模型</a><a href="#b1">B1 手算</a><a href="#b2">B2 取舍</a><a href="#b3">B3 时序方程</a><a href="#c">C 理解</a><a href="#gate">GPU 门级</a><a href="#spec">SPEC</a><a href="#correct">正确性四格</a><a href="#nano">Nano</a>
@@ -880,7 +880,39 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
 <tr><td><b>合计</b></td><td></td><td><b>100</b></td><td><b>100.0</b></td><td>A3.5 CPU token 相等：True（67/69/84/97/90/56/71/51/82/8/4）；A3.2 开放问题：q_name, q_weather 已在 CPU RTL 与 GPU RTL 跑通</td></tr>
 </tbody></table>
 <div class="note">本表所有数字可在 <code>工作包/脚本/py/checklist_metrics.py</code> + <code>工作包/脚本/py/checklist_metrics_v9.py</code> 复算；原始证据路径与 SHA-256 记录在 <code>工作包/结果/清单与审计/checklist_metrics.json</code>。route A 旧评分框架与四格读法差异作为历史记录保留在自评 v7–v8 文档中，已在 v9 用两平台实际测量消除。</div>
-<div class="note"><b>D.5 代价与变慢明细</b>：report §power/§traffic/§opt：CPU 交付版面积 8.52 mm²、vectorless 1.30 W（SAIF 块 11.4/16.2 mW）、总线 0.53 B/拍；变慢题实测：RTL -O2 84 题（最差 +12.76%，ordinal 78）、opt-src 168 题（最差 +11.78%，ordinal 958）、布线后网表 354 题（最差 +11.57%，ordinal 759；p1/p2/p3 逐题几何 1.204/1.490/0.969×）；GPU 象限面积/功耗数据与访存字节已列，GPU RTL fault 臂 1000 题逐题 min ratio 1.0220（变慢 0 题），门级 base/opt 1000/1000 无变慢；明细见 report §power/§traffic 与 工作包/结果/清单与审计/checklist_metrics.json 的 D_cpu/D_gpu/D_2_cpu_netlist</div>
+<div class="note"><b>D.5 代价与变慢明细</b>：report §power/§traffic/§opt：CPU 交付版面积 8.52 mm²、vectorless 1.30 W（SAIF 块 11.4/16.2 mW）、总线 0.53 B/拍；变慢题实测：RTL -O2 84 题（最差 +12.76%，ordinal 78）、opt-src 168 题（最差 +11.78%，ordinal 958）、布线后网表 354 题（最差 +11.57%，ordinal 759；p1/p2/p3 逐题几何 1.204/1.490/0.969×）；GPU 象限面积/功耗数据与访存字节已列，GPU RTL fault 臂 1000 题逐题 min ratio 1.0220（变慢 0 题），门级 base/opt 1000/1000 无变慢；明细见 report §power/§traffic/§D.5 与 工作包/结果/清单与审计/checklist_metrics.json 的 D_cpu/D_gpu/D_2_cpu_netlist/D_5_detail</div>
+<h3 id="d4">D.4 小模型变快（NanoChat 首 token / 每 token / 整会话）与主指标</h3>
+<p class="lead"><b>改动前选定的主指标 = P3（加速器算子三段路径）逐题几何加速比</b>；P1/P2 只作为不回归约束与代价披露项，不充当主指标。D.4 的小模型指标按清单计 12 道 Nano 会话：首 token、每 token、整会话三项几何加速比（-Os→-O2+展开/剥离），均要求 token 与期望一致。</p>
+<table class="t"><thead><tr>
+<th>平台</th>
+<th>首 token 几何</th>
+<th>每 token 几何</th>
+<th>整会话几何</th>
+<th>总周期（前→后）</th>
+<th>token 一致</th>
+</tr></thead><tbody>
+<tr><td>CPU（12 题，CPU RTL/Nano + BIOS 编译档位）</td><td>1.3621×</td><td>1.3942×</td><td>1.3794×</td><td>86,710,929 → 62,829,569 拍</td><td>12/12</td></tr>
+<tr><td>GPU（12 题，RTL rtlsim；SimX 只作边界）</td><td>1.0389×</td><td>1.0885×</td><td>1.0657×</td><td>149,378,352 → 140,015,487 拍</td><td>12/12</td></tr>
+</tbody></table>
+<p class="lead">CPU 三项目标值：<b>首 token 1.3621×、每 token 1.3942×、整会话 1.3794×</b>（-Os 86,710,929 → -O2b 62,829,569 拍；12/12 token 与期望逐位一致）。证据：<code>工作包/结果/清单与审计/checklist_metrics.json</code> 的 <code>D_4_cpu</code>/<code>D_4_gpu</code>、<code>工作包/日志/cpuonly-os.log</code>、<code>工作包/日志/nano12_*.out</code>。</p>
+<h3 id="d5">D.5 代价与变慢明细</h3>
+<p class="lead">三项代价都逐题核过并写入；变慢题按“题数 / 最差幅度 / 平均指令与取指变化 / 原因”四要素披露，不隐藏负结果。数字来自 <code>工作包/结果/清单与审计/slowdowns_detail.json</code> 与 <code>工作包/结果/清单与审计/checklist_metrics.json</code> 的 <code>D_5_detail</code>。</p>
+<table class="t"><thead><tr>
+<th>臂</th>
+<th>变慢题数</th>
+<th>最差变慢</th>
+<th>平均指令变化</th>
+<th>平均取指字节变化</th>
+<th>按阶段几何</th>
+<th>原因（摘要）</th>
+</tr></thead><tbody>
+<tr><td>CPU RTL -O2 vs -Os</td><td>84</td><td>ord 78 +12.75%</td><td>-1120.3</td><td>+4399.2</td><td>p1 1.079 / p2 1.395 / p3 1.147×</td><td>84 题变慢集中在 P1（57）与短路径场景（minimum 19、dma-error 18、score-tie 10、topk-exceeds-length 10、route-zero 9）；84/84 题指令数更少（平均 -1,120），但 ibus_bytes 平均 +4,399，即 -O2/-O3 内联与循环展开把热路径代码放大，I-cache 行填充与取指流量增加，短路径题上取指开销超过指令数节省；P2 长计算题仍 1.395x，故总体几何 1.201x。</td></tr>
+<tr><td>CPU RTL opt-src vs -Os</td><td>168</td><td>ord 958 +11.78%</td><td>-57.1</td><td>+603.4</td><td>p1 1.084 / p2 1.341 / p3 1.003×</td><td>168 题变慢（P1 48/P2 39/P3 81）；慢题指令数几乎不变（平均 -57，且 41 题指令更少），但 166/168 题 ibus_bytes 上升（平均 +603）、dbus 基本不变。rne_shift 只替换量化/merge/scale_update 的舍入路径，不改变矩阵循环指令数；它改变了 -Os 固件布局（12,496→12,502 字）与 I-cache 行对齐，使短路径/早退题多取几行；P3 几何仅 1.003x，边界题翻转，总体几何 1.136x。</td></tr>
+<tr><td>CPU 布线后网表 post vs pre</td><td>354</td><td>ord 759 +11.57%</td><td>-116.4</td><td>+3575.1</td><td>p1 1.204 / p2 1.490 / p3 0.969×</td><td>354 题变慢（P1 47/P2 14/P3 293）；P3 几何 0.969x、P1/P2 仍 1.204x/1.490x。224/354 题指令更少（90 题持平），但 352/354 题 ibus_bytes 上升（平均 +3,575，dbus +97）；同一 P3 题（ordinal 759）RTL opt-src 与网表 post 指令数 52,693、ibus 51,968 相同，网表 post 为 123,764 拍而 RTL 110,637 拍（pre 110,934），说明 25 个重建 ROM bank 网表在取指响应上比原包 bank/RTL 模型多等待周期；P3 取指占比高、算法收益本身小，因此小幅取指等待即可让 293 道 P3 题变慢；1000/1000 仍逐位 PASS。</td></tr>
+<tr><td>GPU RTL fault 臂</td><td>0</td><td>—（最小加速 1.0220×）</td><td>—</td><td>—</td><td>p1 1.082 / p2 1.200 / p3 1.461×</td><td>GPU RTL fault 臂 1000 题 min ratio 1.0220（0 题变慢）；gate-rtl-w1nt base/opt 1000/1000 且无变慢题；面积/功耗/访存流量见 report §gpu/§power/§traffic。</td></tr>
+<tr><td>GPU 门级 base/opt</td><td>0</td><td>—</td><td>—</td><td>—</td><td>1000/1000 无变慢</td><td>gate-rtl-w1nt 1000/1000；总周期 203,687,457 → 146,119,916 拍</td></tr>
+</tbody></table>
+<p class="lead"><b>面积 / 功耗 / 访存流量</b>：CPU 交付版面积 8.52 mm²、vectorless 功耗 1.30 W（块级真实 SAIF 11.4 mW / 16.2 mW）、总线 0.53 B/拍；GPU 面积与功耗按 <code>§gpu</code>、<code>§power</code>、<code>§traffic</code> 逐项列出。完整数值与逐题清单见 <code>D_5_detail</code> 与 <code>工作包/结果/清单与审计/slowdowns_detail.json</code>。</p>
 </section>
 
 <section id="design">
@@ -959,7 +991,7 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
 <th>预期输出</th>
 <th>耗时</th>
 </tr></thead><tbody>
-<tr><td>环境与产物一致性</td><td><code>python3 工作包/脚本/py/release_gate.py verify</code></td><td><code>OK: 474 files match manifest-20261220T200000Z.json</code></td><td>5 s</td></tr>
+<tr><td>环境与产物一致性</td><td><code>python3 工作包/脚本/py/release_gate.py verify</code></td><td><code>OK: 474 files match manifest-20261221T033228Z.json</code></td><td>5 s</td></tr>
 <tr><td>全部结论复算</td><td><code>python3 工作包/脚本/py/recompute_all.py</code></td><td><code>复算：62/62 PASS</code></td><td>10 s</td></tr>
 <tr><td>1000 题正确性</td><td><code>python3 工作包/脚本/py/check_vs_golden.py</code></td><td>status 1000/1000、mismatch 0</td><td>20 s</td></tr>
 <tr><td>加速器 1000 题日志</td><td><code>工作包/结果/cpu/accel6-o3.log</code> 已随包交付</td><td>1000 行 ordinal；1.7033×（p3 4.6294×）</td><td>—</td></tr>
@@ -1015,6 +1047,6 @@ P1/P2 在小 shape 下直接走 CPU 原路径，仅当描述符满足门槛才 o
 <div class="note"><b>《清单-个人-设计与分析》48 行自评（v9，见 <code>工作包/文档/清单个人-自评-v9.md</code>）</b>：<b>100.0 / 100</b>（A 40 · B 20 · C 20 · D 20）；v9 2026-12-20 补齐：A2 四格×两平台（CPU/GPU 优化前/后 × RTL/布线后网表，8 臂各 1000/1000）系数 1.0 → 16/16；A3.5 CPU 布线后网表 11 token 与 RTL 相同；D.2 CPU 布线后网表 1000/1000（前 47,514,384 → 后 41,109,644 拍，1.1558×），25 个 ROM bank 重综合+重签核（DRC/天线 0、顶层 STA +0.1071/+0.2189）；详见 <code>工作包/结果/清单与审计/checklist_metrics.json</code>、<code>工作包/文档/CPU布线后网表1000题与A3.5-CPU复现.md</code>。</div>
 </section>
 
-<footer>student-mini 交付报告（route A + route B，清单 v9 100.0） · 单文件报告 · 生成于 2026-12-20 20:09 UTC ·
+<footer>student-mini 交付报告（route A + route B，清单 v9 100.0） · 单文件报告 · 生成于 2026-12-21 03:46 UTC ·
 所有数字与 <code>工作包/</code> 下证据一一对应；引用与贡献见 <code>工作包/文档/贡献与引用.md</code></footer>
 </main></body></html>

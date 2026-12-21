@@ -3,7 +3,7 @@
 # (student_mini_scalar.c rne_shift optimisation) and upstream default flags (-Os).
 set -u
 S=/home/h18/course/student-mini-v1-cpu-gpu/sources
-R=/mnt/c/1/course-plan
+R="${CP_ROOT:-/mnt/c/1/course-plan}"
 OUT=$R/run/logs
 MK1=$S/integration/litex/native_nano_bios/Makefile
 MK2=$S/integration/litex/combined_mini_bios_v2/Makefile

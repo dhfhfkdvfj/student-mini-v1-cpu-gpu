@@ -77,12 +77,12 @@
   "raw_evidence_sha256": {
    "run/logs/cpuonly-os.log": "3350474ed8e39282c07f80292221a2223ee9f099de227311cb026b2e1d4c5701",
    "run/logs/cpuonly-opt-src.log": "105e33bcebe40e3dfecfaea8cddfeb81c22d329d3d1a9d4d499338ce62607dab",
-   "run/dist/cpu_netlist_pre.json": "30341b7e6c76ad59c0bae184a401c8a1d66ed2bb48c8b9f0d4c7b84279919001",
-   "run/dist/cpu_netlist_post.json": "abd24dd1c2945b5a4a9b974326168cb4a788ef1b203aa43cbd9db2316068bb54",
-   "run/gpu-fault-base-results.json": "c6bac758bd2ca24dc208eee16f1d15a92dd4bfada750c926b293771d66b3b07a",
-   "run/gpu-fault-opt-results.json": "c2eb8b51c42f8221dd953ddb26f20dd297a2b75bf8d856354067ac171208a8b3",
-   "run/dist/gpu_netlist_pre.json": "eae2a90093ae9ad84f885d5d5f86b4c98678e8d90193943b4db444b36e640452",
-   "run/dist/gpu_netlist_post.json": "1b77bf754deab4b9af527677094fbe3b16ad915dd1bbf12e60eb90b7535b1457"
+   "run/dist/cpu_netlist_pre.json": "50fe801c76ef6d0f2b6abbe08c99093d9875751c206f1ee00c8eeee7a500768e",
+   "run/dist/cpu_netlist_post.json": "3df7fe8106710922b6915abf402aa50075ade402edce78c6d2a83910c55b1148",
+   "run/gpu-fault-base-results.json": "1dd9bcad3f66b23c11dc2b45f12932880b8ed0e436fcb74b9ce6d0178ccf3f1f",
+   "run/gpu-fault-opt-results.json": "1b1f80e94d623cebc45de8e6ea6d9bd7c00e29191d99caf9bf0fb7b328949758",
+   "run/dist/gpu_netlist_pre.json": "ed7cf28e774e97f3f8e4eea81d8abd497f4d89cf36f0d1c0cfe3b1a221bb0942",
+   "run/dist/gpu_netlist_post.json": "b666ab253cb840ef5f0f72de6f6294e7ab865f5d0e25e5a3fd9b1a6200551239"
   }
  },
  "A2_six_groups": {
@@ -881,7 +881,7 @@
   ]
  },
  "v8_note": "2026-12-18 清单 D.2 GPU 补齐：D 16→18，合计 90.2→92.2",
- "D_5": "report §power/§traffic/§opt：CPU 交付版面积 8.52 mm²、vectorless 1.30 W（SAIF 块 11.4/16.2 mW）、总线 0.53 B/拍；变慢题实测：RTL -O2 84 题（最差 +12.76%，ordinal 78）、opt-src 168 题（最差 +11.78%，ordinal 958）、布线后网表 354 题（最差 +11.57%，ordinal 759；p1/p2/p3 逐题几何 1.204/1.490/0.969×）；GPU 象限面积/功耗数据与访存字节已列，GPU RTL fault 臂 1000 题逐题 min ratio 1.0220（变慢 0 题），门级 base/opt 1000/1000 无变慢；明细见 report §power/§traffic 与 run/dist/checklist_metrics.json 的 D_cpu/D_gpu/D_2_cpu_netlist",
+ "D_5": "report §power/§traffic/§opt：CPU 交付版面积 8.52 mm²、vectorless 1.30 W（SAIF 块 11.4/16.2 mW）、总线 0.53 B/拍；变慢题实测：RTL -O2 84 题（最差 +12.76%，ordinal 78）、opt-src 168 题（最差 +11.78%，ordinal 958）、布线后网表 354 题（最差 +11.57%，ordinal 759；p1/p2/p3 逐题几何 1.204/1.490/0.969×）；GPU 象限面积/功耗数据与访存字节已列，GPU RTL fault 臂 1000 题逐题 min ratio 1.0220（变慢 0 题），门级 base/opt 1000/1000 无变慢；明细见 report §power/§traffic/§D.5 与 run/dist/checklist_metrics.json 的 D_cpu/D_gpu/D_2_cpu_netlist/D_5_detail",
  "D_2_cpu_netlist": {
   "tests": 1000,
   "pass": 1000,
@@ -929,7 +929,7 @@
   "pass_condition": true
  },
  "A3_5_cpu": {
-  "rtl_source": "run/logs/cpu_trace2_rtl.log (RTL trace arm, VexRiscv + LiteX SoC RTL)",
+  "rtl_source": "run/signoff/report-gaps-20261213/nano-cpu-sqrt5-console.log (RTL trace arm, VexRiscv + LiteX SoC RTL; 原始日志 p3=36)",
   "rtl_tokens": [
    67,
    69,
@@ -947,7 +947,7 @@
    "count": 11,
    "p1": 1,
    "p2": 10,
-   "p3": 40
+   "p3": 36
   },
   "netlist_pre_tokens": [
    67,
@@ -967,7 +967,7 @@
   "netlist_post_complete": null,
   "token_equal_rtl_netlist": true,
   "score": 1,
-  "note": "CPU 布线后网表（包内 physical/cpu/top 6_final.v，Verilator 联仿 run/dist/cpu_netlist_pre.json）输出与 RTL trace 相同的 11 个 token；优化后 25 bank 网表联仿 run/dist/cpu_netlist_post.json 1000 题全对（该固件用 native-image 22d75cbf，无 nano prompt 字段，故 nano 段 prompt_tokens=0，token 相等证据取优化前布线后网表）"
+  "note": "CPU 布线后网表（包内 physical/cpu/top 6_final.v，Verilator 联仿 run/dist/cpu_netlist_pre.json）输出与 RTL trace 相同的 11 个 token；优化后 25 bank 网表联仿 run/dist/cpu_netlist_post.json 1000 题全对（该固件用 native-image 22d75cbf，无 nano prompt 字段，故 nano 段 prompt_tokens=0，token 相等证据取优化前布线后网表）；RTL 原始日志 p3=36，布线后网表 JSON nano_complete p3=40（独立统计口径），token 序列完全一致"
  },
  "A3_2_openq": {
   "note": "开放问题（不在 12 道冻结题内）：q_name「你叫什么名字？」→「我是小助手。」、q_weather「明天天气怎么样？」→「我无法获知实时天气。」（如实说不知道）；CPU RTL（console）与 GPU RTL（rtlsim）逐 token 一致；根号5 因词表外字符 OOV→UNK=5 落到诚实兜底句，保留为 A3.5 压力用例",
@@ -1116,7 +1116,115 @@
     },
     "slower_cases": 84,
     "worst_slowdown_pct": 12.755,
-    "worst_ordinal": 78
+    "worst_ordinal": 78,
+    "slower_by_operator": {
+     "p1": 57,
+     "p2": 18,
+     "p3": 9
+    },
+    "top_scenarios": [
+     [
+      "minimum",
+      19
+     ],
+     [
+      "dma-error",
+      18
+     ],
+     [
+      "score-tie",
+      10
+     ],
+     [
+      "topk-exceeds-length",
+      10
+     ],
+     [
+      "route-zero",
+      9
+     ],
+     [
+      "rne-positive-even",
+      2
+     ],
+     [
+      "rne-positive-odd",
+      2
+     ],
+     [
+      "rne-negative-even",
+      2
+     ],
+     [
+      "saturate-min",
+      2
+     ],
+     [
+      "saturate-max",
+      2
+     ],
+     [
+      "causal",
+      1
+     ],
+     [
+      "noncausal",
+      1
+     ]
+    ],
+    "avg_instr_delta": -1120.3,
+    "avg_ibus_delta": 4399.2,
+    "avg_dbus_delta": -511.1,
+    "fewer_instructions_cases": 84,
+    "more_ibus_cases": 84,
+    "geomean_speedup": 1.201352648218411,
+    "by_operator": {
+     "p1": {
+      "n": 330,
+      "slower": 57,
+      "geomean_speedup": 1.0788263014340262
+     },
+     "p2": {
+      "n": 340,
+      "slower": 18,
+      "geomean_speedup": 1.3948749097380546
+     },
+     "p3": {
+      "n": 330,
+      "slower": 9,
+      "geomean_speedup": 1.1469887104906915
+     }
+    },
+    "worst": {
+     "ordinal": 78,
+     "case_id": "P1-MINI-08",
+     "operator": "p1",
+     "scenario": "topk-exceeds-length",
+     "old_cycles": 12019,
+     "new_cycles": 13552,
+     "ratio": 1.1275480489225393,
+     "old_instructions": 6279,
+     "new_instructions": 5357,
+     "old_ibus_bytes": 4448,
+     "new_ibus_bytes": 9120,
+     "old_dbus_bytes": 2791,
+     "new_dbus_bytes": 2379
+    },
+    "mildest": {
+     "ordinal": 43,
+     "case_id": "P1-MINI-05",
+     "operator": "p1",
+     "scenario": "noncausal",
+     "old_cycles": 45967,
+     "new_cycles": 46015,
+     "ratio": 1.001044227380512,
+     "old_instructions": 30711,
+     "new_instructions": 25931,
+     "old_ibus_bytes": 6464,
+     "new_ibus_bytes": 19552,
+     "old_dbus_bytes": 7872,
+     "new_dbus_bytes": 4520
+    }
    },
    "rtl_o2b_vs_os": {
     "geomean": {
@@ -1132,10 +1240,118 @@
     "slower_cases": 0
    },
    "rtl_opt_src_vs_os": {
-    "geomean": null,
+    "geomean": 1.1358016232328056,
     "slower_cases": 168,
     "worst_slowdown_pct": 11.776,
-    "worst_ordinal": 958
+    "worst_ordinal": 958,
+    "slower_by_operator": {
+     "p1": 48,
+     "p2": 39,
+     "p3": 81
+    },
+    "top_scenarios": [
+     [
+      "dma-error",
+      30
+     ],
+     [
+      "minimum",
+      19
+     ],
+     [
+      "bad-length",
+      18
+     ],
+     [
+      "score-tie",
+      10
+     ],
+     [
+      "topk-exceeds-length",
+      10
+     ],
+     [
+      "bad-split",
+      10
+     ],
+     [
+      "bad-expert",
+      10
+     ],
+     [
+      "bad-hidden",
+      10
+     ],
+     [
+      "scale-zero",
+      10
+     ],
+     [
+      "scale-negative",
+      10
+     ],
+     [
+      "scale-nan",
+      10
+     ],
+     [
+      "scale-negative-inf",
+      10
+     ]
+    ],
+    "avg_instr_delta": -57.1,
+    "avg_ibus_delta": 603.4,
+    "avg_dbus_delta": -40.6,
+    "fewer_instructions_cases": 41,
+    "more_ibus_cases": 166,
+    "geomean_speedup": 1.1358016232328056,
+    "by_operator": {
+     "p1": {
+      "n": 330,
+      "slower": 48,
+      "geomean_speedup": 1.0839831298283855
+     },
+     "p2": {
+      "n": 340,
+      "slower": 39,
+      "geomean_speedup": 1.3411229413247876
+     },
+     "p3": {
+      "n": 330,
+      "slower": 81,
+      "geomean_speedup": 1.002835012805061
+     }
+    },
+    "worst": {
+     "ordinal": 958,
+     "case_id": "P3-MINI-30",
+     "operator": "p3",
+     "scenario": "dma-error",
+     "old_cycles": 2072,
+     "new_cycles": 2316,
+     "ratio": 1.1177606177606179,
+     "old_instructions": 1024,
+     "new_instructions": 1024,
+     "old_ibus_bytes": 800,
+     "new_ibus_bytes": 1280,
+     "old_dbus_bytes": 392,
+     "new_dbus_bytes": 360
+    },
+    "mildest": {
+     "ordinal": 769,
+     "case_id": "P3-MINI-11",
+     "operator": "p3",
+     "scenario": "bad-expert",
+     "old_cycles": 1132,
+     "new_cycles": 1137,
+     "ratio": 1.004416961130742,
+     "old_instructions": 576,
+     "new_instructions": 576,
+     "old_ibus_bytes": 384,
+     "new_ibus_bytes": 416,
+     "old_dbus_bytes": 248,
+     "new_dbus_bytes": 248
+    }
    },
    "netlist_post_vs_pre": {
     "geomean": 1.205231,
@@ -1145,6 +1361,114 @@
      "p1": 1.20437,
      "p2": 1.48986,
      "p3": 0.96943
+    },
+    "slower_by_operator": {
+     "p1": 47,
+     "p2": 14,
+     "p3": 293
+    },
+    "top_scenarios": [
+     [
+      "scale-nan",
+      27
+     ],
+     [
+      "scale-negative",
+      21
+     ],
+     [
+      "scale-zero",
+      20
+     ],
+     [
+      "scale-negative-inf",
+      19
+     ],
+     [
+      "dma-error",
+      18
+     ],
+     [
+      "minimum",
+      10
+     ],
+     [
+      "single-hot",
+      10
+     ],
+     [
+      "route-tie",
+      10
+     ],
+     [
+      "route-zero",
+      10
+     ],
+     [
+      "route-half",
+      10
+     ],
+     [
+      "row-permutation",
+      10
+     ],
+     [
+      "cancellation",
+      10
+     ]
+    ],
+    "avg_instr_delta": -116.4,
+    "avg_ibus_delta": 3575.1,
+    "avg_dbus_delta": 96.6,
+    "fewer_instructions_cases": 224,
+    "more_ibus_cases": 352,
+    "geomean_speedup": 1.2052310359991707,
+    "by_operator": {
+     "p1": {
+      "n": 330,
+      "slower": 47,
+      "geomean_speedup": 1.2043671059496228
+     },
+     "p2": {
+      "n": 340,
+      "slower": 14,
+      "geomean_speedup": 1.489855388384625
+     },
+     "p3": {
+      "n": 330,
+      "slower": 293,
+      "geomean_speedup": 0.9694330088837411
+     }
+    },
+    "worst": {
+     "ordinal": 759,
+     "case_id": "P3-MINI-10",
+     "operator": "p3",
+     "scenario": "cancellation",
+     "old_cycles": 110934,
+     "new_cycles": 123764,
+     "ratio": 1.1156543530387437,
+     "old_instructions": 52691,
+     "new_instructions": 52693,
+     "old_ibus_bytes": 37600,
+     "new_ibus_bytes": 51968,
+     "old_dbus_bytes": 12852,
+     "new_dbus_bytes": 13140
+    },
+    "mildest": {
+     "ordinal": 296,
+     "case_id": "P1-MINI-30",
+     "operator": "p1",
+     "scenario": "dma-error",
+     "old_cycles": 2157,
+     "new_cycles": 2158,
+     "ratio": 1.0004636068613815,
+     "old_instructions": 789,
+     "new_instructions": 783,
+     "old_ibus_bytes": 1024,
+     "new_ibus_bytes": 1056,
+     "old_dbus_bytes": 488,
+     "new_dbus_bytes": 456
     }
    }
   },
@@ -1160,6 +1484,12 @@
     "note": "base/opt 1000/1000 逐题一致"
    },
    "area_power_traffic": "report §gpu/§power/§traffic"
+  },
+  "reasons": {
+   "rtl_o2_vs_os": "84 题变慢集中在 P1（57）与短路径场景（minimum 19、dma-error 18、score-tie 10、topk-exceeds-length 10、route-zero 9）；84/84 题指令数更少（平均 -1,120），但 ibus_bytes 平均 +4,399，即 -O2/-O3 内联与循环展开把热路径代码放大，I-cache 行填充与取指流量增加，短路径题上取指开销超过指令数节省；P2 长计算题仍 1.395x，故总体几何 1.201x。",
+   "rtl_opt_src_vs_os": "168 题变慢（P1 48/P2 39/P3 81）；慢题指令数几乎不变（平均 -57，且 41 题指令更少），但 166/168 题 ibus_bytes 上升（平均 +603）、dbus 基本不变。rne_shift 只替换量化/merge/scale_update 的舍入路径，不改变矩阵循环指令数；它改变了 -Os 固件布局（12,496→12,502 字）与 I-cache 行对齐，使短路径/早退题多取几行；P3 几何仅 1.003x，边界题翻转，总体几何 1.136x。",
+   "netlist_post_vs_pre": "354 题变慢（P1 47/P2 14/P3 293）；P3 几何 0.969x、P1/P2 仍 1.204x/1.490x。224/354 题指令更少（90 题持平），但 352/354 题 ibus_bytes 上升（平均 +3,575，dbus +97）；同一 P3 题（ordinal 759）RTL opt-src 与网表 post 指令数 52,693、ibus 51,968 相同，网表 post 为 123,764 拍而 RTL 110,637 拍（pre 110,934），说明 25 个重建 ROM bank 网表在取指响应上比原包 bank/RTL 模型多等待周期；P3 取指占比高、算法收益本身小，因此小幅取指等待即可让 293 道 P3 题变慢；1000/1000 仍逐位 PASS。",
+   "gpu": "GPU RTL fault 臂 1000 题 min ratio 1.0220（0 题变慢）；gate-rtl-w1nt base/opt 1000/1000 且无变慢题；面积/功耗/访存流量见 report §gpu/§power/§traffic。"
   }
  },
  "v9_note": "2026-12-20 清单 A2 四格×两平台补齐（CPU 优化前/后布线后网表 1000 题、GPU 优化前/后布线后网表 1000 题）→ 系数 1.0；A3.5 CPU 1 分；D.2 CPU 2 分；开放问题（A3.2）CPU/GPU RTL 逐 token 一致；合计 92.2 → 100.0"

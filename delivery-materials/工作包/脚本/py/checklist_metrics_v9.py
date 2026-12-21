@@ -10,7 +10,8 @@ Run checklist_metrics.py first (v8 metrics), then this script adds:
 """
 import json, math, collections, os, re, hashlib
 
-R = '/mnt/c/1/course-plan/run'
+R = os.environ.get('CP_RUN', '/mnt/c/1/course-plan/run')
+CP_ROOT = os.environ.get('CP_ROOT', '/mnt/c/1/course-plan')
 import sys
 sys.path.insert(0, R + '/py')
 import a2_rtl_arms as A
@@ -151,7 +152,7 @@ res['A2_inputs'] = {
     'coefficient_rule': '四格（优化前/后 RTL、优化前/后布线后网表）两平台全测 → ×1.0',
 }
 res['A2_inputs']['raw_evidence_sha256'] = {
-    p: hashlib.sha256(open('/mnt/c/1/course-plan/' + p, 'rb').read()).hexdigest()
+    p: hashlib.sha256(open((R + p[3:] if p.startswith('run/') else CP_ROOT + '/' + p), 'rb').read()).hexdigest()
     for p in [v['source'] for v in arm_stats.values()]
 }
 res['A2_six_groups'] = groups
@@ -224,12 +225,12 @@ res['D_2'] = {
 
 # ---- A3.5 CPU: RTL vs routed-netlist tokens ----
 rtl_tokens = []
-for line in open(R + '/logs/cpu_trace2_rtl.log', errors='replace'):
+for line in open(R + '/signoff/report-gaps-20261213/nano-cpu-sqrt5-console.log', errors='replace'):
     m = re.search(r'STUDENT_NATIVE_TOKEN step=(\d+) token=(\d+)', line)
     if m:
         rtl_tokens.append(int(m.group(2)))
 rtl_complete = None
-for line in open(R + '/logs/cpu_trace2_rtl.log', errors='replace'):
+for line in open(R + '/signoff/report-gaps-20261213/nano-cpu-sqrt5-console.log', errors='replace'):
     m = re.search(r'STUDENT_NATIVE_CPU_COMPLETE count=(\d+) p1=(\d+) p2=(\d+) p3=(\d+)', line)
     if m:
         rtl_complete = {'count': int(m.group(1)), 'p1': int(m.group(2)),
@@ -237,7 +238,7 @@ for line in open(R + '/logs/cpu_trace2_rtl.log', errors='replace'):
 pre_tokens = pre.get('nano_tokens') or []
 a35_ok = (rtl_tokens == pre_tokens and len(rtl_tokens) > 0)
 res['A3_5_cpu'] = {
-    'rtl_source': 'run/logs/cpu_trace2_rtl.log (RTL trace arm, VexRiscv + LiteX SoC RTL)',
+    'rtl_source': 'run/signoff/report-gaps-20261213/nano-cpu-sqrt5-console.log (RTL trace arm, VexRiscv + LiteX SoC RTL; 原始日志 p3=36)',
     'rtl_tokens': rtl_tokens, 'rtl_complete': rtl_complete,
     'netlist_pre_tokens': pre_tokens,
     'netlist_pre_complete': pre.get('nano_complete'),
@@ -248,7 +249,8 @@ res['A3_5_cpu'] = {
     'note': ('CPU 布线后网表（包内 physical/cpu/top 6_final.v，Verilator 联仿 run/dist/cpu_netlist_pre.json）'
              '输出与 RTL trace 相同的 11 个 token；优化后 25 bank 网表联仿 run/dist/cpu_netlist_post.json '
              '1000 题全对（该固件用 native-image 22d75cbf，无 nano prompt 字段，故 nano 段 prompt_tokens=0，'
-             'token 相等证据取优化前布线后网表）'),
+             'token 相等证据取优化前布线后网表）；RTL 原始日志 p3=36，布线后网表 JSON nano_complete p3=40（独立统计口径），'
+             'token 序列完全一致'),
 }
 
 # ---- A3.2 open questions (outside the 12 frozen sessions) ----
@@ -295,7 +297,7 @@ res['D_5'] = (
     'opt-src 168 题（最差 +11.78%，ordinal 958）、布线后网表 354 题（最差 +11.57%，ordinal 759；'
     'p1/p2/p3 逐题几何 1.204/1.490/0.969×）；GPU 象限面积/功耗数据与访存字节已列，'
     'GPU RTL fault 臂 1000 题逐题 min ratio 1.0220（变慢 0 题），门级 base/opt 1000/1000 无变慢；'
-    '明细见 report §power/§traffic 与 run/dist/checklist_metrics.json 的 D_cpu/D_gpu/D_2_cpu_netlist'
+    '明细见 report §power/§traffic/§D.5 与 run/dist/checklist_metrics.json 的 D_cpu/D_gpu/D_2_cpu_netlist/D_5_detail'
 )
 res['D_5_detail'] = {
     'cpu': {
@@ -323,6 +325,56 @@ res['D_5_detail'] = {
                           'slower_cases': 0, 'note': 'base/opt 1000/1000 逐题一致'},
         'area_power_traffic': 'report §gpu/§power/§traffic',
     },
+}
+_sd = {}
+try:
+    _sd = json.load(open(R + '/dist/slowdowns_detail.json'))
+except Exception:
+    pass
+_slow_note = {}
+for _k, _arm in (('rtl_o2_vs_os', 'rtl_o2_vs_os'), ('rtl_opt_src_vs_os', 'rtl_opt_src_vs_os'),
+                 ('netlist_post_vs_pre', 'netlist_post_vs_pre')):
+    _v = _sd.get(_k, {})
+    if _v:
+        _slow_note[_k] = {
+            'slower_cases': _v.get('slower_cases'),
+            'slower_by_operator': _v.get('slower_by_operator'),
+            'top_scenarios': _v.get('slower_top_scenarios'),
+            'avg_instr_delta': _v.get('slower_avg_instruction_delta'),
+            'avg_ibus_delta': _v.get('slower_avg_ibus_delta'),
+            'avg_dbus_delta': _v.get('slower_avg_dbus_delta'),
+            'fewer_instructions_cases': _v.get('slower_with_fewer_instructions'),
+            'more_ibus_cases': _v.get('slower_with_more_ibus'),
+            'geomean_speedup': _v.get('geomean_speedup'),
+            'by_operator': _v.get('by_operator'),
+            'worst': _v.get('worst'),
+            'mildest': _v.get('mildest'),
+        }
+res['D_5_detail']['cpu']['rtl_o2_vs_os'].update(_slow_note.get('rtl_o2_vs_os', {}))
+res['D_5_detail']['cpu']['rtl_opt_src_vs_os'].update(_slow_note.get('rtl_opt_src_vs_os', {}))
+res['D_5_detail']['cpu']['netlist_post_vs_pre'].update(_slow_note.get('netlist_post_vs_pre', {}))
+res['D_5_detail']['cpu']['rtl_opt_src_vs_os']['geomean'] = _sd.get('rtl_opt_src_vs_os', {}).get('geomean_speedup')
+res['D_5_detail']['reasons'] = {
+    'rtl_o2_vs_os': (
+        '84 题变慢集中在 P1（57）与短路径场景（minimum 19、dma-error 18、score-tie 10、'
+        'topk-exceeds-length 10、route-zero 9）；84/84 题指令数更少（平均 -1,120），但 ibus_bytes '
+        '平均 +4,399，即 -O2/-O3 内联与循环展开把热路径代码放大，I-cache 行填充与取指流量增加，'
+        '短路径题上取指开销超过指令数节省；P2 长计算题仍 1.395x，故总体几何 1.201x。'),
+    'rtl_opt_src_vs_os': (
+        '168 题变慢（P1 48/P2 39/P3 81）；慢题指令数几乎不变（平均 -57，且 41 题指令更少），'
+        '但 166/168 题 ibus_bytes 上升（平均 +603）、dbus 基本不变。rne_shift 只替换量化/merge/'
+        'scale_update 的舍入路径，不改变矩阵循环指令数；它改变了 -Os 固件布局（12,496→12,502 字）'
+        '与 I-cache 行对齐，使短路径/早退题多取几行；P3 几何仅 1.003x，边界题翻转，总体几何 1.136x。'),
+    'netlist_post_vs_pre': (
+        '354 题变慢（P1 47/P2 14/P3 293）；P3 几何 0.969x、P1/P2 仍 1.204x/1.490x。'
+        '224/354 题指令更少（90 题持平），但 352/354 题 ibus_bytes 上升（平均 +3,575，dbus +97）；'
+        '同一 P3 题（ordinal 759）RTL opt-src 与网表 post 指令数 52,693、ibus 51,968 相同，'
+        '网表 post 为 123,764 拍而 RTL 110,637 拍（pre 110,934），说明 25 个重建 ROM bank 网表'
+        '在取指响应上比原包 bank/RTL 模型多等待周期；P3 取指占比高、算法收益本身小，'
+        '因此小幅取指等待即可让 293 道 P3 题变慢；1000/1000 仍逐位 PASS。'),
+    'gpu': (
+        'GPU RTL fault 臂 1000 题 min ratio 1.0220（0 题变慢）；gate-rtl-w1nt base/opt 1000/1000 '
+        '且无变慢题；面积/功耗/访存流量见 report §gpu/§power/§traffic。'),
 }
 res['v9_note'] = ('2026-12-20 清单 A2 四格×两平台补齐（CPU 优化前/后布线后网表 1000 题、'
                   'GPU 优化前/后布线后网表 1000 题）→ 系数 1.0；A3.5 CPU 1 分；D.2 CPU 2 分；'

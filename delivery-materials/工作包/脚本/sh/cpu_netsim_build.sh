@@ -1,7 +1,7 @@
 set -e
 W=/home/h18/sta-tmp/cpu-netlist-sim
 S=/home/h18/course/student-mini-v1-cpu-gpu/sources
-V=/mnt/c/1/course-plan/run/wp5-cpu
+V="${CP_RUN:-/mnt/c/1/course-plan/run}/wp5-cpu"
 cat "$W/wrapper.v"
 echo "=== starting verilator ==="
 verilator --cc --exe --build --timing -j 8 -O2 \

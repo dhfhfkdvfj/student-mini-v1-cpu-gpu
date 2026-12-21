@@ -10,7 +10,7 @@ D.1 uses the same CPU/GPU arm data (per-ordinal cycle ratio, geometric mean).
 """
 import json, math, collections, os, sys
 
-R = '/mnt/c/1/course-plan/run'
+R = os.environ.get('CP_RUN', '/mnt/c/1/course-plan/run')
 sys.path.insert(0, R + '/py')
 import a2_rtl_arms as A
 

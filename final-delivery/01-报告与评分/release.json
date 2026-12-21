@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:14:15Z",
+  "generated_at": "2026-12-21T03:51:49Z",
   "root": "/mnt/c/1/course-plan",
   "gates": [
     {
@@ -21,7 +21,7 @@
       "id": "G03",
       "title": "报告章闭合与锚点",
       "status": "PASS",
-      "evidence": "29 章 / 29 闭合 / 91862 字符 / 关键锚点 5/5"
+      "evidence": "29 章 / 29 闭合 / 95298 字符 / 关键锚点 5/5"
     },
     {
       "id": "G04",
@@ -58,7 +58,7 @@
       "id": "G07",
       "title": "提交包 sha256 与文件清单",
       "status": "PASS",
-      "evidence": "sha256 匹配=True；清单 3791 项全部在包内=True；包内多出 8 项（校验和文件）=True"
+      "evidence": "sha256 匹配=True；清单 3823 项全部在包内=True；包内多出 8 项（校验和文件）=True"
     },
     {
       "id": "G08",
