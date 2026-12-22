@@ -1,0 +1,18 @@
+{
+ "name": "cpu_top_real",
+ "rc": 0,
+ "top": "cpu_student_mini_physical_top_asic",
+ "netlist": "/home/h18/course/student-mini-v1-cpu-gpu/physical/cpu/top/6_final.v.gz",
+ "n_libs": 27,
+ "log": "/mnt/c/1/course-plan/run/logs/signoff/sta_cpu_top_real.log",
+ "tcl": "/mnt/c/1/course-plan/run/logs/signoff/sta_cpu_top_real.tcl",
+ "wns_setup": 0.10708856327033521,
+ "tns_setup": 0.0,
+ "wns_hold": 0.2189259946405092,
+ "tns_hold": 0.0,
+ "clocks": 1.0,
+ "registers": 31702.0,
+ "instances": 57397.0,
+ "power_total_w": "9.59e+08",
+ "seconds": null
+}

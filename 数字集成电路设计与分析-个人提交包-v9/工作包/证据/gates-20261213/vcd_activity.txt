@@ -1,0 +1,9 @@
+VCD /mnt/c/1/course-plan/run/wp3-p3/power-case/tb.vcd
+signals=6330 scopes_top=['TOP.p3_dma_operator_actcache_pow2', 'TOP.p3_dma_operator_actcache_pow2.absolute_row_q[0]$_DFFE_PN0P_', 'TOP.p3_dma_operator_actcache_pow2.absolute_row_q[10]$_DFFE_PN0P_']
+clock=TOP.p3_dma_operator_actcache_pow2.write_addr_q[9]$_DFFE_PN0P_.CLK cycles=2579 sim_time=5159 total_toggles=156509
+ACTIVITY_MEAN=0.0096 toggles/signal/cycle   DUTY_MEAN=0.1923
+  hot TOP.p3_dma_operator_actcache_pow2.write_addr_q[9]$_DFFE_PN0P_.CLK toggles=5159
+  hot TOP.p3_dma_operator_actcache_pow2.clkload99.Y toggles=5159
+  hot TOP.p3_dma_operator_actcache_pow2.cycles_q[0]$_DFF_PN0_.D toggles=2572
+  hot TOP.p3_dma_operator_actcache_pow2.cycles_q[0]$_DFF_PN0_.Q toggles=2572
+  hot TOP.p3_dma_operator_actcache_pow2.u_core.cycles_q[0]$_DFF_PN0_.D toggles=2559

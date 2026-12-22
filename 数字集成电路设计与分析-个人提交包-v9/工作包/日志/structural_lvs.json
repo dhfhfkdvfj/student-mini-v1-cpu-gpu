@@ -1,0 +1,22 @@
+{
+  "def_instances": 5204772,
+  "verilog_instances": 502037,
+  "def_logic": 502037,
+  "verilog_logic": 502037,
+  "only_in_def": 0,
+  "only_in_verilog": 0,
+  "master_mismatch": 0,
+  "def_physical": {
+    "sky130_fd_sc_hd__fill_8": 2450418,
+    "sky130_fd_sc_hd__fill_4": 533127,
+    "sky130_fd_sc_hd__fill_1": 521982,
+    "sky130_fd_sc_hd__fill_2": 689671,
+    "sky130_fd_sc_hd__tapvpwrvgnd_1": 507537
+  },
+  "verilog_physical": {},
+  "samples": {
+    "only_in_def": [],
+    "only_in_verilog": [],
+    "master_mismatch": []
+  }
+}

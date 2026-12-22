@@ -1,0 +1,15 @@
+== start 2026-12-17T00:36:35+08:00 arm=base work=/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/206dede404dc431be6fe7a78a57a25213f243a3ae5d9f2895229ffeecc670d2e shards=8 ==
+existing runs=6 (resume)
+== shards done 2026-12-17T01:03:48+08:00 runs=3000 ==
+Traceback (most recent call last):
+  File "/home/h18/course/student-mini-v1-cpu-gpu/sources/grading_tools/run_gpu_platform_rtl.py", line 404, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/home/h18/course/student-mini-v1-cpu-gpu/sources/grading_tools/run_gpu_platform_rtl.py", line 400, in main
+    return dict(build=build, run=run, assemble=assemble)[args.phase](args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/h18/course/student-mini-v1-cpu-gpu/sources/grading_tools/run_gpu_platform_rtl.py", line 322, in assemble
+    raise ValueError(f'RTL/SimX functional disagreement at {ordinal}: {field}')
+ValueError: RTL/SimX functional disagreement at 290: actual_status
+assemble rc=0
+== done 2026-12-17T01:03:53+08:00 ==

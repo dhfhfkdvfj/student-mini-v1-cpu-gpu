@@ -1,0 +1,5 @@
+file=/home/h18/orfs/flow/results/sky130hd/sim/base/6_final.gds
+units=(8.16583633422851e-09, 7.980852135579418e-33)
+structures=237 empty_structures=0 geom_elements=5053660
+bbox_dbu=(-800,-800)-(6600000,5850000)
+bbox_um=(-0.800,-0.800)-(6600.000,5850.000) size=(6600.800x5850.800)

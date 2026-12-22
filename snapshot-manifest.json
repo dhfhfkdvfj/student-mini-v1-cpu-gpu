@@ -1,6 +1,6 @@
 {
-  "snapshot_utc": "2026-12-21T04:06:56Z",
-  "snapshot_local": "2026-12-21 Asia/Shanghai",
+  "snapshot_utc": "2026-12-22T12:58:23Z",
+  "snapshot_local": "2026-12-22 Asia/Shanghai",
   "source": {
     "report_workspace": "C:\\1\\student-mini-v1-cpu-gpu",
     "final_delivery": "C:\\1\\course-plan\\最终交付"
@@ -36,7 +36,16 @@
     "delivery-materials/工作包.zip": "9b61d9612e575cc2882e6c31e85ea98d95f05dc38302f950d85e617851289267",
     "delivery-materials/SHA256SUMS.txt": "3f4d9458480012fc105605553099e3e2e499b1d87f87f6697745d4b36268b037",
     "delivery-materials/README.md": "5a36b0ba99b4cd73746a0f8a267fdeaf25da7f2824de5b7a28009478241f09fe",
-    "final-delivery/02-证据与索引/evidence-index.html": "17d9c23786894701718e895c65d65b4e884911bdca7c0bc77f89f3c4fbc5a1fe"
+    "final-delivery/02-证据与索引/evidence-index.html": "17d9c23786894701718e895c65d65b4e884911bdca7c0bc77f89f3c4fbc5a1fe",
+    "数字集成电路设计与分析-个人提交包-v9.zip": "2124b3f1526a016340d985eaca0c1447e383383961b75c613bc83d5781a72b6e",
+    "数字集成电路设计与分析-个人提交包-v9/README-提交说明.md": "d4d14a3cc89872d626e6ccf4d637ccb0d6f6fa190ce9f69ea3ca527c9e941ecd",
+    "数字集成电路设计与分析-个人提交包-v9/报告.pdf": "7ad10dcc1c19d34189cb6143d3e3fbbd6edefc5b0f03655d04e0142c6bd20993",
+    "数字集成电路设计与分析-个人提交包-v9/报告.html": "42ddcdbf6a306b5e7e86873c0e6e49040cfa63297ca7bd9c486c07cb582ba14d",
+    "数字集成电路设计与分析-个人提交包-v9/清单-个人-设计与分析.md": "ddb9605c56d98fb39ca63c597a021add0c27500eb2759ce4f866c93d6a7eb458",
+    "数字集成电路设计与分析-个人提交包-v9/SHA256SUMS.txt": "1b9b86d0a817629b191b828db30d6828944e4de12d3bda64484191ce27bdeeb0",
+    "数字集成电路设计与分析-个人提交包-v9/工作包/SHA256SUMS.txt": "53a3c8348c98adc96e3b29a51134b5d81dac979ef8886fd103d5628d9776e424",
+    "数字集成电路设计与分析-个人提交包-v9/工作包/结果/评分自评/checklist_metrics.json": "d15574bb3b98382c9cbe1978bff442316500dc6131bc58eb132fcb1427d01f5d",
+    "数字集成电路设计与分析-个人提交包-v9/工作包/结果/评分自评/清单个人-自评-v9.md": "3fa334d246a48a853b7d051661bfc058797785e00461efdd9e214b813c3a4123"
   },
   "final_delivery": {
     "files": 163,
@@ -59,5 +68,24 @@
     "files": 3850,
     "bytes": 256333710
   },
-  "assessment": "100.0/100 (v9)"
+  "assessment": "100.0/100 (v9)",
+  "submission_package": {
+    "path": "数字集成电路设计与分析-个人提交包-v9",
+    "files": 3851,
+    "bytes": 232135418,
+    "workpackage_files": 3846,
+    "workpackage_bytes": 229866190,
+    "zip_path": "数字集成电路设计与分析-个人提交包-v9.zip",
+    "zip_bytes": 26123523,
+    "zip_sha256": "2124b3f1526a016340d985eaca0c1447e383383961b75c613bc83d5781a72b6e",
+    "sha_entries": 3850,
+    "verified": [
+      "PKG_SHA_OK",
+      "WP_SHA_OK",
+      "ZIP_SHA_OK",
+      "EXTRACT_SHA_OK",
+      "quick",
+      "report-mode"
+    ]
+  }
 }

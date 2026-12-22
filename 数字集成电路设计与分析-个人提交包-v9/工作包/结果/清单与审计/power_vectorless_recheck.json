@@ -1,0 +1,74 @@
+{
+ "generated": "2026-12-17T19:48:59+0800",
+ "method": "OpenSTA 2.3.1 vectorless report_power: set_power_activity -global -activity 0.1 -duty 0.5; SRAM macro libs = local OpenRAM 1.2.49 regeneration with 4 internal_power groups per lib stripped (same treatment as package power/*/completion.json macro_power note); stdcells sky130_fd_sc_hd tt 25C 1.8V; ROM bank abstract libs + real SPEF/SDC/netlist as shipped.",
+ "clean_libs": "/home/h18/sta-tmp/cleanlibs (vortex_{sp_32x1024_w4,sp_32x256_w1,sp_64x128_w8,dp_80x64_w4}_TT_1p8V_25C.lib)",
+ "tcl": [
+  "run/sta_cpu_top_power.tcl",
+  "run/sta_fullchip_power.tcl"
+ ],
+ "runner": "run/sh/sta_power_recheck.sh",
+ "cpu": {
+  "wns_setup": 0.10708856327033521,
+  "tns_setup": 0.0,
+  "wns_hold": 0.2189259946405092,
+  "tns_hold": 0.0,
+  "clocks": 1,
+  "registers": 31702,
+  "instances": 57397,
+  "power_internal_w": 0.129,
+  "power_switching_w": 0.06,
+  "power_leakage_w": 0.000422,
+  "power_total_w": 0.189,
+  "log": "/mnt/c/1/course-plan/run/logs/signoff/sta_cpu_top_power.log",
+  "scope": "CPU SoC top (cpu_student_mini_physical_top_asic): 57,397 instances incl. 25 ROM abstract banks + 12 sp_32x1024_w4 macros",
+  "guide_vectorless_mw": 188.9,
+  "guide_workload_saif_mw": 202.67,
+  "ours_vectorless_mw": 189.0,
+  "vs_guide_vectorless_pct": 0.05,
+  "package_gate_power_status": "CPU_GATE_POWER_STAGE_PASS",
+  "package_gate_elapsed_s": 12613.068646825002,
+  "package_gate_mean_total_mw": {
+   "p1": 180.29675245740847,
+   "p2": 180.78779445909186,
+   "p3": 184.02566716287117
+  },
+  "vs_package_saif_mean_pct": {
+   "p1": 4.83,
+   "p2": 4.54,
+   "p3": 2.7
+  },
+  "previous_stub_vectorless_w": 0.187
+ },
+ "gpu": {
+  "wns_setup": 0.04178257857964501,
+  "tns_setup": 0.0,
+  "wns_hold": 0.1781113085211063,
+  "tns_hold": 0.0,
+  "clocks": 2,
+  "registers": 244751,
+  "instances": 132,
+  "power_internal_w": 1.07,
+  "power_switching_w": 0.42,
+  "power_leakage_w": 0.000453,
+  "power_total_w": 1.49,
+  "log": "/mnt/c/1/course-plan/run/logs/signoff/sta_fullchip_power.log",
+  "scope": "GPU full chip (vortex_physical_top + q0..q3 mapped blocks, 132 top instances; fullchip STA netlist+SPEF)",
+  "guide_vectorless_mw": 1381.48,
+  "guide_workload_saif_mw": 1304.98,
+  "ours_vectorless_mw": 1490.0,
+  "vs_guide_vectorless_pct": 7.86,
+  "package_gate_power_status": "GPU_GATE_POWER_STAGE_PASS",
+  "package_gate_elapsed_s": 5890.660358089997,
+  "package_gate_mean_total_mw": {
+   "p1": 1263.700757729955,
+   "p2": 1263.7554368672022,
+   "p3": 1263.9101042337886
+  },
+  "vs_package_saif_mean_pct": {
+   "p1": 17.91,
+   "p2": 17.9,
+   "p3": 17.89
+  },
+  "package_top_mean_mw": 0.8279
+ }
+}

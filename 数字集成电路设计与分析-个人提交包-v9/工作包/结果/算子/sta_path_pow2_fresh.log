@@ -1,0 +1,31 @@
+Startpoint: _48879_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _49642_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+             0.0000    0.0000    0.0000   clock clk (rise edge)
+                       0.0000    0.0000   clock network delay (ideal)
+             0.0000    0.0000    0.0000 ^ _48879_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0271    0.2408    0.4487    0.4487 ^ _48879_/Q (sky130_fd_sc_hd__dfrtp_1)
+   0.0406    0.3244    0.3454    0.7941 v _24326_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.0563    0.9698    0.8481    1.6422 ^ _26423_/Y (sky130_fd_sc_hd__nor2_1)
+   0.0068    0.1994    0.2426    1.8848 v _30333_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.5507   14.7536   10.9783   12.8631 ^ _34283_/Y (sky130_fd_sc_hd__nor3_1)
+            14.7536    0.0023   12.8653 ^ _49642_/DE (sky130_fd_sc_hd__edfxtp_1)
+                                12.8653   data arrival time
+
+             0.0000   10.0000   10.0000   clock clk (rise edge)
+                       0.0000   10.0000   clock network delay (ideal)
+                       0.0000   10.0000   clock reconvergence pessimism
+                                10.0000 ^ _49642_/CLK (sky130_fd_sc_hd__edfxtp_1)
+                      -0.8830    9.1170   library setup time
+                                 9.1170   data required time
+-------------------------------------------------------------------------------
+                                 9.1170   data required time
+                               -12.8653   data arrival time
+-------------------------------------------------------------------------------
+                                -3.7484   slack (VIOLATED)
+
+

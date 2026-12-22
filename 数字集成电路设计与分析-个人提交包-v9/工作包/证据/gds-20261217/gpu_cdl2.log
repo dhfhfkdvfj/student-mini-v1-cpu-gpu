@@ -1,0 +1,33 @@
+OpenROAD f12e2f474102bfb875eeee57fb610d7d7de17770 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0222] Reading LEF file: /home/h18/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef
+[INFO ODB-0223]     Created 13 technology layers
+[INFO ODB-0224]     Created 25 technology vias
+[INFO ODB-0226] Finished LEF file:  /home/h18/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef
+[INFO ODB-0222] Reading LEF file: /home/h18/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef
+[INFO ODB-0225]     Created 441 library cells
+[INFO ODB-0226] Finished LEF file:  /home/h18/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef
+[INFO ODB-0222] Reading LEF file: /home/h18/sta-tmp/gds/lef/vortex_physical_top_q0.lef
+[INFO ODB-0225]     Created 1 library cells
+[INFO ODB-0226] Finished LEF file:  /home/h18/sta-tmp/gds/lef/vortex_physical_top_q0.lef
+[INFO ODB-0222] Reading LEF file: /home/h18/sta-tmp/gds/lef/vortex_physical_top_q1.lef
+[INFO ODB-0225]     Created 1 library cells
+[INFO ODB-0226] Finished LEF file:  /home/h18/sta-tmp/gds/lef/vortex_physical_top_q1.lef
+[INFO ODB-0222] Reading LEF file: /home/h18/sta-tmp/gds/lef/vortex_physical_top_q2.lef
+[INFO ODB-0225]     Created 1 library cells
+[INFO ODB-0226] Finished LEF file:  /home/h18/sta-tmp/gds/lef/vortex_physical_top_q2.lef
+[INFO ODB-0222] Reading LEF file: /home/h18/sta-tmp/gds/lef/vortex_physical_top_q3.lef
+[INFO ODB-0225]     Created 1 library cells
+[INFO ODB-0226] Finished LEF file:  /home/h18/sta-tmp/gds/lef/vortex_physical_top_q3.lef
+[INFO ODB-0127] Reading DEF file: /home/h18/sta-tmp/gds/gpu.def
+[INFO ODB-0128] Design: vortex_physical_top
+[INFO ODB-0094] 		Created 100000 Insts
+[INFO ODB-0094] 		Created 200000 Insts
+[INFO ODB-0130]     Created 2368 pins.
+[INFO ODB-0131]     Created 217740 components and 847017 component-terminals.
+[INFO ODB-0132]     Created 2 special nets and 830860 connections.
+[INFO ODB-0133]     Created 9219 nets and 16173 connections.
+[INFO ODB-0134] Finished DEF file: /home/h18/sta-tmp/gds/gpu.def
+GPU_DEF_LOADED=0
+GPU_CDL_SECONDS=1

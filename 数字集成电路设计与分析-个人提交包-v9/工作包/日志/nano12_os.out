@@ -1,0 +1,18 @@
+O3_LINE_REMOVED False
+[0] 你好呀 tokens=[23, 52, 109, 4] ok=True 21.2s
+[1] 早上好 tokens=[23, 52, 109, 4] ok=True 19.2s
+[2] 嗨 tokens=[23, 52, 109, 4] ok=True 18.5s
+[3] 你叫什么 tokens=[67, 73, 58, 30, 68, 8, 4] ok=True 21.3s
+[4] 你是谁呀 tokens=[67, 73, 58, 30, 68, 8, 4] ok=True 19.1s
+[5] 介绍自己 tokens=[67, 73, 58, 30, 68, 8, 4] ok=True 19.4s
+[6] 今天天气怎么样？ tokens=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4] ok=True 25.9s
+[7] 今天会下雨吗？ tokens=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4] ok=True 27.1s
+[8] 现在冷不冷？ tokens=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4] ok=True 24.9s
+[9] 一加一等于几？ tokens=[92, 16, 15, 8, 4] ok=True 19.8s
+[10] 1+1是多少？ tokens=[92, 16, 15, 8, 4] ok=True 18.2s
+[11] 一加一？ tokens=[92, 16, 15, 8, 4] ok=True 18.2s
+Traceback (most recent call last):
+  File "/mnt/c/1/course-plan/run/py/nano12_os.py", line 66, in <module>
+    g = [a / b for a, b in zip(os_, o3)]
+         ~~^~~
+ZeroDivisionError: division by zero

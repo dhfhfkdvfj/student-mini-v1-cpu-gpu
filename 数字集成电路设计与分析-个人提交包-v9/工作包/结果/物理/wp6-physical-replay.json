@@ -1,0 +1,526 @@
+{
+ "generated_at": "2026-12-08T23:53:02+08:00",
+ "environment": {
+  "orfs_head": "5d5989f675a395269150ddaa589afc99b3d52696",
+  "orfs_date": "2026-12-07 05:17:11 +0000",
+  "openroad": "f12e2f474102bfb875eeee57fb610d7d7de17770",
+  "sta": "2.3.1",
+  "platform": "sky130hd tt 25C 1.8V 10 ns",
+  "sky130hd_lib": "/opt/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
+ },
+ "top": {
+  "gpu": {
+   "status": "PLATFORM_PHYSICAL_ROUTE_STAGE_PASS",
+   "variant": "student-mini-gpu-final-b7ec62286c946774",
+   "clock_period_ns": 10,
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "budget_setup_ws_ns": -0.0414961,
+    "budget_hold_ws_ns": 0.48474,
+    "timing_signoff": "full-chip STA"
+   },
+   "route_drc_errors": 0,
+   "macro_pdn_preflight": {
+    "connected": 8,
+    "unconnected": 0
+   },
+   "power": 0.000908885,
+   "area_um2": 52690000.0,
+   "stdcells": 20215.0,
+   "macros": 4.0,
+   "stage_s": 241.8,
+   "physical_evidence_complete": false
+  },
+  "cpu": {
+   "status": "PLATFORM_PHYSICAL_ROUTE_STAGE_PASS",
+   "variant": "student-mini-cpu-final-0642d6fc7ec71d7d",
+   "clock_period_ns": 10,
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 0.0648086,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 0.325232
+   },
+   "route_drc_errors": 0,
+   "macro_pdn_preflight": {
+    "connected": 74,
+    "unconnected": 0
+   },
+   "power": 959292000.0,
+   "area_um2": 8915120.0,
+   "stdcells": 270293.0,
+   "macros": 37.0,
+   "stage_s": 4481.5,
+   "physical_evidence_complete": false
+  }
+ },
+ "blocks": {
+  "rom-bank-00": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 1.78059,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.23445
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-01": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 1.88576,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.29772
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-02": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 2.16915,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.41761
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-03": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 2.33294,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.28846
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-04": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 2.12377,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.33491
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-05": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 1.59214,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.33477
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-06": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 2.18924,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.28179
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-07": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 2.21252,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.32608
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-08": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 1.97681,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.37243
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-09": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 1.90141,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.69589
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-10": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 2.21601,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.37328
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-11": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 2.55963,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.31972
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-12": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 1.91594,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.57315
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-13": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 1.67718,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.29214
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-14": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 2.14532,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.25961
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-15": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 2.20745,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.30372
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-16": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 2.1727,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.20216
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-17": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 1.53235,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.16778
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-18": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 2.26172,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.55778
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-19": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 1.46121,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.34746
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-20": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 3.15289,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.65639
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-21": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 3.05866,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.13876
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-22": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 3.53415,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.52856
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-23": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 2.38574,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.38967
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "rom-bank-24": {
+   "kind": "cpu",
+   "status": "ROM_BANK_PHYSICAL_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "wns_ns": 3.56064,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "hold_wns_ns": 3.42353
+   },
+   "power": null,
+   "stdcells": null,
+   "stage_s": 0
+  },
+  "vortex_physical_top_q0": {
+   "kind": "gpu",
+   "status": "PLATFORM_PHYSICAL_ROUTE_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "budget_setup_ws_ns": -0.118569,
+    "budget_hold_ws_ns": 0.204266,
+    "timing_signoff": "full-chip STA"
+   },
+   "power": 162418000.0,
+   "stdcells": 313015.0,
+   "stage_s": 2651.0
+  },
+  "vortex_physical_top_q1": {
+   "kind": "gpu",
+   "status": "PLATFORM_PHYSICAL_ROUTE_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "budget_setup_ws_ns": -0.237005,
+    "budget_hold_ws_ns": 0.178123,
+    "timing_signoff": "full-chip STA"
+   },
+   "power": 162418000.0,
+   "stdcells": 243786.0,
+   "stage_s": 1407.6
+  },
+  "vortex_physical_top_q2": {
+   "kind": "gpu",
+   "status": "PLATFORM_PHYSICAL_ROUTE_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "budget_setup_ws_ns": -0.577233,
+    "budget_hold_ws_ns": 0.327178,
+    "timing_signoff": "full-chip STA"
+   },
+   "power": 337922000.0,
+   "stdcells": 216479.0,
+   "stage_s": 2343.6
+  },
+  "vortex_physical_top_q3": {
+   "kind": "gpu",
+   "status": "PLATFORM_PHYSICAL_ROUTE_STAGE_PASS",
+   "route_metrics": {
+    "clock_period_ns": 10,
+    "drc": 0,
+    "antenna_nets": 0,
+    "antenna_pins": 0,
+    "budget_setup_ws_ns": -0.133013,
+    "budget_hold_ws_ns": 0.307724,
+    "timing_signoff": "full-chip STA"
+   },
+   "power": 319764000.0,
+   "stdcells": 220401.0,
+   "stage_s": 914.8
+  }
+ },
+ "reproduced_top_sta": {
+  "gpu_sdc": {
+   "WNS_SETUP": -0.04149924965574758,
+   "WNS_HOLD": 0.48473804120459646
+  },
+  "cpu_sdc": {
+   "WNS_SETUP": 1.1408252443406657,
+   "WNS_HOLD": 0.2189259946405092
+  },
+  "gpu_simple_io": {
+   "WNS_SETUP": -0.23874858321660264,
+   "WNS_HOLD": -3.6763371165664265
+  },
+  "cpu_simple_io": {
+   "WNS_SETUP": 1.1408252443406657,
+   "WNS_HOLD": 0.2189259946405092
+  }
+ },
+ "notes": [
+  "GPU top replay used the four packaged block abstracts (physical/gpu/*/abstract/*_typ.lib.gz) with packaged SDC/SPEF; setup/hold match completion to <0.01 ps.",
+  "CPU top replay used 25 packaged ROM abstracts plus a reconstructed zero-delay vortex_sp_32x1024_w4 model (real OpenRAM lib absent), so CPU WNS is optimistic and not signoff-equivalent.",
+  "GPU block budget_setup_ws_ns are all negative; top completion reports -0.0414961 ns setup while the report claims +0.103 ns."
+ ]
+}

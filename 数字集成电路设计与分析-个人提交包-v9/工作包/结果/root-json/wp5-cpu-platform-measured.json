@@ -1,0 +1,58 @@
+{
+  "generated": "2026-12-10T03:10:00+08:00",
+  "platform": "CPU-integrated SoC (LiteX/VexRiscv, cpu-accel-soc gateware, Verilator Vsim)",
+  "session": {
+    "records": 1000,
+    "record_bytes": 1936,
+    "vector_source": "wp3-p3/vectors.jsonl (p3 subset at ordinals 660-989)",
+    "log": "wp5-cpu/accel4.log",
+    "serial_log": "/tmp/accel_c11_serial.log",
+    "run": "accel_cycle10.sh (helper v3: uncached result read + primitive witness replay)"
+  },
+  "p3": {
+    "checked": 330,
+    "bit_exact": 330,
+    "status_exact": 330,
+    "accel_cycles": 5662514,
+    "scalar_cycles": 24719515,
+    "speedup": 4.365466469486875,
+    "cycles_per_record": 17159
+  },
+  "platform_cycles": {
+    "measured_total": 24101907,
+    "measured_p1": 6901246,
+    "measured_p2": 11538147,
+    "measured_p3": 5662514,
+    "scalar_baseline_total": 42654447,
+    "scalar_baseline_p1": 6652053,
+    "scalar_baseline_p2": 11282879,
+    "scalar_baseline_p3": 24719515,
+    "speedup_total": 1.7698
+  },
+  "descriptor_readback": {
+    "hdr": "0x00000301",
+    "w1": 1,
+    "w2": 1,
+    "w3": 16,
+    "d14": "0x00020010",
+    "d15": 0,
+    "csr": {
+      "csr0": "0x00000002",
+      "csr1": "0x00000003",
+      "csr2": "0x40100000",
+      "csr3": "0x00000000",
+      "csr4": "0x00000000"
+    }
+  },
+  "root_causes_fixed": [
+    "stale BIOS object student_mini_baseline_entry.o kept the old helper out of the image",
+    "descriptor word0 must be 1|(opcode<<8)=0x301, not the record magic 0x31494e4d",
+    "payload source offsets follow the real record layout (activations 128, scales 64, gate 400, up 912, down 1424; 256 B per expert)",
+    "results must be read through the uncached alias: the operator writes DRAM via DMA behind the CPU D-cache (cached reads returned the previous record)",
+    "scalar primitive witness in words 25..28 (student_mini_scalar.c:119-120) replayed in the helper: 1 -> rne(word26, word27), 2 -> INT8 saturation of word28"
+  ],
+  "known_efficiency_gaps": [
+    "uncached payload programming costs ~12k cycles per P3 record (about 1.6 KB through 32-bit writes) plus one flush_cpu_dcache",
+    "scalar P1/P2 records pay the helper front-end check: +2.3% to +3.7% versus the pure scalar baseline"
+  ]
+}

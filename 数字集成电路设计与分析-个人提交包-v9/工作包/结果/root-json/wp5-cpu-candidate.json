@@ -1,0 +1,75 @@
+{
+ "numeric_matches": 1000,
+ "mismatches": {
+  "status": 0,
+  "bits": 0,
+  "selected": 0,
+  "dma": 0,
+  "numeric": 0
+ },
+ "baseline_total_cycles": 42654447,
+ "candidate_total_cycles": 37912561,
+ "total_speedup": 1.12507427287753,
+ "per_operator": {
+  "p1": {
+   "baseline": 6652053,
+   "candidate": 5972483,
+   "speedup": 1.1137834967466629
+  },
+  "p2": {
+   "baseline": 11282879,
+   "candidate": 7569397,
+   "speedup": 1.490591522680076
+  },
+  "p3": {
+   "baseline": 24719515,
+   "candidate": 24370681,
+   "speedup": 1.014313674697888
+  }
+ },
+ "instructions": {
+  "p1": {
+   "baseline": 4154619,
+   "candidate": 3660501
+  },
+  "p2": {
+   "baseline": 6722466,
+   "candidate": 4660520
+  },
+  "p3": {
+   "baseline": 12251350,
+   "candidate": 12249630
+  }
+ },
+ "ibus": {
+  "p1": {
+   "baseline": 1348192,
+   "candidate": 1596256
+  },
+  "p2": {
+   "baseline": 2189152,
+   "candidate": 2046752
+  },
+  "p3": {
+   "baseline": 9376096,
+   "candidate": 8957088
+  }
+ },
+ "dbus": {
+  "p1": {
+   "baseline": 1263134,
+   "candidate": 792462
+  },
+  "p2": {
+   "baseline": 2842508,
+   "candidate": 1003652
+  },
+  "p3": {
+   "baseline": 3410164,
+   "candidate": 3382004
+  }
+ },
+ "per_case_geomean": 1.135831656517336,
+ "regressions_over_5pct": 40,
+ "candidate_results_sha256": "3f8831647a77cf59ebb2991330b806a47ed1ced69e0bc67d92be77e4a323a473"
+}

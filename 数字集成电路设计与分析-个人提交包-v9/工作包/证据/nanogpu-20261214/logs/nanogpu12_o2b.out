@@ -1,0 +1,14 @@
+resume with 2 rows
+[0] cached
+[1] cached
+[2] 嗨 tok=[23, 52, 109, 4] match=True cycles=5703615 instrs=564243 20.8s
+[3] 你叫什么 tok=[67, 73, 58, 30, 68, 8, 4] match=True cycles=11091934 instrs=1093742 21.4s
+[4] 你是谁呀 tok=[67, 73, 58, 30, 68, 8, 4] match=True cycles=11084345 instrs=1092958 21.0s
+[5] 介绍自己 tok=[67, 73, 58, 30, 68, 8, 4] match=True cycles=11087432 instrs=1093311 20.6s
+[6] 今天天气怎么样？ tok=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4] match=True cycles=19289605 instrs=1895469 23.2s
+[7] 今天会下雨吗？ tok=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4] match=True cycles=18495813 instrs=1820626 22.9s
+[8] 现在冷不冷？ tok=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4] match=True cycles=17561275 instrs=1728855 22.2s
+[9] 一加一等于几？ tok=[92, 16, 15, 8, 4] match=True cycles=11163082 instrs=1099486 20.2s
+[10] 1+1是多少？ tok=[92, 16, 15, 8, 4] match=True cycles=11184902 instrs=1101731 18.8s
+[11] 一加一？ tok=[92, 16, 15, 8, 4] match=True cycles=8861211 instrs=873684 19.0s
+DONE tag=o2b rows=12 match=12 total_cycles=139788110 -> /mnt/c/1/course-plan/run/logs/nanogpu12_o2b.json

@@ -1,0 +1,949 @@
+{
+ "blocks": 29,
+ "engine_a": {
+  "name": "OpenSTA standalone",
+  "binary": "/opt/or/bin/sta",
+  "version": "2.3.1"
+ },
+ "engine_b": {
+  "name": "OpenROAD embedded STA",
+  "binary": "/opt/ord/bin/openroad"
+ },
+ "max_abs_delta_wns_setup_ns": 0.248009,
+ "max_abs_delta_wns_hold_ns": 0.207351,
+ "median_abs_delta_wns_setup_ns": 5e-05,
+ "sign_flips": [],
+ "register_count_mismatch": [],
+ "instance_count_mismatch": [],
+ "rows": [
+  {
+   "name": "cpu_rom_00",
+   "top": "student_mini_cpu_rom_bank_00",
+   "wns_setup": {
+    "opensta": 1.9079973696595356,
+    "openroad": 1.9080160214068769,
+    "delta": 1.9e-05
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.2338359572160003,
+    "openroad": 3.233838621751335,
+    "delta": 3e-06
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 30.0,
+    "openroad": 30.0
+   },
+   "instances": {
+    "opensta": 2315.0,
+    "openroad": 2315.0
+   }
+  },
+  {
+   "name": "cpu_rom_01",
+   "top": "student_mini_cpu_rom_bank_01",
+   "wns_setup": {
+    "opensta": 1.9531976588948463,
+    "openroad": 1.9532669368135422,
+    "delta": 6.9e-05
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.297724853197981,
+    "openroad": 3.297721522528813,
+    "delta": -3e-06
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 30.0,
+    "openroad": 30.0
+   },
+   "instances": {
+    "opensta": 2357.0,
+    "openroad": 2357.0
+   }
+  },
+  {
+   "name": "cpu_rom_02",
+   "top": "student_mini_cpu_rom_bank_02",
+   "wns_setup": {
+    "opensta": 2.2634739168081,
+    "openroad": 2.263543194726796,
+    "delta": 6.9e-05
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.417613844215055,
+    "openroad": 3.4176122899027765,
+    "delta": -2e-06
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 30.0,
+    "openroad": 30.0
+   },
+   "instances": {
+    "opensta": 2361.0,
+    "openroad": 2361.0
+   }
+  },
+  {
+   "name": "cpu_rom_03",
+   "top": "student_mini_cpu_rom_bank_03",
+   "wns_setup": {
+    "opensta": 2.3327607172884712,
+    "openroad": 2.33293924115588,
+    "delta": 0.000179
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.2884595977062347,
+    "openroad": 3.2884553788586217,
+    "delta": -4e-06
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 30.0,
+    "openroad": 30.0
+   },
+   "instances": {
+    "opensta": 2326.0,
+    "openroad": 2326.0
+   }
+  },
+  {
+   "name": "cpu_rom_04",
+   "top": "student_mini_cpu_rom_bank_04",
+   "wns_setup": {
+    "opensta": 2.123723479407971,
+    "openroad": 2.123773217400881,
+    "delta": 5e-05
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.3349368655005844,
+    "openroad": 3.3349128846825744,
+    "delta": -2.4e-05
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 30.0,
+    "openroad": 30.0
+   },
+   "instances": {
+    "opensta": 2433.0,
+    "openroad": 2433.0
+   }
+  },
+  {
+   "name": "cpu_rom_05",
+   "top": "student_mini_cpu_rom_bank_05",
+   "wns_setup": {
+    "opensta": 1.7847608340839367,
+    "openroad": 1.7848043548277328,
+    "delta": 4.4e-05
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.3347729965775152,
+    "openroad": 3.3347732186221264,
+    "delta": 0.0
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 30.0,
+    "openroad": 30.0
+   },
+   "instances": {
+    "opensta": 2293.0,
+    "openroad": 2293.0
+   }
+  },
+  {
+   "name": "cpu_rom_06",
+   "top": "student_mini_cpu_rom_bank_06",
+   "wns_setup": {
+    "opensta": 2.2106805900480273,
+    "openroad": 2.2106805900480273,
+    "delta": 0.0
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.281804698663813,
+    "openroad": 3.2817889334964176,
+    "delta": -1.6e-05
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 30.0,
+    "openroad": 30.0
+   },
+   "instances": {
+    "opensta": 2384.0,
+    "openroad": 2384.0
+   }
+  },
+  {
+   "name": "cpu_rom_07",
+   "top": "student_mini_cpu_rom_bank_07",
+   "wns_setup": {
+    "opensta": 2.2302986755372007,
+    "openroad": 2.2304034805936896,
+    "delta": 0.000105
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.3260999340638526,
+    "openroad": 3.3260783957365656,
+    "delta": -2.2e-05
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 30.0,
+    "openroad": 30.0
+   },
+   "instances": {
+    "opensta": 2274.0,
+    "openroad": 2274.0
+   }
+  },
+  {
+   "name": "cpu_rom_08",
+   "top": "student_mini_cpu_rom_bank_08",
+   "wns_setup": {
+    "opensta": 1.9980897502098045,
+    "openroad": 1.9982176479058584,
+    "delta": 0.000128
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.3724406444223116,
+    "openroad": 3.3724286540133064,
+    "delta": -1.2e-05
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 30.0,
+    "openroad": 30.0
+   },
+   "instances": {
+    "opensta": 2174.0,
+    "openroad": 2174.0
+   }
+  },
+  {
+   "name": "cpu_rom_09",
+   "top": "student_mini_cpu_rom_bank_09",
+   "wns_setup": {
+    "opensta": 1.9014088619558644,
+    "openroad": 1.901410638312754,
+    "delta": 2e-06
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.6959110151779706,
+    "openroad": 3.6958852580030706,
+    "delta": -2.6e-05
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 30.0,
+    "openroad": 30.0
+   },
+   "instances": {
+    "opensta": 2161.0,
+    "openroad": 2161.0
+   }
+  },
+  {
+   "name": "cpu_rom_10",
+   "top": "student_mini_cpu_rom_bank_10",
+   "wns_setup": {
+    "opensta": 2.2163054241390694,
+    "openroad": 2.2163498330613103,
+    "delta": 4.4e-05
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.3732892989263368,
+    "openroad": 3.373275754205053,
+    "delta": -1.4e-05
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 30.0,
+    "openroad": 30.0
+   },
+   "instances": {
+    "opensta": 2255.0,
+    "openroad": 2255.0
+   }
+  },
+  {
+   "name": "cpu_rom_11",
+   "top": "student_mini_cpu_rom_bank_11",
+   "wns_setup": {
+    "opensta": 2.559724948899208,
+    "openroad": 2.559706297151867,
+    "delta": -1.9e-05
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.3197172617147683,
+    "openroad": 3.31971570740249,
+    "delta": -2e-06
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 30.0,
+    "openroad": 30.0
+   },
+   "instances": {
+    "opensta": 2278.0,
+    "openroad": 2278.0
+   }
+  },
+  {
+   "name": "cpu_rom_12",
+   "top": "student_mini_cpu_rom_bank_12",
+   "wns_setup": {
+    "opensta": 2.017383650566619,
+    "openroad": 2.017463586626653,
+    "delta": 8e-05
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.573160313211688,
+    "openroad": 3.5731518755164617,
+    "delta": -8e-06
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 30.0,
+    "openroad": 30.0
+   },
+   "instances": {
+    "opensta": 2280.0,
+    "openroad": 2280.0
+   }
+  },
+  {
+   "name": "cpu_rom_13",
+   "top": "student_mini_cpu_rom_bank_13",
+   "wns_setup": {
+    "opensta": 1.751264960394458,
+    "openroad": 1.751263184037568,
+    "delta": -2e-06
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.2921430957615128,
+    "openroad": 3.292142873716901,
+    "delta": -0.0
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 30.0,
+    "openroad": 30.0
+   },
+   "instances": {
+    "opensta": 2400.0,
+    "openroad": 2400.0
+   }
+  },
+  {
+   "name": "cpu_rom_14",
+   "top": "student_mini_cpu_rom_bank_14",
+   "wns_setup": {
+    "opensta": 2.145305327438641,
+    "openroad": 2.1453230910075374,
+    "delta": 1.8e-05
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.2596255506290026,
+    "openroad": 3.25961222795233,
+    "delta": -1.3e-05
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 30.0,
+    "openroad": 30.0
+   },
+   "instances": {
+    "opensta": 2487.0,
+    "openroad": 2487.0
+   }
+  },
+  {
+   "name": "cpu_rom_15",
+   "top": "student_mini_cpu_rom_bank_15",
+   "wns_setup": {
+    "opensta": 2.2684397224930857,
+    "openroad": 2.268437946136196,
+    "delta": -2e-06
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.3038175352848316,
+    "openroad": 3.30372138996818,
+    "delta": -9.6e-05
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 30.0,
+    "openroad": 30.0
+   },
+   "instances": {
+    "opensta": 2272.0,
+    "openroad": 2272.0
+   }
+  },
+  {
+   "name": "cpu_rom_16",
+   "top": "student_mini_cpu_rom_bank_16",
+   "wns_setup": {
+    "opensta": 2.269879459752138,
+    "openroad": 2.2698874533581415,
+    "delta": 8e-06
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.2021664004536814,
+    "openroad": 3.202162181606069,
+    "delta": -4e-06
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 30.0,
+    "openroad": 30.0
+   },
+   "instances": {
+    "opensta": 2437.0,
+    "openroad": 2437.0
+   }
+  },
+  {
+   "name": "cpu_rom_17",
+   "top": "student_mini_cpu_rom_bank_17",
+   "wns_setup": {
+    "opensta": 1.5652297678778941,
+    "openroad": 1.5653097039379278,
+    "delta": 8e-05
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.168623009217405,
+    "openroad": 3.168602581113174,
+    "delta": -2e-05
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 32.0,
+    "openroad": 32.0
+   },
+   "instances": {
+    "opensta": 2409.0,
+    "openroad": 2409.0
+   }
+  },
+  {
+   "name": "cpu_rom_18",
+   "top": "student_mini_cpu_rom_bank_18",
+   "wns_setup": {
+    "opensta": 2.2616353874273236,
+    "openroad": 2.2617242052718054,
+    "delta": 8.9e-05
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.5225363623030868,
+    "openroad": 3.5225348079908083,
+    "delta": -2e-06
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 28.0,
+    "openroad": 28.0
+   },
+   "instances": {
+    "opensta": 2424.0,
+    "openroad": 2424.0
+   }
+  },
+  {
+   "name": "cpu_rom_19",
+   "top": "student_mini_cpu_rom_bank_19",
+   "wns_setup": {
+    "opensta": 1.4612622636626547,
+    "openroad": 1.4612116374913,
+    "delta": -5.1e-05
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.3474652885985976,
+    "openroad": 3.3474648445093753,
+    "delta": -0.0
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 28.0,
+    "openroad": 28.0
+   },
+   "instances": {
+    "opensta": 2619.0,
+    "openroad": 2619.0
+   }
+  },
+  {
+   "name": "cpu_rom_20",
+   "top": "student_mini_cpu_rom_bank_20",
+   "wns_setup": {
+    "opensta": 3.1526564473594956,
+    "openroad": 3.152885597398259,
+    "delta": 0.000229
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.6563935136772265,
+    "openroad": 3.656394845944894,
+    "delta": 1e-06
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 32.0,
+    "openroad": 32.0
+   },
+   "instances": {
+    "opensta": 874.0,
+    "openroad": 874.0
+   }
+  },
+  {
+   "name": "cpu_rom_21",
+   "top": "student_mini_cpu_rom_bank_21",
+   "wns_setup": {
+    "opensta": 3.0586352094585676,
+    "openroad": 3.0586645193472464,
+    "delta": 2.9e-05
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.138754234251958,
+    "openroad": 3.1387604515010716,
+    "delta": 6e-06
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 31.0,
+    "openroad": 31.0
+   },
+   "instances": {
+    "opensta": 1346.0,
+    "openroad": 1346.0
+   }
+  },
+  {
+   "name": "cpu_rom_22",
+   "top": "student_mini_cpu_rom_bank_22",
+   "wns_setup": {
+    "opensta": 3.5340900095579104,
+    "openroad": 3.5341488513798796,
+    "delta": 5.9e-05
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.528545111526902,
+    "openroad": 3.5285553255790174,
+    "delta": 1e-05
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 30.0,
+    "openroad": 30.0
+   },
+   "instances": {
+    "opensta": 566.0,
+    "openroad": 566.0
+   }
+  },
+  {
+   "name": "cpu_rom_23",
+   "top": "student_mini_cpu_rom_bank_23",
+   "wns_setup": {
+    "opensta": 2.5376066410878675,
+    "openroad": 2.537726545177918,
+    "delta": 0.00012
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.3896537647275253,
+    "openroad": 3.389672860564089,
+    "delta": 1.9e-05
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 32.0,
+    "openroad": 32.0
+   },
+   "instances": {
+    "opensta": 1052.0,
+    "openroad": 1052.0
+   }
+  },
+  {
+   "name": "cpu_rom_24",
+   "top": "student_mini_cpu_rom_bank_24",
+   "wns_setup": {
+    "opensta": 3.560601692046551,
+    "openroad": 3.3125922942304262,
+    "delta": -0.248009
+   },
+   "tns_setup": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "wns_hold": {
+    "opensta": 3.4235044657057094,
+    "openroad": 3.2161532125580883,
+    "delta": -0.207351
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 32.0,
+    "openroad": 32.0
+   },
+   "instances": {
+    "opensta": 693.0,
+    "openroad": 693.0
+   }
+  },
+  {
+   "name": "gpu_quad_q0",
+   "top": "vortex_physical_top_q0",
+   "wns_setup": {
+    "opensta": -0.11360246398464162,
+    "openroad": -0.11360068762775198,
+    "delta": 2e-06
+   },
+   "tns_setup": {
+    "opensta": -0.7955427652925177,
+    "openroad": -0.7953060657369733,
+    "delta": 0.000237
+   },
+   "wns_hold": {
+    "opensta": 0.2203035594084243,
+    "openroad": 0.22029112491019684,
+    "delta": -1.2e-05
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 81608.0,
+    "openroad": 81608.0
+   },
+   "instances": {
+    "opensta": 146467.0,
+    "openroad": 146467.0
+   }
+  },
+  {
+   "name": "gpu_quad_q1",
+   "top": "vortex_physical_top_q1",
+   "wns_setup": {
+    "opensta": -0.23700642119708912,
+    "openroad": -0.2370050889294219,
+    "delta": 1e-06
+   },
+   "tns_setup": {
+    "opensta": -1.331977676967057,
+    "openroad": -1.3316734758497064,
+    "delta": 0.000304
+   },
+   "wns_hold": {
+    "opensta": 0.17811086443188387,
+    "openroad": 0.17812285484088894,
+    "delta": 1.2e-05
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 54952.0,
+    "openroad": 54952.0
+   },
+   "instances": {
+    "opensta": 98174.0,
+    "openroad": 98174.0
+   }
+  },
+  {
+   "name": "gpu_quad_q2",
+   "top": "vortex_physical_top_q2",
+   "wns_setup": {
+    "opensta": -0.7291452092931443,
+    "openroad": -0.5772325003588796,
+    "delta": 0.151913
+   },
+   "tns_setup": {
+    "opensta": -10.088281606745893,
+    "openroad": -9.35827797298583,
+    "delta": 0.730004
+   },
+   "wns_hold": {
+    "opensta": 0.3272462393691979,
+    "openroad": 0.3271778496289468,
+    "delta": -6.8e-05
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 66127.0,
+    "openroad": 66127.0
+   },
+   "instances": {
+    "opensta": 97762.0,
+    "openroad": 97762.0
+   }
+  },
+  {
+   "name": "gpu_quad_q3",
+   "top": "vortex_physical_top_q3",
+   "wns_setup": {
+    "opensta": -0.13526335989690025,
+    "openroad": -0.13526424807534507,
+    "delta": -1e-06
+   },
+   "tns_setup": {
+    "opensta": -0.6075247143978943,
+    "openroad": -0.6072569285967813,
+    "delta": 0.000268
+   },
+   "wns_hold": {
+    "opensta": 0.3076887720588831,
+    "openroad": 0.30767100848998674,
+    "delta": -1.8e-05
+   },
+   "tns_hold": {
+    "opensta": 0.0,
+    "openroad": 0.0,
+    "delta": 0.0
+   },
+   "registers": {
+    "opensta": 39526.0,
+    "openroad": 39526.0
+   },
+   "instances": {
+    "opensta": 77389.0,
+    "openroad": 77389.0
+   }
+  }
+ ],
+ "bad": []
+}

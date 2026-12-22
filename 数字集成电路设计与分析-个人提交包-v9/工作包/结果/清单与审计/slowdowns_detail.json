@@ -1,0 +1,353 @@
+{
+  "rtl_o2_vs_os": {
+    "name": "rtl -O2 vs -Os",
+    "old_log": "cpuonly-os.log",
+    "new_log": "cpuonly-o2.log",
+    "n": 1000,
+    "slower_cases": 84,
+    "slower_by_operator": {
+      "p1": 57,
+      "p2": 18,
+      "p3": 9
+    },
+    "slower_top_scenarios": [
+      [
+        "minimum",
+        19
+      ],
+      [
+        "dma-error",
+        18
+      ],
+      [
+        "score-tie",
+        10
+      ],
+      [
+        "topk-exceeds-length",
+        10
+      ],
+      [
+        "route-zero",
+        9
+      ],
+      [
+        "rne-positive-even",
+        2
+      ],
+      [
+        "rne-positive-odd",
+        2
+      ],
+      [
+        "rne-negative-even",
+        2
+      ],
+      [
+        "saturate-min",
+        2
+      ],
+      [
+        "saturate-max",
+        2
+      ],
+      [
+        "causal",
+        1
+      ],
+      [
+        "noncausal",
+        1
+      ]
+    ],
+    "slower_avg_instruction_delta": -1120.3,
+    "slower_avg_ibus_delta": 4399.2,
+    "slower_avg_dbus_delta": -511.1,
+    "faster_avg_instruction_delta": -4974.1,
+    "faster_avg_ibus_delta": 3194.9,
+    "worst": {
+      "ordinal": 78,
+      "case_id": "P1-MINI-08",
+      "operator": "p1",
+      "scenario": "topk-exceeds-length",
+      "old_cycles": 12019,
+      "new_cycles": 13552,
+      "ratio": 1.1275480489225393,
+      "old_instructions": 6279,
+      "new_instructions": 5357,
+      "old_ibus_bytes": 4448,
+      "new_ibus_bytes": 9120,
+      "old_dbus_bytes": 2791,
+      "new_dbus_bytes": 2379
+    },
+    "mildest": {
+      "ordinal": 43,
+      "case_id": "P1-MINI-05",
+      "operator": "p1",
+      "scenario": "noncausal",
+      "old_cycles": 45967,
+      "new_cycles": 46015,
+      "ratio": 1.001044227380512,
+      "old_instructions": 30711,
+      "new_instructions": 25931,
+      "old_ibus_bytes": 6464,
+      "new_ibus_bytes": 19552,
+      "old_dbus_bytes": 7872,
+      "new_dbus_bytes": 4520
+    },
+    "slower_with_fewer_instructions": 84,
+    "slower_with_more_ibus": 84,
+    "geomean_speedup": 1.201352648218411,
+    "by_operator": {
+      "p1": {
+        "n": 330,
+        "slower": 57,
+        "geomean_speedup": 1.0788263014340262
+      },
+      "p2": {
+        "n": 340,
+        "slower": 18,
+        "geomean_speedup": 1.3948749097380546
+      },
+      "p3": {
+        "n": 330,
+        "slower": 9,
+        "geomean_speedup": 1.1469887104906915
+      }
+    }
+  },
+  "rtl_opt_src_vs_os": {
+    "name": "rtl opt-src vs -Os",
+    "old_log": "cpuonly-os.log",
+    "new_log": "cpuonly-opt-src.log",
+    "n": 1000,
+    "slower_cases": 168,
+    "slower_by_operator": {
+      "p1": 48,
+      "p2": 39,
+      "p3": 81
+    },
+    "slower_top_scenarios": [
+      [
+        "dma-error",
+        30
+      ],
+      [
+        "minimum",
+        19
+      ],
+      [
+        "bad-length",
+        18
+      ],
+      [
+        "score-tie",
+        10
+      ],
+      [
+        "topk-exceeds-length",
+        10
+      ],
+      [
+        "bad-split",
+        10
+      ],
+      [
+        "bad-expert",
+        10
+      ],
+      [
+        "bad-hidden",
+        10
+      ],
+      [
+        "scale-zero",
+        10
+      ],
+      [
+        "scale-negative",
+        10
+      ],
+      [
+        "scale-nan",
+        10
+      ],
+      [
+        "scale-negative-inf",
+        10
+      ]
+    ],
+    "slower_avg_instruction_delta": -57.1,
+    "slower_avg_ibus_delta": 603.4,
+    "slower_avg_dbus_delta": -40.6,
+    "faster_avg_instruction_delta": -3062.7,
+    "faster_avg_ibus_delta": -498.5,
+    "worst": {
+      "ordinal": 958,
+      "case_id": "P3-MINI-30",
+      "operator": "p3",
+      "scenario": "dma-error",
+      "old_cycles": 2072,
+      "new_cycles": 2316,
+      "ratio": 1.1177606177606179,
+      "old_instructions": 1024,
+      "new_instructions": 1024,
+      "old_ibus_bytes": 800,
+      "new_ibus_bytes": 1280,
+      "old_dbus_bytes": 392,
+      "new_dbus_bytes": 360
+    },
+    "mildest": {
+      "ordinal": 769,
+      "case_id": "P3-MINI-11",
+      "operator": "p3",
+      "scenario": "bad-expert",
+      "old_cycles": 1132,
+      "new_cycles": 1137,
+      "ratio": 1.004416961130742,
+      "old_instructions": 576,
+      "new_instructions": 576,
+      "old_ibus_bytes": 384,
+      "new_ibus_bytes": 416,
+      "old_dbus_bytes": 248,
+      "new_dbus_bytes": 248
+    },
+    "slower_with_fewer_instructions": 41,
+    "slower_with_more_ibus": 166,
+    "geomean_speedup": 1.1358016232328056,
+    "by_operator": {
+      "p1": {
+        "n": 330,
+        "slower": 48,
+        "geomean_speedup": 1.0839831298283855
+      },
+      "p2": {
+        "n": 340,
+        "slower": 39,
+        "geomean_speedup": 1.3411229413247876
+      },
+      "p3": {
+        "n": 330,
+        "slower": 81,
+        "geomean_speedup": 1.002835012805061
+      }
+    }
+  },
+  "netlist_post_vs_pre": {
+    "name": "netlist post vs pre",
+    "old_log": "cpu_netlist_pre.log",
+    "new_log": "cpu_netlist_post.log",
+    "n": 1000,
+    "slower_cases": 354,
+    "slower_by_operator": {
+      "p1": 47,
+      "p2": 14,
+      "p3": 293
+    },
+    "slower_top_scenarios": [
+      [
+        "scale-nan",
+        27
+      ],
+      [
+        "scale-negative",
+        21
+      ],
+      [
+        "scale-zero",
+        20
+      ],
+      [
+        "scale-negative-inf",
+        19
+      ],
+      [
+        "dma-error",
+        18
+      ],
+      [
+        "minimum",
+        10
+      ],
+      [
+        "single-hot",
+        10
+      ],
+      [
+        "route-tie",
+        10
+      ],
+      [
+        "route-zero",
+        10
+      ],
+      [
+        "route-half",
+        10
+      ],
+      [
+        "row-permutation",
+        10
+      ],
+      [
+        "cancellation",
+        10
+      ]
+    ],
+    "slower_avg_instruction_delta": -116.4,
+    "slower_avg_ibus_delta": 3575.1,
+    "slower_avg_dbus_delta": 96.6,
+    "faster_avg_instruction_delta": -3707.6,
+    "faster_avg_ibus_delta": -5954.3,
+    "worst": {
+      "ordinal": 759,
+      "case_id": "P3-MINI-10",
+      "operator": "p3",
+      "scenario": "cancellation",
+      "old_cycles": 110934,
+      "new_cycles": 123764,
+      "ratio": 1.1156543530387437,
+      "old_instructions": 52691,
+      "new_instructions": 52693,
+      "old_ibus_bytes": 37600,
+      "new_ibus_bytes": 51968,
+      "old_dbus_bytes": 12852,
+      "new_dbus_bytes": 13140
+    },
+    "mildest": {
+      "ordinal": 296,
+      "case_id": "P1-MINI-30",
+      "operator": "p1",
+      "scenario": "dma-error",
+      "old_cycles": 2157,
+      "new_cycles": 2158,
+      "ratio": 1.0004636068613815,
+      "old_instructions": 789,
+      "new_instructions": 783,
+      "old_ibus_bytes": 1024,
+      "new_ibus_bytes": 1056,
+      "old_dbus_bytes": 488,
+      "new_dbus_bytes": 456
+    },
+    "slower_with_fewer_instructions": 224,
+    "slower_with_more_ibus": 352,
+    "geomean_speedup": 1.2052310359991707,
+    "by_operator": {
+      "p1": {
+        "n": 330,
+        "slower": 47,
+        "geomean_speedup": 1.2043671059496228
+      },
+      "p2": {
+        "n": 340,
+        "slower": 14,
+        "geomean_speedup": 1.489855388384625
+      },
+      "p3": {
+        "n": 330,
+        "slower": 293,
+        "geomean_speedup": 0.9694330088837411
+      }
+    }
+  }
+}

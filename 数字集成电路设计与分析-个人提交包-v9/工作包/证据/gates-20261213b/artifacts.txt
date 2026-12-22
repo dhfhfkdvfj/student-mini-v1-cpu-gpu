@@ -1,0 +1,4 @@
+-rw-r--r-- 1 h18 h18  338643506 Dec 13 13:32 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.cdl
+-rw-r--r-- 1 h18 h18 1040261456 Dec 13 13:33 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.gds
+-rw-r--r-- 1 h18 h18 2366812837 Dec 13 12:36 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.odb
+-rw-r--r-- 1 h18 h18  732615011 Dec 13 12:37 /home/h18/orfs/flow/results/sky130hd/sim/base/6_final.spef

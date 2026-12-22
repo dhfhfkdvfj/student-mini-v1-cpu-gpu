@@ -1,0 +1,154 @@
+{
+ "repeats": 3,
+ "rows": [
+  {
+   "index": 0,
+   "question": "你好呀",
+   "expected": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "repeats": [
+    {
+     "repeat": 0,
+     "rc": 0,
+     "tokens": [
+      23,
+      52,
+      109,
+      4
+     ],
+     "total_cycles": 3152226,
+     "seconds": 25.2,
+     "boot_lines": [
+      " BIOS CRC passed (16711288)"
+     ],
+     "log": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/af2f23a38461b647d2cb019f58787faa4ac2e311472baf5c38f63e79c06eb444/console.log",
+     "complete": true
+    },
+    {
+     "repeat": 1,
+     "rc": 0,
+     "tokens": [
+      23,
+      52,
+      109,
+      4
+     ],
+     "total_cycles": 3152226,
+     "seconds": 19.2,
+     "boot_lines": [
+      " BIOS CRC passed (16711288)"
+     ],
+     "log": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/af2f23a38461b647d2cb019f58787faa4ac2e311472baf5c38f63e79c06eb444/console.log",
+     "complete": true
+    },
+    {
+     "repeat": 2,
+     "rc": 0,
+     "tokens": [
+      23,
+      52,
+      109,
+      4
+     ],
+     "total_cycles": 3152226,
+     "seconds": 18.4,
+     "boot_lines": [
+      " BIOS CRC passed (16711288)"
+     ],
+     "log": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/af2f23a38461b647d2cb019f58787faa4ac2e311472baf5c38f63e79c06eb444/console.log",
+     "complete": true
+    }
+   ],
+   "tokens_identical": true,
+   "cycles_identical": true,
+   "match_expected": true,
+   "all_complete": true
+  },
+  {
+   "index": 5,
+   "question": "介绍自己",
+   "expected": [
+    67,
+    73,
+    58,
+    30,
+    68,
+    8,
+    4
+   ],
+   "repeats": [
+    {
+     "repeat": 0,
+     "rc": 0,
+     "tokens": [
+      67,
+      73,
+      58,
+      30,
+      68,
+      8,
+      4
+     ],
+     "total_cycles": 5023536,
+     "seconds": 18.3,
+     "boot_lines": [
+      " BIOS CRC passed (7fece9bd)"
+     ],
+     "log": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/5a5fbf454567409a1b440efea6380e4f870fbbb70687eb5d924311c057325e2c/console.log",
+     "complete": true
+    },
+    {
+     "repeat": 1,
+     "rc": 0,
+     "tokens": [
+      67,
+      73,
+      58,
+      30,
+      68,
+      8,
+      4
+     ],
+     "total_cycles": 5023536,
+     "seconds": 19.1,
+     "boot_lines": [
+      " BIOS CRC passed (7fece9bd)"
+     ],
+     "log": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/5a5fbf454567409a1b440efea6380e4f870fbbb70687eb5d924311c057325e2c/console.log",
+     "complete": true
+    },
+    {
+     "repeat": 2,
+     "rc": 0,
+     "tokens": [
+      67,
+      73,
+      58,
+      30,
+      68,
+      8,
+      4
+     ],
+     "total_cycles": 5023536,
+     "seconds": 19.2,
+     "boot_lines": [
+      " BIOS CRC passed (7fece9bd)"
+     ],
+     "log": "/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/5a5fbf454567409a1b440efea6380e4f870fbbb70687eb5d924311c057325e2c/console.log",
+     "complete": true
+    }
+   ],
+   "tokens_identical": true,
+   "cycles_identical": true,
+   "match_expected": true,
+   "all_complete": true
+  }
+ ],
+ "all_tokens_identical": true,
+ "all_cycles_identical": true,
+ "all_match_expected": true
+}

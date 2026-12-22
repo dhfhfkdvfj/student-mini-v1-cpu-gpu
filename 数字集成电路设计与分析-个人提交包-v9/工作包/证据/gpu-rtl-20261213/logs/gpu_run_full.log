@@ -1,0 +1,9 @@
+== start 2026-12-13T22:54:56+08:00 work=/home/h18/course/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-platform-rtl/fdcd8f689ff70f32362bddb887b587d7ef8921b2c508faab73905d29743533db ==
+== all shards done 2026-12-13T23:24:49+08:00 runs=3000 ==
+    return dict(build=build, run=run, assemble=assemble)[args.phase](args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/h18/course/student-mini-v1-cpu-gpu/sources/grading_tools/run_gpu_platform_rtl.py", line 322, in assemble
+    raise ValueError(f'RTL/SimX functional disagreement at {ordinal}: {field}')
+ValueError: RTL/SimX functional disagreement at 290: actual_status
+assemble rc=0
+== done 2026-12-13T23:24:54+08:00 ==

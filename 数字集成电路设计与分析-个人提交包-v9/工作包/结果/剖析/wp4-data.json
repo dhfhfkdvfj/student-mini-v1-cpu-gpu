@@ -1,0 +1,169 @@
+{
+  "mine": [
+    {
+      "op": "p1",
+      "records": 330,
+      "cycles": 6652053,
+      "instr": 4154619,
+      "cycle_share": 0.156,
+      "instr_share": 0.1796,
+      "ibus": 1348192,
+      "dbus": 1263134
+    },
+    {
+      "op": "p2",
+      "records": 340,
+      "cycles": 11282879,
+      "instr": 6722466,
+      "cycle_share": 0.2645,
+      "instr_share": 0.2907,
+      "ibus": 2189152,
+      "dbus": 2842508
+    },
+    {
+      "op": "p3",
+      "records": 330,
+      "cycles": 24719515,
+      "instr": 12251350,
+      "cycle_share": 0.5795,
+      "instr_share": 0.5297,
+      "ibus": 9376096,
+      "dbus": 3410164
+    }
+  ],
+  "report_baseline_speedup": [
+    {
+      "op": "p1",
+      "records": 330,
+      "cycles": 7373759,
+      "cycle_share": 0.1688
+    },
+    {
+      "op": "p2",
+      "records": 340,
+      "cycles": 12670153,
+      "cycle_share": 0.2901
+    },
+    {
+      "op": "p3",
+      "records": 330,
+      "cycles": 23628736,
+      "cycle_share": 0.541
+    }
+  ],
+  "profiles": [
+    {
+      "profile": "cpu_P1",
+      "platform": "cpu",
+      "operator": "p1",
+      "records": 330,
+      "total_instr": 4111967,
+      "total_model_cycles": 4973151
+    },
+    {
+      "profile": "cpu_P2",
+      "platform": "cpu",
+      "operator": "p2",
+      "records": 340,
+      "total_instr": 6589500,
+      "total_model_cycles": 8443288
+    },
+    {
+      "profile": "cpu_P3",
+      "platform": "cpu",
+      "operator": "p3",
+      "records": 330,
+      "total_instr": 12284698,
+      "total_model_cycles": 15329531
+    },
+    {
+      "profile": "gpu_0",
+      "platform": "gpu",
+      "operator": "p1",
+      "records": "P1-MINI-01",
+      "total_instr": 8891,
+      "total_model_cycles": 96538
+    },
+    {
+      "profile": "gpu_340",
+      "platform": "gpu",
+      "operator": "p2",
+      "records": "P2-MINI-02",
+      "total_instr": 10944,
+      "total_model_cycles": 116686
+    },
+    {
+      "profile": "gpu_660",
+      "platform": "gpu",
+      "operator": "p3",
+      "records": "P3-MINI-01",
+      "total_instr": 18856,
+      "total_model_cycles": 193826
+    },
+    {
+      "profile": "gpu_670",
+      "platform": "gpu",
+      "operator": "p3",
+      "records": "P3-MINI-02",
+      "total_instr": 35822,
+      "total_model_cycles": 359170
+    },
+    {
+      "profile": "gpu_700",
+      "platform": "gpu",
+      "operator": "p3",
+      "records": "P3-MINI-05",
+      "total_instr": 35814,
+      "total_model_cycles": 359062
+    },
+    {
+      "profile": "gpu_800",
+      "platform": "gpu",
+      "operator": "p3",
+      "records": "P3-MINI-15",
+      "total_instr": 35938,
+      "total_model_cycles": 360484
+    }
+  ],
+  "quotes": [
+    {
+      "platform": "cpu",
+      "function": "__udivmoddi4",
+      "quoted": "约 44%",
+      "exclusive_instr_share": 0.440443,
+      "exclusive_cycle_share": 0.437779
+    },
+    {
+      "platform": "cpu",
+      "function": "dot",
+      "quoted": "25%",
+      "exclusive_instr_share": 0.249286,
+      "exclusive_cycle_share": 0.246687
+    },
+    {
+      "platform": "cpu",
+      "function": "__mulsf3",
+      "quoted": "14%",
+      "exclusive_instr_share": 0.139056,
+      "exclusive_cycle_share": 0.138159
+    },
+    {
+      "platform": "cpu",
+      "function": "course_int32_scale_to_q5_11",
+      "quoted": "11%",
+      "exclusive_instr_share": 0.112628,
+      "exclusive_cycle_share": 0.104045
+    },
+    {
+      "platform": "gpu",
+      "function": "gpu_round_even_u64",
+      "quoted": "61%",
+      "exclusive_instr_share": 0.611579,
+      "exclusive_cycle_share": 0.602197
+    }
+  ],
+  "mine_totals": {
+    "cycles": 42654447,
+    "instr": 23128435
+  }
+}

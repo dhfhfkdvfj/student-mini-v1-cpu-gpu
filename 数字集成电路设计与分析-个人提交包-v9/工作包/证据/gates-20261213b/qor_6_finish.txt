@@ -1,0 +1,4 @@
+tns max -90519.54
+wns max -25.57
+worst slack max -25.57
+Total                  1.01e+00   2.88e-01   3.16e-06   1.30e+00 100.0%

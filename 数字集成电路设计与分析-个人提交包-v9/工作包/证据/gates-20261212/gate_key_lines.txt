@@ -1,0 +1,20 @@
+== antenna log key lines
+/mnt/c/1/course-plan/run/logs/n9_antenna.log:ANT_BEFORE: 3696
+/mnt/c/1/course-plan/run/logs/n9_antenna.log:ANT_AFTER_DIODE: 0
+/mnt/c/1/course-plan/run/logs/n9_antenna.log:ANT_STAGE1: diode snapshot written
+/mnt/c/1/course-plan/run/logs/n9_antenna.log:ANT_AFTER_ROUTE: 491
+/mnt/c/1/course-plan/run/logs/n9_antenna.log:ANT_STAGE2: rerouted snapshot written
+/mnt/c/1/course-plan/run/logs/n9b_antenna.log:ANT2_BEFORE: 491
+/mnt/c/1/course-plan/run/logs/n9b_antenna.log:ANT2_AFTER_DIODE: 0
+/mnt/c/1/course-plan/run/logs/n9b_antenna.log:ANT2_STAGE1: snapshot written
+== g11
+[INFO PSM-0040] All shapes on net VDD are connected.
+[INFO PSM-0040] All shapes on net VDD are connected.
+Average voltage  : 0.00e+00 V
+Average IR drop  : 0.00e+00 V
+Worstcase IR drop: 0.00e+00 V
+== g8
+STA: linked + spef annotated
+wns -25.57
+tns -90521.81
+STA: done
